@@ -24,8 +24,8 @@ The teacher runs it on their own computer; students join from a phone, tablet or
 
 ## Windows package (no installation)
 
-1. Download `SaturdayEnglish-Windows.zip` from the
-   [latest release](https://github.com/luishpaz96/English-Course/releases/latest) and **extract all** of it.
+1. Download [`SaturdayEnglish-Windows.zip`](https://github.com/luishpaz96/English-Course/raw/main/download/SaturdayEnglish-Windows.zip)
+   (it's in the `download/` folder) and **extract all** of it.
 2. Double-click `Saturday English.exe`. The app is not signed, so Windows SmartScreen may stop it:
    **More info → Run anyway**.
 3. If Windows asks about the firewall, **allow access on private networks**.
@@ -52,6 +52,7 @@ npm run package    # builds classroom/dist/SaturdayEnglish-Windows.zip (needs No
 
 | Folder | What's inside |
 |---|---|
+| `download/` | The Windows package, ready to use: `SaturdayEnglish-Windows.zip` |
 | `course/pdf/` | The books: Course 1 (A1–B2) student book, teacher's guide and tests; Advanced (C1–C2) books and tests |
 | `course/builder/` | The scripts that build the PDFs |
 | `classroom/server/` | The server: class state, grading, voice routing, sharing |
@@ -67,8 +68,8 @@ Recordings are synthetic voices: see [AUDIO_CREDITS.md](AUDIO_CREDITS.md).
 
 ## Guía rápida (Español)
 
-**Antes de la primera clase:** descarga `SaturdayEnglish-Windows.zip` de la
-[última versión](https://github.com/luishpaz96/English-Course/releases/latest), extrae todo el .zip y abre `Saturday English.exe`
+**Antes de la primera clase:** descarga [`SaturdayEnglish-Windows.zip`](https://github.com/luishpaz96/English-Course/raw/main/download/SaturdayEnglish-Windows.zip)
+(carpeta `download/`), extrae todo el .zip y abre `Saturday English.exe`
 (si Windows lo bloquea: *Más información → Ejecutar de todas formas*; en el firewall, permite **redes privadas**).
 No cierres la ventana negra durante la clase. La aplicación está en inglés.
 
