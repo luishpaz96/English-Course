@@ -1,0 +1,475 @@
+{
+  "id": "c1-final",
+  "course": "advanced",
+  "level": "C1",
+  "title": "C1 Final Test",
+  "covers": "Units 1–10",
+  "time": "120 minutes + speaking (15 min)",
+  "instructions": "Read all the instructions carefully. In Use of English, write one answer per gap. Your teacher will read the listening text twice. In the writing and mediation tasks, count your words.",
+  "parts": [
+    {
+      "title": "Use of English",
+      "points": 20,
+      "sections": [
+        {
+          "id": "ex-1",
+          "type": "exercise",
+          "number": 1,
+          "title": "Open cloze. Write one word in each gap. (1 point each)",
+          "kind": "cloze",
+          "text": "Few things confuse visitors to the United States more [[1]] tipping. In restaurants, a tip of 18 to 20 per cent is now considered standard, and [[2]] is expected in bars, taxis and hotels as well. The custom has spread to places [[3]] it was once unheard of, such as self-service counters, where a screen asks customers to choose a tip before they [[4]] even received their order. Critics argue that the system allows employers to pay low wages, leaving workers dependent [[5]] the generosity of strangers. Supporters reply that tipping rewards good service. [[6]] you agree or not, the rules are worth knowing: [[7]] service is already included in the bill, you are generally expected to leave a tip. Had you been told this before your first trip, you might [[8]] avoided some awkward moments!",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "",
+              "answers": [
+                "than"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "",
+              "answers": [
+                "one",
+                "it"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "",
+              "answers": [
+                "where"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "",
+              "answers": [
+                "have"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "",
+              "answers": [
+                "on"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "",
+              "answers": [
+                "Whether"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "",
+              "answers": [
+                "unless"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "",
+              "answers": [
+                "have"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-2",
+          "type": "exercise",
+          "number": 2,
+          "title": "Word formation. Use the word in capitals to form a word that fits the gap. (1 point each)",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "The airline offered us ___ for the six-hour delay. (COMPENSATE)",
+              "answers": [
+                "compensation"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "The flat was small but ___ furnished. (TASTE)",
+              "answers": [
+                "tastefully"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "Rents in the city centre have become completely ___. (AFFORD)",
+              "answers": [
+                "unaffordable"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "There was a sharp ___ in complaints after the new policy. (REDUCE)",
+              "answers": [
+                "reduction"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "Many bilinguals feel like a different person in each language — a ___ fascinating phenomenon. (GENUINE)",
+              "answers": [
+                "genuinely"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "Her ___ to help total strangers is remarkable. (WILLING)",
+              "answers": [
+                "willingness"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-3",
+          "type": "exercise",
+          "number": 3,
+          "title": "Key word transformations. Use the word in bold (3–6 words). (2 points each)",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "I regret not booking a table in advance. (WISH) I ___ a table in advance.",
+              "answers": [
+                "wish I had booked"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "Although I was exhausted, I went to the museum. (AS) ___, I went to the museum.",
+              "answers": [
+                "Exhausted as I was"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "The landlord will almost certainly have fixed the boiler by Friday. (BOUND) The landlord ___ the boiler by Friday.",
+              "answers": [
+                "is bound to have fixed"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 2,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Reading",
+      "points": 20,
+      "sections": [
+        {
+          "id": "reading-1",
+          "type": "reading",
+          "title": "Where Does Your Suitcase Go?",
+          "body": "It is one of the most dispiriting moments in modern travel: the carousel stops, the last bags are collected, and yours is nowhere to be seen. Yet, considering the scale of the operation, what is surprising is not that bags go missing, but that so few of them do. Every day, millions of suitcases are checked in, labelled, scanned, sorted and loaded onto aircraft, often passing through two or three airports on the way.\n\nAccording to SITA, a company that provides technology to the air transport industry, the rate of mishandled bags — those that are delayed, damaged, lost or stolen — has generally been somewhere around seven per thousand passengers in recent years. The overwhelming majority are not lost at all, but merely delayed, and are reunited with their owners within a day or two. Bags that are permanently lost are, mercifully, rare.\n\nThe single biggest cause of problems is the transfer. When a passenger changes planes, their bag must be unloaded from one aircraft, moved across the airport and loaded onto another, often within a tight connection time. Should the first flight land late, the passenger may sprint to the gate and make it, while the bag, travelling a longer and more complicated route, does not. Other causes include labels that are damaged or unreadable, mistakes at check-in and simple human error in busy baggage halls.\n\nTechnology has made a considerable difference. Barcoded tags, scanned at each stage, allow airlines to track bags far more precisely than in the past, and some airlines now use radio-frequency tags that can be read automatically as bags move along conveyor belts. Many passengers have taken matters into their own hands, slipping small tracking devices into their luggage; on more than one occasion, travellers have been able to tell airline staff exactly where their missing suitcase was before the airline knew itself.\n\nAnd what of the bags that are never claimed? In the United States, airlines that cannot trace a bag's owner after a long search eventually compensate the passenger and may sell the contents. One shop in Alabama has built an entire business on such items, attracting curious visitors from all over the country who browse rails of clothes, electronics and the occasional bizarre object that once belonged to a stranger.\n\nFor travellers, the practical advice is unexciting but effective. Remove old tags from your suitcase, put your name and contact details inside it as well as outside, photograph your bag and its contents, and pack essentials — medicines, a change of clothes, chargers — in your hand luggage. If your bag doesn't appear, report it before you leave the airport and keep every receipt for the emergency items you buy. In most cases, the suitcase will turn up, albeit a little later than you would have liked.",
+          "audio": null,
+          "questions": {
+            "id": "ex-4",
+            "type": "exercise",
+            "number": 1,
+            "title": "Choose the best answer. (2 points each)",
+            "kind": "choice",
+            "items": [
+              {
+                "n": 1,
+                "prompt": "According to the writer, what is surprising about lost luggage?",
+                "answers": [
+                  "How few bags go missing, given the scale."
+                ],
+                "options": [
+                  "That airlines don't care.",
+                  "How few bags go missing, given the scale.",
+                  "That most bags are stolen.",
+                  "How expensive it is."
+                ],
+                "model": ""
+              },
+              {
+                "n": 2,
+                "prompt": "According to SITA, \"mishandled\" bags include bags that are…",
+                "answers": [
+                  "delayed, damaged, lost or stolen"
+                ],
+                "options": [
+                  "only lost",
+                  "delayed, damaged, lost or stolen",
+                  "only stolen",
+                  "over the weight limit"
+                ],
+                "model": ""
+              },
+              {
+                "n": 3,
+                "prompt": "Why are transfers the biggest cause of problems?",
+                "answers": [
+                  "Bags must be moved between planes quickly and may not make it."
+                ],
+                "options": [
+                  "Passengers forget their bags.",
+                  "Bags must be moved between planes quickly and may not make it.",
+                  "Transfer airports have no scanners.",
+                  "Labels are removed during transfers."
+                ],
+                "model": ""
+              },
+              {
+                "n": 4,
+                "prompt": "\"Taken matters into their own hands\" (paragraph 4) means…",
+                "answers": [
+                  "acted themselves instead of relying on others"
+                ],
+                "options": [
+                  "complained loudly",
+                  "acted themselves instead of relying on others",
+                  "stopped travelling",
+                  "sued the airline"
+                ],
+                "model": ""
+              },
+              {
+                "n": 5,
+                "prompt": "What does the shop in Alabama sell?",
+                "answers": [
+                  "items from unclaimed luggage"
+                ],
+                "options": [
+                  "new suitcases",
+                  "tracking devices",
+                  "items from unclaimed luggage",
+                  "airline uniforms"
+                ],
+                "model": ""
+              },
+              {
+                "n": 6,
+                "prompt": "The tone of the final paragraph is…",
+                "answers": [
+                  "practical and reassuring"
+                ],
+                "options": [
+                  "alarmist",
+                  "sarcastic",
+                  "practical and reassuring",
+                  "angry"
+                ],
+                "model": ""
+              }
+            ],
+            "points": 2,
+            "grading": "auto"
+          }
+        },
+        {
+          "id": "ex-5",
+          "type": "exercise",
+          "number": 2,
+          "title": "Answer in your own words. (2 points each)",
+          "kind": "open",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Give two causes of mishandled bags other than transfers.",
+              "answers": [],
+              "options": [],
+              "model": "Damaged or unreadable labels; mistakes at check-in; human error in baggage halls."
+            },
+            {
+              "n": 2,
+              "prompt": "How have personal tracking devices changed things for some passengers?",
+              "answers": [],
+              "options": [],
+              "model": "They can locate their bag themselves — sometimes before the airline does."
+            },
+            {
+              "n": 3,
+              "prompt": "List four pieces of practical advice from the last paragraph.",
+              "answers": [],
+              "options": [],
+              "model": "Remove old tags; put your details inside and outside; photograph the bag and contents; pack essentials in hand luggage; report it before leaving; keep receipts."
+            },
+            {
+              "n": 4,
+              "prompt": "Explain the meaning of \"Should the first flight land late\" and \"albeit a little later\".",
+              "answers": [],
+              "options": [],
+              "model": "\"If the first flight lands late\"; \"although a little later\"."
+            }
+          ],
+          "points": 2,
+          "grading": "teacher"
+        }
+      ]
+    },
+    {
+      "title": "Listening",
+      "points": 15,
+      "script": "Tom: Good morning, Parkside Lettings, Tom speaking.\nLucy: Hi, Tom. I'm calling about the one-bedroom flat on Harbour Street. Is it still available?\nTom: It is, yes. It's on the third floor, with a balcony overlooking the canal.\nLucy: Lovely. The listing says eleven hundred a month. Does that include bills?\nTom: Water is included, but electricity, gas and internet are separate. The previous tenant said they came to about a hundred and twenty a month in winter — a bit less in summer.\nLucy: OK. And how long is the tenancy?\nTom: Twelve months minimum, with a break clause after six — so you could leave with two months' notice after the first six months.\nLucy: That's good to know. What about the deposit?\nTom: Five weeks' rent, protected in a government-approved scheme. And you'd pay the first month's rent upfront.\nLucy: Fine. Is there anything I should know about the flat — any problems?\nTom: To be honest, the bathroom extractor fan is quite noisy. The landlord has agreed to replace it before the next tenant moves in. Oh, and there's building work on the street until March, mainly during the day.\nLucy: Right. I work from home, so that might be an issue. Could I see the flat in the evening, to get a feel for it?\nTom: Of course. How about Thursday at six thirty?\nLucy: Perfect. And are pets allowed? I have a cat.\nTom: The landlord usually says no, but he's flexible with cats if you pay a slightly higher deposit. I'll ask him for you.\nLucy: Great, thanks. Could you send me the details by email?\nTom: Sure — what's your email address?\nLucy: It's lucy dot marsh — M-A-R-S-H — at mailbox dot com.\nTom: Got it. See you on Thursday.",
+      "audio": null,
+      "sections": [
+        {
+          "id": "ex-6",
+          "type": "exercise",
+          "number": 1,
+          "title": "Answer the questions. (Questions 1–5: 2 points each)",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "What's included in the rent?",
+              "answers": [
+                "Only water."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "Roughly how much were the other bills in winter?",
+              "answers": [
+                "About £120 a month."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "Explain the break clause in your own words.",
+              "answers": [
+                "Lucy can leave after the first six months with two months' notice."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "Name the two problems the agent mentions.",
+              "answers": [
+                "A noisy bathroom extractor fan; building work on the street until March."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "Write Lucy's email address.",
+              "answers": [
+                "lucy.marsh@mailbox.com"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 2,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-7",
+          "type": "exercise",
+          "number": 1,
+          "title": "Summarise the phone call in two or three sentences, in your own words. (5 points)",
+          "kind": "open",
+          "items": [
+            {
+              "n": 6,
+              "prompt": "Summarise the phone call in two or three sentences, in your own words.",
+              "answers": [],
+              "options": [],
+              "model": "Lucy calls about a flat for £1,100 a month and asks about bills, the lease, the deposit and any problems. Because of the building work and Lucy's job, Lucy arranges an evening viewing on Thursday, and the agent will ask the landlord about her cat."
+            }
+          ],
+          "points": 5,
+          "grading": "teacher"
+        }
+      ]
+    },
+    {
+      "title": "Mediation",
+      "points": 10,
+      "sections": [
+        {
+          "id": "mediation-1",
+          "type": "writing",
+          "title": "Message to your colleagues (100–130 words)",
+          "body": "Some English-speaking colleagues are staying in an apartment in Colonia Del Valle, in Mexico City, next week. You see this notice.\n\n> **Aviso a la población**\n>\n> Por trabajos de mantenimiento en el Sistema Cutzamala, del jueves 12 a las 8:00 h al domingo 15 a las 20:00 h habrá una reducción del suministro de agua en las colonias Del Valle, Narvarte y Portales. Se recomienda almacenar agua con anticipación en recipientes limpios y tapados, y hacer un uso responsable: no lavar autos ni banquetas. El suministro se restablecerá poco a poco, por lo que el agua podría salir turbia durante las primeras horas; en ese caso, déjela correr unos minutos antes de usarla. Los vecinos que lo necesiten podrán solicitar una pipa de agua gratuita a la alcaldía, sujeto a disponibilidad.\n\nWrite them a message explaining the notice and what they should do. Explain any terms they may not know.",
+          "model": "Hi everyone! Just a heads-up: there's a notice saying that the water supply in Colonia Del Valle will be reduced from Thursday the 12th at 8 a.m. until Sunday the 15th at 8 p.m., because of maintenance work on the city's main water system. It's a good idea to fill some clean containers (with lids) before Thursday, and to use water carefully while it lasts. When the supply comes back, the water might look a bit cloudy at first — just let the tap run for a few minutes. If you run out completely, the local council can send a free \"pipa\" (a water tanker truck), although it depends on availability. Let me know if you need help! V."
+        }
+      ]
+    },
+    {
+      "title": "Writing",
+      "points": 20,
+      "sections": [
+        {
+          "id": "writing-1",
+          "type": "writing",
+          "title": "Opinion essay (220–260 words)",
+          "body": "\"Cars should be banned from the historic centres of big cities.\" Write an essay giving your opinion. Consider the benefits for residents and visitors, and the problems a ban might cause.",
+          "model": "Walk through the historic centre of almost any big city at rush hour and you will see the problem: narrow colonial streets designed for pedestrians and carriages, now choked with traffic, noise and fumes. It is hardly surprising, then, that many people would like cars banned from these areas altogether. While I broadly agree, I believe a ban should be introduced gradually and with careful planning. The benefits are considerable. Pedestrianised streets are safer, quieter and far more pleasant for both residents and visitors, and cities that have taken this step have often seen local businesses benefit from the increase in foot traffic. Cleaner air would also protect not only people's health but historic buildings, many of which are damaged by pollution. Moreover, freeing space from parked cars makes room for trees, terraces and cycle lanes. That said, an outright ban could cause serious problems if it were imposed overnight. Elderly and disabled residents depend on access by car, as do delivery vehicles and emergency services. Shop owners may also fear losing customers who come from outside the city. Unless public transport is reliable, affordable and well connected, a ban could simply push traffic into neighbouring districts. In my view, the most sensible approach is to restrict private cars step by step, while making exceptions for residents, deliveries and people with reduced mobility, and investing heavily in public transport. A historic centre should be, above all, a place for people. Had more cities understood this decades ago, many of them would be far more liveable today."
+        }
+      ]
+    },
+    {
+      "title": "Speaking",
+      "points": 15,
+      "sections": [
+        {
+          "id": "speaking-1",
+          "type": "speaking",
+          "title": "Speaking test (about 15 minutes)",
+          "body": "- **Part 1 · Interview (3 min).** Your teacher asks you about your home, your health habits and travel.\n- **Part 2 · Explain it in your own words (4 min).** Choose one talk or film from Units 6–10 and explain it: the main idea, three key points and your opinion.\n- **Part 3 · Real-life role-play (5 min).** You're at a restaurant in London celebrating a special occasion. Several things go wrong. Your teacher plays the restaurant staff.\n- **Part 4 · Discussion (3 min).** Questions about culture, identity and language."
+        }
+      ]
+    }
+  ],
+  "teacher": {
+    "notes": "**Timing.** The test is 120 minutes + speaking (15 min). Students do Use of English, Reading and Writing during the week, timed and without a dictionary or translator; on Saturday, with you, they do Listening, Mediation and Speaking, and go through the whole test together. Pass mark: 70 points.\n\n**Use of English (20 points).** Exercise 1 (open cloze, 8 × 1), exercise 2 (word formation, 6 × 1) and exercise 3 (key word transformations, 3 × 2) are graded automatically from the key. Exercise 1, gap 2 accepts \"one\" or \"it\".\n\n**Reading (20 points).** Exercise 1: 6 multiple-choice questions, 2 points each (auto). Exercise 2: 4 open questions, 2 points each, marked by you against the model. The model for question 1 gives three causes and the model for question 3 gives six pieces of advice: award the points for any two causes (question 1) and any four pieces of advice (question 3) that the text supports.\n\n**Listening (15 points).** Read the script twice, at natural speed. Students read the questions before listening. Questions 1–5: 2 points each (auto-graded from the key; accept close paraphrases). Question 5 needs the address exactly as spelled out in the call: lucy.marsh@mailbox.com. Question 6: a summary of the phone call in two or three sentences, 5 points, marked by you: one point per idea from the key (the rent includes water only; the flat costs £1,100 a month; the bills, the lease and the deposit are discussed; a noisy extractor fan and building work are the problems; an evening viewing on Thursday is arranged; the landlord will be asked about the cat).\n\n**Mediation · Spanish → English (10 points).** The student explains the notice to the colleagues; it is not a translation. Content (5 points, one point per idea, max. 5): (1) the water supply will be reduced because of maintenance work; (2) from Thursday 12th at 8 a.m. to Sunday 15th at 8 p.m., in Del Valle (and nearby neighbourhoods); (3) store water beforehand in clean, covered containers; (4) use water carefully (don't wash cars or pavements); (5) the water may be cloudy when it comes back: let it run; a free pipa (water truck) can be requested. Language and register (5 points): a friendly, clear tone; explains \"pipa\" (a water truck / tanker) and the context; accuracy.\n\n**Writing (20 points).** An opinion essay of 220–260 words. Criteria: content and complete task 5 · organisation and cohesion 5 · C1 range (inversion, conditionals, future forms, concession linkers…) 5 · accuracy 5. Use the writing rubric from the Advanced Teacher's Guide. The essay must cover the benefits for residents and visitors and the problems a ban might cause, and give an opinion.\n\n**Speaking (15 points, about 15 minutes).**\n- **Part 1 · Interview (3 min).** Suggested questions: What do you like and dislike about where you live? · What do you do to stay healthy? · What's the best or worst trip you've ever had?\n- **Part 2 · Explain it in your own words (4 min).** The student chooses a talk or film from Units 6–10 without notes (they may prepare for 1 minute). Assess with the Explain rubric: main idea, key points, their own words, organisation.\n- **Part 3 · Real-life role-play (5 min).** Your secret card: you are the host, then the waiter, then the manager. Twists: (1) you can't find the student's reservation; (2) the vegetarian dish arrives with bacon; (3) the bill includes a service charge and the card machine also asks for a tip. The student should: sort out the reservation calmly, send the dish back explaining the problem, check the bill and ask about the service charge.\n- **Part 4 · Discussion (3 min).** Do you feel like a different person in English? · What \"single stories\" do people have about Mexico? · Is it important to sound like a native speaker?\n- **Rubric (15 points):** fluency and coherence 5 · range and accuracy 5 · interaction and strategies 5.\n\n**Scoring.** Use of English 20 · Reading 20 · Listening 15 · Mediation 10 · Writing 20 · Speaking 15 = 100 points. Use of English, Reading questions 1–6 and Listening questions 1–5 are auto-graded; the rest is marked by you.\n\n### Rubrics (from the Teacher's Guide, \"Assessment: tests and rubrics\")\n\n**Writing (20 points, 5 per criterion)**\n\n| Criterion | 5 | 3–4 | 1–2 |\n|---|---|---|---|\n| Content and task | Answers everything, with the right length and format. | One point missing, or the format isn't quite right. | Doesn't complete the task. |\n| Organisation and cohesion | Paragraphs with a purpose; varied, precise linkers. | Easy to follow, but repetitive linkers. | Disorganised or hard to follow. |\n| Range | C-level vocabulary and structures, used naturally. | Some C-level structures; vocabulary sometimes general. | B-level language; very repetitive. |\n| Accuracy and naturalness | Minimal errors; sounds natural; consistent register. | Errors that don't block understanding; some literal translation. | Frequent errors that affect communication. |\n\n**Speaking (15 points, 5 per criterion)**\n\n| Criterion | 5 | 3–4 | 1–2 |\n|---|---|---|---|\n| Fluency and coherence | Speaks with ease, develops ideas and connects them. | Some pauses to search for words; ideas not fully developed. | Long pauses; short answers. |\n| Range and accuracy | Precise vocabulary, idioms and complex structures with few errors. | Good range, with occasional errors. | Limited language; frequent errors. |\n| Interaction and strategies | Reacts to the twists, negotiates, hedges and keeps the right register. | Interacts, but with little initiative or with some help. | Depends on you to move forward. |\n\n**Mediation (10 points)** — Content (5): one point for each key idea from the Spanish text (listed above). Language and mediation (5): explains rather than translating word for word; clarifies cultural terms; register suited to the reader; accuracy.\n\n**Explain (speaking Part 2)**\n\n| Criterion | Very good | Good | Needs work |\n|---|---|---|---|\n| Gist and key points | Gets them all, with no mistakes. | Misses one key point or confuses a detail. | Stays on details; misses the central idea. |\n| Organisation | Logical order and linkers (First… Another key point… Overall…). | Easy to follow, but jumps between ideas. | Hard to follow. |\n| Own words | Paraphrases and summarises naturally. | Repeats some phrases from the video. | Recites or translates. |\n| Opinion and evaluation | Gives an opinion with reasons; at C2, evaluates critically. | A simple opinion (I liked it). | No opinion. |\n\n**What to expect at C1** — Writing: well-organised texts of 220–260 words, with an appropriate register and advanced structures. · Speaking: speaks fluently and spontaneously on almost any topic; handles complicated situations. · Explain: summarises clearly and gives a reasoned opinion.\n\nPass mark: 70/100.\n"
+  }
+}

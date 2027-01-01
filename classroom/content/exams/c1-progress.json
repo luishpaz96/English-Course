@@ -1,0 +1,490 @@
+{
+  "id": "c1-progress",
+  "course": "advanced",
+  "level": "C1",
+  "title": "C1 Progress Test",
+  "covers": "Units 1–5",
+  "time": "120 minutes + speaking (15 min)",
+  "instructions": "Read all the instructions carefully. In Use of English, write one answer per gap. Your teacher will read the listening text twice. In the writing and mediation tasks, count your words.",
+  "parts": [
+    {
+      "title": "Use of English",
+      "points": 20,
+      "sections": [
+        {
+          "id": "ex-1",
+          "type": "exercise",
+          "number": 1,
+          "title": "Open cloze. Write one word in each gap. (1 point each)",
+          "kind": "cloze",
+          "text": "Many young adults would rather send a dozen messages [[1]] make a single phone call. Psychologists describe this as \"phone anxiety\", and it is [[2]] no means limited to shy people. Unlike a text, a call gives you no time to plan [[3]] you are going to say, and you cannot edit your words once they are out. [[4]] you need to call a bank or a doctor, experts suggest writing down three key points beforehand. [[5]] only does this reduce stress, but it also makes the call shorter. It is also worth remembering that the person on the other end is usually far [[6]] busy to judge you. In fact, most customer-service agents are trained [[7]] help callers who are nervous. With practice, what once felt terrifying can become second [[8]].",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "",
+              "answers": [
+                "than"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "",
+              "answers": [
+                "by"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "",
+              "answers": [
+                "what"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "",
+              "answers": [
+                "If",
+                "Should",
+                "When"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "",
+              "answers": [
+                "Not"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "",
+              "answers": [
+                "too"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "",
+              "answers": [
+                "to"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "",
+              "answers": [
+                "nature"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-2",
+          "type": "exercise",
+          "number": 2,
+          "title": "Word formation. Use the word in capitals to form a word that fits the gap. (1 point each)",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Customers showed their ___ with the new fees by closing their accounts. (SATISFY)",
+              "answers": [
+                "dissatisfaction"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "The bank apologised for any ___ caused to its customers. (CONVENIENT)",
+              "answers": [
+                "inconvenience"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "Many people find automated phone menus deeply ___. (FRUSTRATE)",
+              "answers": [
+                "frustrating"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "She has a ___ track record of meeting deadlines. (PROVE)",
+              "answers": [
+                "proven"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "The ___ of the new app made it popular with older users. (SIMPLE)",
+              "answers": [
+                "simplicity"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "The four-day week was introduced on a ___ basis for six months. (TRY)",
+              "answers": [
+                "trial"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-3",
+          "type": "exercise",
+          "number": 3,
+          "title": "Key word transformations. Use the word in bold (3–6 words). (2 points each)",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "It was only when I saw the contract that I realised how expensive the flat was. (NOT) ___ the contract did I realise how expensive the flat was.",
+              "answers": [
+                "Not until I saw"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "People say that the company is planning to close several branches. (SAID) The company ___ planning to close several branches.",
+              "answers": [
+                "is said to be"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "If you need any help, please call this number. (SHOULD) ___ any help, please call this number.",
+              "answers": [
+                "Should you need"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 2,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Reading",
+      "points": 20,
+      "sections": [
+        {
+          "id": "reading-1",
+          "type": "reading",
+          "title": "Going Cashless: Progress or Exclusion?",
+          "body": "Not long ago, a customer who tried to pay for a coffee by card might have been met with a sigh. Today, in many cities, it is the customer with coins who receives the strange looks. In Sweden, often described as the world's most cashless society, cash now accounts for only a small fraction of payments in shops, and some bank branches no longer handle notes and coins at all. Similar trends can be seen from London to Mexico City, where contactless cards and payment apps have spread rapidly since the pandemic.\n\nThe advantages are obvious. Digital payments are fast and convenient, and they leave a record, which makes them harder to use for tax evasion, corruption or crime. Shops save the cost of counting, storing and transporting cash, and become less attractive to robbers. For many consumers, tapping a phone has simply become second nature.\n\nYet critics argue that the shift is happening faster than society can adapt. Not everyone has a bank account, a smartphone or a reliable internet connection. Older people, those on low incomes and people living in rural areas are disproportionately likely to depend on cash, and may find themselves shut out of services they once took for granted. When a café refuses coins, the inconvenience for most customers is minor; for a pensioner who has never used a card, it may mean being excluded altogether.\n\nThere are also concerns about privacy and resilience. Every digital payment can, in principle, be tracked, and the data reveals a great deal about how we live. Moreover, a payment system that depends entirely on electronic networks is vulnerable to power cuts, technical failures and cyberattacks. It was partly for this reason that the Swedish authorities, having encouraged the move away from cash for years, began advising households to keep some cash at home in case of emergencies.\n\nSome governments have responded by protecting the right to pay in cash. Several US cities and states, for instance, have passed laws requiring many shops to accept it. Others are experimenting with digital currencies issued by central banks, which supporters say could combine the convenience of electronic payments with some of the public guarantees of cash.\n\nWhat seems clear is that the debate is not really about technology. Few people would argue that a coin is better than a card in any practical sense. The real question is who gets left behind when a society changes the way it pays — and whether convenience for the majority justifies exclusion for the few. Had policymakers paid more attention to that question earlier, critics say, the transition might have been smoother for everyone.",
+          "audio": null,
+          "questions": {
+            "id": "ex-4",
+            "type": "exercise",
+            "number": 1,
+            "title": "Choose the best answer. (2 points each)",
+            "kind": "choice",
+            "items": [
+              {
+                "n": 1,
+                "prompt": "According to paragraph 1, what has changed?",
+                "answers": [
+                  "Paying with coins can now seem unusual."
+                ],
+                "options": [
+                  "Cash is now illegal in Sweden.",
+                  "Paying with coins can now seem unusual.",
+                  "Cards are refused for small amounts.",
+                  "Banks have stopped issuing cards."
+                ],
+                "model": ""
+              },
+              {
+                "n": 2,
+                "prompt": "Which advantage of digital payments is NOT mentioned in paragraph 2?",
+                "answers": [
+                  "They help people save money."
+                ],
+                "options": [
+                  "They are harder to use for crime.",
+                  "They reduce costs for shops.",
+                  "They help people save money.",
+                  "They are convenient."
+                ],
+                "model": ""
+              },
+              {
+                "n": 3,
+                "prompt": "\"Shut out of\" (paragraph 3) is closest in meaning to…",
+                "answers": [
+                  "excluded from"
+                ],
+                "options": [
+                  "excluded from",
+                  "frightened by",
+                  "confused by",
+                  "charged for"
+                ],
+                "model": ""
+              },
+              {
+                "n": 4,
+                "prompt": "Why did the Swedish authorities advise people to keep some cash at home?",
+                "answers": [
+                  "Digital systems could fail in a crisis."
+                ],
+                "options": [
+                  "Banks were closing.",
+                  "Digital systems could fail in a crisis.",
+                  "To protect privacy.",
+                  "To reduce card fraud."
+                ],
+                "model": ""
+              },
+              {
+                "n": 5,
+                "prompt": "What have several US cities and states done?",
+                "answers": [
+                  "Required many shops to accept cash."
+                ],
+                "options": [
+                  "Banned digital currencies.",
+                  "Required many shops to accept cash.",
+                  "Stopped printing notes.",
+                  "Taxed card payments."
+                ],
+                "model": ""
+              },
+              {
+                "n": 6,
+                "prompt": "What is the writer's main point in the last paragraph?",
+                "answers": [
+                  "The key issue is fairness, not technology."
+                ],
+                "options": [
+                  "Cash is more practical than cards.",
+                  "Technology should be stopped.",
+                  "The key issue is fairness, not technology.",
+                  "Central banks should control all payments."
+                ],
+                "model": ""
+              }
+            ],
+            "points": 2,
+            "grading": "auto"
+          }
+        },
+        {
+          "id": "ex-5",
+          "type": "exercise",
+          "number": 2,
+          "title": "Answer in your own words. (2 points each)",
+          "kind": "open",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Why do critics say the change is happening too fast?",
+              "answers": [],
+              "options": [],
+              "model": "Many people — older, poorer or rural — have no bank account, smartphone or reliable internet, so they may be excluded."
+            },
+            {
+              "n": 2,
+              "prompt": "What two risks of a fully digital payment system are mentioned in paragraph 4?",
+              "answers": [],
+              "options": [],
+              "model": "Loss of privacy (payments can be tracked) and vulnerability to power cuts, technical failures and cyberattacks."
+            },
+            {
+              "n": 3,
+              "prompt": "What do supporters say central bank digital currencies could offer?",
+              "answers": [],
+              "options": [],
+              "model": "The convenience of electronic payments with some of the public guarantees of cash."
+            }
+          ],
+          "points": 2,
+          "grading": "teacher"
+        },
+        {
+          "id": "ex-6",
+          "type": "exercise",
+          "number": 2,
+          "title": "Find a conditional without \"if\" in the text and rewrite it with \"if\". (2 points)",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 4,
+              "prompt": "Had policymakers paid more attention to that question earlier, critics say, the transition might have been smoother for everyone.",
+              "answers": [
+                "If policymakers had paid more attention, the transition might have been smoother.",
+                "If policymakers had paid more attention to that question earlier, the transition might have been smoother for everyone."
+              ],
+              "options": [],
+              "model": "If policymakers had paid more attention to that question earlier, the transition might have been smoother for everyone."
+            }
+          ],
+          "points": 2,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Listening",
+      "points": 15,
+      "script": "Presenter: Welcome back to Money Matters. With me today is Dana Hughes, a consumer rights adviser. Dana, we've had a lot of messages this week about scam phone calls. What's going on?\nDana: Well, the most common one at the moment is a call that appears to come from your bank's fraud department. The caller usually knows your name, and sometimes even the last four digits of your card, which makes it very convincing.\nPresenter: And what do they want?\nDana: They'll tell you there's been suspicious activity on your account and that, to protect your money, you need to transfer it to a \"safe account\". Some will also ask you to read out a one-time passcode that's just been sent to your phone.\nPresenter: Which, I assume, you should never do.\nDana: Never. A genuine bank will never ask you to move money to another account to keep it safe, and it will never ask for a passcode over the phone. If you get a call like this, hang up, wait at least five minutes — some scammers keep the line open — and then call the number on the back of your card.\nPresenter: What if someone has already been caught out?\nDana: Speed is everything. Contact your bank immediately and ask them to freeze your card and open a fraud claim. Write down the time of the call and anything you remember, and report it to the police. Many banks will refund victims, but the sooner you report it, the better your chances.\nPresenter: And what about people who simply find phone calls stressful?\nDana: That's very common, especially among younger people. My advice is to prepare three key points before you call, and to ask for a reference number at the end. Should you get cut off, at least you won't have to start from scratch.\nPresenter: Dana Hughes, thank you.",
+      "audio": null,
+      "sections": [
+        {
+          "id": "ex-7",
+          "type": "exercise",
+          "number": 1,
+          "title": "Answer the questions. (Questions 1–5: 2 points each)",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Why are the scam calls \"very convincing\"?",
+              "answers": [
+                "The caller knows your name and sometimes the last four digits of your card."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "What two things do the scammers ask people to do?",
+              "answers": [
+                "Transfer money to a \"safe account\" and read out a one-time passcode."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "Why should you wait five minutes before calling your bank?",
+              "answers": [
+                "Because some scammers keep the line open."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "Name three things a victim should do.",
+              "answers": [
+                "Contact the bank immediately (freeze the card, open a fraud claim); write down the time and details; report it to the police."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "What is Dana's advice for people who find phone calls stressful?",
+              "answers": [
+                "Prepare three key points before calling and ask for a reference number at the end."
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 2,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-8",
+          "type": "exercise",
+          "number": 1,
+          "title": "Summarise the main message of the programme in two or three sentences, in your own words. (5 points)",
+          "kind": "open",
+          "items": [
+            {
+              "n": 6,
+              "prompt": "Summarise the main message of the programme in two or three sentences, in your own words.",
+              "answers": [],
+              "options": [],
+              "model": "Scammers pretend to be your bank and ask you to move money or give a passcode; a real bank never does this, so hang up and call your bank yourself. If you've been tricked, act fast and report it."
+            }
+          ],
+          "points": 5,
+          "grading": "teacher"
+        }
+      ]
+    },
+    {
+      "title": "Mediation",
+      "points": 10,
+      "sections": [
+        {
+          "id": "mediation-1",
+          "type": "writing",
+          "title": "Message to Ben (100–130 words)",
+          "body": "Read this message from your bank in Mexico. Your flatmate Ben, who doesn't speak Spanish, shares this joint account with you.\n\n> **Aviso a clientes**\n>\n> Estimado cliente: le informamos que a partir del 1 de marzo su Cuenta Clásica tendrá las siguientes modificaciones. La comisión mensual por manejo de cuenta será de $95 pesos; sin embargo, quedará exenta si mantiene un saldo promedio mensual mínimo de $5,000 o si recibe su nómina en esta cuenta. Las transferencias realizadas desde la app seguirán sin costo, pero las que se realicen en sucursal tendrán un cargo de $25 más IVA. Por su seguridad, a partir de esa fecha será obligatorio activar la autenticación en dos pasos para entrar a la banca en línea. Si no está de acuerdo con estos cambios, puede cancelar su cuenta sin penalización antes del 28 de febrero.\n\nWrite a message to Ben explaining the changes and what you both need to do. Don't translate word for word: explain clearly, in natural English.",
+          "model": "Hi Ben, quick heads-up about our bank account. From 1 March, they're introducing a monthly fee of 95 pesos — but we won't have to pay it as long as we keep an average balance of at least 5,000 pesos, or if one of us has their salary paid into the account. Transfers will still be free if we use the app, but doing them at a branch will cost 25 pesos plus tax, so let's stick to the app. We'll also need to set up two-step verification to log in online — it's compulsory from 1 March. If we're not happy with any of this, we can close the account without a penalty before 28 February. Shall we talk about it this weekend? V."
+        }
+      ]
+    },
+    {
+      "title": "Writing",
+      "points": 20,
+      "sections": [
+        {
+          "id": "writing-1",
+          "type": "writing",
+          "title": "A review (220–260 words)",
+          "body": "A consumer website is collecting reviews of \"a service that impressed — or disappointed — you\": a bank, a shop, a phone company, a delivery service… Write your review. Describe what happened, how the company dealt with any problems, and give a clear recommendation.",
+          "model": "★★☆☆☆ Fast internet, frustrating service. When I switched to NetFast last spring, I was attracted by two things: the price and the promise of \"real people, available 24/7\". The first turned out to be true; the second, sadly, did not. Installation went smoothly, and for three months the connection was every bit as fast as advertised. Then, the day before an important online interview, the internet stopped working. What followed was a masterclass in frustration. The automated phone system misunderstood me three times before finally offering to \"send a link by text\" — not much use when your internet is down. When I eventually got through to a human, forty minutes later, he insisted on going through a script that asked me to restart the router, even though I had already done so twice. To be fair, once the problem was escalated, a technician came the next morning and fixed it within half an hour. He was polite, knowledgeable and genuinely apologetic. Had the company sent him when I first called, this would have been a four-star review. What I find hard to accept is that I had to ask three times before anyone mentioned compensation, and even then I was offered a single free month. All in all, NetFast is fine as long as nothing goes wrong. Should you need help, however, be prepared for a long wait — and make sure you ask for a reference number."
+        }
+      ]
+    },
+    {
+      "title": "Speaking",
+      "points": 15,
+      "sections": [
+        {
+          "id": "speaking-1",
+          "type": "speaking",
+          "title": "Speaking test (about 15 minutes)",
+          "body": "- **Part 1 · Interview (3 min).** Your teacher asks you about your work, your habits with money and your relationship with technology.\n- **Part 2 · Explain it in your own words (4 min).** Choose one talk or film from Units 1–5 and explain it: the main idea, three key points and your opinion.\n- **Part 3 · Real-life role-play (5 min).** You're travelling in the US and your bag has been stolen with your card in it. Call your bank. Your teacher plays the bank.\n- **Part 4 · Discussion (3 min).** Questions related to the role-play: technology, money and trust."
+        }
+      ]
+    }
+  ],
+  "teacher": {
+    "notes": "**Timing.** The test is 120 minutes + speaking (15 min). Students do Use of English, Reading and Writing during the week, timed and without a dictionary or translator; on Saturday, with you, they do Listening, Mediation and Speaking, and go through the whole test together. Pass mark: 70 points.\n\n**Use of English (20 points).** Exercise 1 (open cloze, 8 × 1), exercise 2 (word formation, 6 × 1) and exercise 3 (key word transformations, 3 × 2) are graded automatically from the key. Exercise 1, gap 4 accepts \"If\", \"Should\" or \"When\".\n\n**Reading (20 points).** Exercise 1: 6 multiple-choice questions, 2 points each (auto). Exercise 2: questions 1–3, 2 points each, marked by you against the model; question 4 (conditional with \"if\") is auto-graded: accept either rewrite.\n\n**Listening (15 points).** Read the script twice, at natural speed. Change your voice slightly for each speaker. Students read the questions before listening. Questions 1–5: 2 points each (auto-graded from the key; accept close paraphrases and mark the answer wrong only if the idea is missing). Question 6: a summary in two or three sentences, 5 points, marked by you: one point per idea from the key (scam calls pretend to come from the bank; they ask you to move money or give a passcode; a real bank never does this; hang up and call the bank yourself; act fast and report it).\n\n**Mediation · Spanish → English (10 points).** The student explains the notice to Ben; it is not a translation. Content (5 points, one point per idea): (1) a monthly fee of 95 pesos; (2) it is waived if they keep an average balance of 5,000 pesos or have a salary paid into the account; (3) transfers are free in the app but cost money at a branch; (4) two-step verification is compulsory from 1 March; (5) they can close the account without a penalty before 28 February. Language and register (5 points): an informal-neutral register suitable for a flatmate; a clear explanation (not a literal translation); grammatical and lexical accuracy.\n\n**Writing (20 points).** A review of 220–260 words. Criteria: content and complete task 5 · organisation and cohesion (paragraphs, linkers) 5 · range (C1 structures: inversion, clefts, conditionals without *if*, passives…) 5 · accuracy 5. Use the writing rubric from the Advanced Teacher's Guide. The review must cover the three points the task asks for: what happened, how the company dealt with any problems, and a clear recommendation.\n\n**Speaking (15 points, about 15 minutes).**\n- **Part 1 · Interview (3 min).** Suggested questions: How has your job changed in the last few years? · Are you a spender or a saver? Why? · Would you prefer to talk to a person or a chatbot? Why?\n- **Part 2 · Explain it in your own words (4 min).** The student chooses a talk or film from Units 1–5 without notes (they may prepare for 1 minute). Assess with the Explain rubric: main idea, key points, their own words, organisation.\n- **Part 3 · Real-life role-play (5 min).** Your secret card: first you are an automated menu (misunderstand the student once), then an agent. Twists: (1) ask the student to spell their surname and read out a code; (2) tell the student the new card can only be sent to Mexico; (3) try to sell the student insurance at the end. The student should: ask for an agent, verify their identity, block the card, report a charge, and get a solution and a reference number.\n- **Part 4 · Discussion (3 min).** Should companies always offer a human option? · Is a cashless society a good idea? · How do you protect yourself from scams?\n- **Rubric (15 points):** fluency and coherence 5 · range and accuracy 5 · interaction and strategies (clarifying, insisting politely, negotiating) 5.\n\n**Scoring.** Use of English 20 · Reading 20 · Listening 15 · Mediation 10 · Writing 20 · Speaking 15 = 100 points. Use of English, Reading and Listening questions 1–5 are auto-graded; the rest is marked by you.\n\n### Rubrics (from the Teacher's Guide, \"Assessment: tests and rubrics\")\n\n**Writing (20 points, 5 per criterion)**\n\n| Criterion | 5 | 3–4 | 1–2 |\n|---|---|---|---|\n| Content and task | Answers everything, with the right length and format. | One point missing, or the format isn't quite right. | Doesn't complete the task. |\n| Organisation and cohesion | Paragraphs with a purpose; varied, precise linkers. | Easy to follow, but repetitive linkers. | Disorganised or hard to follow. |\n| Range | C-level vocabulary and structures, used naturally. | Some C-level structures; vocabulary sometimes general. | B-level language; very repetitive. |\n| Accuracy and naturalness | Minimal errors; sounds natural; consistent register. | Errors that don't block understanding; some literal translation. | Frequent errors that affect communication. |\n\n**Speaking (15 points, 5 per criterion)**\n\n| Criterion | 5 | 3–4 | 1–2 |\n|---|---|---|---|\n| Fluency and coherence | Speaks with ease, develops ideas and connects them. | Some pauses to search for words; ideas not fully developed. | Long pauses; short answers. |\n| Range and accuracy | Precise vocabulary, idioms and complex structures with few errors. | Good range, with occasional errors. | Limited language; frequent errors. |\n| Interaction and strategies | Reacts to the twists, negotiates, hedges and keeps the right register. | Interacts, but with little initiative or with some help. | Depends on you to move forward. |\n\n**Mediation (10 points)** — Content (5): one point for each key idea from the Spanish text (listed above). Language and mediation (5): explains rather than translating word for word; clarifies cultural terms; register suited to the reader; accuracy.\n\n**Explain (speaking Part 2)**\n\n| Criterion | Very good | Good | Needs work |\n|---|---|---|---|\n| Gist and key points | Gets them all, with no mistakes. | Misses one key point or confuses a detail. | Stays on details; misses the central idea. |\n| Organisation | Logical order and linkers (First… Another key point… Overall…). | Easy to follow, but jumps between ideas. | Hard to follow. |\n| Own words | Paraphrases and summarises naturally. | Repeats some phrases from the video. | Recites or translates. |\n| Opinion and evaluation | Gives an opinion with reasons; at C2, evaluates critically. | A simple opinion (I liked it). | No opinion. |\n\n**What to expect at C1** — Writing: well-organised texts of 220–260 words, with an appropriate register and advanced structures. · Speaking: speaks fluently and spontaneously on almost any topic; handles complicated situations. · Explain: summarises clearly and gives a reasoned opinion.\n\nPass mark: 70/100.\n"
+  }
+}

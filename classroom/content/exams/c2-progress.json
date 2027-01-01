@@ -1,0 +1,478 @@
+{
+  "id": "c2-progress",
+  "course": "advanced",
+  "level": "C2",
+  "title": "C2 Progress Test",
+  "covers": "Units 1–5",
+  "time": "150 minutes + speaking (15 min)",
+  "instructions": "Read all the instructions carefully. In Use of English, write one answer per gap. Your teacher will read the listening text twice. In the writing and mediation tasks, count your words.",
+  "parts": [
+    {
+      "title": "Use of English",
+      "points": 20,
+      "sections": [
+        {
+          "id": "ex-1",
+          "type": "exercise",
+          "number": 1,
+          "title": "Open cloze. Write one word in each gap. (1 point each)",
+          "kind": "cloze",
+          "text": "Of all the tools available to a public speaker, [[1]] is more underrated than silence. Nervous speakers tend to rush, filling every gap with \"um\" and \"you know\", [[2]] fear that a pause will be taken as a sign of weakness. In fact, the opposite is true. A well-placed pause gives the audience time to absorb [[3]] has just been said, and signals that the speaker is [[4]] control. [[5]] is it only professional orators who benefit: in negotiations, too, the person who can tolerate a long silence often [[6]] the upper hand. The trick, experienced speakers say, is to count slowly to three in your head. It will feel like an eternity; to the audience, it will seem perfectly natural. [[7]] it not for this simple technique, many great speeches would lose much of their power. Silence, it [[8]] out, can speak louder than words.",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "",
+              "answers": [
+                "nothing"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "",
+              "answers": [
+                "for"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "",
+              "answers": [
+                "what"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "",
+              "answers": [
+                "in"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "",
+              "answers": [
+                "Nor"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "",
+              "answers": [
+                "gains",
+                "gets",
+                "has",
+                "holds"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "",
+              "answers": [
+                "Were"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "",
+              "answers": [
+                "turns"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-2",
+          "type": "exercise",
+          "number": 2,
+          "title": "Word formation. Use the word in capitals to form a word that fits the gap. (1 point each)",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "His ___ remarks offended half the audience. (THINK)",
+              "answers": [
+                "thoughtless"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "The ___ of the main witness was questioned in court. (RELY)",
+              "answers": [
+                "reliability"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "The salesman's ___ claims misled hundreds of customers. (EXAGGERATE)",
+              "answers": [
+                "exaggerated"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "British humour is famous for its ___. (UNDERSTATE)",
+              "answers": [
+                "understatement"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "The ___ of her statement impressed the police. (PRECISE)",
+              "answers": [
+                "precision"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "The subscription was almost impossible to cancel — a classic case of ___ design. (DECEIVE)",
+              "answers": [
+                "deceptive"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-3",
+          "type": "exercise",
+          "number": 3,
+          "title": "Key word transformations. Use the word in bold (3–8 words). (2 points each)",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "I didn't find his joke funny at all. (LEAST) His joke ___.",
+              "answers": [
+                "didn't amuse me in the least",
+                "wasn't in the least funny"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "If the witness hadn't come forward, the driver would never have been caught. (HAD) ___ the witness, the driver would never have been caught.",
+              "answers": [
+                "Had it not been for"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "Every employee must attend the training; it's essential. (THAT) It is essential ___ the training.",
+              "answers": [
+                "that every employee attend"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 2,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Reading",
+      "points": 20,
+      "sections": [
+        {
+          "id": "reading-1",
+          "type": "reading",
+          "title": "The Serious Science of Laughter",
+          "body": "Ask most people why they laugh and they will tell you: because something is funny. It is a reasonable answer, and largely wrong. When the psychologist Robert Provine and his students spent months eavesdropping on conversations in shopping centres, on university campuses and in city streets, recording more than a thousand episodes of spontaneous laughter, they discovered that only a small minority followed anything resembling a joke. Most laughter came after remarks that were utterly banal: \"See you later\", \"I know!\", \"Are you sure?\" Laughter, Provine concluded, is not primarily a response to humour at all. It is a social signal.\n\nHis other findings point in the same direction. People are far more likely to laugh when they are with others than when they are alone — by Provine's estimate, around thirty times more. Speakers laugh more than their listeners, which suggests that laughter is less about appreciating someone else's wit than about managing the relationship: signalling friendliness, softening a request or showing that a comment was not meant to wound. Far from being a luxury, laughter appears to be part of the basic machinery of conversation.\n\nIts origins are far older than language. Researchers who have tickled young chimpanzees, gorillas and orangutans have recorded the panting, breathy sounds they make during play, and argue that human laughter evolved from such play vocalisations. The neuroscientist Jaak Panksepp went further, reporting that rats emit high-pitched chirps, inaudible to humans, when they are tickled — and that they seek out the hand that tickles them. If he was right, the roots of laughter may lie deep in the mammalian brain, long before anyone told a joke.\n\nNone of this means that humour itself is trivial. On the contrary, the ability to share a joke depends on a remarkably sophisticated set of skills: recognising incongruity, grasping what another person knows and intends, and understanding the unwritten rules of a particular culture. That is precisely why humour is so difficult to translate, and why understanding jokes in a foreign language is often regarded as one of the last milestones of fluency. Irony and understatement, in particular, require the listener to notice the gap between what is said and what is meant — a gap that can only be perceived by someone who knows what would normally be said in the first place.\n\nThe social function of laughter also explains why it can exclude as well as include. Laughing with someone signals belonging; laughing at someone draws a boundary. Teasing, or \"banter\", walks a fine line between the two, which is why the same remark can be affectionate among old friends and hurtful among strangers. The neuroscientist Sophie Scott, who has studied laughter for many years, has pointed out that we are remarkably good at telling genuine, involuntary laughter from the polite, deliberate variety — and that we tend to respond to the two very differently.\n\nFor learners of a language, there is a practical lesson here. Waiting to understand every joke before you laugh is a recipe for silence. Much of the laughter around you is not about jokes at all, but about connection: a way of saying \"I'm with you\". Join in — and the jokes, in all likelihood, will gradually start to make sense.",
+          "audio": null,
+          "questions": {
+            "id": "ex-4",
+            "type": "exercise",
+            "number": 1,
+            "title": "Choose the best answer. (2 points each)",
+            "kind": "choice",
+            "items": [
+              {
+                "n": 1,
+                "prompt": "What did Provine discover about most laughter?",
+                "answers": [
+                  "It follows ordinary, unfunny remarks."
+                ],
+                "options": [
+                  "It follows jokes.",
+                  "It follows ordinary, unfunny remarks.",
+                  "It happens mostly when people are alone.",
+                  "It is usually fake."
+                ],
+                "model": ""
+              },
+              {
+                "n": 2,
+                "prompt": "The fact that speakers laugh more than listeners suggests that laughter is mainly…",
+                "answers": [
+                  "a way of managing relationships"
+                ],
+                "options": [
+                  "a reaction to wit",
+                  "a way of managing relationships",
+                  "a sign of nervousness",
+                  "a cultural habit"
+                ],
+                "model": ""
+              },
+              {
+                "n": 3,
+                "prompt": "What evidence suggests that laughter is older than language?",
+                "answers": [
+                  "Apes and rats make laughter-like sounds during play or tickling."
+                ],
+                "options": [
+                  "Babies laugh before they can speak.",
+                  "Apes and rats make laughter-like sounds during play or tickling.",
+                  "Ancient texts describe laughter.",
+                  "All cultures laugh at the same jokes."
+                ],
+                "model": ""
+              },
+              {
+                "n": 4,
+                "prompt": "According to paragraph 4, why are jokes hard to translate?",
+                "answers": [
+                  "Jokes depend on shared knowledge, intentions and cultural rules."
+                ],
+                "options": [
+                  "Languages have different grammar.",
+                  "Jokes depend on shared knowledge, intentions and cultural rules.",
+                  "Translators lack a sense of humour.",
+                  "Jokes are too short."
+                ],
+                "model": ""
+              },
+              {
+                "n": 5,
+                "prompt": "\"Walks a fine line between\" (paragraph 5) means…",
+                "answers": [
+                  "is in a delicate position between two things"
+                ],
+                "options": [
+                  "moves carefully",
+                  "is in a delicate position between two things",
+                  "avoids both completely",
+                  "combines both successfully"
+                ],
+                "model": ""
+              },
+              {
+                "n": 6,
+                "prompt": "What is the writer's advice to language learners?",
+                "answers": [
+                  "Join in the laughter, because it's often about connection."
+                ],
+                "options": [
+                  "Only laugh at jokes you understand.",
+                  "Avoid irony.",
+                  "Join in the laughter, because it's often about connection.",
+                  "Study the theory of humour."
+                ],
+                "model": ""
+              }
+            ],
+            "points": 2,
+            "grading": "auto"
+          }
+        },
+        {
+          "id": "ex-5",
+          "type": "exercise",
+          "number": 2,
+          "title": "Answer in your own words. (2 points each)",
+          "kind": "open",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Explain the difference between laughing \"with\" and laughing \"at\" someone.",
+              "answers": [],
+              "options": [],
+              "model": "Laughing with someone shows belonging and inclusion; laughing at someone mocks and excludes them."
+            },
+            {
+              "n": 2,
+              "prompt": "Why does understanding irony require knowing \"what would normally be said\"?",
+              "answers": [],
+              "options": [],
+              "model": "Because irony lies in the gap between what is said and what is meant or expected — you can only notice it if you know the normal expression."
+            },
+            {
+              "n": 3,
+              "prompt": "What has Sophie Scott pointed out?",
+              "answers": [],
+              "options": [],
+              "model": "That we can easily tell genuine laughter from polite laughter, and we react to them differently."
+            },
+            {
+              "n": 4,
+              "prompt": "Find one example of hedging and one emphatic or contrastive structure in the text.",
+              "answers": [],
+              "options": [],
+              "model": "Hedging: \"appears to be\", \"suggests\", \"may lie\", \"in all likelihood\". Emphatic: \"Far from being a luxury…\", \"On the contrary…\", \"That is precisely why…\""
+            }
+          ],
+          "points": 2,
+          "grading": "teacher"
+        }
+      ]
+    },
+    {
+      "title": "Listening",
+      "points": 15,
+      "script": "Rachel: Homeguard Insurance, claims department. This is Rachel speaking.\nMark: Hi, Rachel. My flat was broken into, and I'd like to make a claim.\nRachel: I'm so sorry to hear that. Is everyone safe?\nMark: Yes, thankfully. I was away for the weekend — I only found out when I got back yesterday evening, at about half past nine.\nRachel: Could you tell me exactly what happened?\nMark: Well, when I got to the front door, I noticed it wasn't locked, which was strange, because I'm absolutely certain I'd locked it on Friday. I thought maybe my neighbour had been in to water the plants — she has a spare key. But as soon as I walked in, I saw that the living-room window had been forced open, and the drawers had been emptied onto the floor.\nRachel: What was taken?\nMark: My laptop, a camera and a watch that belonged to my father. Oh, and about two hundred pounds in cash that I kept in a drawer.\nRachel: Did you call the police?\nMark: Straight away. They came within an hour and gave me a crime reference number. They think whoever it was got in through the window and left through the front door, which is why it was unlocked.\nRachel: That makes sense. Do you have proof of ownership for the items?\nMark: For the laptop and the camera, yes — I've got the receipts. The watch is more difficult. It was my father's, so there's no receipt, but I have photos of it, and it was valued by a jeweller three years ago.\nRachel: That should be fine. I'm afraid cash is only covered up to one hundred pounds under your policy.\nMark: I see. And what about the window? It doesn't close properly now.\nRachel: You can arrange an emergency repair — just keep the invoice, and we'll reimburse you, provided the cost is reasonable. Your excess is two hundred and fifty pounds.\nMark: Understood. What happens next?\nRachel: I'll email you a claim form. Once you've sent it back with the receipts, the photos and the valuation, a loss adjuster may visit to assess the damage. Your claim number is H-K, five-five-two-one-eight.",
+      "audio": null,
+      "sections": [
+        {
+          "id": "ex-6",
+          "type": "exercise",
+          "number": 1,
+          "title": "Answer the questions. (Questions 1–5: 2 points each)",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "When and how did Mark discover the burglary?",
+              "answers": [
+                "Yesterday evening, at about 9:30, when Mark came back from a weekend away and found the front door unlocked."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "How do the police think the burglar got in and out?",
+              "answers": [
+                "In through the living-room window and out through the front door."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "What was stolen?",
+              "answers": [
+                "A laptop, a camera, the watch that belonged to Mark's father and about £200 in cash."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "What evidence does Mark have for the watch?",
+              "answers": [
+                "Photos of it and a jeweller's valuation from three years ago."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "What two financial limits does the agent mention?",
+              "answers": [
+                "Cash is covered only up to £100; the excess is £250."
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 2,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-7",
+          "type": "exercise",
+          "number": 1,
+          "title": "Summarise what Mark has to do next, in your own words. (5 points)",
+          "kind": "open",
+          "items": [
+            {
+              "n": 6,
+              "prompt": "Summarise what Mark has to do next, in your own words.",
+              "answers": [],
+              "options": [],
+              "model": "Mark has to fill in the claim form and send it with the receipts, the photos and the valuation; Mark can get the window repaired but must keep the invoice; a loss adjuster may visit; the claim number is HK-55218."
+            }
+          ],
+          "points": 5,
+          "grading": "teacher"
+        }
+      ]
+    },
+    {
+      "title": "Mediation",
+      "points": 10,
+      "sections": [
+        {
+          "id": "mediation-1",
+          "type": "writing",
+          "title": "Email to your colleagues (120–150 words)",
+          "body": "Your Canadian colleagues have been invited to a wedding in Mexico, but they don't speak Spanish. They forward you this email from the wedding planner.\n\n> **Información para los invitados**\n>\n> La ceremonia religiosa será a las 17:00 h en la Parroquia de San Juan Bautista; les pedimos llegar con 20 minutos de anticipación. La recepción comenzará a las 19:30 h en la Hacienda Los Laureles, a 25 minutos de la iglesia (habrá transporte desde el hotel sede a las 16:15 h). El código de vestimenta es formal: traje oscuro para los caballeros y vestido largo para las damas; les sugerimos evitar el color blanco. Después de la cena y del vals de los novios, a la medianoche, comenzará la \"hora loca\". Al día siguiente, a las 13:00 h, los esperamos en la tornaboda junto a la alberca del hotel, con chilaquiles y mariachi. Favor de confirmar su asistencia antes del 15 de abril.\n\nWrite an email explaining the key information — and the cultural terms they may not know (vals, hora loca, tornaboda, chilaquiles…).",
+          "model": "Hi both, here's what the planner says. The church ceremony starts at 5 p.m., and they'd like guests to arrive 20 minutes early. A bus will leave the main hotel at 4:15. The reception starts at 7:30 at a hacienda — a beautiful old country estate — about 25 minutes from the church. The dress code is formal: dark suit for men and a long dress for women, and avoid white (that's for the bride!). After dinner, the couple will dance their first waltz, and at midnight the \"hora loca\" begins — literally \"crazy hour\": loud music, costumes, masks and glow sticks. Be ready to dance! The next day at 1 p.m. there's a \"tornaboda\", a relaxed after-party by the hotel pool, with chilaquiles (fried tortilla chips in salsa — the perfect hangover cure) and mariachi. Please confirm by 15 April. V."
+        }
+      ]
+    },
+    {
+      "title": "Writing",
+      "points": 20,
+      "sections": [
+        {
+          "id": "writing-1",
+          "type": "writing",
+          "title": "Discursive essay (300–350 words)",
+          "body": "\"The law should require bystanders to help people in danger.\" Discuss. Consider moral, legal and practical arguments on both sides, and reach a clear conclusion.",
+          "model": "When someone collapses in the street or is attacked in public, most of us like to believe that we would help. The research suggests that, in real life, someone usually does. Yet cases in which people stand by — or film the scene on their phones — continue to provoke outrage, and some argue that failing to help should be a criminal offence. Although the moral case is strong, I believe such a law would be difficult to justify in most situations. The argument for legal duty rests on a simple principle: if a person can prevent serious harm at little risk to themselves, they ought to do so, and the law should reflect that obligation. Several European countries already impose such a duty, requiring citizens to provide or call for assistance when someone's life is in danger. Supporters argue that the law has an expressive function: by making indifference punishable, society signals that we are responsible for one another. However, translating a moral duty into a legal one raises serious difficulties. It is by no means clear what an ordinary person should be required to do, or at what point their own safety justifies inaction. A bystander who is untrained may make matters worse, and the fear of prosecution could discourage people from approaching emergencies at all. There is also a risk of unfairness: in a crowd of fifty people, who exactly would be held responsible? A more promising approach, it could be argued, is to encourage rather than compel. Good Samaritan laws, which protect people who help in good faith from being sued, remove one of the main reasons people hesitate. First-aid training in schools and workplaces gives people the confidence to act, and public campaigns can teach simple steps, such as calling emergency services and assigning tasks to specific individuals. In conclusion, while the duty to help is real, it is better cultivated through education and legal protection than imposed through punishment. Were the law to criminalise inaction, it would risk punishing fear rather than cruelty."
+        }
+      ]
+    },
+    {
+      "title": "Speaking",
+      "points": 15,
+      "sections": [
+        {
+          "id": "speaking-1",
+          "type": "speaking",
+          "title": "Speaking test (about 15 minutes)",
+          "body": "- **Part 1 · Interview (3 min).** Your teacher asks you about public speaking, humour and the decisions you make as a consumer.\n- **Part 2 · Explain it in your own words (4 min).** Choose one talk, lecture, sketch or film from Units 1–5 and explain it: the main idea, three key points and a critical opinion.\n- **Part 3 · Real-life role-play (5 min).** You want to buy a used car. Your maximum is $15,000, all-inclusive. Your teacher plays the salesperson.\n- **Part 4 · Discussion (3 min).** Questions about ethics and persuasion."
+        }
+      ]
+    }
+  ],
+  "teacher": {
+    "notes": "**Timing.** The test is 150 minutes + speaking (15 min). Students do Use of English, Reading and Writing during the week, timed and without a dictionary or translator; on Saturday, with you, they do Listening, Mediation and Speaking, and go through the whole test together. Pass mark: 70 points.\n\n**Use of English (20 points).** Exercise 1 (open cloze, 8 × 1), exercise 2 (word formation, 6 × 1) and exercise 3 (key word transformations, 3 × 2) are graded automatically from the key. Exercise 1, gap 6 accepts \"gains\", \"gets\", \"has\" or \"holds\". Exercise 3, gap 1 accepts either \"didn't amuse me in the least\" or \"wasn't in the least funny\".\n\n**Reading (20 points).** Exercise 1: 6 multiple-choice questions, 2 points each (auto). Exercise 2: 4 open questions, 2 points each, marked by you against the model. In question 4, accept any one hedging and any one emphatic or contrastive structure that the text supports.\n\n**Listening (15 points).** Read the script twice, at natural speed. Students read the questions before listening. Questions 1–5: 2 points each (auto-graded from the key; accept close paraphrases). Question 6: a summary of what Mark has to do next, 5 points, marked by you: one point per idea (fill in the claim form and send it with the receipts, the photos and the valuation; get the window repaired but keep the invoice; a loss adjuster may visit; the claim number is HK-55218).\n\n**Mediation · Spanish → English (10 points).** The student explains the wedding information to their colleagues; it is not a translation. Content (5 points, one point per idea): times and places (ceremony at 5 p.m., arrive 20 minutes early; reception at 7:30 p.m., 25 minutes away; transport from the hotel at 4:15 p.m.); dress code (formal: dark suit / long dress, no white); the waltz and the \"hora loca\" (explained); the tornaboda the next day (explained); RSVP by 15 April. Cultural mediation and language (5 points): explains the cultural terms naturally (doesn't just translate them); a friendly, clear register; accuracy.\n\n**Writing (20 points).** A discursive essay of 300–350 words. Criteria: content and task (both sides, a clear conclusion) 5 · organisation and cohesion 5 · C2 range (subjunctive, inversion, hedging, nominalisation, precise collocations) 5 · accuracy and naturalness 5. Use the writing rubric from the Advanced Teacher's Guide.\n\n**Speaking (15 points, about 15 minutes).**\n- **Part 1 · Interview (3 min).** Suggested questions: What's the best speech or toast you've ever heard? · What makes you laugh — and what never does? · What's the worst purchase decision you've ever made?\n- **Part 2 · Explain it in your own words (4 min).** The student chooses a talk, lecture, sketch or film from Units 1–5 without notes (they may prepare for 1 minute). At C2 level, the explanation must also evaluate critically: strengths, limitations, links with other ideas. Assess with the Explain rubric.\n- **Part 3 · Real-life role-play (5 min).** Your secret card: list price $18,500; market value about $15,500. Use: anchoring, monthly payments over 84 months, \"another couple is coming in an hour\", extras (a $1,200 protection package) and a \"documentation fee\" at the very end. The student should: keep the conversation on the total price, turn down the extras, use their alternative (walking away) and close at $15,000 or less — or leave politely.\n- **Part 4 · Discussion (3 min).** Should failing to help in an emergency be a crime? · Is marketing a form of manipulation? · When is it acceptable to \"spin\" the truth?\n- **Rubric (15 points):** fluency and coherence 5 · range and accuracy 5 · interaction and strategies (negotiating, resisting pressure, hedging) 5.\n\n**Scoring.** Use of English 20 · Reading 20 · Listening 15 · Mediation 10 · Writing 20 · Speaking 15 = 100 points. Use of English, Reading questions 1–6 and Listening questions 1–5 are auto-graded; the rest is marked by you.\n\n### Rubrics (from the Teacher's Guide, \"Assessment: tests and rubrics\")\n\n**Writing (20 points, 5 per criterion)**\n\n| Criterion | 5 | 3–4 | 1–2 |\n|---|---|---|---|\n| Content and task | Answers everything, with the right length and format. | One point missing, or the format isn't quite right. | Doesn't complete the task. |\n| Organisation and cohesion | Paragraphs with a purpose; varied, precise linkers. | Easy to follow, but repetitive linkers. | Disorganised or hard to follow. |\n| Range | C-level vocabulary and structures, used naturally. | Some C-level structures; vocabulary sometimes general. | B-level language; very repetitive. |\n| Accuracy and naturalness | Minimal errors; sounds natural; consistent register. | Errors that don't block understanding; some literal translation. | Frequent errors that affect communication. |\n\n**Speaking (15 points, 5 per criterion)**\n\n| Criterion | 5 | 3–4 | 1–2 |\n|---|---|---|---|\n| Fluency and coherence | Speaks with ease, develops ideas and connects them. | Some pauses to search for words; ideas not fully developed. | Long pauses; short answers. |\n| Range and accuracy | Precise vocabulary, idioms and complex structures with few errors. | Good range, with occasional errors. | Limited language; frequent errors. |\n| Interaction and strategies | Reacts to the twists, negotiates, hedges and keeps the right register. | Interacts, but with little initiative or with some help. | Depends on you to move forward. |\n\n**Mediation (10 points)** — Content (5): one point for each key idea from the Spanish text (listed above). Language and mediation (5): explains rather than translating word for word; clarifies cultural terms; register suited to the reader; accuracy.\n\n**Explain (speaking Part 2)**\n\n| Criterion | Very good | Good | Needs work |\n|---|---|---|---|\n| Gist and key points | Gets them all, with no mistakes. | Misses one key point or confuses a detail. | Stays on details; misses the central idea. |\n| Organisation | Logical order and linkers (First… Another key point… Overall…). | Easy to follow, but jumps between ideas. | Hard to follow. |\n| Own words | Paraphrases and summarises naturally. | Repeats some phrases from the video. | Recites or translates. |\n| Opinion and evaluation | Gives an opinion with reasons; at C2, evaluates critically. | A simple opinion (I liked it). | No opinion. |\n\n**What to expect at C2** — Writing: texts of 300–350 words that sound natural, with style and nuance. · Speaking: precision and flexibility even under pressure; handles humour and irony. · Explain: summarises, reorganises ideas from several sources and evaluates critically.\n\nPass mark: 70/100.\n"
+  }
+}

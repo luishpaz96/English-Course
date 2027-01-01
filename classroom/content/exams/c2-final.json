@@ -1,0 +1,475 @@
+{
+  "id": "c2-final",
+  "course": "advanced",
+  "level": "C2",
+  "title": "C2 Final Test",
+  "covers": "Units 1–10",
+  "time": "150 minutes + speaking (20 min)",
+  "instructions": "Read all the instructions carefully. In Use of English, write one answer per gap. Your teacher will read the listening text twice. In the writing and mediation tasks, count your words.",
+  "parts": [
+    {
+      "title": "Use of English",
+      "points": 20,
+      "sections": [
+        {
+          "id": "ex-1",
+          "type": "exercise",
+          "number": 1,
+          "title": "Open cloze. Write one word in each gap. (1 point each)",
+          "kind": "cloze",
+          "text": "In an age of instant messaging, the handwritten letter might seem little [[1]] than a charming relic. Yet many people still treasure the letters they have received, keeping them for decades in boxes and drawers. Part of the appeal lies [[2]] the effort involved: a letter cannot be dashed off in seconds, and its very slowness signals that the writer cared enough to take [[3]] time. Handwriting, too, carries something of the writer's personality [[4]] no font can reproduce. [[5]] is more, a letter exists as a physical object: it can be reread, held and, if need [[6]], burned. Some psychologists suggest that a short thank-you note may mean far more to the recipient [[7]] the writer expects. Little [[8]] we realise how much a few lines on paper can achieve.",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "",
+              "answers": [
+                "more"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "",
+              "answers": [
+                "in"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "",
+              "answers": [
+                "the"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "",
+              "answers": [
+                "that",
+                "which"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "",
+              "answers": [
+                "What"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "",
+              "answers": [
+                "be"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "",
+              "answers": [
+                "than"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "",
+              "answers": [
+                "do"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-2",
+          "type": "exercise",
+          "number": 2,
+          "title": "Word formation. Use the word in capitals to form a word that fits the gap. (1 point each)",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "The talks ended in ___ when neither side would compromise. (DEAD)",
+              "answers": [
+                "deadlock"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "Her ___ of the situation proved remarkably accurate. (ASSESS)",
+              "answers": [
+                "assessment"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "New DNA evidence finally proved his ___. (INNOCENT)",
+              "answers": [
+                "innocence"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "The project went ahead, ___ the objections of local residents. (WITHSTAND)",
+              "answers": [
+                "notwithstanding"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "The ___ of global trade has created winners and losers. (LIBERAL)",
+              "answers": [
+                "liberalisation"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "True mastery requires years of ___ effort. (RELENT)",
+              "answers": [
+                "unrelenting"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-3",
+          "type": "exercise",
+          "number": 3,
+          "title": "Key word transformations. Use the word in bold (3–8 words). (2 points each)",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "\"You really must apply for the job,\" she told him. (URGED) She ___ for the job.",
+              "answers": [
+                "urged him to apply"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "It doesn't matter how hard you practise; you'll never be perfect. (HOWEVER) ___, you'll never be perfect.",
+              "answers": [
+                "However hard you practise"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "It's very likely that the parcel will arrive tomorrow. (ALL) ___ will arrive tomorrow.",
+              "answers": [
+                "In all likelihood, the parcel"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 2,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Reading",
+      "points": 20,
+      "sections": [
+        {
+          "id": "reading-1",
+          "type": "reading",
+          "title": "The Right to Repair",
+          "body": "In 1924, representatives of the world's leading light-bulb manufacturers met in Geneva and formed what became known as the Phoebus cartel. Among other things, they agreed to limit the life of their bulbs to around a thousand hours — considerably shorter than many bulbs of the time — and to fine members whose products lasted too long. The cartel fell apart when the Second World War broke out, but its name lives on as a byword for \"planned obsolescence\": the deliberate design of products that will fail, or seem out of date, sooner than they need to.\n\nWhether planned obsolescence is as widespread today as many consumers suspect is hard to prove. Products wear out for many reasons, and manufacturers argue that cheaper, lighter and more complex goods inevitably involve trade-offs. What is far less disputed is that many modern products have become remarkably difficult to repair. Batteries are glued in place; screws require specialised tools; spare parts are unavailable or prohibitively expensive; and some devices refuse to work properly with components that have not been \"authorised\" by the manufacturer. For many people, replacing a broken phone, kettle or washing machine has become not merely easier than fixing it, but cheaper.\n\nThe consequences extend well beyond the individual consumer. Electronic waste is one of the fastest-growing waste streams in the world, and only a fraction of it is formally recycled. Every discarded device represents not only metal and plastic, but also the energy and raw materials consumed in its manufacture — much of it on the other side of the world.\n\nAgainst this background, a movement has emerged that is part environmental campaign, part consumer revolt and part nostalgia. In 2009, a former journalist named Martine Postma organised the first \"repair café\" in Amsterdam: an event at which volunteers with practical skills help members of the public fix broken items for free. The idea spread rapidly, and there are now thousands of such gatherings around the world, in which retired electricians, enthusiastic teenagers and amateur tailors work side by side over toasters, lamps and torn jackets.\n\nLegislators have begun to take notice. The European Union has adopted rules requiring manufacturers of certain products to make spare parts and repair information available for years after a product is sold, and to offer repairs at a reasonable price. In the United States, several states have passed \"right to repair\" laws covering electronics, and some manufacturers that once resisted the idea now sell spare parts and repair manuals directly to the public. Critics within the industry warn of risks to safety, security and intellectual property; campaigners reply that such concerns have too often been used as a pretext for protecting profitable repair monopolies.\n\nPerhaps the most interesting aspect of the movement, however, is cultural rather than legal. For generations, repairing things was simply what people did: socks were darned, radios were mended, furniture was handed down. Somewhere along the way, repair came to seem old-fashioned, even slightly embarrassing — a sign that one could not afford something new. The repair café turns that assumption on its head. To fix something, its participants argue, is not to settle for less, but to take back a measure of control over the objects that fill our lives.\n\nNone of this will reverse the logic of a global economy built on constant consumption. But it may change, in small ways, how we think about the things we own. The question a growing number of people now ask when something breaks is not \"Where can I buy a new one?\" but \"Is it really finished?\" More often than we might expect, the answer turns out to be no.",
+          "audio": null,
+          "questions": {
+            "id": "ex-4",
+            "type": "exercise",
+            "number": 1,
+            "title": "Choose the best answer. (2 points each)",
+            "kind": "choice",
+            "items": [
+              {
+                "n": 1,
+                "prompt": "What did the Phoebus cartel agree to do?",
+                "answers": [
+                  "Limit the life of bulbs."
+                ],
+                "options": [
+                  "Make bulbs cheaper.",
+                  "Limit the life of bulbs.",
+                  "Stop making bulbs.",
+                  "Share technology freely."
+                ],
+                "model": ""
+              },
+              {
+                "n": 2,
+                "prompt": "According to the writer, what is \"far less disputed\"?",
+                "answers": [
+                  "That many products are hard to repair."
+                ],
+                "options": [
+                  "That planned obsolescence is everywhere.",
+                  "That many products are hard to repair.",
+                  "That products last longer than before.",
+                  "That repair is always cheaper."
+                ],
+                "model": ""
+              },
+              {
+                "n": 3,
+                "prompt": "\"Prohibitively expensive\" means…",
+                "answers": [
+                  "so expensive that people can't or won't pay"
+                ],
+                "options": [
+                  "illegal",
+                  "so expensive that people can't or won't pay",
+                  "slightly expensive",
+                  "expensive but worth it"
+                ],
+                "model": ""
+              },
+              {
+                "n": 4,
+                "prompt": "Why does the writer mention energy and raw materials in paragraph 3?",
+                "answers": [
+                  "To show the true cost of discarded devices."
+                ],
+                "options": [
+                  "To show the true cost of discarded devices.",
+                  "To criticise recycling.",
+                  "To praise manufacturers.",
+                  "To explain high prices."
+                ],
+                "model": ""
+              },
+              {
+                "n": 5,
+                "prompt": "What do critics in the industry say about right-to-repair laws?",
+                "answers": [
+                  "They create risks for safety, security and intellectual property."
+                ],
+                "options": [
+                  "They protect monopolies.",
+                  "They create risks for safety, security and intellectual property.",
+                  "They are too weak.",
+                  "They save consumers money."
+                ],
+                "model": ""
+              },
+              {
+                "n": 6,
+                "prompt": "According to the writer, the most interesting change brought by repair cafés is…",
+                "answers": [
+                  "cultural — a new attitude to repairing"
+                ],
+                "options": [
+                  "economic",
+                  "cultural — a new attitude to repairing",
+                  "legal",
+                  "technological"
+                ],
+                "model": ""
+              }
+            ],
+            "points": 2,
+            "grading": "auto"
+          }
+        },
+        {
+          "id": "ex-5",
+          "type": "exercise",
+          "number": 2,
+          "title": "Answer in your own words. (2 points each)",
+          "kind": "open",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Explain \"planned obsolescence\" in your own words.",
+              "answers": [],
+              "options": [],
+              "model": "Deliberately designing products so that they break or seem out of date sooner than necessary."
+            },
+            {
+              "n": 2,
+              "prompt": "Give three reasons why many modern products are difficult to repair.",
+              "answers": [],
+              "options": [],
+              "model": "Glued batteries; screws that need special tools; parts that are unavailable or too expensive; devices that reject unauthorised parts."
+            },
+            {
+              "n": 3,
+              "prompt": "How do campaigners respond to the industry's concerns?",
+              "answers": [],
+              "options": [],
+              "model": "They say safety and security concerns are often an excuse to protect profitable repair monopolies."
+            },
+            {
+              "n": 4,
+              "prompt": "What does the final question in the text suggest about changing attitudes?",
+              "answers": [],
+              "options": [],
+              "model": "That more people now consider repairing things before replacing them."
+            }
+          ],
+          "points": 2,
+          "grading": "teacher"
+        }
+      ]
+    },
+    {
+      "title": "Listening",
+      "points": 15,
+      "script": "Priya: Hello, is that Daniel? It's Priya from Alder & Finch.\nDaniel: Hi, Priya. Yes, speaking.\nPriya: Great news — we'd like to offer you the position of Head of Design. The base salary would be ninety-five thousand, with an annual performance bonus of up to ten per cent.\nDaniel: That's fantastic news, thank you. I'm really excited about the team. Before I say yes, could you walk me through the rest of the package?\nPriya: Of course. Twenty-five days' holiday, private health cover and a pension contribution of six per cent. We'd like you to start on the first of September.\nDaniel: That all sounds very good. There are a couple of things I'd like to discuss, if that's OK. Firstly, the salary. Given that I'd be managing a team of twelve, and based on what similar roles pay in London, I was hoping for something closer to a hundred and five.\nPriya: I understand. I'm afraid our band for this role tops out at a hundred. I could go back to the board and ask for a hundred, but not beyond that.\nDaniel: I appreciate that. If you could get a hundred, I'd be comfortable with that. The second thing is the start date. I'm currently on a three-month notice period, so the first of September would be very tight.\nPriya: How about the first of October?\nDaniel: That would work perfectly. And finally, would there be any flexibility on remote working? At the moment I work from home two days a week, and it's been very productive.\nPriya: Our standard policy is one day a week, but for senior roles we can agree on two.\nDaniel: Wonderful. So, just to confirm: a hundred thousand, subject to the board's approval, the same bonus and benefits, a start date of the first of October and two remote days a week.\nPriya: Exactly. I'll speak to the board tomorrow morning and send you the revised offer in writing by Friday.\nDaniel: Perfect. I'll give you my answer by Monday.",
+      "audio": null,
+      "sections": [
+        {
+          "id": "ex-6",
+          "type": "exercise",
+          "number": 1,
+          "title": "Answer the questions. (Questions 1–5: 2 points each)",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "What were the original salary and bonus?",
+              "answers": [
+                "£95,000 and an annual bonus of up to 10%."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "What two arguments does Daniel use to ask for more money?",
+              "answers": [
+                "Managing a team of twelve; similar roles in London pay more."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "What's the maximum the company can offer, and on what condition?",
+              "answers": [
+                "£100,000, subject to the board's approval."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "Why can't Daniel start on 1 September, and what do they agree?",
+              "answers": [
+                "Daniel has a three-month notice period; they agree on 1 October."
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "What's the company's standard remote-work policy, and what does Daniel get?",
+              "answers": [
+                "One day a week as standard; Daniel gets two, as a senior role."
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 2,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-7",
+          "type": "exercise",
+          "number": 1,
+          "title": "Evaluate Daniel's negotiation strategy: what did Daniel do well? (5 points)",
+          "kind": "open",
+          "items": [
+            {
+              "n": 6,
+              "prompt": "Evaluate Daniel's negotiation strategy: what did Daniel do well?",
+              "answers": [],
+              "options": [],
+              "model": "Daniel showed enthusiasm first, asked about the whole package before negotiating, supported the request with evidence, accepted the company's limit gracefully, negotiated other elements (start date, remote work), summarised the agreement and asked for it in writing, with clear deadlines."
+            }
+          ],
+          "points": 5,
+          "grading": "teacher"
+        }
+      ]
+    },
+    {
+      "title": "Mediation",
+      "points": 10,
+      "sections": [
+        {
+          "id": "mediation-1",
+          "type": "writing",
+          "title": "Email to your friend (130–160 words)",
+          "body": "An English-speaking friend is about to rent a flat in Guadalajara and asks you what this clause of the contract means.\n\n> **Cláusula octava**\n>\n> El ARRENDATARIO entregará al ARRENDADOR, a la firma del presente contrato, la cantidad equivalente a un mes de renta por concepto de depósito en garantía, el cual será devuelto dentro de los treinta días naturales siguientes a la terminación del contrato, previa verificación de que el inmueble se encuentra en las mismas condiciones en que fue recibido, salvo el desgaste derivado del uso normal. El ARRENDATARIO no podrá subarrendar ni ceder los derechos del presente contrato sin el consentimiento previo y por escrito del ARRENDADOR. En caso de terminación anticipada por parte del ARRENDATARIO, éste deberá dar aviso por escrito con sesenta días de anticipación; de lo contrario, perderá el depósito en garantía. Las reparaciones menores correrán a cargo del ARRENDATARIO, mientras que las reparaciones estructurales y de instalaciones serán responsabilidad del ARRENDADOR.\n\nWrite an email explaining the clause in plain English, with any advice you would give.",
+          "model": "Hi Sam, I've had a look at clause 8 — it's pretty standard. Basically, when you sign, you pay a deposit equal to one month's rent. You get it back within 30 days of the end of the contract, as long as the flat is in the same condition as when you moved in (normal wear and tear doesn't count). You can't sublet the flat or pass the contract on to someone else unless the landlord agrees in writing. If you want to leave early, you have to give 60 days' notice in writing — otherwise you lose the deposit. Finally, small repairs are your responsibility, but anything structural, or problems with the plumbing or electrics, are the landlord's. My advice: take dated photos of everything on the day you move in, and get any agreements in writing. Happy to help if you have more questions! V."
+        }
+      ]
+    },
+    {
+      "title": "Writing",
+      "points": 20,
+      "sections": [
+        {
+          "id": "writing-1",
+          "type": "writing",
+          "title": "Essay (300–350 words)",
+          "body": "\"In the age of instant AI translation, learning a foreign language is no longer worth the effort.\" Discuss. Draw on your own experience as well as general arguments.",
+          "model": "It has never been easier to communicate across languages without speaking them. A phone can now translate a menu, a conversation or a contract in seconds, and the quality improves every year. It is tempting, therefore, to conclude that the years many of us have spent learning a foreign language are becoming a luxury, or even a waste of time. In my view, this conclusion confuses communication with connection. There is no denying that translation technology is remarkably useful. For a tourist ordering dinner, a business reading a foreign report or a doctor treating a patient who speaks another language, it can remove barriers that once seemed insurmountable. If the only purpose of learning a language were to exchange information, the argument against learning would be difficult to resist. However, language is not merely a tool for transmitting information. Much of what matters in human communication lies in what is implied rather than said: the irony in a friend's remark, the warmth in a colleague's understatement, the hesitation that reveals a speaker's doubts. These are precisely the elements that machines still struggle to capture, and they are the ones on which trust, friendship and negotiation depend. A conversation conducted through a device may be accurate, but it is rarely intimate. There is also the matter of what learning does to the learner. Having spent years learning English, I can say with some confidence that the process changed not only what I could say, but how I think: it made me more patient, more attentive to nuance and more curious about other ways of seeing the world. No app can offer that. In conclusion, translation technology will undoubtedly make some kinds of language learning less necessary, and that is no bad thing. Yet for anyone who wants to understand other people rather than merely exchange messages with them, learning a language remains every bit as worthwhile as it has ever been — perhaps more so."
+        }
+      ]
+    },
+    {
+      "title": "Speaking",
+      "points": 15,
+      "sections": [
+        {
+          "id": "speaking-1",
+          "type": "speaking",
+          "title": "Speaking test (about 20 minutes)",
+          "body": "- **Part 1 · Interview (3 min).** Your teacher asks you about your learning journey, your work and your plans.\n- **Part 2 · Explain it in your own words (5 min).** Choose one talk, speech or film from Units 6–10 and explain it: the main idea, three key points and a critical evaluation.\n- **Part 3 · Real-life role-play (6 min).** You've been offered a job, but the salary is lower than you expected. Your teacher plays the HR manager.\n- **Part 4 · Final reflection (6 min).** A short talk (2–3 minutes) — \"What English has given me\" — followed by questions."
+        }
+      ]
+    }
+  ],
+  "teacher": {
+    "notes": "**Timing.** The test is 150 minutes + speaking (20 min). For the C2 final you can run a full mock exam on one Saturday, just like an official exam; otherwise students do Use of English, Reading and Writing during the week, timed and without a dictionary or translator, and on Saturday, with you, they do Listening, Mediation and Speaking. Pass mark: 70 points.\n\n**Use of English (20 points).** Exercise 1 (open cloze, 8 × 1), exercise 2 (word formation, 6 × 1) and exercise 3 (key word transformations, 3 × 2) are graded automatically from the key. Exercise 1, gap 4 accepts \"that\" or \"which\".\n\n**Reading (20 points).** Exercise 1: 6 multiple-choice questions, 2 points each (auto). Exercise 2: 4 open questions, 2 points each, marked by you against the model. For question 2, award the points for any three of the listed reasons; for question 3, accept any answer that says the concerns are used as a pretext for protecting repair monopolies.\n\n**Listening (15 points).** Read the script twice, at natural speed. Students read the questions before listening. Questions 1–5: 2 points each (auto-graded from the key; accept close paraphrases). Question 6: the evaluation of Daniel's negotiation, 5 points, marked by you against the model: enthusiasm first; the whole package discussed before negotiating; the request supported with evidence; the company's limit accepted gracefully; other elements negotiated (start date, remote work); the agreement summarised and asked for in writing, with clear deadlines.\n\n**Mediation · Spanish → English (10 points).** The student explains the clause to their friend in plain English; it is not a translation. Content (5 points, one point per idea): (1) a deposit of one month's rent on signing; (2) returned within 30 days of the end of the contract if the flat is in the same condition, except for normal wear and tear; (3) no subletting or transferring the contract without written permission; (4) leaving early requires 60 days' written notice, or the deposit is lost; (5) minor repairs are paid for by the tenant; structural repairs and installations by the landlord. Relevant advice (an inventory with photos, getting everything in writing) earns extra credit. Language and register (5 points): plain, natural English (not legal jargon), well organised and accurate.\n\n**Writing (20 points).** An essay of 300–350 words. Criteria: content and task (arguments, personal experience, conclusion) 5 · organisation and cohesion 5 · C2 range (register, collocations, emphatic structures, hedging) 5 · accuracy and naturalness 5. Use the writing rubric from the Advanced Teacher's Guide.\n\n**Speaking (15 points, about 20 minutes).**\n- **Part 1 · Interview (3 min).** Suggested questions: How has your English changed since you started? · What do you still find difficult? · How will you keep improving?\n- **Part 2 · Explain it in your own words (5 min).** The student chooses a talk, speech or film from Units 6–10 without notes (they may prepare for 1 minute). At C2 level, the explanation must include critical evaluation. Assess with the Explain rubric.\n- **Part 3 · Real-life role-play (6 min).** Your secret card: the offer is 15% lower than the student expects. Tactics: \"this is our standard offer\", ten seconds of silence after the student's counteroffer, \"we need an answer by tomorrow\", \"how much do you earn now?\". The student should: show enthusiasm, counter with evidence, negotiate at least two things besides the salary, handle silence and pressure, summarise and ask for everything in writing.\n- **Part 4 · Final reflection (6 min).** Listen without interrupting to the student's talk \"What English has given me\" (2–3 minutes); then ask 2–3 follow-up questions.\n- **Rubric (15 points):** fluency and coherence 5 · range and accuracy 5 · interaction, strategies and register 5.\n\n**Scoring.** Use of English 20 · Reading 20 · Listening 15 · Mediation 10 · Writing 20 · Speaking 15 = 100 points. Use of English, Reading questions 1–6 and Listening questions 1–5 are auto-graded; the rest is marked by you.\n\n### Rubrics (from the Teacher's Guide, \"Assessment: tests and rubrics\")\n\n**Writing (20 points, 5 per criterion)**\n\n| Criterion | 5 | 3–4 | 1–2 |\n|---|---|---|---|\n| Content and task | Answers everything, with the right length and format. | One point missing, or the format isn't quite right. | Doesn't complete the task. |\n| Organisation and cohesion | Paragraphs with a purpose; varied, precise linkers. | Easy to follow, but repetitive linkers. | Disorganised or hard to follow. |\n| Range | C-level vocabulary and structures, used naturally. | Some C-level structures; vocabulary sometimes general. | B-level language; very repetitive. |\n| Accuracy and naturalness | Minimal errors; sounds natural; consistent register. | Errors that don't block understanding; some literal translation. | Frequent errors that affect communication. |\n\n**Speaking (15 points, 5 per criterion)**\n\n| Criterion | 5 | 3–4 | 1–2 |\n|---|---|---|---|\n| Fluency and coherence | Speaks with ease, develops ideas and connects them. | Some pauses to search for words; ideas not fully developed. | Long pauses; short answers. |\n| Range and accuracy | Precise vocabulary, idioms and complex structures with few errors. | Good range, with occasional errors. | Limited language; frequent errors. |\n| Interaction and strategies | Reacts to the twists, negotiates, hedges and keeps the right register. | Interacts, but with little initiative or with some help. | Depends on you to move forward. |\n\n**Mediation (10 points)** — Content (5): one point for each key idea from the Spanish text (listed above). Language and mediation (5): explains rather than translating word for word; clarifies cultural terms; register suited to the reader; accuracy.\n\n**Explain (speaking Part 2)**\n\n| Criterion | Very good | Good | Needs work |\n|---|---|---|---|\n| Gist and key points | Gets them all, with no mistakes. | Misses one key point or confuses a detail. | Stays on details; misses the central idea. |\n| Organisation | Logical order and linkers (First… Another key point… Overall…). | Easy to follow, but jumps between ideas. | Hard to follow. |\n| Own words | Paraphrases and summarises naturally. | Repeats some phrases from the video. | Recites or translates. |\n| Opinion and evaluation | Gives an opinion with reasons; at C2, evaluates critically. | A simple opinion (I liked it). | No opinion. |\n\n**What to expect at C2** — Writing: texts of 300–350 words that sound natural, with style and nuance. · Speaking: precision and flexibility even under pressure; handles humour and irony. · Explain: summarises, reorganises ideas from several sources and evaluates critically.\n\nPass mark: 70/100.\n"
+  }
+}
