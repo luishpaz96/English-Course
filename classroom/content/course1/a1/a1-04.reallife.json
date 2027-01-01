@@ -1,0 +1,78 @@
+{
+  "id": "a1-04",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Is that your sister?",
+      "setting": "Valeria está en la fiesta de cumpleaños de su amiga Amy, en Chicago. Amy le enseña fotos en su celular.",
+      "lines": [
+        {
+          "speaker": "Amy",
+          "text": "Look, this is my family."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Oh, nice! Is that your sister?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Yes, that's Kate. She's a teacher."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "She has beautiful eyes! And who's this?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "That's my brother, Tom. He has two kids."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Aww, they're cute! What are their names?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Leo and Mia. What about you? Do you have any brothers or sisters?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, I have one brother. His name is Diego."
+        }
+      ],
+      "notice": "**Is that your…?** · **Who's this?** · **What are their names?** · **Do you have any brothers or sisters?** · **his** name (de él) / **her** name (de ella) / **their** names (de ellos).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Family photos",
+      "situation": "Estás en una fiesta en Seattle. Una persona nueva te enseña fotos de su familia y luego te pregunta por la tuya.",
+      "you": "Tú, con tu familia real (usa las fotos de tu celular).",
+      "goals": [
+        "Pregunta quién es quién en sus fotos.",
+        "Di algo amable de cada persona.",
+        "Presenta a 3 personas de tu familia con *his / her*."
+      ],
+      "moves": [
+        "Who's this?",
+        "Is that your…?",
+        "What's his / her name?",
+        "He / She has…",
+        "This is my…",
+        "Her name is…"
+      ],
+      "swap": "Ahora tú enseñas primero tus fotos.",
+      "secret": {
+        "them": "Invitado/a amigable con 4 fotos de su familia (tu familia real sirve).",
+        "twists": [],
+        "check": [
+          "Usa *his* para hombres y *her* para mujeres (según el dueño, no la cosa).",
+          "Usa *has* con *he / she*.",
+          "Hace preguntas, además de contestar."
+        ]
+      }
+    }
+  ]
+}

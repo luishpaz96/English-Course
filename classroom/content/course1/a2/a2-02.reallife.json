@@ -1,0 +1,92 @@
+{
+  "id": "a2-02",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Someone stole my bag",
+      "setting": "A Valeria le robaron la bolsa en un café de San Francisco. Va a la estación de policía.",
+      "lines": [
+        {
+          "speaker": "Officer",
+          "text": "Good afternoon. How can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Someone stole my bag about an hour ago."
+        },
+        {
+          "speaker": "Officer",
+          "text": "I'm sorry to hear that. Where were you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I was having a coffee at a café on Market Street."
+        },
+        {
+          "speaker": "Officer",
+          "text": "What were you doing when it happened?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I was looking at my phone. My bag was on the chair next to me."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Did you see the person?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes. A tall man was standing near my table. He left very quickly."
+        },
+        {
+          "speaker": "Officer",
+          "text": "What does the bag look like?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "It's a small black leather bag. My wallet and my keys were in it."
+        },
+        {
+          "speaker": "Officer",
+          "text": "OK. Please fill in this form."
+        }
+      ],
+      "notice": "**What were you doing when it happened?** (pasado continuo + pasado simple) · **was standing / left quickly** · **What does it look like?** (¿cómo es?) · **fill in a form** (llenar un formulario).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the police station",
+      "situation": "Te robaron la mochila en el metro de Nueva York. Vas a la estación de policía a reportarlo.",
+      "you": "Una turista nerviosa, pero que da todos los detalles.",
+      "goals": [
+        "Explica qué pasó, dónde estabas y qué estabas haciendo.",
+        "Describe la mochila y lo que había dentro.",
+        "Describe a la persona que viste."
+      ],
+      "moves": [
+        "Someone stole my…",
+        "I was …-ing when…",
+        "While I was…, …",
+        "It's a small / big… bag.",
+        "There was / were… in it.",
+        "He / She was wearing…"
+      ],
+      "swap": "Ahora tú eres la policía.",
+      "secret": {
+        "them": "Policía paciente que pregunta: *Where were you? What were you doing? What time was it? What does it look like?*",
+        "twists": [
+          "Pregúntale por un número de teléfono local. Ella no tiene (¡su celular estaba en la mochila!): debe explicar el problema y dar otra forma de contacto (el hotel o un correo)."
+        ],
+        "check": [
+          "Usa *was / were* + -ing para el escenario y el pasado simple para la acción.",
+          "Describe con los adjetivos en orden (*a small black bag*).",
+          "Resuelve el giro del teléfono."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "b2-10",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Can I say something?",
+      "setting": "Valeria lives in an apartment building in Vancouver. At the monthly residents' meeting, the building manager proposes installing solar panels on the roof — which would mean higher monthly fees.",
+      "lines": [
+        {
+          "speaker": "Manager",
+          "text": "OK, everyone, next item: the solar panels. Although the installation is expensive, we'd save about 30% on electricity for the common areas."
+        },
+        {
+          "speaker": "Mrs. Lee",
+          "text": "That sounds great in theory. However, the fees would go up by $25 a month, and not everyone can afford that."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Can I say something? I understand the concern. But despite the initial cost, the panels would pay for themselves in about six years."
+        },
+        {
+          "speaker": "Mrs. Lee",
+          "text": "Six years is a long time, though. Some of us are renting, so we might not even be here."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's a fair point. What if we applied for the city's green energy grant in order to reduce the cost? As far as I know, it covers up to 40%."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Good idea. We'd have to hurry, though — the deadline is next month due to the new budget."
+        },
+        {
+          "speaker": "Mrs. Lee",
+          "text": "Well, if the grant covers part of it, I could support it, as long as the increase is smaller."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "So, to sum up: we apply for the grant first, and then we vote, so that nobody has to decide without the real numbers."
+        },
+        {
+          "speaker": "Manager",
+          "text": "All in favour? … Great. As a result, the vote is postponed until the next meeting."
+        }
+      ],
+      "notice": "**Although / Despite** to accept part of the other side · **However** to disagree politely · **That's a fair point** · **What if we…?** to propose a solution · **in order to / so that** for purpose · **To sum up** to close.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Speaking up at a residents' meeting",
+      "situation": "At your building's residents' meeting, the committee proposes turning the small shared garden into four parking spaces. You use the garden every weekend.",
+      "you": "A resident who doesn't have a car and loves the garden — but wants to be reasonable.",
+      "goals": [
+        "Explain your position with at least two clear arguments.",
+        "Acknowledge the other side before you disagree.",
+        "Propose a compromise that the meeting can vote on."
+      ],
+      "moves": [
+        "Can I say something?",
+        "Although I understand…, …",
+        "Despite…, …",
+        "However, …",
+        "That's a fair point, but…",
+        "What if we…?",
+        "in order to / so that",
+        "To sum up, …"
+      ],
+      "swap": "You're the committee chair who proposed the parking spaces. Your teacher defends the garden.",
+      "secret": {
+        "them": "The committee chair. Residents have complained about parking for years, and you want this solved today.",
+        "twists": [
+          "Interrupt her and say, \"We've already discussed this.\" She should politely ask to finish (*Sorry, could I just finish?*).",
+          "Reveal that renting the spaces would bring the building $6,000 a year. She should adjust her compromise."
+        ],
+        "check": [
+          "Uses at least four connectors correctly (*although, despite, however, so that…*).",
+          "Disagrees politely and acknowledges the other side.",
+          "Ends with a concrete proposal (half garden, half parking; a trial period; a vote)."
+        ]
+      }
+    }
+  ]
+}

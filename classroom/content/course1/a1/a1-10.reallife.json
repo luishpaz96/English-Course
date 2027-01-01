@@ -1,0 +1,80 @@
+{
+  "id": "a1-10",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Can I pay by card?",
+      "setting": "Valeria está en un café en Portland. Quiere sentarse, usar el wifi y pagar con tarjeta.",
+      "lines": [
+        {
+          "speaker": "Valeria",
+          "text": "Excuse me, can I sit here?"
+        },
+        {
+          "speaker": "Man",
+          "text": "Sure, go ahead."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thanks!"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Excuse me, can I use the Wi-Fi?"
+        },
+        {
+          "speaker": "Waitress",
+          "text": "Yes, of course. The password is on the menu."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. And can I pay by card?"
+        },
+        {
+          "speaker": "Waitress",
+          "text": "Sorry, you can't pay by card today. The machine is broken."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Oh, no problem. I can pay in cash."
+        },
+        {
+          "speaker": "Waitress",
+          "text": "Thank you!"
+        }
+      ],
+      "notice": "**Can I…?** para pedir permiso · **Sure / Of course / Go ahead** = sí · **Sorry, you can't…** = no · **by card** (con tarjeta) / **in cash** (en efectivo).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Can I…?",
+      "situation": "Estás de viaje en un hotel de Las Vegas. Necesitas varias cosas en la recepción.",
+      "you": "Una huésped educada.",
+      "goals": [
+        "Pide permiso para 3 cosas: dejar tu maleta después del *check-out*, usar el gimnasio y pagar con tarjeta.",
+        "Pide un favor: *Can you call a taxi for me?*",
+        "Reacciona con cortesía si te dicen que no."
+      ],
+      "moves": [
+        "Can I…?",
+        "Can you…, please?",
+        "Thank you so much!",
+        "Oh, OK. No problem."
+      ],
+      "swap": "Ahora tú eres la recepcionista: contesta que sí a unas cosas y que no a otras.",
+      "secret": {
+        "them": "Recepcionista amable: puede guardar la maleta y pedir el taxi, pero el gimnasio está cerrado hoy.",
+        "twists": [],
+        "check": [
+          "Usa *Can I…?* para pedir permiso y *Can you…?* para pedir favores.",
+          "No pone *to* después de *can* (*Can I pay…?*, no *Can I to pay…?*).",
+          "Responde con cortesía a un \"no\"."
+        ]
+      }
+    }
+  ]
+}

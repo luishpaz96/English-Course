@@ -1,0 +1,74 @@
+{
+  "id": "a1-01",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Checking in",
+      "setting": "Valeria llega a un hotel en San Antonio, Texas. La recepcionista le pide su nombre… ¡y que lo deletree!",
+      "lines": [
+        {
+          "speaker": "Receptionist",
+          "text": "Good evening! Welcome to the River Hotel."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi! I have a reservation. My name is Valeria López."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Can you spell your last name, please?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Sure. L-O-P-E-Z."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Thank you. You're in room 214. Here's your key."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you very much!"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "You're welcome. Have a nice evening!"
+        }
+      ],
+      "notice": "**Can you spell…?** (¿puede deletrear…?) · **last name** (apellido) · **Here's your key** (aquí tiene su llave) · **You're welcome** (de nada) · El cuarto 214 se dice *two one four* o *two fourteen*.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Check-in at a hotel",
+      "situation": "Llegas a un hotel en Nueva York. Tienes una reservación.",
+      "you": "Una turista amable (¡con tu nombre real!).",
+      "goals": [
+        "Saluda según la hora y di que tienes una reservación.",
+        "Di y deletrea tu nombre y tu apellido.",
+        "Da las gracias y despídete."
+      ],
+      "moves": [
+        "Good morning / Good evening!",
+        "I have a reservation.",
+        "My name is…",
+        "It's L-O-P-E-Z.",
+        "Thank you!",
+        "Have a nice day!"
+      ],
+      "swap": "Ahora tú eres la recepcionista y tu profesor es el turista.",
+      "secret": {
+        "them": "Recepcionista muy amable. Pide el nombre, pide que lo deletree y da el número de cuarto y la llave.",
+        "twists": [],
+        "check": [
+          "Saluda y se despide de forma adecuada a la hora (*Good evening*).",
+          "Deletrea sin confundir la E con la I, ni la G con la J.",
+          "Dice siempre el sujeto (*I have…, My name is…*)."
+        ]
+      }
+    }
+  ]
+}

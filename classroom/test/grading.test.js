@@ -1,0 +1,104 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { normalize, variants, distance, compareAnswer, gradeItem, gradeExercise, gapCount, tally } from '../public/shared/grading.js';
+import * as server from '../server/grading.js';
+
+const grade = (answers, value, opts, extra = {}) => gradeItem({ prompt: '___', answers, ...extra }, value, opts).status;
+
+test('server and browser share one implementation', () => assert.equal(server.gradeItem, gradeItem));
+
+test('normalize: case, spaces, quotes, surrounding punctuation, ellipses', () => {
+  assert.equal(normalize('  Mind   You, '), 'mind you');
+  assert.equal(normalize('I’m “here”.'), 'i\'m "here');
+  assert.equal(normalize('"Yes!"'), 'yes');
+  assert.equal(normalize("'hello'"), 'hello');
+  assert.equal(normalize('Well…'), normalize('Well...'));
+  assert.equal(compareAnswer('I was…', 'I was...'), 'correct');
+});
+
+test('contractions are equivalent', () => {
+  const pairs = [
+    ["I'm", 'I am'], ["don't", 'do not'], ["can't", 'cannot'], ['can not', 'cannot'], ["won't", 'will not'],
+    ["it's", 'it is'], ["they're", 'they are'], ["we've", 'we have'], ["you'll", 'you will'],
+    ["I'd go", 'I would go'], ["I'd gone", 'I had gone'], ["isn't", 'is not'], ["didn't", 'did not'], ['he’s got', 'he has got'],
+  ];
+  for (const [a, b] of pairs) assert.equal(compareAnswer(a, b), 'correct', `${a} = ${b}`);
+  assert.ok(!variants("Tom's car").includes('tom is car'), 'possessive is not expanded');
+});
+
+test('distance counts transpositions as one', () => {
+  assert.equal(distance('form', 'from'), 1);
+  assert.equal(distance('kitten', 'sitting'), 3);
+});
+
+test('close: one typo in words of four letters or more, or very similar long answers', () => {
+  assert.equal(compareAnswer('becuse', 'because'), 'close');
+  assert.equal(compareAnswer('frist', 'first'), 'close');
+  assert.equal(compareAnswer('ar', 'am'), 'wrong');
+  assert.equal(compareAnswer('has', 'was'), 'wrong');
+  assert.equal(compareAnswer('I have been wating here sinse nine', 'I have been waiting here since nine'), 'close');
+  assert.equal(compareAnswer('1991', '1990'), 'wrong');
+  assert.equal(compareAnswer('', 'am'), 'wrong');
+});
+
+test('alternatives with " / " and several answers', () => {
+  assert.equal(grade(["don't / do not"], 'do not'), 'correct');
+  assert.equal(grade(['big / large'], 'Large'), 'correct');
+  assert.equal(grade(['big', 'huge'], 'huge'), 'correct');
+  assert.equal(grade(['big / large'], 'small'), 'wrong');
+});
+
+test('several gaps: one value per gap, in order', () => {
+  const item = { prompt: '___ you ___?', answers: ['Are | ready / set'] };
+  assert.equal(gapCount(item), 2);
+  assert.deepEqual(gradeItem(item, ['are', 'set']), { status: 'correct', gaps: ['correct', 'correct'] });
+  assert.deepEqual(gradeItem(item, ['ready', 'are']).gaps, ['wrong', 'wrong']);
+  assert.deepEqual(gradeItem(item, ['are', '']), { status: 'wrong', gaps: ['correct', 'wrong'] });
+  assert.equal(gradeItem(item, 'Are | ready').status, 'correct');
+});
+
+test('choice, match and true/false are never "close"', () => {
+  const options = ['because', 'becauze', 'he / she'];
+  assert.equal(grade(['because'], 'becauze', { kind: 'choice' }, { options }), 'wrong');
+  assert.equal(grade(['he / she'], 'he / she', { kind: 'choice' }, { options }), 'correct');
+  assert.equal(grade(['he / she'], 'he', { kind: 'choice' }, { options }), 'wrong');
+  assert.equal(grade(['start talking'], 'start talking', { kind: 'match' }), 'correct');
+  assert.equal(grade(['T'], 'T', { kind: 'truefalse' }), 'correct');
+  assert.equal(grade(['T'], 'false', { kind: 'truefalse' }), 'wrong');
+});
+
+test('order', () => {
+  assert.equal(grade(['Where are you from?'], 'Where are you from', { kind: 'order' }), 'correct');
+  assert.equal(grade(['Where are you from?'], 'Where you are from', { kind: 'order' }), 'wrong');
+});
+
+test('transform: correct, close or pending — never wrong', () => {
+  const key = ['I was wondering if you could help me.'];
+  const opts = { kind: 'transform' };
+  assert.equal(grade(key, 'i was wondering if you could help me', opts), 'correct');
+  assert.equal(grade(key, 'I was wondering if you can help me', opts), 'close');
+  assert.equal(grade(key, 'Help!', opts), 'pending');
+  assert.equal(grade(key, '', opts), 'pending');
+});
+
+test('teacher-graded, open and keyless items stay pending', () => {
+  assert.equal(grade(['x'], 'x', { grading: 'teacher' }), 'pending');
+  assert.equal(grade(['x'], 'anything', { kind: 'open' }), 'pending');
+  assert.equal(grade([], 'anything'), 'pending');
+});
+
+test('gradeExercise and tally', () => {
+  const ex = { kind: 'gap', items: [{ n: 1, prompt: '___', answers: ['am'] }, { n: 2, prompt: '___', answers: ['is'] }] };
+  assert.deepEqual(gradeExercise(ex, { 1: 'am' }), { 1: { status: 'correct' } });
+  const all = gradeExercise(ex, { 1: 'am' }, { includeMissing: true });
+  assert.equal(all[2].status, 'wrong');
+  assert.deepEqual(tally(Object.values(all)), { correct: 1, close: 0, wrong: 1, pending: 0, total: 2 });
+});
+
+test('multiple-choice cloze and lettered options', () => {
+  const options = ['A order', 'B request', 'C demand', 'D command'];
+  assert.equal(grade(['A order'], 'A order', { kind: 'cloze' }, { options }), 'correct');
+  assert.equal(grade(['A order'], 'B request', { kind: 'cloze' }, { options }), 'wrong');
+  assert.equal(grade(['B known'], 'B knows', { kind: 'cloze' }, { options: ['B knows', 'B known'] }), 'wrong', 'never "close"');
+  assert.equal(grade(['C demand'], 'C demand', { kind: 'choice' }, { options }), 'correct');
+});

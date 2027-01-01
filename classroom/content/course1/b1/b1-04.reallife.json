@@ -1,0 +1,88 @@
+{
+  "id": "b1-04",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "We'll be arriving quite late",
+      "setting": "Valeria calls a small hotel in Vancouver to book a room for a long weekend.",
+      "lines": [
+        {
+          "speaker": "Receptionist",
+          "text": "Good afternoon, Harbour View Hotel. How can I help?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi! I'd like to book a double room for three nights, from Friday the 12th."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Let me check… Yes, we have a double room available. That's $180 a night, breakfast included."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Perfect. Just one thing: our flight lands at 11:30 p.m., so we'll be arriving quite late. Is that a problem?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Not at all. Reception closes at midnight, but the night porter will be there. He'll give you your key."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. And we're going to rent a car. Is there parking at the hotel?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Yes, it's $20 a day. Shall I reserve a space for you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, please. I think we'll probably need it every day."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Done. Can I take your name and a card number to guarantee the booking?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Sure. It's Valeria Ríos — that's R-I-O-S…"
+        }
+      ],
+      "notice": "**The flight lands at 11:30** (a timetable → present simple) · **we'll be arriving late** (in progress at a future time → future continuous) · **we're going to rent a car** (a plan) · **I think we'll probably need it** (a prediction).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Booking by phone",
+      "situation": "You're planning a weekend in San Diego with a friend. You call a small hotel to book a room.",
+      "you": "The traveller. Your budget is $200 a night, and your bus gets in at midnight.",
+      "goals": [
+        "Book a room with two beds for two nights.",
+        "Explain your arrival time and make sure you'll be able to get in.",
+        "Ask about parking or how to get to the beach, and confirm the total price."
+      ],
+      "moves": [
+        "I'd like to book…",
+        "Our bus gets in at…",
+        "We'll be arriving…",
+        "Is breakfast included?",
+        "Could you confirm the total?"
+      ],
+      "swap": "You're the receptionist. Your teacher is the guest.",
+      "secret": {
+        "them": "A friendly receptionist at a small, busy hotel.",
+        "twists": [
+          "There are no rooms with two beds — only a double room, or a suite at $240 a night.",
+          "Reception closes at 11 p.m.; late arrivals get a code for a key box. She must ask how it works."
+        ],
+        "check": [
+          "Uses the right future forms (timetable, plan, future continuous).",
+          "Negotiates a solution within her budget — or politely says she'll look elsewhere.",
+          "Confirms dates, price and arrival instructions before hanging up."
+        ]
+      }
+    }
+  ]
+}

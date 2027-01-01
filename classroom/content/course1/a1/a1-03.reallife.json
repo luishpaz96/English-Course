@@ -1,0 +1,81 @@
+{
+  "id": "a1-03",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "How much is this?",
+      "setting": "Valeria está de vacaciones en Los Ángeles y compra recuerdos en un puesto del mercado.",
+      "lines": [
+        {
+          "speaker": "Seller",
+          "text": "Hi there! Can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes. How much is this mug?"
+        },
+        {
+          "speaker": "Seller",
+          "text": "That one? It's eight dollars."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "And these T-shirts?"
+        },
+        {
+          "speaker": "Seller",
+          "text": "Those are fifteen dollars each."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Do you have this T-shirt in blue?"
+        },
+        {
+          "speaker": "Seller",
+          "text": "Yes, here you are."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. The blue T-shirt and the mug, please."
+        },
+        {
+          "speaker": "Seller",
+          "text": "That's twenty-three dollars."
+        }
+      ],
+      "notice": "**How much is this…?** (una cosa) · **How much are these…?** (varias) · **each** (cada uno) · **here you are** (aquí tiene) · **That's…** (son… — el total).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At a souvenir stall",
+      "situation": "Estás en un mercado de San Francisco y quieres comprar 3 recuerdos para tu familia. Tienes 40 dólares.",
+      "you": "Una turista que pregunta precios y colores.",
+      "goals": [
+        "Pregunta el precio de 3 cosas: una que tienes en la mano y dos que están lejos.",
+        "Pide un color diferente.",
+        "Compra sin pasarte de 40 dólares."
+      ],
+      "moves": [
+        "How much is this / that…?",
+        "How much are these / those…?",
+        "Do you have it in…?",
+        "I'd like…",
+        "Here you are."
+      ],
+      "swap": "Tú eres la vendedora. Pon precios y colores.",
+      "secret": {
+        "them": "Vendedor de un puesto: llaveros ($5), tazas ($8), playeras ($15), gorras ($12), imanes ($3).",
+        "twists": [],
+        "check": [
+          "Usa *this / that* en singular y *these / those* en plural.",
+          "Dice bien los precios (*fifteen*, no *fifty*).",
+          "Pone el color antes de la cosa (*a blue cap*)."
+        ]
+      }
+    }
+  ]
+}

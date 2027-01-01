@@ -1,0 +1,78 @@
+{
+  "id": "a1-09",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Excuse me, is there a pharmacy near here?",
+      "setting": "Valeria está en el centro de San Diego y necesita una farmacia. Le pregunta a un señor en la calle.",
+      "lines": [
+        {
+          "speaker": "Valeria",
+          "text": "Excuse me! Is there a pharmacy near here?"
+        },
+        {
+          "speaker": "Man",
+          "text": "Yes, there is. Go straight on this street."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK."
+        },
+        {
+          "speaker": "Man",
+          "text": "Then turn left at the bank. The pharmacy is next to a café."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Straight, then left at the bank. Is it far?"
+        },
+        {
+          "speaker": "Man",
+          "text": "No, it's about five minutes on foot."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you so much!"
+        },
+        {
+          "speaker": "Man",
+          "text": "You're welcome."
+        }
+      ],
+      "notice": "**Excuse me!** para llamar la atención · **Is there a… near here?** · **Go straight / Turn left at…** · **next to** (al lado de) · Repite las instrucciones para confirmar: *Straight, then left?*",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Asking for directions",
+      "situation": "Estás en el centro de una ciudad que no conoces (usen el mapa del libro o Google Maps). Necesitas un cajero automático (*ATM*), una farmacia y una parada de autobús.",
+      "you": "Una turista perdida, pero muy educada.",
+      "goals": [
+        "Pregunta si hay cada lugar cerca.",
+        "Repite las instrucciones para confirmar.",
+        "Pregunta si está lejos y da las gracias."
+      ],
+      "moves": [
+        "Excuse me!",
+        "Is there a… near here?",
+        "Where's the…?",
+        "Sorry, can you repeat that?",
+        "Is it far?",
+        "Thank you so much!"
+      ],
+      "swap": "Ahora tú das las direcciones y tu profesor pregunta.",
+      "secret": {
+        "them": "Una persona local con el mapa. Da instrucciones de 2–3 pasos con *go straight, turn left / right, next to, across from*.",
+        "twists": [],
+        "check": [
+          "Pregunta con *Is there a…?* (no *There is…?*).",
+          "Confirma repitiendo las instrucciones.",
+          "Entiende *left / right* sin dudar (¡que señale con la mano!)."
+        ]
+      }
+    }
+  ]
+}

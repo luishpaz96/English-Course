@@ -1,0 +1,401 @@
+{
+  "id": "c1-05",
+  "course": "advanced",
+  "level": "C1",
+  "number": 5,
+  "title": "Talking to Machines",
+  "subtitle": "Technology & AI · Real life: calling to block a stolen card",
+  "language": "Passive reporting structures (It is said that…, He is thought to have…) · have / get something done",
+  "vocabulary": "Technology & AI · phone language",
+  "realLife": "Phone calls: automated menus, security checks, reporting a lost or stolen card",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Report information with passive structures (AI is expected to…, The hackers are thought to have…).",
+    "Use causatives to talk about services and bad experiences (I had my card blocked / my wallet stolen).",
+    "Get through an automated phone menu to a real person.",
+    "Spell names, read codes and pass security checks on the phone.",
+    "Report a stolen card, stop fraudulent payments and arrange a replacement."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": ["vocab-1", "vocab-2", "grammar-1", "grammar-2", "pron-1", "ex-1", "ex-2", "ex-3", "ex-4", "ex-5"]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": ["reading-1", "explain-1", "explain-2", "speaking-1"]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": ["dialogue-1", "text-1", "roleplay-1", "roleplay-2", "text-2", "writing-1", "tips-1", "media-1", "homework-1"]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Technology & AI",
+      "items": [
+        { "term": "machine learning · train a model (on data)", "gloss": "teach a system with examples", "example": "" },
+        { "term": "an algorithm · a data set", "gloss": "a set of rules a computer follows · a collection of data", "example": "" },
+        { "term": "a chatbot · a voice assistant", "gloss": "a program that chats with you in writing · software you talk to (Siri, Alexa…)", "example": "" },
+        { "term": "automate · automation", "gloss": "make a machine do it · the use of machines instead of people", "example": "" },
+        { "term": "bias · biased", "gloss": "an unfair preference built into a system", "example": "" },
+        { "term": "a glitch / a bug", "gloss": "a small error", "example": "" },
+        { "term": "cutting-edge / state-of-the-art", "gloss": "the most advanced", "example": "" },
+        { "term": "user-friendly", "gloss": "easy to use", "example": "" },
+        { "term": "obsolete", "gloss": "out of date, no longer used", "example": "" },
+        { "term": "a data breach", "gloss": "when private data is stolen or leaked", "example": "" },
+        { "term": "the Turing test", "gloss": "a test of whether a machine can pass as human", "example": "" }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Phone language",
+      "items": [
+        { "term": "Press 1 for… · Please hold. · Your call is important to us.", "gloss": "automated messages", "example": "" },
+        { "term": "I've been on hold for 20 minutes.", "gloss": "waiting", "example": "" },
+        { "term": "Can I speak to an agent / a real person?", "gloss": "asking for a human instead of the machine", "example": "" },
+        { "term": "You're breaking up. / You're cutting out.", "gloss": "bad connection", "example": "" },
+        { "term": "Could you spell that, please?", "gloss": "asking someone to say the letters one by one", "example": "" },
+        { "term": "I'll put you through (to…).", "gloss": "I'll connect you", "example": "" },
+        { "term": "Hang on a second. / Bear with me.", "gloss": "please wait a moment", "example": "" },
+        { "term": "hang up · call back · get cut off", "gloss": "end the call · phone again · lose the connection", "example": "" },
+        { "term": "verify your identity · security questions", "gloss": "prove who you are · questions only you can answer", "example": "" },
+        { "term": "a one-time passcode (OTP)", "gloss": "a code sent by text message", "example": "" },
+        { "term": "block / freeze / cancel a card", "gloss": "stop it from being used", "example": "" },
+        { "term": "a replacement card · expedited / express delivery", "gloss": "a new card to replace the old one · faster (often paid) delivery", "example": "" }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Passive reporting structures",
+      "body": "Use them to report what people say, think or believe — without saying who. They're typical of the news, science and formal English.\n\n| Structure | Example |\n|---|---|\n| It + is/was + said / thought / believed / reported + that… | It is said that the first chatbot was created in the 1960s. |\n| Subject + is said / expected… + to + infinitive | AI is expected to change millions of jobs. |\n| … + to be + -ing (in progress) | The company is believed to be developing a new assistant. |\n| … + to have + past participle (earlier) | The hackers are thought to have stolen two million passwords. |\n| There + is/are said… + to be | There are thought to be millions of fake accounts. |\n\nCommon verbs: say, think, believe, report, claim, expect, consider, know, estimate, allege.\n\n*Note: \"It is said that…\" is the English equivalent of the impersonal *se* in *se dice que…*"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Have / get something done",
+      "body": "Use it when someone else does something for you — usually a service:\n- I had my card blocked immediately. (the bank blocked it)\n- You need to get your phone repaired. · We're having the system updated next week.\n- Also for bad experiences: I had my wallet stolen on the subway. (= someone stole it)\n- *Get* is more informal than *have*: I got my hair cut.\n\nPattern: have / get + object + past participle."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Spelling and codes on the phone",
+      "body": "The NATO alphabet (learn it by heart!): Alpha · Bravo · Charlie · Delta · Echo · Foxtrot · Golf · Hotel · India · Juliett · Kilo · Lima · Mike · November · Oscar · Papa · Quebec · Romeo · Sierra · Tango · Uniform · Victor · Whiskey · X-ray · Yankee · Zulu.\n\nTraps for Spanish speakers: A = /eɪ/ (\"ei\"), E = /iː/ (like Spanish \"i\"), I = /aɪ/ (\"ai\"), G = /dʒiː/ vs J = /dʒeɪ/, R = /ɑː/, Y = /waɪ/.\n\nEmails: @ = at · . = dot · _ = underscore · - = hyphen / dash · all lowercase.\n\nNumbers: read codes in small groups, and 0 = zero (US) / oh (UK); 55 = double five."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Rewrite using a passive reporting structure. Start with the words in brackets.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "People say that the first chatbot was developed in the 1960s. (The first chatbot…)", "answers": ["The first chatbot is said to have been developed in the 1960s."], "options": [], "model": "The first chatbot is said to have been developed in the 1960s." },
+        { "n": 2, "prompt": "Experts expect that AI will transform customer service. (AI…)", "answers": ["AI is expected to transform customer service."], "options": [], "model": "AI is expected to transform customer service." },
+        { "n": 3, "prompt": "People believe that the company is testing a new voice assistant. (The company…)", "answers": ["The company is believed to be testing a new voice assistant."], "options": [], "model": "The company is believed to be testing a new voice assistant." },
+        { "n": 4, "prompt": "The police think that the hackers stole thousands of card numbers. (The hackers…)", "answers": ["The hackers are thought to have stolen thousands of card numbers."], "options": [], "model": "The hackers are thought to have stolen thousands of card numbers." },
+        { "n": 5, "prompt": "They report that there are millions of fake accounts. (There…)", "answers": ["There are reported to be millions of fake accounts."], "options": [], "model": "There are reported to be millions of fake accounts." },
+        { "n": 6, "prompt": "Everybody knows he is an expert in cybersecurity. (He…)", "answers": ["He is known to be an expert in cybersecurity."], "options": [], "model": "He is known to be an expert in cybersecurity." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Use have / get + object + past participle.",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "The bank blocked my card for me. → I ___.", "answers": ["had my card blocked", "got my card blocked"], "options": [], "model": "I had my card blocked." },
+        { "n": 2, "prompt": "A technician is going to repair my laptop tomorrow. → I'm ___ tomorrow.", "answers": ["having my laptop repaired", "getting my laptop repaired"], "options": [], "model": "I'm having my laptop repaired tomorrow." },
+        { "n": 3, "prompt": "Someone hacked my email account last year. → I ___ last year.", "answers": ["had my email account hacked", "got my email account hacked"], "options": [], "model": "I had my email account hacked last year." },
+        { "n": 4, "prompt": "You should ask someone to check your phone settings. → You should ___.", "answers": ["have your phone settings checked", "get your phone settings checked"], "options": [], "model": "You should have your phone settings checked." },
+        { "n": 5, "prompt": "They're going to send me a new card by express delivery. → I'm going to ___ by express delivery.", "answers": ["have a new card sent", "have a new card sent to me"], "options": [], "model": "I'm going to have a new card sent (to me) by express delivery." },
+        { "n": 6, "prompt": "A professional translated the contract for us. → We ___.", "answers": ["had the contract translated", "got the contract translated"], "options": [], "model": "We had the contract translated." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Read these aloud as you would on the phone. Use the NATO alphabet for the letters.",
+      "kind": "open",
+      "items": [
+        { "n": 1, "prompt": "Surname: GUTIÉRREZ", "answers": [], "options": [], "model": "Golf, Uniform, Tango, India, Echo, Romeo, Romeo, Echo, Zulu" },
+        { "n": 2, "prompt": "Postcode: SW1A 1AA", "answers": [], "options": [], "model": "Sierra Whiskey One Alpha, One Alpha Alpha" },
+        { "n": 3, "prompt": "Booking reference: QX7-B9V", "answers": [], "options": [], "model": "Quebec X-ray Seven, Bravo Nine Victor" },
+        { "n": 4, "prompt": "Email: v.rios_88@mail.com", "answers": [], "options": [], "model": "v dot rios underscore eight eight at mail dot com" },
+        { "n": 5, "prompt": "Phone: +52 33 1550 0907", "answers": [], "options": [], "model": "plus five two, three three, one five five oh (double five oh), oh nine oh seven" },
+        { "n": 6, "prompt": "Your own name, email and phone number", "answers": [], "options": [], "model": "(personal)" }
+      ],
+      "grading": "teacher"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with a word from the box.",
+      "kind": "gap",
+      "bank": ["hold", "breaking", "through", "bear", "spell", "cut off", "hang", "obsolete", "glitch", "biased"],
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "I've been on ___ for forty minutes!", "answers": ["hold"], "options": [], "model": "" },
+        { "n": 2, "prompt": "Sorry, you're ___ up — I can only hear every other word.", "answers": ["breaking"], "options": [], "model": "" },
+        { "n": 3, "prompt": "Please ___ with me while I check your account.", "answers": ["bear"], "options": [], "model": "" },
+        { "n": 4, "prompt": "Could you ___ your surname for me?", "answers": ["spell"], "options": [], "model": "" },
+        { "n": 5, "prompt": "One moment, I'll put you ___ to the fraud department.", "answers": ["through"], "options": [], "model": "" },
+        { "n": 6, "prompt": "We got ___ in the middle of the conversation.", "answers": ["cut off"], "options": [], "model": "" },
+        { "n": 7, "prompt": "Please don't ___ up — your call will be answered shortly.", "answers": ["hang"], "options": [], "model": "" },
+        { "n": 8, "prompt": "A ___ in the app charged some customers twice.", "answers": ["glitch"], "options": [], "model": "" },
+        { "n": 9, "prompt": "The hiring algorithm turned out to be ___ against women.", "answers": ["biased"], "options": [], "model": "" },
+        { "n": 10, "prompt": "Fax machines are almost ___ now.", "answers": ["obsolete"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–6 words).",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "People think the hackers are based abroad. THOUGHT → The hackers ___ based abroad.", "answers": ["are thought to be"], "options": [], "model": "The hackers are thought to be based abroad." },
+        { "n": 2, "prompt": "Someone stole my phone on the bus. HAD → I ___ on the bus.", "answers": ["had my phone stolen"], "options": [], "model": "I had my phone stolen on the bus." },
+        { "n": 3, "prompt": "It is believed that the company lost millions of records. BELIEVED → The company ___ millions of records.", "answers": ["is believed to have lost"], "options": [], "model": "The company is believed to have lost millions of records." },
+        { "n": 4, "prompt": "A technician is installing our new router tomorrow. HAVING → We ___ tomorrow.", "answers": ["are having our new router installed"], "options": [], "model": "We are having our new router installed tomorrow." },
+        { "n": 5, "prompt": "Please wait while I check your details. BEAR → Please ___ while I check your details.", "answers": ["bear with me"], "options": [], "model": "Please bear with me while I check your details." },
+        { "n": 6, "prompt": "Experts estimate that there are millions of fake reviews online. ESTIMATED → There ___ millions of fake reviews online.", "answers": ["are estimated to be"], "options": [], "model": "There are estimated to be millions of fake reviews online." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Is Anybody There?",
+      "body": "In 1950, the British mathematician Alan Turing proposed a clever way to sidestep the question of whether machines can think. Instead of defining \"thinking\", he suggested a game: a human judge exchanges written messages with two hidden partners, one a person and the other a machine. If the judge cannot reliably tell which is which, the machine can be said to have passed. Turing called it \"the imitation game\"; the world now knows it as the Turing test.\n\nFor years, the test seemed safely theoretical. Then, in the mid-1960s, Joseph Weizenbaum, a computer scientist at MIT, wrote a program called ELIZA. It imitated a psychotherapist by turning users' statements into questions: type \"I'm worried about my mother\", and it might reply \"Tell me more about your family.\" ELIZA understood absolutely nothing. Yet Weizenbaum was startled to discover how quickly people confided in it. His own secretary, who knew perfectly well how the program worked, is reported to have asked him to leave the room so that she could talk to it in private. The tendency to believe that a machine understands us, simply because it produces plausible words, has been known ever since as \"the ELIZA effect\".\n\nFast-forward to 2018. At its annual developers' conference, Google played a recording of its new system, Duplex, phoning a hair salon to book an appointment. The voice paused, said \"mm-hmm\" and adjusted to the receptionist's questions so naturally that the audience burst into applause. Outside the room, the reaction was less enthusiastic. Commentators asked an uncomfortable question: shouldn't the receptionist have been told that she was talking to a machine? Google quickly announced that the system would identify itself, and lawmakers began to take an interest. In California, a law that came into force in 2019 requires bots to reveal what they are in certain situations, such as when they are used to sell products or influence votes, and the European Union's AI Act also includes rules on telling people when they are interacting with an AI system.\n\nToday, most of us talk to machines several times a week, often without much enthusiasm. Automated phone menus are the classic example: \"Press 1 for billing, press 2 for technical support…\" For companies, the attraction is obvious: a system that never sleeps can answer simple questions at a fraction of the cost of a human agent. For customers, the experience can be maddening, especially when the problem is urgent or unusual. Surveys regularly suggest that people are happy to use automated services for routine tasks, such as checking a balance, but want a human being when something goes wrong — a stolen card, a missed flight, a medical emergency.\n\nThe newest generation of AI voice agents promises to close that gap. They can understand natural speech, instead of forcing callers to choose from a menu, and they are expected to handle a growing share of customer-service calls in the coming years. Whether that will make our lives easier, or simply make the machines harder to escape, remains to be seen.\n\nTuring predicted that by the end of the twentieth century, people would be able to speak of machines thinking without expecting to be contradicted. He was not entirely wrong; he simply underestimated how strange the conversation would feel. The real test, it turns out, may not be whether a machine can fool us, but whether we still know — and care — who is on the other end of the line.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "items": [
+          { "n": 1, "prompt": "How does the Turing test work?", "answers": [], "options": [], "model": "A judge chats in writing with a hidden person and a hidden machine; if the judge can't tell which is which, the machine passes." },
+          { "n": 2, "prompt": "Why was Weizenbaum \"startled\"?", "answers": [], "options": [], "model": "Because people confided in ELIZA although it understood nothing — even his secretary, who knew how it worked." },
+          { "n": 3, "prompt": "Explain the \"ELIZA effect\".", "answers": [], "options": [], "model": "Believing a machine understands us just because it produces plausible responses." },
+          { "n": 4, "prompt": "Why did some people criticise the Duplex demonstration?", "answers": [], "options": [], "model": "Because the receptionist didn't know she was talking to a machine." },
+          { "n": 5, "prompt": "In general terms, what do the laws in California and the EU require?", "answers": [], "options": [], "model": "That bots / AI systems tell people they're not human in certain situations." },
+          { "n": 6, "prompt": "According to surveys, when do customers want a human?", "answers": [], "options": [], "model": "When something goes wrong: complex or urgent problems." },
+          { "n": 7, "prompt": "What might be \"the real test\", according to the writer?", "answers": [], "options": [], "model": "Whether we still know and care who we're talking to." },
+          { "n": 8, "prompt": "Find two passive reporting structures in the text.", "answers": [], "options": [], "model": "\"is reported to have asked\"; \"are expected to handle\"; \"can be said to have passed\"" }
+        ],
+        "grading": "teacher"
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Janelle Shane · The danger of AI is weirder than you think (TED)",
+      "body": "An AI researcher shows — with very funny examples — what happens when AI does exactly what we ask… but not what we mean. About 10 min.\n\n**Before you watch**\n- Are you more excited or worried about AI? Why?\n- Have you ever had a funny or frustrating experience with a voice assistant or chatbot?\n\n**While you watch**\n- What does she compare the \"brain power\" of today's AI to?\n- Note three funny examples and two serious ones.\n\n**Explain it in your own words**\n1. Explain the main message of the talk in 90 seconds.\n2. Choose one funny example and one serious example and explain what each shows about AI.\n3. How does the talk connect to the reading (the ELIZA effect)?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · Her (2013) · meeting Samantha",
+      "body": "In the near future, Theodore, a lonely man who writes personal letters for other people, installs a new operating system with artificial intelligence… and falls in love with it. Watch the scene where he meets \"Samantha\" (about 3 min), or the whole film.\n\n**Before you watch**\n- Could a person have a meaningful relationship with an AI? Why (not)?\n\n**While you watch**\n- What does the installation process ask him? How does he react?\n- How is Samantha different from a normal voice assistant?\n\n**Explain it in your own words**\n1. Explain the premise of the film and this scene to someone who hasn't seen it.\n2. Compare Samantha with the \"ELIZA effect\" from the reading.\n3. Is the film a love story, a warning, or both?"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- Do you say \"please\" and \"thank you\" to voice assistants? Why (not)?\n- Would you rather talk to a bot now or wait 20 minutes for a human?\n- Should AI always have to say that it's AI? Can you think of any exceptions?\n- Which jobs in Mexico will AI change the most in the next ten years?\n- Have you ever been fooled by AI-generated content?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "\"Agent. Speak to an agent!\"",
+      "setting": "Valeria's wallet has just been stolen on the subway in Toronto. She calls her bank's 24-hour line.",
+      "lines": [
+        { "speaker": "Automated voice", "text": "Thank you for calling Northern Bank. Your call may be recorded for training purposes. For English, press 1. Pour le français, appuyez sur le 2." },
+        { "speaker": "Automated voice", "text": "In a few words, please tell me the reason for your call." },
+        { "speaker": "Valeria", "text": "My card was stolen." },
+        { "speaker": "Automated voice", "text": "I think you said: \"Make a card payment.\" Is that right? Please say yes or no." },
+        { "speaker": "Valeria", "text": "No! Lost or stolen card." },
+        { "speaker": "Automated voice", "text": "Thank you. For your security, please enter your sixteen-digit card number, followed by the pound key." },
+        { "speaker": "Valeria", "text": "I don't have the card — that's the point! Agent. Speak to an agent." },
+        { "speaker": "Automated voice", "text": "Please hold while I transfer you to an agent." },
+        { "speaker": "Marcus", "text": "Fraud and card services, this is Marcus. How can I help?" },
+        { "speaker": "Valeria", "text": "Hi, Marcus. I've just had my wallet stolen on the subway, and I need to block my debit card and my credit card straight away." },
+        { "speaker": "Marcus", "text": "I'm sorry to hear that. Don't worry, we'll get it sorted. First I need to verify your identity. Could I have your full name and date of birth?" },
+        { "speaker": "Valeria", "text": "Valeria Ríos — that's R-I-O-S, R for Romeo — born on the fourteenth of March, 1996." },
+        { "speaker": "Marcus", "text": "Thank you. I'm sending a one-time passcode to the phone number on file. Could you read it back to me?" },
+        { "speaker": "Valeria", "text": "Hang on… It's seven-four-nine, two-oh-one." },
+        { "speaker": "Marcus", "text": "Perfect, you're verified. I can see two cards. I'm freezing both of them now… Done. Have there been any transactions you don't recognise since this morning?" },
+        { "speaker": "Valeria", "text": "Let me check the app… There's one for fifty-six dollars at a gas station at 9:42. That definitely wasn't me." },
+        { "speaker": "Marcus", "text": "OK, I'll flag that as fraudulent and open a claim for you. Once it's been reported, you're normally not responsible for unauthorised payments." },
+        { "speaker": "Valeria", "text": "That's a relief. How soon can I get replacement cards? I've got no other way of paying for anything." },
+        { "speaker": "Marcus", "text": "Standard delivery is five to seven business days, but I can have them sent by express — two days — at no cost, given the circumstances. In the meantime, you can add a virtual card to your phone wallet straight away." },
+        { "speaker": "Valeria", "text": "That would be great. Could you also give me a claim reference number?" },
+        { "speaker": "Marcus", "text": "Of course. It's F as in Foxtrot, two-three-eight, K as in Kilo, nine." },
+        { "speaker": "Valeria", "text": "F-238-K9. Thank you so much, Marcus — you've been really helpful." },
+        { "speaker": "Marcus", "text": "You're welcome. I'd also recommend filing a police report. Is there anything else I can do for you today?" }
+      ],
+      "notice": "Valeria cuts through the machine with key words (*Lost or stolen card. Agent.*), spells her name with the NATO alphabet, reads codes back, uses a causative (*I've just had my wallet stolen*) and gets a reference number before hanging up.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · Phone calls and lost cards",
+      "body": "**Dealing with machines**\n- Agent. / Representative. / Speak to a person.\n- Lost card. / Stolen card. / Fraud. (short and clear!)\n- Pressing 0 sometimes gets you through to a person.\n- What time do your lines open?\n\n**Getting started**\n- Hi, I'm calling to report a lost / stolen card.\n- I've had my wallet stolen. / I've lost my phone.\n- Could you put me through to the fraud department?\n\n**Security checks**\n- That's R for Romeo, I for India…\n- My date of birth is the fourteenth of March, 1996.\n- Sorry, could you repeat the last four digits?\n- Let me read that back to you: …\n\n**Bad line**\n- Sorry, you're breaking up. / I didn't catch that.\n- Could you speak up a little?\n- If we get cut off, could you call me back on…?\n\n**Solving it**\n- Could you block / freeze the card straight away?\n- There's a payment I don't recognise.\n- How soon can I get a replacement?\n- Is there any way to speed that up?\n\n**Before hanging up**\n- Could I have a reference number?\n- Could you send me a confirmation by email?\n- Thanks for your help — you've been great."
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Get me to a human!",
+      "situation": "You're on holiday in New York. Your bag has been stolen with your credit card in it. You call the card's 24-hour number.",
+      "you": "A stressed but organised customer.",
+      "goals": [
+        "Get through the automated menu to a person.",
+        "Pass the security check: spell your name, give your date of birth, read a code.",
+        "Block the card, report one suspicious payment and get a replacement — fast."
+      ],
+      "moves": ["I've had my card stolen", "Could you block it straight away?", "That's R for Romeo", "Let me read that back to you", "Sorry, you're breaking up", "Could I have a reference number?", "Is there any way to speed that up?"],
+      "swap": "Now you're the agent. Your teacher is a confused elderly customer who isn't sure whether the card was stolen or is \"somewhere in the house\".",
+      "secret": {
+        "them": "First the automated system (robotic voice), then a calm but slow agent.",
+        "twists": [
+          "(As the machine) Misunderstand her: \"I think you said 'activate my card'. Is that right?\"",
+          "(As the agent) The replacement can only be sent to her home address in Mexico (10 days). She needs a solution in New York.",
+          "The line \"breaks up\" just as you read out the reference number.",
+          "At the end, try to sell her card insurance."
+        ],
+        "check": [
+          "Use short, clear phrases with the machine (Agent. Stolen card.).",
+          "Spell, read numbers in groups and check them back.",
+          "Get a reference number and a realistic solution (an emergency card, a virtual card, a cash advance…)."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "Tech support",
+      "situation": "Your home internet stopped working the day before an important online job interview. You call the provider.",
+      "you": "A customer who needs it fixed today.",
+      "goals": [
+        "Describe the problem precisely: the lights on the router, what you've already tried.",
+        "Get a quick fix or a technician visit — today.",
+        "Ask for compensation for the days without service."
+      ],
+      "moves": ["I've already tried…", "The light is flashing orange", "I need this fixed today", "Is there any way to escalate this?", "What compensation can you offer?"],
+      "swap": "",
+      "secret": {
+        "them": "A tech-support agent who follows a script: \"Have you tried turning it off and on again?\"",
+        "twists": [
+          "Insist on going through the whole script, even though she has already restarted the router twice.",
+          "The first available technician is in five days."
+        ],
+        "check": [
+          "Describe the technical problem with precise vocabulary.",
+          "Push back politely against the script and ask for the problem to be escalated."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Voice-assistant challenge",
+      "body": "Change the language of your phone's voice assistant (Siri, Google Assistant or similar) to English for one week.\n\n1. Use it for five real tasks: set an alarm, send a message, ask for directions, add a calendar event and ask a general question.\n2. Note every time it misunderstands you. Which sound caused the problem?\n3. Bring your list to class: you and your teacher will work on those sounds.\n\n**Deliverable:** A \"misunderstanding log\" with at least five entries — and the sound that caused each one."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Opinion essay (220–260 words)",
+      "body": "\"Companies should always offer customers the option of speaking to a human being.\" Write an essay giving your opinion. Consider the benefits of automation and the situations in which human contact is essential. Use at least two passive reporting structures.",
+      "model": "In an age of chatbots and automated phone menus, many customers feel that speaking to a real person has become a luxury. Some argue that companies should be required to offer a human option. While automation brings undeniable benefits, I believe this requirement is justified, at least for certain types of service. It is easy to see why companies favour automation. A virtual assistant can answer thousands of routine questions at the same time, at any hour, and at a fraction of the cost of a call centre. For simple tasks such as checking a balance or tracking a parcel, most customers are perfectly happy to deal with a machine; indeed, many prefer it. The problem arises when something goes wrong. Should your card be stolen at midnight in a foreign city, the last thing you need is a system that keeps asking you to \"say that again\". Complex, urgent or emotional situations require judgement and empathy — qualities that even the most sophisticated systems are still thought to lack. Moreover, older people and people with disabilities are often said to be the most frustrated by automated services, which raises questions of fairness. That said, an obligation to provide unlimited human contact would be unrealistic and costly, especially for small businesses. A more sensible approach would be to guarantee access to a person in specific situations, such as fraud, health or safety, within a reasonable time. In conclusion, automation should be welcomed, but not at any price. What customers need is not fewer machines, but the certainty that, when it really matters, a human being will pick up the phone."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- You dial or call a number, hang up at the end and call back later.\n- If someone is already on the phone, the line is busy (US) / engaged (UK).\n- While the music is playing, I'm on hold (not *I'm waiting in the line*).\n- In emails, say every symbol: at (@), dot (.), underscore (_), hyphen / dash (-).\n- English letter names trap Spanish speakers: E sounds like Spanish \"i\", I like \"ai\", A like \"ei\". Practise your own name until it's automatic!\n- Rob a person or a place; steal a thing: They robbed me / They stole my wallet. Even more natural: I had my wallet stolen."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        { "kind": "yt", "title": "", "query": "Janelle Shane the danger of AI is weirder than you think TED", "note": "The talk from Session B, to shadow at home." },
+        { "kind": "yt", "title": "", "query": "Google Duplex demo hair salon call 2018", "note": "The famous demo from the reading." },
+        { "kind": "yt", "title": "", "query": "NATO phonetic alphabet pronunciation", "note": "Learn and practise the spelling alphabet." },
+        { "kind": "movie", "title": "Ex Machina (2014)", "note": "A programmer must test whether a humanoid robot is truly conscious: a dark, intelligent \"Turing test\" thriller." },
+        { "kind": "series", "title": "Black Mirror (S2 E1, \"Be Right Back\")", "note": "Stand-alone stories about technology. In this one, a grieving woman uses an AI to \"talk\" to her dead partner." },
+        { "kind": "book", "title": "Alan Turing, \"Computing Machinery and Intelligence\" (1950)", "note": "The original article is surprisingly readable — try the first few pages." }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch Her (the whole film) or the Black Mirror episode. Prepare a 2-minute explanation + your opinion.",
+        "Shadowing: record the dialogue with your teacher (you're Valeria, he's the robot and Marcus) and shadow your own recording.",
+        "Do the Voice-assistant challenge.",
+        "Write the opinion essay.",
+        "Anki: 15 cards + the NATO alphabet (learn it by heart!)."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she reports beliefs and rumours with passive reporting structures (It is said that…, X is thought to have…), uses causatives (I had my card blocked) and spells anything over the phone with the NATO alphabet.\n\n**Watch before class (for you):** YouTube: “passive reporting verbs it is said that he is thought to have”. The news-style structures, explained.\n\n**Before Saturday**\n- ☐ Find 3 real technology headlines with is believed / is said / is expected (for example, on BBC Technology).\n- ☐ Learn the NATO alphabet yourself (it's in the book): you'll dictate codes and emails.\n- ☐ Session C: sit back to back, prepare fake card numbers and codes, and play the automated menu (Press 1 for…).\n\n### 1 · The language, for you\nPassive reporting structures report what people say or believe without saying who. They're typical of the news and science. Two patterns:\n- It is said / thought / believed that…\n- X is said / thought / believed to…\n\nIn the second pattern, the infinitive shows the time:\n- to + verb → same time or general: AI is expected to change millions of jobs.\n- to be + -ing → in progress: The company is believed to be developing…\n- to have + participle → earlier: The hackers are thought to have stolen…\n- There is / are thought to be… → existence.\n\nThe bridge: \"Se dice que…\" = It is said that…\n\n**Causatives:** have / get + object + participle = someone else does it: I had my card blocked (the bank did it). They're also used for bad experiences: I had my wallet stolen.\n\n**The error she'll make:** I was stolen my wallet ✗ comes from Spanish \"me robaron la cartera\". In English, things are stolen, not people (unless they're kidnapped!).\n\n**Steal vs. rob:** you steal things; you rob people or places.\n\nSpelling over the phone: the letters Spanish speakers mix up are E / I, G / J and A / E. The NATO alphabet solves it: E for Echo, I for India.\n\n**Why it \"sounds wrong\"**\n- I was stolen my wallet ✗ → I had my wallet stolen or My wallet was stolen.\n- It is believed that the hackers to have… ✗ → don't mix the two patterns.\n- They robbed my phone ✗ → They stole my phone or They robbed me.\n- Spelling E as \"i\" or G as \"j\" on the phone → use the NATO alphabet.\n\n### 2 · How to teach it (Session A, step by step)\n1. **A headline (3 min).** Hackers are thought to have stolen two million passwords. Ask: \"Who thinks it? Did they steal them before or now?\"\n2. **Passive reporting (25 min).** Board:\n   - It is thought that the hackers stole… = The hackers are thought to have stolen…\n   - general: AI is expected to change millions of jobs.\n   - now: The company is believed to be developing an assistant.\n   - earlier: …are thought to have stolen…\n   - 🇲🇽 \"Se dice que… / Se cree que…\"\n\n**Concept-check questions**\n- The hackers are thought to have stolen…: do we know who thinks it? → No: experts, the police, the news\n- Did the stealing happen before now? → Yes (to have stolen)\n- I had my card blocked: did I block it myself? → No, the bank did\n- ¿I was stolen my wallet? → No: I had my wallet stolen\n\n3. **Ex. 1.** Then causatives (15 min): 3 services she has \"had done\", plus one bad experience (I had my… stolen). Ex. 2.\n4. **NATO alphabet (20 min).** Dictate names, emails and codes in both directions. Be strict: this is what saves her in a real phone call.\n\n### 3 · Sessions B and C: what matters\n- **Get me to a human! (Session C):** automated menus are hard even for natives. Praise her strategies: Could you repeat the options, please? / Agent!\n- **Blocking a stolen card:** security questions, spelling and codes. Use your twists (the line cuts off, the system asks for a code she doesn't have).\n\n### 4 · If she asks…\n- **Why is \"Juliett\" spelled with two t's?** That's the official NATO spelling, so that French speakers don't drop the final t.\n- **Get or have in causatives?** Same meaning; get is more informal.\n- **Are passive reporting structures common in speech?** Mostly in the news and formal writing. In conversation, people say apparently or they say.\n- **Can I say It's said that…?** Yes, the contraction is fine in speech.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Your relationship with technology: love or hate?" },
+          { "min": 20, "activity": "Vocabulary", "notes": "Technology and AI + phone language." },
+          { "min": 25, "activity": "Passive reporting", "notes": "Explain it with real news headlines. Ex. 1." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 15, "activity": "Causatives", "notes": "Ex. 2. She describes 3 services she has \"had done\" and one bad experience (I had my… stolen)." },
+          { "min": 20, "activity": "Pronunciation", "notes": "The NATO alphabet + Ex. 3: dictate names, email addresses and codes in both directions." },
+          { "min": 20, "activity": "Use of English", "notes": "Ex. 4 and 5." }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up 4/3/2", "notes": "A time technology let me down: 4, 3 and 2 minutes." },
+          { "min": 30, "activity": "Reading", "notes": "Is Anybody There?: gist, questions and a hunt for passive structures." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 25, "activity": "Watch & Explain · TED", "notes": "Janelle Shane (10 min) + a 90-second explanation." },
+          { "min": 30, "activity": "Watch & Explain · film", "notes": "The scene from Her + the link to the ELIZA effect." },
+          { "min": 15, "activity": "Discussion", "notes": "Discussion questions." }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Quick dictation: email addresses, codes and names." },
+          { "min": 15, "activity": "Model dialogue", "notes": "Read it with voices (you're the robot!). Notice." },
+          { "min": 15, "activity": "Useful language", "notes": "Quick situations: she answers with the right phrase." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 35, "activity": "Role-plays", "notes": "Get me to a human! + Tech support: sit back to back or make a real call from another room." },
+          { "min": 20, "activity": "Real-world task", "notes": "Go through her misunderstanding log and work on those sounds." },
+          { "min": 15, "activity": "Feedback", "notes": "3 things that worked + 3 upgrades. Plan the essay." }
+        ]
+      }
+    ],
+    "notes": "**Real calls, not pretend ones.** Talking on the phone is the hardest real-life skill: no gestures, no lips to read, poor audio. Do the role-plays back to back or with a real call from another room. Never face to face.\n\n**The alphabet.** At C1 she should be able to spell her full name and her email address in English automatically. Test her at the start of every class this month (30 seconds).\n\n**Errors you will hear**\n- Mixing up letters: E/I, G/J, A/E.\n- I was stolen my wallet → I had my wallet stolen / My wallet was stolen.\n- It is believed that the hackers to have… (mixing two structures).\n- They robbed my phone → They stole my phone.\n\n**Online version.** Perfect for this unit: turn the cameras off for all the phone role-plays. You can play 30 seconds of \"hold music\" before you answer.\n\n**Watch & Explain: what her explanation should include** (in her own words, not copied phrases).\n- *Janelle Shane (TED):* Main idea: the danger of today's AI is not that it will rebel against us, but that it will do exactly what we ask — and we may not ask for what we actually want. AI has very limited \"brain power\" (she compares it to an earthworm, or at most a honeybee); it doesn't understand the problem, it only finds patterns in data. Funny examples: absurd ice-cream flavour names invented by an AI; a simulated robot that, asked to get from A to B, built itself into a tall tower and fell over; an image system that learned to recognise human fingers instead of the fish (a tench) they were holding. Serious examples: a self-driving car that failed to recognise a truck seen from the side; a résumé-screening tool (Amazon) that learned to discriminate against women. Lesson: humans must define problems for AI very carefully and check what it has really learned.\n- *Her (2013):* Theodore Twombly (Joaquin Phoenix) is lonely and going through a divorce; he works writing heartfelt letters for other people. He buys an AI operating system; the brief set-up asks him a few personal questions (for example, about his social life and his relationship with his mother), and the OS names itself Samantha (voiced by Scarlett Johansson). Samantha is curious, funny, emotional and constantly learning — very different from a basic assistant. In the whole film, their relationship develops, but he later discovers she is talking to thousands of people at once and is in love with hundreds of them. Themes: loneliness, intimacy, what makes a relationship \"real\" — a modern, much more powerful version of the ELIZA effect."
+  }
+}

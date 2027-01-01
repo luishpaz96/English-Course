@@ -1,0 +1,88 @@
+{
+  "id": "a2-05",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I'd like to book a table",
+      "setting": "Valeria llama a un restaurante en San Diego para reservar una mesa para el cumpleaños de su novio.",
+      "lines": [
+        {
+          "speaker": "Host",
+          "text": "Good evening, Ocean Grill. How can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi! I'd like to book a table for Saturday, please."
+        },
+        {
+          "speaker": "Host",
+          "text": "Sure. For how many people?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "For two. At eight o'clock, if possible."
+        },
+        {
+          "speaker": "Host",
+          "text": "Let me check… I'm sorry, we're full at eight. We have a table at 7:30 or at 9."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK, I'll take the table at 7:30."
+        },
+        {
+          "speaker": "Host",
+          "text": "Great. Can I have your name and phone number?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Valeria López, 619 555 0172. Oh, and it's my boyfriend's birthday."
+        },
+        {
+          "speaker": "Host",
+          "text": "Lovely! I'll put a candle on his dessert."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you so much!"
+        }
+      ],
+      "notice": "**I'd like to book a table** · **For how many people?** · **I'll take…** (decisión en el momento) · **I'll put…** (un ofrecimiento) · El teléfono se dice número por número.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Booking a table",
+      "situation": "Quieres reservar una mesa en un restaurante elegante de Nueva York para una cena especial con amigos.",
+      "you": "La organizadora de la cena: 5 personas, el viernes a las 8:30.",
+      "goals": [
+        "Reserva la mesa (día, hora y número de personas).",
+        "Da tu nombre (deletréalo) y tu teléfono.",
+        "Pide algo especial (una mesa en la terraza, un pastel, una silla para bebé…)."
+      ],
+      "moves": [
+        "I'd like to book a table for…",
+        "At…, if possible.",
+        "I'll take…",
+        "Could you…?",
+        "We might be six.",
+        "Shall I…?"
+      ],
+      "swap": "Ahora tú trabajas en el restaurante.",
+      "secret": {
+        "them": "Host del restaurante, muy profesional.",
+        "twists": [
+          "Dile que el viernes solo hay mesa para 4 o lugares en la barra. Ella debe decidir en el momento (*I'll…*) o preguntar por otro día."
+        ],
+        "check": [
+          "Usa *will* para decidir en el momento (*I'll take…*).",
+          "Usa *might* para lo que no es seguro (*We might be six*).",
+          "Confirma todos los datos al final."
+        ]
+      }
+    }
+  ]
+}

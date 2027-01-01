@@ -1,0 +1,48 @@
+
+
+
+
+
+This calendar assumes you start on Saturday 8 July 2028, two weeks after the B2 final test, and skips the
+last two Saturdays of December. That's 66 Saturdays, finishing on 20 October 2029. The yellow rows are
+tests and the blue ones are general reviews. It's only a guide: if you miss a Saturday, just shift the calendar
+along.
+                   1 8 Jul 28 C1    U1 Talk to Anyone · A                 34 10 Mar 29 C2   U1 Raise a Glass · A
+                  2 15 Jul 28 C1    U1 Talk to Anyone · B                 35 17 Mar 29 C2   U1 Raise a Glass · B
+                  3 22 Jul 28 C1    U1 Talk to Anyone · C                 36 24 Mar 29 C2   U1 Raise a Glass · C
+                  4 29 Jul 28 C1    U2 Make It Work · A                   37 31 Mar 29 C2   U2 Doing the Right Thing · A
+                   5 5 Aug 28 C1    U2 Make It Work · B                   38 7 Apr 29 C2    U2 Doing the Right Thing · B
+                  6 12 Aug 28 C1    U2 Make It Work · C                   39 14 Apr 29 C2   U2 Doing the Right Thing · C
+                   7 19 Aug 28 C1   U3 Retail Therapy · A                 40 21 Apr 29 C2   U3 Nudge · A
+                  8 26 Aug 28 C1    U3 Retail Therapy · B                 41 28 Apr 29 C2   U3 Nudge · B
+                  9 2 Sep 28 C1     U3 Retail Therapy · C                 42 5 May 29 C2    U3 Nudge · C
+                 10 9 Sep 28 C1     U4 Money Talks · A                    43 12 May 29 C2   U4 Tell Me What Happened · A
+                  11 16 Sep 28 C1   U4 Money Talks · B                    44 19 May 29 C2   U4 Tell Me What Happened · B
+                 12 23 Sep 28 C1    U4 Money Talks · C                    45 26 May 29 C2   U4 Tell Me What Happened · C
+                 13 30 Sep 28 C1    U5 Talking to Machines · A            46 2 Jun 29 C2    U5 Only Joking · A
+                 14 7 Oct 28 C1     U5 Talking to Machines · B            47 9 Jun 29 C2    U5 Only Joking · B
+                 15 14 Oct 28 C1    U5 Talking to Machines · C            48 16 Jun 29 C2   U5 Only Joking · C
+                 16 21 Oct 28 C1    Review U1–5 + C1 progress test        49 23 Jun 29 C2   Review U1–5 + C2 progress test
+                 17 28 Oct 28 C1    U6 Live Well · A                      50 30 Jun 29 C2   U6 Body of Evidence · A
+                 18 4 Nov 28 C1     U6 Live Well · B                      51 7 Jul 29 C2    U6 Body of Evidence · B
+                 19 11 Nov 28 C1    U6 Live Well · C                      52 14 Jul 29 C2   U6 Body of Evidence · C
+                 20 18 Nov 28 C1    U7 Home Sweet Home · A                53 21 Jul 29 C2   U7 The Letter of the Law · A
+                 21 25 Nov 28 C1    U7 Home Sweet Home · B                54 28 Jul 29 C2   U7 The Letter of the Law · B
+                 22 2 Dec 28 C1     U7 Home Sweet Home · C                55 4 Aug 29 C2    U7 The Letter of the Law · C
+                 23 9 Dec 28 C1     U8 Make Your Case · A                 56 11 Aug 29 C2   U8 Small World · A
+                 24 16 Dec 28 C1    U8 Make Your Case · B                 57 18 Aug 29 C2   U8 Small World · B
+                 25 6 Jan 29 C1     U8 Make Your Case · C                 58 25 Aug 29 C2   U8 Small World · C
+                 26 13 Jan 29 C1    U9 Table for Two · A                  59 1 Sep 29 C2    U9 Creative Minds · A
+                 27 20 Jan 29 C1    U9 Table for Two · B                  60 8 Sep 29 C2    U9 Creative Minds · B
+                 28 27 Jan 29 C1    U9 Table for Two · C                  61 15 Sep 29 C2   U9 Creative Minds · C
+                 29 3 Feb 29 C1     U10 Lost and Found · A                62 22 Sep 29 C2   U10 The Long Game · A
+                 30 10 Feb 29 C1    U10 Lost and Found · B                63 29 Sep 29 C2   U10 The Long Game · B
+                 31 17 Feb 29 C1    U10 Lost and Found · C                64 6 Oct 29 C2    U10 The Long Game · C
+                 32 24 Feb 29 C1    C1 general review (self-assessment)   65 13 Oct 29 C2   C2 general review (self-assessment)
+                 33 3 Mar 29 C1     C1 final test + celebration!          66 20 Oct 29 C2   C2 final test + celebration!
+
+
+
+
+Saturday English · Advanced · Teacher's Guide                                                                                     18
+Bank of practical activities

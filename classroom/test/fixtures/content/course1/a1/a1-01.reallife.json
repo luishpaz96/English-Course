@@ -1,0 +1,5 @@
+{ "id": "a1-01", "sections": [
+  { "id": "dialogue-1", "type": "dialogue", "title": "Hello", "setting": "At school.", "lines": [{ "speaker": "Ana", "text": "Hi!" }, { "speaker": "Ben", "text": "Hello!" }], "audio": null, "cues": null },
+  { "id": "roleplay-1", "type": "roleplay", "title": "Meet", "situation": "Class.", "you": "Student.", "goals": ["Say hello."], "moves": ["Hi!"], "swap": "Swap.",
+    "secret": { "them": "SECRET-CARD", "twists": [], "check": [] } }
+] }

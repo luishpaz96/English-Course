@@ -1,0 +1,88 @@
+{
+  "id": "b1-09",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I'm allergic to nuts",
+      "setting": "Valeria and her friend Jess are having lunch at a busy café in San Francisco.",
+      "lines": [
+        {
+          "speaker": "Server",
+          "text": "Hi, guys! Are you ready to order?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Almost. Before ordering, can I ask about the Thai salad? I'm allergic to nuts."
+        },
+        {
+          "speaker": "Server",
+          "text": "Oh, good thing you asked — the dressing has peanuts in it. But we can make it with a lime and ginger dressing instead."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Perfect, I'll have that. And is the soup of the day vegetarian?"
+        },
+        {
+          "speaker": "Server",
+          "text": "Yes, it's roasted tomato. It's made with vegetable stock."
+        },
+        {
+          "speaker": "Jess",
+          "text": "I'll have the burger, please — medium, with no onions."
+        },
+        {
+          "speaker": "Server",
+          "text": "Sure. Anything to drink?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Just water, please. I'm trying to cut down on sugar."
+        },
+        {
+          "speaker": "Server",
+          "text": "No problem. I'll let the kitchen know about the allergy, to make sure they use clean equipment."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you so much. Being careful is really important for me."
+        }
+      ],
+      "notice": "**Before ordering** (preposition + *-ing*) · **I'm trying to cut down on…** · **to make sure** (purpose) · **Being careful is important** (*-ing* as the subject). Always mention an allergy **before** you order.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Special requests",
+      "situation": "You're having dinner at a busy restaurant in New York. You're vegetarian, and you're allergic to shellfish.",
+      "you": "A customer with dietary requirements who wants a good meal — and no surprises.",
+      "goals": [
+        "Explain your diet and your allergy clearly before ordering.",
+        "Find a starter and a main course you can eat, with any changes you need.",
+        "Check how the food is prepared."
+      ],
+      "moves": [
+        "I'm allergic to…",
+        "Does this contain…?",
+        "Is it made with…?",
+        "Could I have it without…?",
+        "What would you recommend for a vegetarian?"
+      ],
+      "swap": "You're the server on a very busy night. Your teacher has the special requests.",
+      "secret": {
+        "them": "A server who is friendly but in a rush; the kitchen closes in 20 minutes.",
+        "twists": [
+          "The vegetarian dish she chooses is \"finished\" — they've run out. She must choose again.",
+          "The risotto is made with fish stock — but only say so if she asks how it's made. Praise her if she does!"
+        ],
+        "check": [
+          "States her allergy clearly, before ordering.",
+          "Uses *-ing* and purpose structures naturally (*before ordering, to make sure…*).",
+          "Asks how the dishes are made instead of assuming."
+        ]
+      }
+    }
+  ]
+}

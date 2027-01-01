@@ -1,0 +1,393 @@
+{
+  "id": "c1-04",
+  "course": "advanced",
+  "level": "C1",
+  "number": 4,
+  "title": "Money Talks",
+  "subtitle": "Money & society · Real life: at the bank",
+  "language": "Conditionals without \"if\" (Should you need…, Had I known…, provided that, unless, otherwise)",
+  "vocabulary": "Personal finance · banking",
+  "realLife": "Opening an account · sending money abroad · disputing a charge",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Use conditionals without if: inversion (Had I known…) and alternatives (provided, unless, otherwise).",
+    "Talk about money, debt and inequality with precision.",
+    "Open a bank account and ask the right questions about fees.",
+    "Send money abroad and dispute a charge you don't recognise.",
+    "Explain a talk on poverty and a film about the 2008 crisis in your own words."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": ["vocab-1", "vocab-2", "grammar-1", "pron-1", "ex-1", "ex-2", "ex-3", "ex-4", "ex-5"]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": ["reading-1", "explain-1", "explain-2", "speaking-1"]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": ["dialogue-1", "text-1", "roleplay-1", "roleplay-2", "text-2", "writing-1", "tips-1", "media-1", "homework-1"]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Personal finance",
+      "items": [
+        { "term": "make ends meet", "gloss": "have just enough money to live", "example": "" },
+        { "term": "live paycheck to paycheck (US)", "gloss": "spend your whole salary every month", "example": "" },
+        { "term": "get into debt · pay off a debt", "gloss": "start owing money · pay back everything you owe", "example": "" },
+        { "term": "a nest egg", "gloss": "money saved for the future", "example": "" },
+        { "term": "tighten your belt", "gloss": "spend less", "example": "" },
+        { "term": "disposable income", "gloss": "money left after essential costs", "example": "" },
+        { "term": "the cost of living", "gloss": "how much basic things cost", "example": "" },
+        { "term": "a means-tested benefit", "gloss": "help given only to people who earn little", "example": "" },
+        { "term": "a universal basic income (UBI)", "gloss": "regular money for everyone, no conditions", "example": "" },
+        { "term": "the poverty trap", "gloss": "when earning more makes you lose your benefits", "example": "" },
+        { "term": "a windfall", "gloss": "unexpected money", "example": "" },
+        { "term": "broke / skint (UK) · loaded", "gloss": "with no money · very rich", "example": "" }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Banking",
+      "items": [
+        { "term": "a current account (UK) / checking account (US)", "gloss": "an everyday account for your salary, card and bills", "example": "" },
+        { "term": "a savings account · the interest rate", "gloss": "an account for money you keep · the % the bank pays or charges", "example": "" },
+        { "term": "be overdrawn · an overdraft", "gloss": "have a negative balance", "example": "" },
+        { "term": "a direct debit / standing order", "gloss": "automatic regular payments", "example": "" },
+        { "term": "a (wire) transfer", "gloss": "sending money from one account to another", "example": "" },
+        { "term": "sort code (UK) · routing number (US) · IBAN · SWIFT", "gloss": "bank codes", "example": "" },
+        { "term": "the exchange rate · a fee · a commission", "gloss": "what one currency is worth in another · a fixed charge · a charge, often a percentage", "example": "" },
+        { "term": "proof of address · ID", "gloss": "a bill or letter showing where you live · an identity document", "example": "" },
+        { "term": "a statement", "gloss": "the list of your transactions", "example": "" },
+        { "term": "an unauthorised / unrecognised transaction", "gloss": "a payment you didn't make", "example": "" },
+        { "term": "dispute a charge · file a claim", "gloss": "officially challenge a payment", "example": "" },
+        { "term": "freeze / block a card", "gloss": "stop it from being used", "example": "" }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Conditionals without \"if\"",
+      "body": "1. **Inversion** — formal, and very common in polite service English and in writing:\n\n| With if | Without if |\n|---|---|\n| If you should need anything, call us. | Should you need anything, call us. |\n| If I had known about the fees, I wouldn't have opened it. | Had I known about the fees, I wouldn't have opened it. |\n| If the bank were to raise rates, … | Were the bank to raise rates, … |\n| If I were in your position, … | Were I in your position, … |\n\nNegative: Had I not seen the message… (NOT Hadn't I seen).\n\n2. **Other conditional words:**\n- **unless** (= if… not): You'll pay a fee unless you keep $1,000 in the account.\n- **provided / providing (that)**, **as long as**, **on condition that** (= only if): The transfer is free as long as it's under $500.\n- **otherwise / or else** (= if not): Block the card now; otherwise, they could use it again.\n- **in case** (as a precaution): Keep the receipt in case there's a problem.\n- **suppose / supposing / what if**: Suppose you lost your job — could you survive for three months?\n- **but for / without** + noun (= if it weren't for): But for her help, I'd have lost everything.\n- **even if** (= it doesn't matter whether): I wouldn't borrow from him even if I were desperate.\n\n**Watch out:** in case means as a precaution (Take an umbrella in case it rains). For a real condition, use *if* or *in the event that*: In the event that your card is stolen, call this number."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Numbers and money",
+      "body": "$1,250.75 = one thousand two hundred and fifty dollars and seventy-five cents (informally: twelve fifty, seventy-five).\n\n0.5% = (zero) point five per cent / half a per cent. 2.3m = two point three million.\n\n15 vs 50: fifTEEN / FIFty. Before a noun, the stress of -teen often moves: FIFteen dollars — so listen for the /n/ at the end!\n\nDates: the third of May (UK) / May third (US). Years: twenty twenty-eight.\n\nAccount numbers: digit by digit, in groups: four-four-one-seven. 0 = zero (US) or oh (UK). 55 = double five (UK).\n\nBillion = 1,000,000,000 (a thousand million) — not the same as a Spanish *billón*, which is a trillion!"
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Rewrite without \"if\", using inversion.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "If you should have any questions, please contact us.", "answers": ["Should you have any questions, please contact us."], "options": [], "model": "Should you have any questions, please contact us." },
+        { "n": 2, "prompt": "If I had known about the commission, I would have used another bank.", "answers": ["Had I known about the commission, I would have used another bank."], "options": [], "model": "Had I known about the commission, I would have used another bank." },
+        { "n": 3, "prompt": "If interest rates were to rise, many families would struggle.", "answers": ["Were interest rates to rise, many families would struggle."], "options": [], "model": "Were interest rates to rise, many families would struggle." },
+        { "n": 4, "prompt": "If I were you, I'd freeze the card immediately.", "answers": ["Were I you, I'd freeze the card immediately.", "Were I in your position, I'd freeze the card immediately."], "options": [], "model": "Were I you, I'd freeze the card immediately." },
+        { "n": 5, "prompt": "If they hadn't warned me, I would have lost $2,000.", "answers": ["Had they not warned me, I would have lost $2,000."], "options": [], "model": "Had they not warned me, I would have lost $2,000." },
+        { "n": 6, "prompt": "If the payment should fail, you'll receive an email.", "answers": ["Should the payment fail, you'll receive an email."], "options": [], "model": "Should the payment fail, you'll receive an email." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Choose the correct option.",
+      "kind": "choice",
+      "items": [
+        { "n": 1, "prompt": "Keep a copy of the transfer (in case / if) there's a problem later.", "answers": ["in case"], "options": ["in case", "if"], "model": "" },
+        { "n": 2, "prompt": "You won't be charged (unless / provided) you go overdrawn.", "answers": ["unless"], "options": ["unless", "provided"], "model": "" },
+        { "n": 3, "prompt": "The account is free (as long as / unless) your salary is paid into it.", "answers": ["as long as"], "options": ["as long as", "unless"], "model": "" },
+        { "n": 4, "prompt": "Call the bank now; (otherwise / unless), you might lose the money.", "answers": ["otherwise"], "options": ["otherwise", "unless"], "model": "" },
+        { "n": 5, "prompt": "(But for / Unless) my parents' help, I couldn't have bought the flat.", "answers": ["But for"], "options": ["But for", "Unless"], "model": "" },
+        { "n": 6, "prompt": "I wouldn't lend him money (even if / in case) he begged me.", "answers": ["even if"], "options": ["even if", "in case"], "model": "" },
+        { "n": 7, "prompt": "(Supposing / Provided) you won the lottery, would you stop working?", "answers": ["Supposing"], "options": ["Supposing", "Provided"], "model": "" },
+        { "n": 8, "prompt": "(In the event that / In case of that) your card is stolen, call this number.", "answers": ["In the event that"], "options": ["In the event that", "In case of that"], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with a word or phrase from the box.",
+      "kind": "gap",
+      "bank": ["ends", "paycheck", "nest egg", "belt", "overdrawn", "windfall", "skint", "trap", "debit", "fee"],
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "With rents going up, many families struggle to make ___ meet.", "answers": ["ends"], "options": [], "model": "" },
+        { "n": 2, "prompt": "Millions of people live ___ to paycheck.", "answers": ["paycheck"], "options": [], "model": "" },
+        { "n": 3, "prompt": "My grandmother left me a small ___ for emergencies.", "answers": ["nest egg"], "options": [], "model": "" },
+        { "n": 4, "prompt": "We'll have to tighten our ___ this month.", "answers": ["belt"], "options": [], "model": "" },
+        { "n": 5, "prompt": "I'm ___ — I can't come out tonight.", "answers": ["skint"], "options": [], "model": "" },
+        { "n": 6, "prompt": "Careful: if you go ___, the bank charges interest.", "answers": ["overdrawn"], "options": [], "model": "" },
+        { "n": 7, "prompt": "I pay my phone bill by direct ___.", "answers": ["debit"], "options": [], "model": "" },
+        { "n": 8, "prompt": "A small inheritance was a real ___.", "answers": ["windfall"], "options": [], "model": "" },
+        { "n": 9, "prompt": "Some benefits create a poverty ___: earning more means losing support.", "answers": ["trap"], "options": [], "model": "" },
+        { "n": 10, "prompt": "There's a 2% ___ for international transfers.", "answers": ["fee"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Open cloze. Write one word in each gap.",
+      "kind": "cloze",
+      "text": "Bank scams are becoming more sophisticated. A typical one begins ([[1]]) a text message that appears to come from your bank, warning you about a suspicious payment. ([[2]]) you reply or click on the link, you may be asked to \"confirm\" your details. Remember: a genuine bank will never ask you to move money to a \"safe account\", ([[3]]) will it ask for your full PIN. ([[4]]) you ever receive a message like this, contact your bank directly, using the number on the back of your card. Many victims say that, ([[5]]) they known how common these scams were, they would have been far more careful. Banks can often refund the money, ([[6]]) long as the customer reports the fraud quickly. ([[7]]) you wait too long, however, getting your money back becomes much harder. In short, it's better to be safe ([[8]]) sorry.",
+      "items": [
+        { "n": 1, "prompt": "", "answers": ["with"], "options": [], "model": "" },
+        { "n": 2, "prompt": "", "answers": ["If", "Once"], "options": [], "model": "" },
+        { "n": 3, "prompt": "", "answers": ["nor"], "options": [], "model": "" },
+        { "n": 4, "prompt": "", "answers": ["Should", "If"], "options": [], "model": "" },
+        { "n": 5, "prompt": "", "answers": ["had"], "options": [], "model": "" },
+        { "n": 6, "prompt": "", "answers": ["as"], "options": [], "model": "" },
+        { "n": 7, "prompt": "", "answers": ["If"], "options": [], "model": "" },
+        { "n": 8, "prompt": "", "answers": ["than"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–6 words).",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "If you need help, ask at reception. SHOULD → ___ help, ask at reception.", "answers": ["Should you need"], "options": [], "model": "Should you need help, ask at reception." },
+        { "n": 2, "prompt": "I didn't know about the fee, so I paid it. HAD → ___ about the fee, I wouldn't have paid it.", "answers": ["Had I known"], "options": [], "model": "Had I known about the fee, I wouldn't have paid it." },
+        { "n": 3, "prompt": "The account is free if you keep a minimum balance. LONG → The account is free ___ a minimum balance.", "answers": ["as long as you keep"], "options": [], "model": "The account is free as long as you keep a minimum balance." },
+        { "n": 4, "prompt": "Without your advice, I would have got into debt. FOR → ___ advice, I would have got into debt.", "answers": ["But for your"], "options": [], "model": "But for your advice, I would have got into debt." },
+        { "n": 5, "prompt": "Take some cash because the card might not work. CASE → Take some cash ___ work.", "answers": ["in case the card doesn't"], "options": [], "model": "Take some cash in case the card doesn't work." },
+        { "n": 6, "prompt": "We have very little money, so we need to spend less. TIGHTEN → We have very little money, so we need ___.", "answers": ["to tighten our belts"], "options": [], "model": "We have very little money, so we need to tighten our belts." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Free Money?",
+      "body": "Imagine receiving a monthly payment from the government with no strings attached. You wouldn't have to prove that you were poor, look for work or fill in endless forms. You could spend it on rent, retraining, a business idea or a holiday. This is the idea of a universal basic income (UBI) — and, depending on who you ask, it is either the solution to twenty-first-century poverty or an expensive fantasy.\n\nThe idea is not new. In the 1970s, the Canadian town of Dauphin, in Manitoba, took part in an experiment known as \"Mincome\", in which families on low incomes were guaranteed a minimum payment. The project ended without a final report, and the boxes of data were largely forgotten for three decades. When the economist Evelyn Forget finally analysed health records from the period, she found that hospitalisation rates in the town had fallen by 8.5 per cent relative to a comparison group, with notable drops in admissions related to accidents and mental health. Not everyone is convinced: other researchers have since questioned how much of that decline was really caused by the payments.\n\nMore recently, Finland ran one of the most closely watched trials. Between 2017 and 2018, 2,000 unemployed people received €560 a month, tax-free and unconditionally — even if they found a job. The results were more modest than either side had hoped. Employment rose only slightly compared with a control group, but participants reported less stress, better wellbeing and more confidence in their future. For supporters, that was a success; for critics, it proved that a basic income does not get people back to work.\n\nSupporters make three main arguments. First, simplicity: replacing a maze of means-tested benefits with a single payment would cut bureaucracy and end the \"poverty trap\", in which people who earn a little more lose so much support that working barely pays. Second, dignity: because everyone receives it, there is no stigma attached. Third, the future: should automation and artificial intelligence replace millions of jobs, they argue, societies will need a new way to share the wealth that machines create.\n\nCritics reply that the numbers simply don't add up. A payment large enough to live on, given to every adult, would cost a fortune; a payment small enough to be affordable would do little to reduce poverty. Why, they ask, should millionaires receive the same cheque as nurses? Others worry that free money could push up prices, especially rents, or weaken the habit of work — a concern that, so far, the evidence has not strongly supported.\n\nSome of the most interesting results are coming from places where a little money goes a long way. In rural Kenya, a long-term study run by the charity GiveDirectly is following villages where some residents will receive regular payments for twelve years. Early findings suggest that, provided people know the money will keep coming, they tend to invest it — in livestock, small businesses and education — rather than waste it.\n\nSo is basic income an idea whose time has come? The honest answer is that it depends on the details: how much, for whom, paid for how, and replacing what. What the experiments have shown fairly consistently is something that sounds obvious but is often forgotten in political debate: given a little security, most people do not stop trying. They start planning.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "items": [
+          { "n": 1, "prompt": "How is a UBI different from traditional benefits?", "answers": [], "options": [], "model": "It's paid to everyone, regularly, without conditions or proof of need." },
+          { "n": 2, "prompt": "What did Evelyn Forget find, and why should we be careful with it?", "answers": [], "options": [], "model": "Hospitalisations fell 8.5% compared with a comparison group, but other researchers question whether the payments caused it." },
+          { "n": 3, "prompt": "Why were the Finnish results \"more modest than either side had hoped\"?", "answers": [], "options": [], "model": "Employment rose only slightly, but wellbeing improved — so each side interpreted the results differently." },
+          { "n": 4, "prompt": "Explain the \"poverty trap\" with an example.", "answers": [], "options": [], "model": "E.g. someone gets a better-paid job but loses so many benefits that they are hardly better off." },
+          { "n": 5, "prompt": "What is the critics' main financial argument?", "answers": [], "options": [], "model": "A UBI big enough to live on is unaffordable; an affordable one is too small to reduce poverty." },
+          { "n": 6, "prompt": "What do the early findings from Kenya suggest?", "answers": [], "options": [], "model": "When people know the payments will continue, they tend to invest the money." },
+          { "n": 7, "prompt": "What does the writer conclude? Do you agree?", "answers": [], "options": [], "model": "It depends on the details, but security makes people plan rather than stop trying. (Personal opinion.)" },
+          { "n": 8, "prompt": "Find words or phrases meaning: (a) with no conditions; (b) a confusing network; (c) social shame.", "answers": [], "options": [], "model": "(a) with no strings attached; (b) a maze; (c) stigma" }
+        ],
+        "grading": "teacher"
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Rutger Bregman · Poverty isn't a lack of character; it's a lack of cash (TED)",
+      "body": "A Dutch historian argues that the best way to fight poverty is surprisingly simple: give people money. About 14 min.\n\n**Before you watch**\n- Why do you think people are poor? Write down three causes.\n- Would you give money directly to people in need, or would you rather give food, services or training? Why?\n\n**While you watch**\n- What is the \"scarcity mentality\"? What example from India does he give?\n- What happened in the Canadian town he describes?\n- What did the study of the Cherokee casino families show?\n\n**Explain it in your own words**\n1. Explain his main argument in 90 seconds.\n2. Which of his arguments is the strongest? Which is the weakest?\n3. Connect the talk with the reading: what does he add to the debate?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · The Big Short (2015) · the \"bubble bath\" and \"Jenga\" scenes",
+      "body": "In 2005, a few outsiders realise that the US housing market is a bubble about to burst — and bet against it. The film stops to explain complex finance with celebrity cameos. Watch the \"bubble bath\" scene (1 min) and the \"Jenga\" scene (about 3 min).\n\n**Before you watch**\n- What do you know about the 2008 financial crisis?\n- How did it affect Mexico?\n\n**While you watch**\n- What is a subprime mortgage, according to the scene?\n- What do the Jenga blocks represent?\n\n**Explain it in your own words**\n1. Explain subprime mortgages and mortgage bonds to a friend who knows nothing about finance (60–90 seconds).\n2. Why do you think the director uses celebrities (in a bathtub, at a casino) to explain these ideas?\n3. The film's \"heroes\" made money from the crisis. Are they really heroes?"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- Would you support a basic income in Mexico? How much, for whom, and paid for how?\n- \"Money can't buy happiness.\" Do you agree?\n- Should children get pocket money? Should they have to earn it?\n- Cash or card? Is a cashless society a good idea?\n- Is it rude to talk about salaries? Should salaries be public in a company?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Opening an account",
+      "setting": "Valeria has just moved to Toronto for her new job. She's at a bank branch to open an account.",
+      "lines": [
+        { "speaker": "Advisor", "text": "Good morning! What can I do for you today?" },
+        { "speaker": "Valeria", "text": "Hi. I've just moved here from Mexico, and I'd like to open a chequing account." },
+        { "speaker": "Advisor", "text": "Wonderful — welcome to Canada! Do you have two pieces of ID with you? A passport and your work permit would be perfect." },
+        { "speaker": "Valeria", "text": "Here you go. I also brought a letter from my employer and my lease, in case you need proof of address." },
+        { "speaker": "Advisor", "text": "Very organised! Let me just make some copies… OK. We've got two options: the basic account is $4.95 a month, and the premium one is $16.95, but the fee is waived provided you keep a minimum balance of $4,000." },
+        { "speaker": "Valeria", "text": "I see. And with the basic one, is there a limit on transactions?" },
+        { "speaker": "Advisor", "text": "Twelve a month; after that, it's $1.25 each." },
+        { "speaker": "Valeria", "text": "What I'll mostly need is to receive my salary and send money to Mexico every month. What would that cost?" },
+        { "speaker": "Advisor", "text": "International transfers are $15 each, plus the exchange rate." },
+        { "speaker": "Valeria", "text": "Sorry — \"plus the exchange rate\"? Do you mean you add a margin on top of the official rate?" },
+        { "speaker": "Advisor", "text": "That's right. It's usually around two to three per cent." },
+        { "speaker": "Valeria", "text": "Right. Had I known that, I'd have looked into it before. Is there any way to reduce the cost — say, if I send larger amounts less often?" },
+        { "speaker": "Advisor", "text": "Yes, it's one fee per transfer, so sending once a month rather than every week would definitely save you money. To be honest, some customers also use specialist transfer apps." },
+        { "speaker": "Valeria", "text": "That's good to know, thanks. I'll go for the basic account for now. Should my salary go up, I can always upgrade, can't I?" },
+        { "speaker": "Advisor", "text": "Absolutely. Your debit card will arrive by mail in seven to ten business days, and we can set up online banking today." },
+        { "speaker": "Valeria", "text": "Perfect. So, just to confirm: no fee for receiving my salary, $4.95 a month and $15 per transfer." },
+        { "speaker": "Advisor", "text": "Exactly. Is there anything else I can help you with?" }
+      ],
+      "notice": "How Valeria brings documents \"in case\", asks about hidden costs (*Do you mean you add a margin…?*), uses conditionals without \"if\" (*Had I known…*, *Should my salary go up…*) and confirms the key numbers at the end.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · At the bank",
+      "body": "**Opening an account**\n- I'd like to open a current / chequing / savings account.\n- What documents do I need?\n- Are there any monthly fees? Can they be waived?\n- Is there a minimum balance?\n\n**Asking about costs**\n- What's the fee for international transfers?\n- What exchange rate do you use?\n- Are there any other charges I should know about?\n- So, all in all, how much would it cost me per month?\n\n**Sending money**\n- I'd like to send money to an account in Mexico.\n- Here are the recipient's details: full name, CLABE and SWIFT code.\n- How long will it take to arrive?\n- Could I have a receipt / a reference number?\n\n**Disputing a charge**\n- There's a charge on my statement I don't recognise.\n- I didn't authorise this payment.\n- I'd like to dispute this transaction.\n- What happens next, and how long will it take?\n\n**Security**\n- I think my card details have been stolen.\n- Could you freeze my card, please?\n- I've received a suspicious text from \"the bank\".\n- Can you confirm this is really the bank calling?\n\n**Checking & closing**\n- Just to confirm: …\n- Could you send me that in writing / by email?\n- Thanks — you've been very helpful."
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "A charge I don't recognise",
+      "situation": "You check your statement and see three charges of $49.99 from \"DGTL*STREAMPLUS\". You never authorised them. You go to your bank.",
+      "you": "The customer. You want your money back — and to make sure it doesn't happen again.",
+      "goals": [
+        "Explain the problem clearly: dates, amounts, merchant.",
+        "Get the charges disputed and find out how long it will take.",
+        "Decide whether to cancel the card and get a new one."
+      ],
+      "moves": ["There's a charge I don't recognise", "I didn't authorise this payment", "I'd like to dispute it", "What happens next?", "Is there any way to speed it up?", "Could I have a reference number?"],
+      "swap": "Now you're the advisor. Your teacher is a customer who did forget to cancel a free trial — but won't admit it.",
+      "secret": {
+        "them": "A bank advisor who first assumes it's a subscription she forgot about.",
+        "twists": [
+          "\"Have you maybe signed up for a free trial and forgotten to cancel it?\"",
+          "\"We can open a dispute, but it can take up to 45 days.\" (She should ask for a temporary — \"provisional\" — credit.)",
+          "The card has to be replaced, and the new one takes ten days. She's travelling in three days."
+        ],
+        "check": [
+          "Use facts and numbers; insist calmly that she didn't authorise the payments.",
+          "Ask about provisional credit, timing and a reference number.",
+          "Find a solution for the trip (an emergency card? a digital card in the app?)."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "Sending money home",
+      "situation": "You need to send 25,000 pesos to your mother in Mexico for an urgent house repair. It must arrive by Friday.",
+      "you": "A customer at the bank counter.",
+      "goals": [
+        "Find out the total cost (fee + exchange rate) and the delivery time.",
+        "Give the recipient's details accurately: spell names, read numbers.",
+        "Make sure the money arrives in time."
+      ],
+      "moves": ["How much will it cost in total?", "What rate are you using?", "When will it arrive?", "Let me read that back to you", "Sorry, that should be a seven, not a one", "Could I have a receipt?"],
+      "swap": "",
+      "secret": {
+        "them": "A bank clerk who uses a lot of jargon: SWIFT code, intermediary bank, compliance check.",
+        "twists": [
+          "The system flags the transfer for a \"compliance check\": he needs the purpose of the payment.",
+          "He reads one digit of the account number back wrong. She has to notice."
+        ],
+        "check": [
+          "Read numbers digit by digit, in groups, and check them back.",
+          "Ask about all the costs before confirming."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Compare and choose",
+      "body": "Compare two real ways of sending money from the US or Canada to Mexico (for example, a bank and a transfer app), using their websites in English.\n\n1. Find the fee, the exchange rate and the delivery time for sending $500.\n2. Calculate how many pesos your mother would receive with each option.\n3. Present your recommendation to your teacher in two minutes, using conditionals without \"if\" (*Should you need it fast…*, *Provided you…*).\n\n**Deliverable:** A small comparison table + a 2-minute spoken recommendation."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Disputing a charge (200–240 words)",
+      "body": "You've found three unauthorised charges on your credit card. The bank has asked you to confirm the problem in writing. Write a formal email: explain the problem, list the charges, say what you've already done, request a refund and ask about the next steps.",
+      "model": "Subject: Dispute of unauthorised transactions — card ending in 4417. Dear Sir or Madam, I am writing to formally dispute three transactions on my credit card account (card ending in 4417), which I did not make or authorise. The charges, all from a merchant described as \"DGTL*STREAMPLUS\", are as follows: 3 May, $49.99; 10 May, $49.99; 17 May, $49.99. I first noticed these payments when reviewing my monthly statement on 20 May. I have never subscribed to this service, nor have I shared my card details with anyone. As soon as I noticed the charges, I called your helpline (reference number 88231-B), and the card was frozen immediately. I would therefore be grateful if you could refund the total amount of $149.97 to my account. Should you require any further information, such as a copy of my statement or a signed declaration, please do not hesitate to contact me. I would also appreciate it if you could confirm how long the investigation is expected to take and whether a provisional credit can be applied in the meantime. Thank you for your assistance in this matter. I look forward to hearing from you. Yours faithfully, Valeria Ríos"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- An everyday bank account is a current account (UK), a checking account (US) or a chequing account (Canada).\n- Banks charge fees or charges; a commission is usually a percentage. Money you earn on savings is interest (uncountable — never *interests* for money).\n- The money in your account is your balance; the monthly list of transactions is your statement; your secret four-digit code is your PIN.\n- *In case* = as a precaution (I'll take cash in case they don't accept cards), not \"if\".\n- Never share your full PIN, password or one-time code — not even with \"the bank\".\n- A billion = a thousand million. A Spanish *billón* is a trillion."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        { "kind": "yt", "title": "", "query": "Rutger Bregman poverty isn't a lack of character TED", "note": "The talk from Session B, to shadow at home." },
+        { "kind": "yt", "title": "", "query": "The Big Short Jenga scene mortgage bonds", "note": "The famous \"Jenga\" explanation of mortgage bonds." },
+        { "kind": "yt", "title": "", "query": "how to open a bank account in Canada newcomer", "note": "Real advice videos for newcomers (Canada, the US, the UK)." },
+        { "kind": "movie", "title": "Inside Job (2010)", "note": "An Oscar-winning documentary about the causes of the 2008 crisis: clear, angry and very well explained." },
+        { "kind": "series", "title": "Schitt's Creek (season 1)", "note": "A super-rich family loses everything and has to live in a small-town motel. Hilarious — and surprisingly kind." },
+        { "kind": "book", "title": "Rutger Bregman, Utopia for Realists (2016)", "note": "The book behind the talk: basic income, shorter working weeks and open borders." }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch The Big Short (or the documentary Inside Job) with English subtitles. Prepare to explain the 2008 crisis in two minutes.",
+        "Shadowing: the \"bubble bath\" scene (1 min): fast, clear and full of finance words.",
+        "Complete Compare and choose and write the dispute email.",
+        "Anki: 15 cards (banking + conditionals without if).",
+        "Switch your banking app (or your phone) to English for one week."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she uses conditionals without if (Should you need…, Had I known…, Were I…), the other conditional words (unless, provided that, otherwise, in case, but for), and she handles numbers and money perfectly.\n\n**Watch before class (for you):** YouTube: “inverted conditionals should you had I were I”. Formal conditionals with examples.\n\n**Before Saturday**\n- ☐ Prepare 6 banking situations for the Should… / Had I… game.\n- ☐ Prepare a list of amounts, dates, percentages and account numbers to dictate in both directions.\n- ☐ Session C props: a \"bank statement\" with a charge she doesn't recognise (make one and mark it SAMPLE), and a \"counter\".\n- ☐ Session B: Rutger Bregman's TED talk and the scenes from The Big Short.\n\n### 1 · The language, for you\nConditionals without if (inversion): drop if and invert.\n- If you should need anything → Should you need anything, call us.\n- If I had known → Had I known about the fees, I wouldn't have opened it.\n- If I were → Were I in your position…\n\nThey're very common in polite service English (Should you have any questions…) and in formal writing. The negative: Had I not seen… ✓. Hadn't I seen ✗ is a question!\n\n**Other conditional words:**\n- unless = if… not\n- provided / as long as = only if\n- otherwise = if not (after the action): Block the card now; otherwise, they could use it.\n- but for + noun = if it weren't for\n- even if = it doesn't matter whether\n\n**THE trap: in case.**\n- In case = as a precaution (\"por si acaso\"): Keep the receipt in case there's a problem.\n- The Spanish \"en caso de que\" (a real condition) = if or in the event that: In the event that your card is stolen, call this number.\n\nNumbers: billion = mil millones. The Spanish \"billón\" is an English trillion! Also practise the stress of fifTEEN vs. FIFty.\n\n**Why it \"sounds wrong\"**\n- Hadn't I known… ✗ → Had I not known…\n- In case you lose your card, call this number (meaning \"si la pierdes\") → If you lose it / In the event that you lose it…\n- In case of you need ✗ → If you need… / In case you need…\n- Interests (money) ✗ → interest (uncountable).\n- One billion (meaning \"un billón\") → one trillion.\n\n### 2 · How to teach it (Session A, step by step)\n1. **Service English (3 min).** Read like a bank employee: Should you have any questions, please don't hesitate to call us. Ask: \"Is there an if? What does it mean?\"\n2. **Conditionals without if (30 min).** Board:\n   - If you should need anything → Should you need anything, call us.\n   - If I had known → Had I known about the fees, I wouldn't have opened it.\n   - If I were you → Were I in your position, …\n   - ⚠️ Had I not known ✓ · Hadn't I known ✗\n   - in case = por si acaso (precaution) · if / in the event that = en caso de que\n\n**Concept-check questions**\n- Should you need help, call us: do I need help now? → Not necessarily; if I do, I call\n- Had I known, I wouldn't have opened it: did I know? → No. Did I open it? → Yes\n- Take cash in case the machine doesn't work: is it a precaution? → Yes\n- Unless you keep $1,000… = If you…? → If you don't keep $1,000\n\n3. **Game.** You describe a banking situation; she replies starting with Should… or Had I…. Then Ex. 1–2.\n4. **Numbers (15 min).** Dictate amounts, dates and account numbers; then she dictates to you.\n\n### 3 · Sessions B and C: what matters\n- **The Big Short (Session B):** \"explain it to a friend\" in 60–90 seconds. Making something complex simple is the goal.\n- **A charge I don't recognise (Session C):** numbers, dates and polite firmness. Your twists are on your card; the second round is where she improves the most.\n\n### 4 · If she asks…\n- **Is Should you… old-fashioned?** No. It's very common in formal service language (emails, banks, hotels). In conversation, use if.\n- **Unless or if not?** Mostly the same; unless is more natural for exceptions: I'll go unless it rains.\n- **Provided or providing?** The same; provided is a little more formal.\n- **Why is billion different?** English uses the \"short scale\": a billion = a thousand million. Spanish uses the \"long scale\": un billón = a million million.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Spender or saver? Quick questions about her money habits." },
+          { "min": 20, "activity": "Vocabulary", "notes": "Personal finance. Ex. 3." },
+          { "min": 30, "activity": "Conditionals without \"if\"", "notes": "Inversion (Ex. 1) and other conditional words (Ex. 2). Game: you describe a banking situation; she replies starting with Should… or Had I…." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 15, "activity": "Pronunciation", "notes": "Numbers and money: dictate amounts, dates, percentages and account numbers in both directions." },
+          { "min": 20, "activity": "Use of English", "notes": "Ex. 4 (open cloze) and Ex. 5." },
+          { "min": 15, "activity": "Wrap-up", "notes": "Banking vocabulary Taboo: she explains 5 terms without saying the word." }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up 4/3/2", "notes": "A money decision I regret — or I'm proud of: 4, 3 and 2 minutes." },
+          { "min": 30, "activity": "Reading", "notes": "Free Money?: gist, questions and a table of pros and cons." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 30, "activity": "Watch & Explain · TED", "notes": "Rutger Bregman (14 min) + a 90-second explanation." },
+          { "min": 25, "activity": "Watch & Explain · film", "notes": "Scenes from The Big Short: \"explain it to a friend\" in 60–90 seconds." },
+          { "min": 15, "activity": "Discussion", "notes": "A basic income in Mexico? A short debate." }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Speed-reading numbers: account numbers, amounts, dates." },
+          { "min": 15, "activity": "Model dialogue", "notes": "Read it aloud, notice, then cover it and rebuild it." },
+          { "min": 15, "activity": "Useful language", "notes": "Quick situations: she answers with the right phrase." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 35, "activity": "Role-plays", "notes": "A charge I don't recognise (with twists) + Sending money home." },
+          { "min": 20, "activity": "Real-world task", "notes": "Compare and choose: she presents her recommendation." },
+          { "min": 15, "activity": "Feedback", "notes": "3 things that worked + 3 upgrades. Plan the formal email." }
+        ]
+      }
+    ],
+    "notes": "**Numbers: the Achilles' heel.** Even at C1, numbers in another language are still slow. In this unit, spend 5 minutes of every class on rapid-fire numbers: amounts, dates, percentages and account numbers. She reads, you write, and you compare.\n\n**Errors you will hear**\n- Hadn't I known… → Had I not known…\n- In case of you need… → If you need… / In case you need…\n- Interests (money) → interest. Informations → information.\n- Confusing billion with the Spanish billón.\n\n**Safety.** Use the unit to talk about real scams in Mexico and abroad (fake calls \"from the bank\", \"your parcel is being held\" messages). It's a life skill, not just a language skill.\n\n**Online version.** For the transfer, share a form on screen (Google Docs) and have her dictate the details while you type… and make a mistake on purpose once.\n\n**Watch & Explain: what her explanation should include** (in her own words, not copied phrases).\n- *Rutger Bregman (TED):* Main idea: poverty is not caused by a lack of character or intelligence; it is a lack of money — so giving people cash (a basic income) is an efficient way to fight it. Scarcity mentality (research by Eldar Shafir and Sendhil Mullainathan): when you're poor, money worries take up \"mental bandwidth\" and lead to worse decisions; e.g. sugarcane farmers in India performed worse on intelligence tests before the harvest (when they were poor) than after it. Mincome in Dauphin, Canada: a guaranteed income experiment in the 1970s; Evelyn Forget later found fewer hospitalisations and other positive effects. Cherokee casino: when a Native American community in North Carolina began receiving casino profits, children's behavioural problems and other outcomes improved (research by Jane Costello). He argues a basic income is affordable compared with the high social costs of poverty.\n- *The Big Short (2015):* Context: 2005–2008; investors such as Michael Burry (Christian Bale), Mark Baum (Steve Carell) and Jared Vennett (Ryan Gosling) discover that the housing market is built on bad loans and bet against it. Subprime mortgages: home loans given to people with a high risk of not paying them back; banks bundled thousands of them into mortgage bonds and sold them as safe investments. Jenga: the tower represents a mortgage bond; the blocks at the bottom are the riskiest loans — when they fail, the whole tower collapses. The celebrity explanations break the \"fourth wall\" and satirise how complicated jargon hides simple — and dangerous — ideas. The \"heroes\" profited from a collapse that hurt millions of people; the film is critical and ambiguous about them."
+  }
+}

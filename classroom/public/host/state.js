@@ -1,0 +1,22 @@
+export const state = {
+  index: { courses: [], exams: [] },
+  room: null,
+  participants: [],
+  content: null,
+  activity: null,
+  urls: [],
+  results: {},
+  sheetId: null,
+  tab: 'notes',
+  online: false,
+  serverSkew: 0,
+  breakouts: null,
+  session: null,
+  talk: false,
+  ptt: false,
+  broadcasting: false,
+  setBroadcast: () => {},
+  send: () => {},
+};
+
+export const students = () => state.participants.filter((p) => p.role === 'student');

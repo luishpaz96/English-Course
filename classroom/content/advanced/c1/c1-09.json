@@ -1,0 +1,433 @@
+{
+  "id": "c1-09",
+  "course": "advanced",
+  "level": "C1",
+  "number": 9,
+  "title": "Table for Two",
+  "subtitle": "Love & relationships · Real life: at a restaurant",
+  "language": "The unreal past (I wish, if only, it's time, would rather, as if) · past modals of deduction",
+  "vocabulary": "Relationships · eating out",
+  "realLife": "Booking a table · ordering with dietary requirements · sending a dish back · the bill and the tip",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Express wishes, regrets and preferences with the unreal past (I wish I'd…, I'd rather you didn't…).",
+    "Speculate about the past (She must have…, He can't have…).",
+    "Book a table by phone and order with dietary requirements.",
+    "Deal with problems: a wrong order, a cold dish, a mistake on the bill — and tip appropriately.",
+    "Explain a talk on desire in long relationships and a scene from a romantic film."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": ["vocab-1", "vocab-2", "grammar-1", "grammar-2", "pron-1", "ex-1", "ex-2", "ex-3", "ex-4", "ex-5"]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": ["reading-1", "explain-1", "explain-2", "speaking-1"]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": ["dialogue-1", "text-1", "roleplay-1", "roleplay-2", "text-2", "writing-1", "tips-1", "media-1", "homework-1"]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Relationships",
+      "items": [
+        { "term": "hit it off / click", "gloss": "like each other immediately", "example": "" },
+        { "term": "have a lot in common", "gloss": "share many interests", "example": "" },
+        { "term": "opposites attract", "gloss": "very different people are drawn to each other", "example": "" },
+        { "term": "ask someone out", "gloss": "invite someone out romantically", "example": "" },
+        { "term": "go on a date", "gloss": "go out romantically", "example": "" },
+        { "term": "a blind date", "gloss": "a date with someone you've never met", "example": "" },
+        { "term": "a dating app", "gloss": "an app for meeting partners", "example": "" },
+        { "term": "swipe right", "gloss": "say 'yes' to someone on an app", "example": "" },
+        { "term": "be head over heels (in love)", "gloss": "be completely in love", "example": "" },
+        { "term": "settle down", "gloss": "start a stable life (a partner, a home)", "example": "" },
+        { "term": "drift apart", "gloss": "slowly become less close", "example": "" },
+        { "term": "break up / split up", "gloss": "end a relationship", "example": "" },
+        { "term": "get back together", "gloss": "start the relationship again", "example": "" },
+        { "term": "make up (after an argument)", "gloss": "become friends again", "example": "" },
+        { "term": "take someone for granted", "gloss": "not appreciate them", "example": "" },
+        { "term": "a bid for connection", "gloss": "a small attempt to get attention or affection", "example": "" },
+        { "term": "turn towards / turn away", "gloss": "respond with interest / ignore", "example": "" }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Eating out",
+      "items": [
+        { "term": "book a table", "gloss": "reserve a table", "example": "" },
+        { "term": "a reservation for two at eight", "gloss": "a table for two people at 8 o'clock", "example": "" },
+        { "term": "We're fully booked.", "gloss": "there are no free tables", "example": "" },
+        { "term": "a starter (UK) / appetizer (US)", "gloss": "the small first dish", "example": "" },
+        { "term": "a main course (UK) / entrée (US)", "gloss": "the main dish", "example": "" },
+        { "term": "What would you recommend?", "gloss": "asking for advice", "example": "" },
+        { "term": "What's today's special?", "gloss": "the dish they only offer today", "example": "" },
+        { "term": "I'm allergic to…", "gloss": "saying what you can't eat", "example": "" },
+        { "term": "vegetarian", "gloss": "no meat", "example": "" },
+        { "term": "gluten-free", "gloss": "no wheat gluten", "example": "" },
+        { "term": "dairy-free", "gloss": "no milk products", "example": "" },
+        { "term": "Does this contain…?", "gloss": "asking about ingredients", "example": "" },
+        { "term": "Could I have it without…?", "gloss": "asking them to leave something out", "example": "" },
+        { "term": "rare · medium · well done", "gloss": "how a steak is cooked", "example": "" },
+        { "term": "still or sparkling?", "gloss": "water without / with bubbles", "example": "" },
+        { "term": "tap water", "gloss": "free water from the tap", "example": "" },
+        { "term": "It's undercooked / overcooked / a bit cold.", "gloss": "not cooked enough / cooked too long / not hot enough", "example": "" },
+        { "term": "send something back", "gloss": "return a dish to the kitchen", "example": "" },
+        { "term": "the bill (UK) / the check (US)", "gloss": "what you pay at the end", "example": "" },
+        { "term": "split the bill", "gloss": "pay half each", "example": "" },
+        { "term": "It's on me.", "gloss": "I'm paying", "example": "" },
+        { "term": "a service charge", "gloss": "an amount for service added to the bill", "example": "" },
+        { "term": "a tip / gratuity", "gloss": "extra money you leave for the staff", "example": "" }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "The unreal past",
+      "body": "After these expressions, a past tense doesn't refer to the past — it shows that something is unreal or wanted.\n\n| Expression | Present / future (unreal) | Past (regret) |\n|---|---|---|\n| I wish / If only | I wish you were here. · If only I knew her number. | I wish I'd said yes. · If only we hadn't argued. |\n| wish + would | I wish you would stop checking your phone at dinner. (annoyance with someone else's behaviour) | — |\n| It's (high / about) time | It's time we booked a table. · It's high time you told her. | — |\n| would rather + another person | I'd rather you didn't invite him. | I'd rather you hadn't told her. |\n| as if / as though | He talks as if he were a food critic. (he isn't) | She looked as if she'd seen a ghost. |\n| suppose / imagine | Suppose we went to Paris for our anniversary? | — |\n\n**Watch out:** *wish + would* is for other people's behaviour. For yourself, use *could*: I wish I could cook. (NOT *I wish I would cook*)."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Past modals of deduction",
+      "body": "| How sure? | Form | Example |\n|---|---|---|\n| almost certain: yes | must have + pp | He must have forgotten our anniversary — look at his face! |\n| possible | may / might / could have + pp | She might have missed the bus. |\n| almost certain: no | can't / couldn't have + pp | They can't have broken up — I saw them together yesterday! |\n| criticism / regret | should / shouldn't have + pp | You should have booked a table. |\n| unnecessary (but it happened) | needn't have + pp | We needn't have rushed — the restaurant was empty. |"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Emotion, sarcasm and weak forms",
+      "body": "Stress shows emotion: I wish you'd TOLD me. (reproach) · Oh, GREAT. That's JUST what I needed. (sarcasm: exaggerated stress + flat, falling tone).\n\nWeak forms: in fast speech, *have* almost disappears: *must have* → \"musta\", *should have* → \"shoulda\", *could have* → \"coulda\", *wouldn't have* → \"wouldn'ta\". Understand them — but never write *should of*!"
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the correct form of the verb in brackets.",
+      "kind": "gap",
+      "items": [
+        { "n": 1, "prompt": "I wish I ___ (can) cook like my mum.", "answers": ["could"], "options": [], "model": "" },
+        { "n": 2, "prompt": "If only we ___ (not / argue) on our first date!", "answers": ["hadn't argued"], "options": [], "model": "" },
+        { "n": 3, "prompt": "I wish you ___ (stop) looking at your phone during dinner.", "answers": ["would stop"], "options": [], "model": "" },
+        { "n": 4, "prompt": "It's time we ___ (go) on holiday together.", "answers": ["went"], "options": [], "model": "" },
+        { "n": 5, "prompt": "I'd rather you ___ (not / tell) anyone about this.", "answers": ["didn't tell"], "options": [], "model": "" },
+        { "n": 6, "prompt": "He talks about her as if she ___ (be) perfect.", "answers": ["were / was"], "options": [], "model": "" },
+        { "n": 7, "prompt": "I'd rather you ___ (not / invite) my ex to the party last night.", "answers": ["hadn't invited"], "options": [], "model": "" },
+        { "n": 8, "prompt": "She wishes she ___ (meet) him ten years earlier.", "answers": ["had met"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Make a deduction about the past. Use must / might / can't have.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "Ana isn't answering her phone.", "answers": ["She must have switched it off.", "She might have left it at home."], "options": [], "model": "She must have switched it off / She might have left it at home." },
+        { "n": 2, "prompt": "Tom and Lisa aren't speaking to each other.", "answers": ["They must have had an argument."], "options": [], "model": "They must have had an argument." },
+        { "n": 3, "prompt": "He says he cooked this, but he can't even boil an egg!", "answers": ["He can't have cooked it himself."], "options": [], "model": "He can't have cooked it himself." },
+        { "n": 4, "prompt": "The restaurant is closed, but the website said it was open.", "answers": ["They might have changed their hours.", "The website must have been out of date."], "options": [], "model": "They might have changed their hours / The website must have been out of date." },
+        { "n": 5, "prompt": "She's smiling at her phone and blushing.", "answers": ["She must have got a message from someone she likes."], "options": [], "model": "She must have got a message from someone she likes." },
+        { "n": 6, "prompt": "We booked for nine, but they have us down for eight.", "answers": ["There must have been a misunderstanding.", "Someone must have written it down wrong."], "options": [], "model": "There must have been a misunderstanding / Someone must have written it down wrong." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with a word from the box.",
+      "kind": "gap",
+      "bank": ["hit", "settle", "drift", "granted", "heels", "make", "ask", "split", "common", "Dutch"],
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "They're completely head over ___ in love.", "answers": ["heels"], "options": [], "model": "" },
+        { "n": 2, "prompt": "We ___ it off immediately — we talked for hours.", "answers": ["hit"], "options": [], "model": "" },
+        { "n": 3, "prompt": "It's important not to take your partner for ___.", "answers": ["granted"], "options": [], "model": "" },
+        { "n": 4, "prompt": "After university, many friends ___ apart.", "answers": ["drift"], "options": [], "model": "" },
+        { "n": 5, "prompt": "He's 35 and finally wants to ___ down.", "answers": ["settle"], "options": [], "model": "" },
+        { "n": 6, "prompt": "They argue a lot, but they always ___ up the same day.", "answers": ["make"], "options": [], "model": "" },
+        { "n": 7, "prompt": "Are you going to ___ her out or not?", "answers": ["ask"], "options": [], "model": "" },
+        { "n": 8, "prompt": "We have so much in ___: music, books, travel.", "answers": ["common"], "options": [], "model": "" },
+        { "n": 9, "prompt": "They decided to ___ up after five years.", "answers": ["split"], "options": [], "model": "" },
+        { "n": 10, "prompt": "On a first date, do you pay, or go ___?", "answers": ["Dutch"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete the restaurant phrases.",
+      "kind": "gap",
+      "bank": ["fully booked", "recommend", "contain", "medium", "sparkling", "sent", "bill", "split", "service charge", "on me"],
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "I'm sorry, we're ___ tonight.", "answers": ["fully booked"], "options": [], "model": "" },
+        { "n": 2, "prompt": "What would you ___?", "answers": ["recommend"], "options": [], "model": "" },
+        { "n": 3, "prompt": "Does this dish ___ any nuts?", "answers": ["contain"], "options": [], "model": "" },
+        { "n": 4, "prompt": "How would you like your steak? — ___, please.", "answers": ["medium"], "options": [], "model": "" },
+        { "n": 5, "prompt": "Still or ___ water?", "answers": ["sparkling"], "options": [], "model": "" },
+        { "n": 6, "prompt": "My soup was cold, so I ___ it back.", "answers": ["sent"], "options": [], "model": "" },
+        { "n": 7, "prompt": "Could we have the ___, please?", "answers": ["bill"], "options": [], "model": "" },
+        { "n": 8, "prompt": "Shall we ___ the bill?", "answers": ["split"], "options": [], "model": "" },
+        { "n": 9, "prompt": "Is the ___ included?", "answers": ["service charge"], "options": [], "model": "" },
+        { "n": 10, "prompt": "Put your wallet away — it's ___!", "answers": ["on me"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–6 words).",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "I regret not telling him how I felt. WISH → I ___ him how I felt.", "answers": ["wish I had told"], "options": [], "model": "I wish I had told him how I felt." },
+        { "n": 2, "prompt": "It would be better if you didn't mention it to my parents. RATHER → I'd ___ it to my parents.", "answers": ["rather you didn't mention"], "options": [], "model": "I'd rather you didn't mention it to my parents." },
+        { "n": 3, "prompt": "You really should book a table now. TIME → It's ___ a table.", "answers": ["high time you booked", "time you booked"], "options": [], "model": "It's (high) time you booked a table." },
+        { "n": 4, "prompt": "I'm sure he forgot our anniversary. MUST → He ___ our anniversary.", "answers": ["must have forgotten"], "options": [], "model": "He must have forgotten our anniversary." },
+        { "n": 5, "prompt": "It's impossible that she saw us — she was in Paris. CAN'T → She ___ us — she was in Paris.", "answers": ["can't have seen"], "options": [], "model": "She can't have seen us — she was in Paris." },
+        { "n": 6, "prompt": "It wasn't necessary to bring wine, but we did. NEEDN'T → We ___ wine.", "answers": ["needn't have brought"], "options": [], "model": "We needn't have brought wine." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The Small Moments That Make or Break Us",
+      "body": "In the 1970s, a young mathematician-turned-psychologist named John Gottman began inviting couples into a laboratory at the University of Washington, later nicknamed \"the Love Lab\". He filmed them, measured their heart rates and watched them talk about their days, their disagreements and their dreams. Over the following decades, he and his colleagues studied thousands of couples and claimed to be able to predict, with remarkable accuracy, which of them would still be together years later.\n\nOne of his best-known findings concerns something so ordinary that most of us never notice it. Gottman called it a \"bid for connection\": any attempt by one partner to get the other's attention, interest or affection. A bid can be as small as \"Look at that bird!\" or a sigh while reading the news. The other person can respond in one of three ways. They can turn towards the bid (\"Wow, what kind is it?\"), turn away from it — ignoring it, often without meaning to — or turn against it (\"Can't you see I'm busy?\").\n\nIn a study of newlyweds, Gottman's team observed how often couples turned towards each other's bids, and then followed up six years later. The couples who were still married had turned towards each other's bids 86 per cent of the time. Those who had divorced had done so only 33 per cent of the time. What mattered, it seems, was not grand romantic gestures, but thousands of tiny moments of attention.\n\nGottman is equally well known for identifying what he called the \"Four Horsemen\": four patterns of communication that predict the end of a relationship. They are criticism (attacking your partner's character rather than their behaviour), contempt (mockery, sarcasm, eye-rolling), defensiveness (refusing to take responsibility) and stonewalling (shutting down and withdrawing). Of the four, contempt was the most dangerous. Happy couples argued too — sometimes passionately — but they kept a high ratio of positive to negative interactions, roughly five to one during conflict: a joke, a touch, a moment of agreement for every complaint.\n\nIf small moments can break a relationship, can they also build one? That was the question behind a different, now famous experiment. In 1997, the psychologist Arthur Aron and his colleagues published a study in which pairs of strangers took turns asking each other thirty-six questions that became gradually more personal, from \"Given the choice of anyone in the world, whom would you want as a dinner guest?\" to questions about their families and their deepest fears. Many pairs reported feeling surprisingly close by the end. Almost two decades later, a writer described trying the questions on a date — followed by four minutes of silent eye contact — in a newspaper essay that went viral. She and her date, she wrote, had fallen in love.\n\nIt would be easy to turn all this into a formula, and many self-help books have tried. But researchers are usually careful to point out that the questions don't \"cause\" love, and that no ratio guarantees a happy ending. What the studies seem to show is something less magical and more useful: intimacy is built rather than found, through curiosity, attention and the decision, again and again, to turn towards the person in front of you.\n\nWhich might be worth remembering the next time you're sitting across a restaurant table from someone you love — and your phone lights up.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "items": [
+          { "n": 1, "prompt": "What is a \"bid for connection\"? Give an example.", "answers": [], "options": [], "model": "Any attempt to get your partner's attention or affection, e.g. \"Look at that bird!\"" },
+          { "n": 2, "prompt": "Explain the difference between turning towards, away and against.", "answers": [], "options": [], "model": "Responding with interest / ignoring the bid / responding negatively." },
+          { "n": 3, "prompt": "What did the study of newlyweds find?", "answers": [], "options": [], "model": "Couples still married six years later had turned towards bids 86% of the time; divorced couples only 33%." },
+          { "n": 4, "prompt": "Which of the Four Horsemen is the most dangerous, and what does it look like?", "answers": [], "options": [], "model": "Contempt: mockery, sarcasm, eye-rolling." },
+          { "n": 5, "prompt": "What did happy couples do during arguments?", "answers": [], "options": [], "model": "They kept about five positive interactions for every negative one." },
+          { "n": 6, "prompt": "What happened in Aron's experiment?", "answers": [], "options": [], "model": "Strangers asked each other 36 increasingly personal questions, and many felt surprisingly close afterwards." },
+          { "n": 7, "prompt": "What's the writer's attitude to these findings?", "answers": [], "options": [], "model": "Cautious: there's no magic formula, but intimacy is built through attention and turning towards each other." },
+          { "n": 8, "prompt": "What is the last sentence suggesting?", "answers": [], "options": [], "model": "Don't check your phone — turn towards the person you're with." }
+        ],
+        "grading": "teacher"
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Esther Perel · The secret to desire in a long-term relationship (TED)",
+      "body": "A famous couples therapist asks a difficult question: why does desire so often fade in relationships where people really love each other? About 19 min.\n\n**Before you watch**\n- What keeps a long relationship interesting?\n- Do you think love and desire are the same thing?\n\n**While you watch**\n- What two basic human needs does she say are in tension?\n- When do people say they feel most drawn to their partner?\n- Which image or metaphor does she use about fire?\n\n**Explain it in your own words**\n1. Explain her main idea in 90 seconds.\n2. Do you agree that some distance can be good for a relationship? Give examples.\n3. Connect her talk with Gottman's \"bids\" from the reading: do they agree or disagree?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · Before Sunrise (1995) · the \"phone call\" in the café",
+      "body": "An American man and a French woman meet on a train and decide to spend one night walking around Vienna before his flight home. In this scene, sitting in a café, they pretend to phone their friends to talk about each other. About 4 min.\n\n**Before you watch**\n- Have you ever said something important by pretending it was a joke?\n\n**While you watch**\n- Who do they \"call\", and what do they say about each other?\n- What do they reveal that they couldn't say directly?\n\n**Explain it in your own words**\n1. Retell the scene as if you were one of the \"friends\" on the phone.\n2. Why do you think they use this game instead of speaking directly?\n3. Describe the scene using the unreal past and past deduction (She wishes…, He must have…)."
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- Are dating apps good or bad for love?\n- What's the most romantic restaurant you've been to? Is a restaurant a good place for a first date?\n- Do you notice \"bids for connection\" in your relationships with friends and family?\n- Who should pay on a first date? Has this changed in your lifetime?\n- Try it: ask each other five of the 36 questions (your teacher has a list)."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "An anniversary dinner",
+      "setting": "Valeria wants to take Daniel out for their anniversary in Chicago. First she calls the restaurant; then, on the night, there are a couple of problems.",
+      "lines": [
+        { "speaker": "Sam", "text": "Good afternoon, Luca's Trattoria, Sam speaking." },
+        { "speaker": "Valeria", "text": "Hi, I'd like to book a table for two for Saturday evening, around eight, if possible." },
+        { "speaker": "Sam", "text": "Let me check… I'm afraid we're fully booked at eight. I could do seven fifteen or nine thirty." },
+        { "speaker": "Valeria", "text": "Nine thirty's a bit late. Seven fifteen, then. Would it be possible to have a table by the window? It's our anniversary." },
+        { "speaker": "Sam", "text": "Congratulations! I'll make a note — I can't promise, but we'll do our best. Any dietary requirements?" },
+        { "speaker": "Valeria", "text": "Yes — my partner has a severe nut allergy." },
+        { "speaker": "Sam", "text": "Noted. Please remind your server when you arrive. Could I have a name and a phone number?" },
+        { "note": "Saturday evening…" },
+        { "speaker": "Waiter", "text": "Are you ready to order?" },
+        { "speaker": "Valeria", "text": "Almost. Could you tell me if the pesto contains pine nuts? My partner's allergic." },
+        { "speaker": "Waiter", "text": "It does, yes. But the chef can make the pasta with a tomato and basil sauce instead." },
+        { "speaker": "Daniel", "text": "Perfect, I'll have that, please." },
+        { "speaker": "Valeria", "text": "And I'll have the ribeye, medium-rare, please." },
+        { "note": "Twenty minutes later…" },
+        { "speaker": "Valeria", "text": "Excuse me — sorry to bother you. I'm afraid this steak is quite well done, and I asked for medium-rare." },
+        { "speaker": "Waiter", "text": "Oh, I'm so sorry about that. I'll take it back to the kitchen and have another one made right away." },
+        { "speaker": "Valeria", "text": "Thank you. And could you double-check there are no nuts in my partner's dish? He says it tastes a little different." },
+        { "speaker": "Waiter", "text": "Of course — I'll check with the chef personally." },
+        { "note": "A few minutes later…" },
+        { "speaker": "Waiter", "text": "The chef confirms it's completely nut-free; it's just a different olive oil. And here's your new steak. Dessert's on the house tonight, to apologise for the wait." },
+        { "speaker": "Valeria", "text": "That's very kind, thank you." },
+        { "note": "At the end of the meal…" },
+        { "speaker": "Daniel", "text": "Could we have the check, please?" },
+        { "speaker": "Waiter", "text": "Here you go. No rush." },
+        { "speaker": "Daniel", "text": "Sorry, I think there's a mistake — we've been charged for three glasses of wine, but we only had two." },
+        { "speaker": "Waiter", "text": "You're right, I apologise. I'll correct that straight away." },
+        { "speaker": "Valeria", "text": "Thanks. And is the tip included?" },
+        { "speaker": "Waiter", "text": "No, it isn't." },
+        { "speaker": "Valeria", "text": "OK. We'll add twenty per cent — the service has been great, especially tonight." }
+      ],
+      "notice": "How Valeria books with a special request, mentions the allergy twice (on the phone and at the table), sends a dish back politely (I'm afraid… and I asked for…), how they check the bill, and how she asks about the tip.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · At a restaurant",
+      "body": "**Booking**\n- I'd like to book a table for four on Friday at eight.\n- Do you have anything a bit earlier / later?\n- Could we have a table by the window / outside?\n- It's a special occasion — it's our anniversary.\n\n**Ordering**\n- Could we have a few more minutes?\n- What would you recommend?\n- I'll have… / Could I get…? (US)\n- Could I have it without…? / Could I have the sauce on the side?\n\n**Allergies & diets**\n- I'm allergic to nuts — it's quite serious.\n- Does this contain…?\n- Is this suitable for vegetarians / coeliacs?\n- Could you check with the chef, please?\n\n**Problems**\n- Excuse me, I'm afraid this isn't what I ordered.\n- This is a bit cold / undercooked / too salty.\n- We've been waiting for forty minutes — is everything OK?\n- Could you take it back, please?\n\n**The bill**\n- Could we have the bill (UK) / the check (US), please?\n- I think there's a mistake on the bill.\n- Is service included?\n- Could we pay separately? / Let's split it.\n\n**Compliments**\n- Everything was delicious. Please give our compliments to the chef.\n- The service was excellent.\n- We'll definitely be back."
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Birthday dinner in London",
+      "situation": "You're at a smart restaurant in London with your partner for your birthday. You have a reservation for 8:00. Your partner is vegetarian.",
+      "you": "The customer. You want everything to be perfect.",
+      "goals": [
+        "Get your table and order, including a vegetarian dish and a bottle of wine.",
+        "Solve two problems politely but firmly.",
+        "Check the bill, ask about service and pay."
+      ],
+      "moves": ["I have a reservation under…", "Does this contain…?", "I'm afraid this isn't what I ordered", "Could you take it back, please?", "Is service included?", "Could we have the bill, please?"],
+      "swap": "Now you're the waiter. Your teacher is a customer who changes his mind about everything.",
+      "secret": {
+        "them": "First the host, then the waiter, then the manager. It's a very busy night.",
+        "twists": [
+          "(Host) \"I'm sorry, I don't have a reservation under that name.\" She must solve it: show her confirmation, spell her name.",
+          "(Waiter) The wine she ordered is out of stock — \"but this one is very similar\" (it's twice the price).",
+          "(Waiter) The vegetarian risotto arrives with bacon on top.",
+          "(Bill) A 12.5% service charge has been added, AND the card machine asks for a tip."
+        ],
+        "check": [
+          "Solve the reservation problem calmly (spell, show the confirmation).",
+          "Send the dish back clearly, explaining the dietary problem.",
+          "Notice the \"double tip\" and ask about it."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "A table for twelve",
+      "situation": "You want to book a table for 12 people for a friend's farewell dinner on Friday at 8:30.",
+      "you": "The organiser.",
+      "goals": [
+        "Book the table and ask about a set menu, prices and a deposit.",
+        "Mention two dietary requirements and a birthday cake.",
+        "Confirm all the details."
+      ],
+      "moves": ["I'd like to book a table for…", "Do you have a set menu?", "Is there a deposit?", "Sorry, what's a cakeage fee?", "Just to confirm…", "Could you email me the details?"],
+      "swap": "",
+      "secret": {
+        "them": "The restaurant manager. Groups over ten must pay a deposit, choose a set menu and leave by 10:30.",
+        "twists": [
+          "Friday at 8:30 isn't available: only 6:30, or Saturday.",
+          "\"There's a cakeage fee of $5 per person if you bring your own cake.\""
+        ],
+        "check": [
+          "Negotiate the time and the conditions.",
+          "Ask what jargon means (cakeage, set menu, deposit).",
+          "Read back all the booking details."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Order like a local",
+      "body": "Find a real restaurant menu online in English — from New York, London or a city you'd like to visit.\n\n1. Read the menu and look up every word you don't know (dishes and cooking methods).\n2. Plan a dinner for two: one of you is vegetarian; the other is allergic to shellfish.\n3. Your teacher is the waiter: order, ask questions about three dishes and deal with one problem.\n4. Calculate the bill with tax and tip (US) or service (UK).\n\n**Deliverable:** Your annotated menu + the final bill, with the tip calculated."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Restaurant review (220–260 words)",
+      "body": "Write a review of a restaurant for a website or magazine. Describe the atmosphere, the food and the service, mention any problems and how they were handled, and give a clear verdict. Use the unreal past at least once.",
+      "model": "Luca's Trattoria: a small mistake, a big recovery. ★★★★½ Tucked away on a quiet street in Lincoln Park, Luca's Trattoria is the kind of place you wish you'd discovered years ago. With its candlelit tables, exposed brick and soft jazz, it's ideal for a special occasion — which is exactly why we chose it for our anniversary. The menu is short but well chosen, focusing on fresh pasta and grilled meat. My partner, who has a severe nut allergy, was impressed by how seriously the staff took it: our waiter checked every ingredient, and the chef adapted the pesto pasta without hesitation. The result — tagliatelle in a rich tomato and basil sauce — was simple and delicious. Not everything was perfect. My ribeye, ordered medium-rare, arrived well done, and later we found an extra glass of wine on the bill. However, what could have spoiled the evening ended up being one of its highlights. The steak was replaced within ten minutes, the bill was corrected without any fuss, and the waiter brought us a complimentary tiramisu — easily the best I've ever tasted. Prices are on the high side (around $70 per person with wine), but you're paying for quality and, above all, for service that turns mistakes into memories. Verdict: if only every restaurant handled problems this gracefully. Book ahead, ask for a table by the window and save room for dessert."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- The person who serves you is a waiter / waitress / server. You order your food.\n- What you pay at the end is the bill (UK) / the check (US).\n- A tip: in the US, 18–20% is standard for table service; in the UK, first check whether service is already included.\n- *Entrée* = main course in the US, but a starter in France!\n- When you can't eat any more, say *I'm full* (\"I'm satisfied\" sounds strange at the table).\n- English has no exact equivalent of *¡Provecho!*: waiters say *Enjoy (your meal)!*"
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        { "kind": "yt", "title": "", "query": "Esther Perel the secret to desire in a long-term relationship TED", "note": "The talk from Session B, to shadow at home." },
+        { "kind": "yt", "title": "", "query": "36 questions to fall in love experiment", "note": "Videos of people trying Aron's 36 questions." },
+        { "kind": "yt", "title": "", "query": "ordering at a restaurant American English conversation", "note": "Listening practice: real restaurant conversations." },
+        { "kind": "movie", "title": "Before Sunset (2004)", "note": "Nine years later, Jesse and Céline meet again in Paris — and have only one afternoon. Pure conversation." },
+        { "kind": "movie", "title": "Marriage Story (2019)", "note": "A painful, brilliant film about a divorce: watch communication break down (the Four Horsemen in action)." },
+        { "kind": "series", "title": "Modern Love (season 1)", "note": "Stories based on the famous newspaper column about love." },
+        { "kind": "book", "title": "John Gottman, The Seven Principles for Making Marriage Work (1999)", "note": "Gottman's research in a practical, readable book." }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch the whole of Before Sunrise. Prepare a 2-minute explanation of how their conversation changes during the night.",
+        "Shadowing: the café scene (1 min) — one of you is Jesse, the other Céline.",
+        "Complete Order like a local and write the restaurant review.",
+        "Anki: 15 cards.",
+        "Relationship challenge: notice three \"bids\" this week — and turn towards them!"
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she uses the \"unreal past\" (I wish you were here, It's time we booked, I'd rather you didn't, as if he were…) and deduces or criticises the past (must have, can't have, should have, needn't have).\n\n**Watch before class (for you):** YouTube: “unreal past wish if only it's time would rather as if”. One rule for many structures.\n\n**Before Saturday**\n- ☐ Prepare 5 prompts from her real life for I wish… / If only… / It's time…\n- ☐ Prepare a mysterious scene for the detective game: A couple at a restaurant. She leaves in tears; he's holding a ring.\n- ☐ Session C props: a menu, a bill, your twist cards (a dish with nuts, the wrong bill).\n\n### 1 · The language, for you\nThe \"unreal past\": after these expressions, a past form doesn't mean past time; it means unreal or wanted. It's the same logic as the second conditional.\n\n**The great bridge:** where Spanish uses the subjunctive, English uses the past:\n- \"Ojalá estuvieras aquí\" = *I wish you were here.*\n- \"Ya es hora de que reservemos\" = *It's time we booked.*\n- \"Preferiría que no lo invitaras\" = *I'd rather you didn't invite him.*\n- \"Como si fuera crítico\" = *as if he were a critic.*\n\n**Key traps:**\n- *wish + would* is only for other people's behaviour: *I wish you would stop…* For yourself, use *could*: *I wish I could cook.*\n- *I'd rather not* (yourself) vs. *I'd rather you didn't* (another person).\n- *as if he were* = he isn't. *It looks as if it's going to rain* = it's possible.\n\n**Past modals of deduction** (a review of B2, Unit 5): *must have, might have, can't have* + participle; *should have* = criticism; *needn't have* = it happened, but it wasn't necessary.\n\n**👂 Why it \"sounds wrong\"**\n- *I wish you would be here* ✗ → *I wish you were here.*\n- *I wish I would know* ✗ → *I wish I knew.*\n- *It's time we book a table* → *It's time we booked.*\n- *I'd rather you don't invite him* → *I'd rather you didn't invite him.*\n- *He must have forget* ✗ → *He must have forgotten.*\n\n### 2 · How to teach it (Session A, step by step)\n1. **Three things you'd change about today (3 min):** *I wish it weren't raining. I wish you would stop checking your phone at dinner! It's time we booked our holiday.*\n2. **The unreal past (25 min).** Board:\n   - Ojalá estuvieras aquí → *I wish you were here.*\n   - Ya es hora de que reservemos → *It's time we booked.*\n   - Preferiría que no lo invitaras → *I'd rather you didn't invite him.*\n   - Como si fuera… → *as if he were…*\n   - Spanish subjunctive (unreal) → English past\n\n**❓ Concept-check questions**\n- *I wish you were here*: are you here? → No.\n- *It's time we booked a table*: have we booked? → No, and we should have already.\n- *I'd rather you didn't invite him*: do I want him to come? → No.\n- *He talks as if he were a food critic*: is he a critic? → No.\n\n3. **Ex. 1.** She completes *I wish…, If only…, It's time…* about her real life.\n4. **The detective game (20 min).** You describe your mysterious scene; she deduces what happened with past modals. Then Ex. 2.\n\n### 3 · Sessions B and C: what matters\n- **Sarcasm and weak forms:** *shoulda, coulda, musta* appear constantly in films. She should recognise them, but write *should have*.\n- **Session C, Birthday dinner in London:** dietary requirements, sending a dish back, the bill and the tip. Your twists: the dish has nuts; the bill is wrong.\n\n### 4 · If she asks…\n- **I wish I was or were?** Both are used; *were* is more formal.\n- **It's time to go or It's time we went?** *It's time to go* is neutral. *It's time we went* adds urgency or criticism: we should already have gone.\n- **As if he were or as if he was?** *Were* is more formal; both are common.\n- **How much do you tip?** In the US, usually 18–20 % in restaurants. In the UK, around 10–12.5 %, and many restaurants already add a service charge, so check the bill.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Love stories: how did her grandparents (or a couple she admires) meet?" },
+          { "min": 15, "activity": "Vocabulary", "notes": "Relationships. Ex. 3." },
+          { "min": 25, "activity": "Unreal past", "notes": "Table + Ex. 1. Game: she completes I wish…, If only…, It's time… about her real life." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 20, "activity": "Past deduction", "notes": "Ex. 2 + the detective game: you describe a mysterious scene and she deduces what happened." },
+          { "min": 15, "activity": "Pronunciation", "notes": "Sarcasm and weak forms (shoulda, coulda)." },
+          { "min": 25, "activity": "Use of English", "notes": "Ex. 4 (restaurant) and Ex. 5." }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up 4/3/2", "notes": "A first date story (real or invented): 4, 3 and 2 minutes." },
+          { "min": 30, "activity": "Reading", "notes": "The Small Moments That Make or Break Us: gist, questions and opinion." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 30, "activity": "Watch & Explain · TED", "notes": "Esther Perel (19 min; in class up to minute 12, the rest at home) + a 90-second explanation." },
+          { "min": 25, "activity": "Watch & Explain · film", "notes": "The café scene from Before Sunrise + retell." },
+          { "min": 15, "activity": "Discussion", "notes": "Questions + 5 of Aron's 36 questions." }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Describe a dish without saying its name; the other person guesses." },
+          { "min": 15, "activity": "Model dialogue", "notes": "Read it aloud (three roles), notice, then cover it and rebuild it." },
+          { "min": 15, "activity": "Useful language", "notes": "Quick restaurant situations." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 35, "activity": "Role-plays", "notes": "Birthday dinner in London (with twists) + A table for twelve (by phone)." },
+          { "min": 20, "activity": "Real-world task", "notes": "A real menu + working out the bill with the tip." },
+          { "min": 15, "activity": "Feedback", "notes": "3 things that worked + 3 upgrades. Plan the review." }
+        ]
+      }
+    ],
+    "notes": "**A \"couples\" unit (handle with care!).** This unit is about love and relationships… and you two are a couple. Keep it light and fun. The reading and the 36 questions can lead to very personal conversations — great, but she decides how personal. And no using the \"Four Horsemen\" to win arguments. 😉\n\n**The 36 questions (a selection for class).** Use some of the early ones, which are light: who she would invite to dinner if she could choose anyone in the world; whether she would like to be famous, and for what; what her \"perfect day\" would look like; what she feels most grateful for; which new ability she would like to wake up with tomorrow. (She should phrase the questions in English herself.)\n\n**Errors you will hear**\n- *I wish you would be here* → *I wish you were here.*\n- *I wish I would know* → *I wish I knew.*\n- *He must have forget* → *must have forgotten.*\n- *should of* in writing → *should have.*\n\n**An \"English date\" idea.** Go to a real restaurant (or cook at home) and do the whole evening in English: booking, ordering, complaining (gently!) and tipping.\n\n**Online version.** Order a \"takeaway\" by phone: you're the restaurant; she orders for both of you, with special requirements.\n\n**Watch & Explain: what her explanation should include** (in her own words, not copied phrases).\n\n*Esther Perel (TED):* Main question: why does desire often fade in long-term relationships, even when couples love each other? There's a tension between two needs: security, closeness and predictability (which love seeks) and adventure, novelty and mystery (which desire needs) — \"fire needs air\". Desire needs some space and separateness; love wants to reduce the distance. It's a paradox to manage, not a problem to solve. People feel most drawn to their partner when they've been apart and reunite, when they see the partner in their element (confident, admired by others), and when there's surprise, humour and play. Couples who keep desire alive make room for imagination, play and each partner's individuality.\n\n*Before Sunrise (1995):* Jesse (Ethan Hawke), an American, and Céline (Julie Delpy), who is French, meet on a train; he persuades her to get off in Vienna and spend the night walking around with him until his flight the next morning. In the café, they play a game: each pretends to call a friend (using their hand as a phone) and describes the stranger they've just met. Through the game, they confess their attraction and feelings — things that would feel too risky to say directly — with humour and vulnerability. The game is a \"bid for connection\" and a safe way to take an emotional risk: both are clearly falling for each other."
+  }
+}

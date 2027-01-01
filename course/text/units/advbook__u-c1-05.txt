@@ -1,0 +1,487 @@
+
+
+
+
+
+                            UNIT 5
+                 C1
+                            Talking to Machines
+                5           Technology & AI · Real life: calling to block a stolen card
+
+              IN THIS UNIT YOU WILL…
+              ✓ Report information with passive structures (AI is    ✓ Get through an automated phone menu to a real
+                 expected to…, The hackers are thought to have…).      person.
+              ✓ Use causatives to talk about services and bad        ✓ Spell names, read codes and pass security checks
+                 experiences (I had my card blocked / my wallet        on the phone.
+                 stolen).                                            ✓ Report a stolen card, stop fraudulent payments
+                                                                       and arrange a replacement.
+
+               SESSION A     Learn                                                        Vocabulary, grammar & pronunciation
+
+
+📖 Vocabulary
+Technology & AI
+ machine learning · train a model (on data)             teach a system with examples
+ an algorithm · a data set                              a set of rules a computer follows · a collection of data
+ a chatbot · a voice assistant                          a program that chats with you in writing · software you talk to (Siri,
+                                                        Alexa…)
+         automate · automation                          make a machine do it · the use of machines instead of people
+         bias · biased                                  an unfair preference built into a system
+         a glitch / a bug                               a small error
+         cutting-edge / state-of-the-art                the most advanced
+         user-friendly                                  easy to use
+         obsolete                                       out of date, no longer used
+         a data breach                                  when private data is stolen or leaked
+         the Turing test                                a test of whether a machine can pass as human
+
+
+
+
+Saturday English · Advanced · Student's Book                                                                                     66
+Phone language
+ Press 1 for… · Please hold. · Your call is        automated messages
+ important to us.
+ I've been on hold for 20 minutes.                 waiting
+ Can I speak to an agent / a real person?          asking for a human instead of the machine
+ You're breaking up. / You're cutting out.         bad connection
+ Could you spell that, please?                     asking someone to say the letters one by one
+ I'll put you through (to…).                       I'll connect you
+ Hang on a second. / Bear with me.                 please wait a moment
+ hang up · call back · get cut off                 end the call · phone again · lose the connection
+ verify your identity · security questions         prove who you are · questions only you can answer
+ a one-time passcode (OTP)                         a code sent by text message
+ block / freeze / cancel a card                    stop it from being used
+ a replacement card · expedited / express          a new card to replace the old one · faster (often paid) delivery
+ delivery
+
+🧩 Grammar
+  Passive reporting structures
+  Use them to report what people say, think or believe — without saying who. They're typical of the news,
+  science and formal English.
+    Structure                                               Example
+    It + is/was + said / thought / believed / reported +    It is said that the first chatbot was created in the 1960s.
+    that…
+    Subject + is said / expected… + to + infinitive         AI is expected to change millions of jobs.
+    … + to be + -ing (in progress)                          The company is believed to be developing a new
+                                                            assistant.
+    … + to have + past participle (earlier)                 The hackers are thought to have stolen two million
+                                                            passwords.
+    There + is/are said… + to be                            There are thought to be millions of fake accounts.
+  Common verbs: say, think, believe, report, claim, expect, consider, know, estimate, allege.
+  Note: It is said that… is the English equivalent of the impersonal se in se dice que…
+
+  Have / get something done
+  Use it when someone else does something for you — usually a service:
+     I had my card blocked immediately. (the bank blocked it)
+     You need to get your phone repaired. · We're having the system updated next week.
+     Also for bad experiences: I had my wallet stolen on the subway. (= someone stole it)
+     Get is more informal than have: I got my hair cut.
+  Pattern: have / get + object + past participle.
+
+
+
+
+Saturday English · Advanced · Student's Book                                                                              67
+🔊 Pronunciation
+   Spelling and codes on the phone
+   The NATO alphabet (learn it by heart!): Alpha · Bravo · Charlie · Delta · Echo · Foxtrot · Golf · Hotel · India
+   · Juliett · Kilo · Lima · Mike · November · Oscar · Papa · Quebec · Romeo · Sierra · Tango · Uniform · Victor
+   · Whiskey · X-ray · Yankee · Zulu.
+   Traps for Spanish speakers: A = /eɪ/ ("ei"), E = /iː/ (like Spanish "i"), I = /aɪ/ ("ai"), G = /dʒiː/ vs J =
+   /dʒeɪ/, R = /ɑː/, Y = /waɪ/.
+   Emails: @ = at · . = dot · _ = underscore · - = hyphen / dash · all lowercase.
+   Numbers: read codes in small groups, and 0 = zero (US) / oh (UK); 55 = double five.
+
+✏️ Language practice
+    1   Rewrite using a passive reporting structure. Start with the words in brackets.
+     1. People say that the first chatbot was developed in the 1960s. (The first chatbot…)
+
+    2. Experts expect that AI will transform customer service. (AI…)
+
+    3. People believe that the company is testing a new voice assistant. (The company…)
+
+    4. The police think that the hackers stole thousands of card numbers. (The hackers…)
+
+    5. They report that there are millions of fake accounts. (There…)
+
+    6. Everybody knows he is an expert in cybersecurity. (He…)
+
+
+
+
+Saturday English · Advanced · Student's Book                                                                         68
+    2 Use have / get + object + past participle.
+     1. The bank blocked my card for me. → I                      .
+
+    2. A technician is going to repair my laptop tomorrow. → I'm                         tomorrow.
+
+    3. Someone hacked my email account last year. → I                          last year.
+
+    4. You should ask someone to check your phone settings. → You should                                .
+
+    5. They're going to send me a new card by express delivery. → I'm going to                              by express
+       delivery.
+
+    6. A professional translated the contract for us. → We                      .
+
+
+
+    3 Read these aloud as you would on the phone. Use the NATO alphabet for the letters.
+    1. Surname: GUTIÉRREZ
+    2. Postcode: SW1A 1AA
+    3. Booking reference: QX7-B9V
+    4. Email: v.rios_88@mail.com
+    5. Phone: +52 33 1550 0907
+    6. Your own name, email and phone number
+
+    4 Complete with a word from the box.
+    hold       breaking       through          bear   spell   cut off   hang        obsolete   glitch       biased
+    1. I've been on              for forty minutes!
+    2. Sorry, you're              up — I can only hear every other word.
+    3. Please              with me while I check your account.
+    4. Could you               your surname for me?
+    5. One moment, I'll put you               to the fraud department.
+    6. We got              in the middle of the conversation.
+    7. Please don't              up — your call will be answered shortly.
+    8. A             in the app charged some customers twice.
+    9. The hiring algorithm turned out to be               against women.
+   10. Fax machines are almost                 now.
+
+
+
+
+Saturday English · Advanced · Student's Book                                                                             69
+    5 Key word transformations. Use the word in bold (3–6 words).
+     1. People think the hackers are based abroad. THOUGHT → The hackers                  based abroad.
+
+    2. Someone stole my phone on the bus. HAD → I              on the bus.
+
+    3. It is believed that the company lost millions of records. BELIEVED → The company                millions
+       of records.
+
+    4. A technician is installing our new router tomorrow. HAVING → We              tomorrow.
+
+    5. Please wait while I check your details. BEAR → Please             while I check your details.
+
+    6. Experts estimate that there are millions of fake reviews online. ESTIMATED → There
+       millions of fake reviews online.
+
+
+
+
+Saturday English · Advanced · Student's Book                                                                      70
+    SESSION B         Understand                                                    Reading, TED talk & film
+
+
+📰 Reading
+   Is Anybody There?
+   In 1950, the British mathematician Alan Turing proposed a clever way to sidestep the question of
+   whether machines can think. Instead of defining "thinking", he suggested a game: a human judge
+   exchanges written messages with two hidden partners, one a person and the other a machine. If the
+   judge cannot reliably tell which is which, the machine can be said to have passed. Turing called it
+   "the imitation game"; the world now knows it as the Turing test.
+   For years, the test seemed safely theoretical. Then, in the mid-1960s, Joseph Weizenbaum, a
+   computer scientist at MIT, wrote a program called ELIZA. It imitated a psychotherapist by turning
+   users' statements into questions: type "I'm worried about my mother", and it might reply "Tell me
+   more about your family." ELIZA understood absolutely nothing. Yet Weizenbaum was startled to
+   discover how quickly people confided in it. His own secretary, who knew perfectly well how the
+   program worked, is reported to have asked him to leave the room so that she could talk to it in
+   private. The tendency to believe that a machine understands us, simply because it produces
+   plausible words, has been known ever since as "the ELIZA effect".
+   Fast-forward to 2018. At its annual developers' conference, Google played a recording of its new
+   system, Duplex, phoning a hair salon to book an appointment. The voice paused, said "mm-hmm"
+   and adjusted to the receptionist's questions so naturally that the audience burst into applause.
+   Outside the room, the reaction was less enthusiastic. Commentators asked an uncomfortable
+   question: shouldn't the receptionist have been told that she was talking to a machine? Google
+   quickly announced that the system would identify itself, and lawmakers began to take an interest. In
+   California, a law that came into force in 2019 requires bots to reveal what they are in certain
+   situations, such as when they are used to sell products or influence votes, and the European Union's
+   AI Act also includes rules on telling people when they are interacting with an AI system.
+   Today, most of us talk to machines several times a week, often without much enthusiasm. Automated
+   phone menus are the classic example: "Press 1 for billing, press 2 for technical support…" For
+   companies, the attraction is obvious: a system that never sleeps can answer simple questions at a
+   fraction of the cost of a human agent. For customers, the experience can be maddening, especially
+   when the problem is urgent or unusual. Surveys regularly suggest that people are happy to use
+   automated services for routine tasks, such as checking a balance, but want a human being when
+   something goes wrong — a stolen card, a missed flight, a medical emergency.
+   The newest generation of AI voice agents promises to close that gap. They can understand natural
+   speech, instead of forcing callers to choose from a menu, and they are expected to handle a growing
+   share of customer-service calls in the coming years. Whether that will make our lives easier, or
+   simply make the machines harder to escape, remains to be seen.
+
+
+
+
+Saturday English · Advanced · Student's Book                                                                   71
+   Turing predicted that by the end of the twentieth century, people would be able to speak of
+   machines thinking without expecting to be contradicted. He was not entirely wrong; he simply
+   underestimated how strange the conversation would feel. The real test, it turns out, may not be
+   whether a machine can fool us, but whether we still know — and care — who is on the other end of
+   the line.
+
+
+    6 Read and answer in your own words.
+     1. How does the Turing test work?
+
+    2. Why was Weizenbaum "startled"?
+
+    3. Explain the "ELIZA effect".
+
+    4. Why did some people criticise the Duplex demonstration?
+
+    5. In general terms, what do the laws in California and the EU require?
+
+    6. According to surveys, when do customers want a human?
+
+     7. What might be "the real test", according to the writer?
+
+    8. Find two passive reporting structures in the text.
+
+
+
+📺 Watch & Explain
+  ▶ VIDEO · WATCH & EXPLAIN
+  Janelle Shane · The danger of AI is weirder than you think (TED)
+  An AI researcher shows — with very funny examples — what happens when AI does exactly what we
+  ask… but not what we mean. About 10 min.
+    BEFORE YOU WATCH                                         WHILE YOU WATCH
+       Are you more excited or worried about AI? Why?         What does she compare the "brain power" of
+       Have you ever had a funny or frustrating experience    today's AI to?
+       with a voice assistant or chatbot?                     Note three funny examples and two serious ones.
+
+    EXPLAIN IT IN YOUR OWN WORDS
+     1. Explain the main message of the talk in 90 seconds.
+     2. Choose one funny example and one serious example and explain what each shows about AI.
+     3. How does the talk connect to the reading (the ELIZA effect)?
+
+
+
+
+Saturday English · Advanced · Student's Book                                                                    72
+  🎬 FILM · WATCH & EXPLAIN
+  Her (2013) · meeting Samantha
+  In the near future, Theodore, a lonely man who writes personal letters for other people, installs a new
+  operating system with artificial intelligence… and falls in love with it. Watch the scene where he meets
+  "Samantha" (about 3 min), or the whole film.
+    BEFORE YOU WATCH                                             WHILE YOU WATCH
+       Could a person have a meaningful relationship with           What does the installation process ask him? How
+       an AI? Why (not)?                                            does he react?
+                                                                    How is Samantha different from a normal voice
+                                                                    assistant?
+
+    EXPLAIN IT IN YOUR OWN WORDS
+     1. Explain the premise of the film and this scene to someone who hasn't seen it.
+     2. Compare Samantha with the "ELIZA effect" from the reading.
+     3. Is the film a love story, a warning, or both?
+
+
+🗣️ Discussion
+  💬 Do you say "please" and "thank you" to voice assistants? Why (not)?
+  💬 Would you rather talk to a bot now or wait 20 minutes for a human?
+  💬 Should AI always have to say that it's AI? Can you think of any exceptions?
+  💬 Which jobs in Mexico will AI change the most in the next ten years?
+  💬 Have you ever been fooled by AI-generated content?
+
+
+
+
+Saturday English · Advanced · Student's Book                                                                          73
+    SESSION C          Use                                                            Real life: calling to block a stolen card
+
+
+💬 Real life · Model conversation
+  "Agent. Speak to an agent!"
+  Valeria's wallet has just been stolen on the subway in Toronto. She calls her bank's 24-hour line.
+    AUTOMATED VOICE
+    Thank you for calling Northern Bank. Your call may be recorded for training purposes. For
+    English, press 1. Pour le français, appuyez sur le 2.
+    AUTOMATED VOICE
+    In a few words, please tell me the reason for your call.
+                                                                                                      VALERIA
+                                                                                                      My card was stolen.
+    AUTOMATED VOICE
+    I think you said: "Make a card payment." Is that right? Please say yes or no.
+                                                                                                 VALERIA
+                                                                                                 No! Lost or stolen card.
+    AUTOMATED VOICE
+    Thank you. For your security, please enter your sixteen-digit card number, followed by the
+    pound key.
+                                                    VALERIA
+                                                    I don't have the card — that's the point! Agent. Speak to an agent.
+    AUTOMATED VOICE
+    Please hold while I transfer you to an agent.
+    MARCUS
+    Fraud and card services, this is Marcus. How can I help?
+                          VALERIA
+                          Hi, Marcus. I've just had my wallet stolen on the subway, and I need to block my debit card
+                          and my credit card straight away.
+    MARCUS
+    I'm sorry to hear that. Don't worry, we'll get it sorted. First I need to verify your identity.
+    Could I have your full name and date of birth?
+                                  VALERIA
+                                  Valeria Ríos — that's R-I-O-S, R for Romeo — born on the fourteenth of March, 1996.
+    MARCUS
+    Thank you. I'm sending a one-time passcode to the phone number on file. Could you read
+    it back to me?
+                                                                          VALERIA
+                                                                          Hang on… It's seven-four-nine, two-oh-one.
+    MARCUS
+    Perfect, you're verified. I can see two cards. I'm freezing both of them now… Done. Have
+    there been any transactions you don't recognise since this morning?
+
+
+
+
+Saturday English · Advanced · Student's Book                                                                                      74
+                          VALERIA
+                          Let me check the app… There's one for fifty-six dollars at a gas station at 9:42. That
+                          definitely wasn't me.
+    MARCUS
+    OK, I'll flag that as fraudulent and open a claim for you. Once it's been reported, you're
+    normally not responsible for unauthorised payments.
+                          VALERIA
+                          That's a relief. How soon can I get replacement cards? I've got no other way of paying for
+                          anything.
+    MARCUS
+    Standard delivery is five to seven business days, but I can have them sent by express —
+    two days — at no cost, given the circumstances. In the meantime, you can add a virtual
+    card to your phone wallet straight away.
+                                               VALERIA
+                                               That would be great. Could you also give me a claim reference number?
+    MARCUS
+    Of course. It's F as in Foxtrot, two-three-eight, K as in Kilo, nine.
+                                                 VALERIA
+                                                 F-238-K9. Thank you so much, Marcus — you've been really helpful.
+    MARCUS
+    You're welcome. I'd also recommend filing a police report. Is there anything else I can do
+    for you today?
+
+  Notice: Valeria cuts through the machine with key words (Lost or stolen card. Agent.), spells her name with the NATO
+  alphabet, reads codes back, uses a causative (I've just had my wallet stolen) and gets a reference number before
+  hanging up.
+
+🧰 Useful language
+Phone calls and lost cards
+  DEALING WITH MACHINES                                           GETTING STARTED
+     Agent. / Representative. / Speak to a person.                  Hi, I'm calling to report a lost / stolen card.
+     Lost card. / Stolen card. / Fraud. (short and clear!)          I've had my wallet stolen. / I've lost my phone.
+     Pressing 0 sometimes gets you through to a person.             Could you put me through to the fraud department?
+     What time do your lines open?
+
+  SECURITY CHECKS                                                 BAD LINE
+     That's R for Romeo, I for India…                               Sorry, you're breaking up. / I didn't catch that.
+     My date of birth is the fourteenth of March, 1996.             Could you speak up a little?
+     Sorry, could you repeat the last four digits?                  If we get cut off, could you call me back on…?
+     Let me read that back to you: …
+
+  SOLVING IT                                                      BEFORE HANGING UP
+     Could you block / freeze the card straight away?               Could I have a reference number?
+     There's a payment I don't recognise.                           Could you send me a confirmation by email?
+     How soon can I get a replacement?                              Thanks for your help — you've been great.
+     Is there any way to speed that up?
+
+
+
+
+Saturday English · Advanced · Student's Book                                                                             75
+🎭 Role-play · Your turn
+    ROLE-PLAY       Get me to a human!
+   You're on holiday in New York. Your bag has been stolen with your credit card in it. You call the card's 24-hour
+   number.
+     YOUR ROLE                                                   YOUR GOALS
+     A stressed but organised customer.                             Get through the automated menu to a person.
+                                                                    Pass the security check: spell your name, give
+                                                                    your date of birth, read a code.
+                                                                    Block the card, report one suspicious payment and
+                                                                    get a replacement — fast.
+
+    🔒 Your teacher has a secret card. Expect the unexpected — stay polite, but don't give up on your goals.
+   TRY TO USE
+    I've had my card stolen Could you block it straight away? That's R for Romeo Let me read that back
+    Sorry, you're breaking up Could I have a reference number? Is there any way to speed that up?
+   🔄 Swap roles: Now you're the agent. Your teacher is a confused elderly customer who isn't sure whether the card
+   was stolen or is "somewhere in the house".
+
+
+    ROLE-PLAY       Tech support
+   Your home internet stopped working the day before an important online job interview. You call the provider.
+     YOUR ROLE                                                   YOUR GOALS
+     A customer who needs it fixed today.                           Describe the problem precisely: the lights on the
+                                                                    router, what you've already tried.
+                                                                    Get a quick fix or a technician visit — today.
+                                                                    Ask for compensation for the days without service.
+
+    🔒 Your teacher has a secret card. Expect the unexpected — stay polite, but don't give up on your goals.
+   TRY TO USE
+    I've already tried… The light is flashing orange    I need this fixed today   Is there any way to escalate this?
+    What compensation can you offer?
+
+
+🛠️ Real-world task
+  Voice-assistant challenge
+  Change the language of your phone's voice assistant (Siri, Google Assistant or similar) to English for one
+  week.
+   1. Use it for five real tasks: set an alarm, send a message, ask for directions, add a calendar event and
+      ask a general question.
+  2. Note every time it misunderstands you. Which sound caused the problem?
+  3. Bring your list to class: you and your teacher will work on those sounds.
+    Deliverable: A "misunderstanding log" with at least five entries — and the sound that caused each one.
+
+
+
+
+Saturday English · Advanced · Student's Book                                                                             76
+✍️ Writing
+  Opinion essay (220–260 words)
+  "Companies should always offer customers the option of speaking to a human being." Write an essay
+  giving your opinion. Consider the benefits of automation and the situations in which human contact is
+  essential. Use at least two passive reporting structures.
+
+
+
+
+💡 Tips · Common mistakes & advice
+       You dial or call a number, hang up at the end and call back later.
+       If someone is already on the phone, the line is busy (US) / engaged (UK).
+       While the music is playing, I'm on hold (not I'm waiting in the line).
+       In emails, say every symbol: at (@), dot (.), underscore (_), hyphen / dash (-).
+       English letter names trap Spanish speakers: E sounds like Spanish "i", I like "ai", A like "ei". Practise
+       your own name until it's automatic!
+       Rob a person or a place; steal a thing: They robbed me / They stole my wallet. Even more natural: I
+       had my wallet stolen.
+
+🎬 More to watch, read & listen
+ ▶ VIDEO                                                     ▶ VIDEO
+ Search on YouTube: “Janelle Shane the                       Search on YouTube: “Google Duplex demo
+ danger of AI is weirder than you think TED”                 hair salon call 2018”
+ The talk from Session B, to shadow at home.                 The famous demo from the reading.
+
+
+
+
+Saturday English · Advanced · Student's Book                                                                       77
+ ▶ VIDEO                                                         🎬 FILM
+ Search on YouTube: “NATO phonetic                               Ex Machina (2014)
+ alphabet pronunciation”                                         A programmer must test whether a humanoid robot is truly
+ Learn and practise the spelling alphabet.                       conscious: a dark, intelligent "Turing test" thriller.
+
+ 📺 SERIES                                                        📚 READ
+ Black Mirror (S2 E1, "Be Right Back")                           Alan Turing, "Computing Machinery and Intelligence"
+ Stand-alone stories about technology. In this one, a grieving   (1950)
+ woman uses an AI to "talk" to her dead partner.                 The original article is surprisingly readable — try the first few
+                                                                 pages.
+
+🏠 Homework · This week
+  ☐ Watch Her (the whole film) or the Black Mirror episode. Prepare a 2-minute explanation + your
+    opinion.
+  ☐ Shadowing: record the dialogue with your teacher (you're Valeria, he's the robot and Marcus) and
+    shadow your own recording.
+  ☐ Do the Voice-assistant challenge.
+  ☐ Write the opinion essay.
+  ☐ Anki: 15 cards + the NATO alphabet (learn it by heart!).
+
+
+
+
+Saturday English · Advanced · Student's Book                                                                                     78
+

@@ -1,0 +1,414 @@
+{
+  "id": "c1-07",
+  "course": "advanced",
+  "level": "C1",
+  "number": 7,
+  "title": "Home Sweet Home",
+  "subtitle": "Cities & the environment · Real life: renting a flat",
+  "language": "Advanced future forms (will have done, will have been doing, be set to, be bound to) · future in the past",
+  "vocabulary": "Cities & the environment · renting & housing",
+  "realLife": "Viewing a flat · asking about the lease · reporting a repair to the landlord",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Use advanced future forms to predict, plan and speculate (will have been, be set to, be on the verge of).",
+    "Talk about cities and the environment with precise vocabulary.",
+    "View a flat, ask the right questions and negotiate the rent or the conditions.",
+    "Understand a lease and report a repair problem effectively.",
+    "Explain a talk on cities and a film about environmental justice."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": ["vocab-1", "vocab-2", "grammar-1", "pron-1", "ex-1", "ex-2", "ex-3", "ex-4", "ex-5"]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": ["reading-1", "explain-1", "explain-2", "speaking-1"]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": ["dialogue-1", "text-1", "roleplay-1", "roleplay-2", "text-2", "writing-1", "tips-1", "media-1", "homework-1"]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Cities & the environment",
+      "items": [
+        { "term": "urban sprawl", "gloss": "the uncontrolled spread of a city", "example": "" },
+        { "term": "green spaces · green infrastructure", "gloss": "parks, trees, green roofs", "example": "" },
+        { "term": "a flash flood", "gloss": "a sudden flood", "example": "" },
+        { "term": "flood-prone", "gloss": "likely to flood", "example": "" },
+        { "term": "subsidence · sink", "gloss": "the ground going down", "example": "" },
+        { "term": "a heatwave", "gloss": "a period of very hot weather", "example": "" },
+        { "term": "the urban heat island effect", "gloss": "cities being hotter than the countryside around them", "example": "" },
+        { "term": "a drought", "gloss": "a long period without rain", "example": "" },
+        { "term": "a water shortage", "gloss": "not enough water", "example": "" },
+        { "term": "rationing", "gloss": "limiting how much each person gets", "example": "" },
+        { "term": "air pollution", "gloss": "dirty air", "example": "" },
+        { "term": "smog", "gloss": "a mix of smoke and fog", "example": "" },
+        { "term": "emissions", "gloss": "gases released by cars and factories", "example": "" },
+        { "term": "a cycle lane", "gloss": "a part of the road for bikes", "example": "" },
+        { "term": "pedestrianised", "gloss": "closed to cars, for people on foot", "example": "" },
+        { "term": "gentrification", "gloss": "richer people moving in and pushing prices up", "example": "" },
+        { "term": "affordable housing", "gloss": "homes ordinary people can pay for", "example": "" },
+        { "term": "a carbon footprint", "gloss": "the CO₂ your lifestyle produces", "example": "" },
+        { "term": "carbon-neutral", "gloss": "producing no net CO₂", "example": "" },
+        { "term": "tackle / address a problem", "gloss": "deal with it", "example": "" },
+        { "term": "a tipping point", "gloss": "the point after which change can't be stopped", "example": "" }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Renting a flat",
+      "items": [
+        { "term": "a flat (UK) / an apartment (US)", "gloss": "a home on one floor of a building", "example": "" },
+        { "term": "a studio", "gloss": "a one-room flat", "example": "" },
+        { "term": "the landlord / landlady", "gloss": "the owner who rents it to you", "example": "" },
+        { "term": "the letting agent (UK) / property manager (US)", "gloss": "the company that manages it", "example": "" },
+        { "term": "a tenant", "gloss": "the person who rents", "example": "" },
+        { "term": "a flatmate (UK) / roommate (US)", "gloss": "someone you share a flat with", "example": "" },
+        { "term": "the rent", "gloss": "what you pay every month", "example": "" },
+        { "term": "the (security) deposit", "gloss": "money you pay at the start and get back at the end", "example": "" },
+        { "term": "the lease / tenancy agreement", "gloss": "the rental contract", "example": "" },
+        { "term": "a guarantor", "gloss": "a person who promises to pay if you can't", "example": "" },
+        { "term": "bills included · utilities (US)", "gloss": "water, electricity, gas…", "example": "" },
+        { "term": "furnished / unfurnished", "gloss": "with / without furniture", "example": "" },
+        { "term": "appliances", "gloss": "fridge, cooker, washing machine…", "example": "" },
+        { "term": "book a viewing", "gloss": "arrange to see a flat", "example": "" },
+        { "term": "give notice", "gloss": "tell the landlord you're leaving", "example": "" },
+        { "term": "wear and tear", "gloss": "normal damage from everyday use", "example": "" },
+        { "term": "a leak", "gloss": "water escaping from a pipe", "example": "" },
+        { "term": "damp", "gloss": "wetness in the walls", "example": "" },
+        { "term": "mould (UK) / mold (US)", "gloss": "black or green growth caused by damp", "example": "" },
+        { "term": "the boiler (UK) / water heater (US)", "gloss": "the machine that heats the water (and, in the UK, the radiators)", "example": "" }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Advanced future forms",
+      "body": "| Form | Use | Example |\n|---|---|---|\n| will be + -ing (future continuous) | in progress at a future time; polite questions about plans | This time next year, we'll be living in Toronto. · Will you be needing a parking space? |\n| will have + pp (future perfect) | completed before a future time | By 2030, the city will have planted a million trees. |\n| will have been + -ing | duration up to a future point | By June, I'll have been renting this flat for five years. |\n| be bound to / be sure to | a certain prediction | Rents are bound to go up. |\n| be set to / be due to | planned or expected (news, schedules) | The new metro line is set to open in 2028. · The rent is due on the 1st. |\n| be on the verge / brink of · be about to | very soon | The city is on the verge of running out of water. |\n| be to + infinitive (formal) | official plans, instructions | Tenants are to leave the keys at reception. |\n\n**The future in the past — plans that changed:**\n- I was going to sign the lease, but then I found mould.\n- We were about to leave when the landlord called.\n- The building was to have been finished in 2020. (but it wasn't)"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Linking & elision in fast speech",
+      "body": "In natural speech, sounds disappear or join. You don't need to copy all of this, but you must understand it:\n\nnext door → \"nex door\" · last week → \"las week\" · I don't know → \"I dunno\" · going to → \"gonna\" · want to → \"wanna\" · Is it furnished? → \"izit furnished?\" · What are you…? → \"whaddaya…?\" · We'll have been → \"we'll've been\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the correct future form of the verb in brackets.",
+      "kind": "gap",
+      "items": [
+        { "n": 1, "prompt": "By the time you arrive, I ___ (finish) the cleaning.", "answers": ["will have finished"], "options": [], "model": "" },
+        { "n": 2, "prompt": "This time tomorrow, we ___ (sign) the lease.", "answers": ["will be signing"], "options": [], "model": "" },
+        { "n": 3, "prompt": "By 2030, the city ___ (build) twenty new parks.", "answers": ["will have built"], "options": [], "model": "" },
+        { "n": 4, "prompt": "Next month, I ___ (live) here for ten years.", "answers": ["will have been living"], "options": [], "model": "" },
+        { "n": 5, "prompt": "Don't call at eight — we ___ (have) dinner.", "answers": ["will be having"], "options": [], "model": "" },
+        { "n": 6, "prompt": "___ you ___ (use) the parking space? If not, we can rent it out.", "answers": ["Will | be using"], "options": [], "model": "" },
+        { "n": 7, "prompt": "The new tram line ___ (set / open) next spring.", "answers": ["is set to open"], "options": [], "model": "" },
+        { "n": 8, "prompt": "With this heat, there ___ (bound / be) water shortages.", "answers": ["are bound to be"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Rewrite using the future in the past. Use the words in brackets.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "I planned to move in on Monday, but the flat wasn't ready. (was going to)", "answers": ["I was going to move in on Monday, but the flat wasn't ready."], "options": [], "model": "I was going to move in on Monday, but the flat wasn't ready." },
+        { "n": 2, "prompt": "We were on the point of signing when we noticed the damp. (about to)", "answers": ["We were about to sign when we noticed the damp."], "options": [], "model": "We were about to sign when we noticed the damp." },
+        { "n": 3, "prompt": "The building should have been finished in 2020, but it wasn't. (was to have)", "answers": ["The building was to have been finished in 2020."], "options": [], "model": "The building was to have been finished in 2020." },
+        { "n": 4, "prompt": "She intended to call the landlord, but she forgot. (was going to)", "answers": ["She was going to call the landlord, but she forgot."], "options": [], "model": "She was going to call the landlord, but she forgot." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with a word from the box.",
+      "kind": "gap",
+      "bank": ["deposit", "lease", "landlord", "tenant", "wear and tear", "leak", "notice", "furnished", "bills", "viewing"],
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "We have to give two months' ___ before we move out.", "answers": ["notice"], "options": [], "model": "" },
+        { "n": 2, "prompt": "The ___ is $2,000, and you'll get it back when you leave.", "answers": ["deposit"], "options": [], "model": "" },
+        { "n": 3, "prompt": "Is the flat ___, or do we need to buy a bed?", "answers": ["furnished"], "options": [], "model": "" },
+        { "n": 4, "prompt": "A few scratches on the floor are normal ___.", "answers": ["wear and tear"], "options": [], "model": "" },
+        { "n": 5, "prompt": "There's a ___ under the kitchen sink.", "answers": ["leak"], "options": [], "model": "" },
+        { "n": 6, "prompt": "I've booked a ___ for Saturday morning.", "answers": ["viewing"], "options": [], "model": "" },
+        { "n": 7, "prompt": "The ___ is for twelve months, with an option to renew.", "answers": ["lease"], "options": [], "model": "" },
+        { "n": 8, "prompt": "Are ___ included in the rent?", "answers": ["bills"], "options": [], "model": "" },
+        { "n": 9, "prompt": "Our ___ is great — he fixes things the same day.", "answers": ["landlord"], "options": [], "model": "" },
+        { "n": 10, "prompt": "The previous ___ left the place in a mess.", "answers": ["tenant"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Multiple-choice cloze. Choose the best option (A, B, C or D) for each gap.",
+      "kind": "cloze",
+      "text": "Cities cover only a small [[1]] of the Earth's surface, yet they are home to more than half of its people. As temperatures rise, many are already [[2]] the consequences: heatwaves, floods and water shortages. Concrete and asphalt [[3]] heat during the day and release it at night, which is why cities are often several degrees warmer than the surrounding countryside. Planting trees is one of the simplest ways to [[4]] this effect. Some cities are going further, [[5]] entire neighbourhoods so that they can absorb rainwater instead of letting it run [[6]] into drains. Critics argue that such projects are slow and expensive, but supporters point out that the [[7]] of doing nothing is likely to be far higher. Either way, the cities we build today are [[8]] to shape how we live for the rest of the century.",
+      "items": [
+        { "n": 1, "prompt": "", "answers": ["fraction"], "options": ["fraction", "amount", "number", "quantity"], "model": "" },
+        { "n": 2, "prompt": "", "answers": ["facing"], "options": ["facing", "meeting", "reaching", "holding"], "model": "" },
+        { "n": 3, "prompt": "", "answers": ["absorb"], "options": ["absorb", "take", "suck", "catch"], "model": "" },
+        { "n": 4, "prompt": "", "answers": ["reduce"], "options": ["reduce", "drop", "fall", "decline"], "model": "" },
+        { "n": 5, "prompt": "", "answers": ["redesigning"], "options": ["redesigning", "returning", "reverting", "repeating"], "model": "" },
+        { "n": 6, "prompt": "", "answers": ["off"], "options": ["off", "out", "away", "down"], "model": "" },
+        { "n": 7, "prompt": "", "answers": ["cost"], "options": ["cost", "fee", "fare", "bill"], "model": "" },
+        { "n": 8, "prompt": "", "answers": ["bound"], "options": ["bound", "due", "about", "on"], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–6 words).",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "I'll finish the painting before you get back. HAVE → I ___ the painting by the time you get back.", "answers": ["will have finished"], "options": [], "model": "I will have finished the painting by the time you get back." },
+        { "n": 2, "prompt": "The government plans to open the new line next year. SET → The new line ___ next year.", "answers": ["is set to open"], "options": [], "model": "The new line is set to open next year." },
+        { "n": 3, "prompt": "It's certain that rents will increase. BOUND → Rents ___ increase.", "answers": ["are bound to"], "options": [], "model": "Rents are bound to increase." },
+        { "n": 4, "prompt": "I intended to complain, but I didn't. GOING → I ___ complain, but I didn't.", "answers": ["was going to"], "options": [], "model": "I was going to complain, but I didn't." },
+        { "n": 5, "prompt": "In May, it will be three years since we moved here. BEEN → In May, we ___ here for three years.", "answers": ["will have been living"], "options": [], "model": "In May, we will have been living here for three years." },
+        { "n": 6, "prompt": "The city is very close to running out of water. VERGE → The city ___ running out of water.", "answers": ["is on the verge of"], "options": [], "model": "The city is on the verge of running out of water." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Sinking Cities, Sponge Cities",
+      "body": "Mexico City was built on a lake. When the Mexica founded Tenochtitlan in the fourteenth century, they created an island city surrounded by water and connected to the shore by causeways. Centuries later, after most of the lakes had been drained, the city kept growing — and kept drinking from the ground beneath it. Today, one of the world's largest metropolitan areas is paying the price: in some districts, the ground is sinking by as much as 50 centimetres a year.\n\nThe cause lies in the soft clay of the old lakebed. As water has been pumped out of the aquifer below for over a century, the clay has been compacting, like a sponge squeezed dry. A study published in 2021 concluded that much of this compaction is irreversible: even if the city stopped pumping tomorrow, the ground would not bounce back, and some areas could sink many more metres over the coming century. The consequences are visible everywhere: tilted churches, cracked streets, broken pipes that leak precious water, and transport lines that have needed constant repairs. Cruelly, the damage tends to be worst in some of the poorest parts of the valley.\n\nThe irony is that Mexico City has too much water and too little at the same time. In the rainy season, intense storms flood streets and homes, and much of that water is pumped out of the valley through enormous drainage tunnels. In the dry season, many neighbourhoods depend on water delivered by trucks or suffer rationing. A city on the verge of running dry is, every summer, also a city under water.\n\nContradictions like this one led the Chinese landscape architect Kongjian Yu to promote an idea that has spread around the world: the \"sponge city\". Instead of forcing rainwater into pipes as quickly as possible, a sponge city is designed to absorb it — through parks that can flood safely, wetlands, green roofs, permeable pavements that let water soak through, and ponds that store water for dry periods. After a series of devastating floods, the Chinese government launched a national programme in 2015, starting with sixteen pilot cities and later expanding to thirty. The official goal is that by 2030, 80 per cent of urban areas should be able to absorb and reuse at least 70 per cent of rainwater.\n\nProgress has been uneven. Retrofitting old, dense districts is slow and expensive, and some sponge-city projects have been overwhelmed by extreme rainfall that no design could have handled. Critics also warn against treating green infrastructure as a magic solution when part of the problem is how much water a city consumes. Still, the principle — work with water rather than against it — is being adopted in places as different as Berlin, Copenhagen and, increasingly, Mexico City itself, where projects to collect rainwater and restore green spaces have multiplied in recent years.\n\nBy the end of this century, most of humanity will be living in cities, and many of those cities will have been reshaped by water — either because they planned for it or because they didn't. Mexico City's story is a warning, but it is also a reminder of something its first inhabitants understood perfectly: a city built on a lake has to learn to live like one.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "items": [
+          { "n": 1, "prompt": "Why is Mexico City sinking?", "answers": [], "options": [], "model": "Because water has been pumped out of the aquifer for over a century, so the clay of the old lakebed is compacting." },
+          { "n": 2, "prompt": "Why is the damage described as irreversible?", "answers": [], "options": [], "model": "Compacted clay doesn't bounce back, even if pumping stops." },
+          { "n": 3, "prompt": "Explain the \"irony\" in paragraph 3.", "answers": [], "options": [], "model": "The city floods in the rainy season but suffers water shortages in the dry season." },
+          { "n": 4, "prompt": "What is a \"sponge city\"? Give three examples of its features.", "answers": [], "options": [], "model": "A city designed to absorb and store rainwater: parks that can flood, wetlands, green roofs, permeable pavements, ponds." },
+          { "n": 5, "prompt": "What is China's goal for 2030?", "answers": [], "options": [], "model": "80% of urban areas able to absorb and reuse at least 70% of rainwater." },
+          { "n": 6, "prompt": "What limitations do critics mention?", "answers": [], "options": [], "model": "Slow, expensive retrofitting; extreme rainfall overwhelms the designs; consumption is part of the problem." },
+          { "n": 7, "prompt": "What does the final sentence mean?", "answers": [], "options": [], "model": "The city must adapt to its natural condition and work with water, not against it." },
+          { "n": 8, "prompt": "Find two future forms in the last paragraph and explain their use.", "answers": [], "options": [], "model": "\"will be living\" (in progress at a future time); \"will have been reshaped\" (completed before a future point)." }
+        ],
+        "grading": "teacher"
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Enrique Peñalosa · Why buses represent democracy in action (TED)",
+      "body": "The former mayor of Bogotá argues that the way we design streets says a lot about how equal a society really is. About 14 min. Notice: his English is strongly accented — and perfectly clear.\n\n**Before you watch**\n- How do you usually move around your city? What would make you leave the car at home?\n- Who do the streets in your city belong to: cars, pedestrians, cyclists or buses?\n\n**While you watch**\n- Why does he say that buses represent democracy?\n- What does a protected bicycle lane \"say\" about a city, according to him?\n- Why are decisions in developing cities so important right now?\n\n**Explain it in your own words**\n1. Explain his main argument in 90 seconds.\n2. Could his ideas work in Mexico City, Guadalajara or Monterrey? Why (not)?\n3. Do you agree that transport is a question of equality, not just of engineering?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · Erin Brockovich (2000) · the glass of water",
+      "body": "A single mother with no legal training, working at a small law firm, discovers that a huge energy company has been poisoning a town's water. Based on a true story. Watch the \"glass of water\" scene (about 2 min) and, ideally, the whole film.\n\n**Before you watch**\n- Do you trust the tap water where you live? Why (not)?\n\n**While you watch**\n- Who is in the meeting, and what do the company's lawyers want?\n- What does Erin do with the glass of water — and why is it so effective?\n\n**Explain it in your own words**\n1. Explain the scene and its context to someone who hasn't seen the film.\n2. How does Erin persuade? Compare her style with the lawyers' style.\n3. Is it fair that companies often settle out of court instead of admitting guilt?"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- City centre in a small flat, or the suburbs in a big house with a long commute?\n- How should Mexico City solve its water problems? Who should pay?\n- Is gentrification good or bad for a neighbourhood? Examples from your city?\n- Should cars be banned from city centres?\n- What will your city look like in 2050? Use five different future forms."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "The viewing",
+      "setting": "Valeria is viewing a one-bedroom apartment in Toronto with the property manager, Derek.",
+      "lines": [
+        { "speaker": "Derek", "text": "So, this is the living room. Lots of natural light, as you can see, and the kitchen was renovated last year." },
+        { "speaker": "Valeria", "text": "It's lovely. Could I ask a few questions about the lease?" },
+        { "speaker": "Derek", "text": "Of course, go ahead." },
+        { "speaker": "Valeria", "text": "The listing said $2,150 a month. Does that include utilities?" },
+        { "speaker": "Derek", "text": "Heat and water are included; hydro — that's electricity — and internet are separate." },
+        { "speaker": "Valeria", "text": "OK. And how long is the lease?" },
+        { "speaker": "Derek", "text": "Twelve months, and then it goes month-to-month." },
+        { "speaker": "Valeria", "text": "Is the rent likely to go up after the first year?" },
+        { "speaker": "Derek", "text": "Possibly, but we'd always give you at least ninety days' written notice." },
+        { "speaker": "Valeria", "text": "That's fair. I couldn't help noticing a dark patch on the bathroom ceiling. Is that damp?" },
+        { "speaker": "Derek", "text": "Ah, yes — there was a small leak from the unit upstairs. It's been fixed; we're just waiting for it to dry out before we repaint." },
+        { "speaker": "Valeria", "text": "Will that have been done by the time I move in?" },
+        { "speaker": "Derek", "text": "Definitely. We'll have repainted it by the end of the month." },
+        { "speaker": "Valeria", "text": "Could we put that in writing, in the lease? Just so we're both clear." },
+        { "speaker": "Derek", "text": "Sure, I can add a note." },
+        { "speaker": "Valeria", "text": "Great. What about the deposit?" },
+        { "speaker": "Derek", "text": "First and last month's rent upfront." },
+        { "speaker": "Valeria", "text": "And if something breaks — say, the fridge — who do I contact, and how quickly is it usually fixed?" },
+        { "speaker": "Derek", "text": "You'd send a maintenance request through our app. For urgent things, like no heat or a leak, someone comes within 24 hours." },
+        { "speaker": "Valeria", "text": "Sounds good. I'm seeing another place this afternoon, but I'm very interested. Would it be possible to let you know by tomorrow?" },
+        { "speaker": "Derek", "text": "I can hold it until noon tomorrow, but there's a lot of interest, so I wouldn't leave it too long." },
+        { "speaker": "Valeria", "text": "Understood. I'll call you first thing in the morning." }
+      ],
+      "notice": "How Valeria asks about hidden costs (utilities, deposit, increases), points out a problem tactfully (I couldn't help noticing…), uses the future perfect (Will that have been done…?), asks to put it in writing and buys time without losing the flat.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · Renting a flat",
+      "body": "**Before the viewing**\n- I'm calling about the flat on Elm Road. Is it still available?\n- Could I book a viewing?\n- Are pets allowed?\n\n**During the viewing**\n- How much are the bills, roughly?\n- Is the rent negotiable?\n- How long is the lease? Is there a break clause?\n- What's included: furniture, appliances, parking?\n\n**Spotting problems**\n- I couldn't help noticing a damp patch / a crack / some mould.\n- Does the heating work properly?\n- What's the water pressure like?\n- Is it noisy at night?\n\n**Negotiating**\n- Would you consider $100 less if I signed for two years?\n- Could you repaint / fix… before I move in?\n- Could we put that in writing?\n\n**Reporting a repair**\n- I'm calling to report a problem with the boiler.\n- It's been leaking since Monday, and it's getting worse.\n- It's affecting my sleep / my belongings.\n- When can someone come and have a look?\n\n**Moving out**\n- I'd like to give notice. My last day will be…\n- When will I get my deposit back?\n- Could we do the final inspection together?"
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "The viewing",
+      "situation": "You're viewing a furnished studio in London for £1,400 a month. You have three weeks to find somewhere to live.",
+      "you": "A careful tenant who wants a good place — and a fair deal.",
+      "goals": [
+        "Ask at least six questions (bills, lease, deposit, neighbours, repairs, transport).",
+        "Spot and point out two problems.",
+        "Negotiate one thing: the price, a repair or the move-in date."
+      ],
+      "moves": ["Roughly how much…?", "I couldn't help noticing…", "Would you consider…?", "Could we put that in writing?", "I'll need to think about it", "Is the holding deposit refundable?"],
+      "swap": "Now you're the agent. Your teacher is an extremely demanding tenant.",
+      "secret": {
+        "them": "A smooth letting agent who says everything is \"perfect\" and avoids direct answers. Uses pressure tactics.",
+        "twists": [
+          "When she asks about bills: \"Oh, they're very reasonable.\" (No number.) She must insist on a figure.",
+          "Pressure: \"I've got three more viewings today, and someone's already made an offer.\"",
+          "Ask for a \"holding deposit\" of £300 to take the flat off the market today."
+        ],
+        "check": [
+          "Ask follow-up questions when the answer is vague (Roughly how much, though?).",
+          "Point out problems tactfully (I couldn't help noticing…).",
+          "Not commit under pressure; ask for everything in writing (Is the holding deposit refundable?)."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "\"The boiler's broken\"",
+      "situation": "It's winter. Your boiler stopped working three days ago: no heating, no hot water. You've texted your landlord twice. No answer. Today he finally picks up the phone.",
+      "you": "The tenant. Cold and frustrated — but you want results.",
+      "goals": [
+        "Explain the problem and how long it has lasted.",
+        "Get a firm date and time for the repair.",
+        "Ask for compensation (a rent reduction, or money back for an electric heater)."
+      ],
+      "moves": ["It's been… since…", "It's affecting…", "By Friday, we'll have been…", "When exactly can someone come?", "I'd like to discuss a reduction in the rent", "I'll follow this up in writing"],
+      "swap": "",
+      "secret": {
+        "them": "A landlord who is busy, makes excuses and tries to delay.",
+        "twists": [
+          "\"My usual plumber is on holiday until next week.\"",
+          "Suggest she fixes it herself: \"Have you tried bleeding the radiators?\"",
+          "Refuse any compensation at first."
+        ],
+        "check": [
+          "Stay calm and use facts — dates, messages — and future forms (By Friday, we'll have been without heating for a week).",
+          "Get a specific commitment: who is coming, and when."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Find your next home",
+      "body": "Use a real rental website in English: Rightmove or Zoopla (UK), Zillow (US), or one for a city of your choice.\n\n1. Choose a city and a budget. Find two real flats you'd consider.\n2. Compare them: price, bills, location, transport, size, pros and cons.\n3. Prepare five questions you'd ask the landlord about each one.\n4. Present your choice to your teacher, who plays a sceptical friend.\n\n**Deliverable:** A comparison of the two flats + your final decision, justified with future forms (If I take this one, I'll be living…)."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Email to a landlord (200–240 words)",
+      "body": "Your boiler has been broken for several days and your landlord hasn't fixed it. Write a formal email: describe the problem and its consequences, mention your previous contact, request a repair by a specific date and ask for compensation.",
+      "model": "Subject: Urgent repair needed — boiler at Flat 3, 27 Elm Road. Dear Mr Hughes, I am writing to follow up on my text messages of 12 and 13 January regarding the boiler in my flat, which stopped working on the evening of 11 January. Since then, I have had no heating and no hot water. With night-time temperatures below freezing, the flat has become extremely cold, and condensation is starting to form on the bedroom walls. I am concerned that, unless the problem is fixed soon, damp and mould are bound to appear. By this Friday, I will have been without heating for a full week. I appreciate that your usual plumber is away. However, as this is an essential service, I would be grateful if you could arrange for another qualified engineer to visit by Thursday at the latest. I will be working from home that day, so any time would suit me. In the meantime, I have bought an electric heater for £45, and I would like to ask whether you would be willing to deduct this amount from next month's rent. I have kept the receipt. Thank you for your attention to this matter. I look forward to hearing from you as soon as possible. Kind regards, Valeria Ríos"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- The tenant rents a flat; the landlord rents it out or lets it. A home in a building is a flat (UK) / an apartment (US).\n- The owner is the landlord / landlady; the person who pays rent is the tenant.\n- Your monthly payment for electricity is the electricity bill (in Canada: the hydro bill).\n- Wetness in a wall is damp; the black stuff is mould (UK) / mold (US). Humidity is about the weather.\n- A person who promises to pay if you can't is a guarantor; the contract is the lease / tenancy agreement.\n- Never pay a deposit before seeing the flat and the contract: online rental scams are very common."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        { "kind": "yt", "title": "", "query": "Enrique Penalosa why buses represent democracy in action TED", "note": "The talk from Session B, to shadow at home." },
+        { "kind": "yt", "title": "", "query": "Mexico City sinking documentary English", "note": "Short documentaries in English about the city's subsidence." },
+        { "kind": "yt", "title": "", "query": "Kongjian Yu sponge city", "note": "The architect who popularised sponge cities explains the idea." },
+        { "kind": "movie", "title": "Dark Waters (2019)", "note": "A lawyer spends years fighting a chemical company over toxic chemicals in a town's water. A true story." },
+        { "kind": "series", "title": "Only Murders in the Building (season 1)", "note": "Three neighbours in a New York apartment building investigate a murder: funny, clever and full of \"apartment life\"." },
+        { "kind": "book", "title": "Jane Jacobs, The Death and Life of Great American Cities (1961)", "note": "A classic about what makes neighbourhoods work — still surprisingly relevant." }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch Erin Brockovich (or Dark Waters). Explain the case in two minutes.",
+        "Shadowing: one minute of Peñalosa's talk. Notice that a strong accent doesn't stop clear communication!",
+        "Complete Find your next home and write the email to the landlord.",
+        "Anki: 15 cards.",
+        "Input log: listen to one episode of an English podcast about cities or climate."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she uses the full range of future forms (will be -ing, will have done, will have been -ing, be bound to, be set to, be about to, be to) and talks about plans that changed (was going to, was about to, was to have been).\n\n**Watch before class (for you):** YouTube: “future in the past was going to was about to”. How English talks about plans that changed.\n\n**Before Saturday**\n- ☐ Prepare an anecdote of your own about \"plans that changed\": We were going to buy a house, but…\n- ☐ Write 6 fast-speech sentences for the listening game: Izit furnished? Whaddaya think? I dunno.\n- ☐ Session C: photos of a flat, a few lease clauses, and your landlord role with twists (mould, the deposit, a broken boiler).\n\n### 1 · The language, for you\nFuture forms at C1 are a review of B1 and B2 plus a few new ones:\n\n| Form | Meaning |\n|---|---|\n| will be + -ing | in progress at a future time; polite questions about plans |\n| will have + participle | finished before a future time |\n| will have been + -ing | duration up to a future point |\n| be bound to / be sure to | certain |\n| be set to / be due to | planned or expected |\n| be on the verge of / be about to | very soon |\n| be to + infinitive | formal instructions and official plans: Tenants are to leave the keys at reception (= must) |\n\n**The future in the past is for plans that changed:**\n- *was going to* = \"iba a…\": I was going to sign the lease, but then I found mould.\n- *was about to* = \"estaba a punto de…\": We were about to leave when the landlord called.\n- *was to have been* (formal) = \"debía haber…\": The building was to have been finished in 2020 (it wasn't).\n\n**Fast speech:** she doesn't need to imitate it, but she must understand it (gonna, wanna, izit, dunno).\n\n**👂 Why it \"sounds wrong\"**\n- *In May I will be living here for three years* → *In May I will have been living here for three years.*\n- *I will have finish* ✗ → *I will have finished.*\n- *I rent my flat* (when she's the landlady) → *I rent out my flat.*\n- *The humidity in the wall* → *the damp* (and *mould* = moho).\n\n### 2 · How to teach it (Session A, step by step)\n1. **Her timeline (5 min).** On paper: Where will you be living in 2030? What will you have achieved by then? How long will you have been working as a nurse?\n2. **Future forms (30 min).** Board:\n   - *This time next year, we'll be living in Toronto.* (in progress)\n   - *By 2030, I'll have paid off the flat.* (finished before)\n   - *By June, I'll have been renting it for five years.* (duration up to)\n   - *Rents are bound to go up.* · *The metro line is set to open in 2028.*\n   - PLANS THAT CHANGED: *I was going to sign the lease, but…* (iba a…)\n\n**❓ Concept-check questions**\n- *By June, I'll have been renting it for five years*: will I still be renting it in June? → Yes.\n- *I was going to sign, but I found mould*: did I sign? → No.\n- *We were about to leave when he called*: had we left? → No, almost.\n- *Tenants are to leave the keys at reception*: is it a suggestion or a rule? → A rule.\n\n3. **Ex. 1–2.** Then your \"plans that changed\" anecdote; she tells one of her own.\n4. **Fast speech (10 min).** You say your sentences fast; she writes them out in full.\n\n### 3 · Sessions B and C: what matters\n- **The viewing (Session C):** she must ask about the lease, the bills and the deposit, and notice the problems. Your twist: the landlord avoids the question about the mould.\n- **\"The boiler's broken\":** a phone call to the landlord, and then a formal email. A good place to use *was supposed to*.\n\n### 4 · If she asks…\n- **Is *be to* common?** In formal instructions and in the news (*The president is to visit Japan*). Not in casual speech.\n- **Bound to or sure to?** The same meaning (certain). *Bound to* is very common in speech.\n- **Flat or apartment?** Flat in the UK, apartment in the US. Both are fine.\n- **Should I copy the fast-speech forms?** No, understanding them is enough. Clear pronunciation is better than imitation.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Your dream home in 2040: where, what it's like, who with." },
+          { "min": 20, "activity": "Vocabulary", "notes": "Cities and the environment: she describes her city with 8 expressions." },
+          { "min": 30, "activity": "Future forms", "notes": "Table with timelines on paper. Ex. 1 and 2. Personal questions: Where will you be living in 2030? What will you have achieved by 40?" },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 10, "activity": "Pronunciation", "notes": "Listening game: you say sentences fast (Izit furnished? Whaddaya think?) and she writes them out in full." },
+          { "min": 25, "activity": "Use of English", "notes": "Ex. 3, 4 and 5." },
+          { "min": 15, "activity": "Wrap-up", "notes": "Predictions for her city in 2050 using 5 different future forms." }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up 4/3/2", "notes": "A place I lived and loved (or hated): 4, 3 and 2 minutes." },
+          { "min": 30, "activity": "Reading", "notes": "Sinking Cities, Sponge Cities: gist, questions and links to her own experience." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 30, "activity": "Watch & Explain · TED", "notes": "Enrique Peñalosa (14 min) + a 90-second explanation." },
+          { "min": 25, "activity": "Watch & Explain · film", "notes": "The Erin Brockovich scene + questions." },
+          { "min": 15, "activity": "Discussion", "notes": "Discussion questions." }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Renting vocabulary quiz." },
+          { "min": 15, "activity": "Model dialogue", "notes": "Read it aloud, notice, then cover it and rebuild Valeria's questions." },
+          { "min": 15, "activity": "Useful language", "notes": "Quick situations: she answers with the right phrase." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 35, "activity": "Role-plays", "notes": "The viewing (with twists) + The boiler's broken (by phone, back to back)." },
+          { "min": 20, "activity": "Real-world task", "notes": "Find your next home: she presents her choice." },
+          { "min": 15, "activity": "Feedback", "notes": "3 things that worked + 3 upgrades. Plan the email." }
+        ]
+      }
+    ],
+    "notes": "**Future forms: the challenge is using them.** She'll understand the future perfect without any trouble; the challenge is using it spontaneously. Use timelines on paper and lots of personal questions with specific dates.\n\n**Errors you will hear**\n- *I will have finish* → *I will have finished.*\n- *In May I will be living here for three years* → *will have been living.*\n- *I rent my flat* (when she's the landlady) → *I rent out my flat.*\n- *The humidity in the wall* → *the damp.*\n\n**Context.** Renting rules vary enormously between countries (and between states or provinces). What matters is the language for asking questions, pointing out problems and negotiating — not the law.\n\n**Online version.** Do a \"virtual viewing\": show her your home on camera as if you were renting it out; she asks questions and finds \"problems\".\n\n**Watch & Explain: what her explanation should include** (in her own words, not copied phrases).\n\n*Enrique Peñalosa (TED):* Peñalosa was mayor of Bogotá; he argues that cities should be designed for people — pedestrians, cyclists and public transport — not for cars. Bus Rapid Transit (Bogotá's TransMilenio): buses with exclusive lanes move many people cheaply; a bus with a hundred passengers deserves more road space than a car with one — that's democracy (equality before the law). A protected bicycle lane is a symbol that a citizen on a cheap bicycle is as important as one in an expensive car. Many cities in developing countries are still being built: decisions about land, transport and public space made now will shape how people live for centuries. Parks, sidewalks and public spaces matter for equality and happiness, not only for mobility.\n\n*Erin Brockovich (2000):* Based on the real case of Hinkley, California: the energy company Pacific Gas and Electric (PG&E) contaminated the groundwater with hexavalent chromium (chromium-6), and many residents became ill. Erin (Julia Roberts) works for the lawyer Ed Masry (Albert Finney); she gathers evidence and earns the trust of hundreds of residents. In the scene, the company's lawyers come to negotiate a low settlement; when one of them is offered water, Erin makes clear that it came from a well in Hinkley — the lawyer refuses to drink it, exposing the hypocrisy. Real outcome: the case was settled in 1996 for $333 million, one of the largest settlements of its kind in US history at the time."
+  }
+}

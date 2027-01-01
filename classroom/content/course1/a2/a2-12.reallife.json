@@ -1,0 +1,88 @@
+{
+  "id": "a2-12",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "If it rains, you can…",
+      "setting": "Valeria está de vacaciones en Vancouver. Pregunta en la oficina de turismo qué puede hacer mañana.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "text": "Hi! How can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi! I'd like to do something fun tomorrow, but the forecast isn't very good."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Well, if it's sunny, you can rent a bike and ride around Stanley Park."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "And if it rains?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "If it rains, you can visit the aquarium. It's indoors."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. How do I get there?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Take the number 19 bus. If you buy a day pass, you'll save money."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Will it be very crowded?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Not if you get there early. When it opens, it's usually quiet."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thanks! I'll go as soon as I have breakfast."
+        }
+      ],
+      "notice": "**If it's sunny, you can…** · **If you buy a day pass, you'll save money** (primer condicional) · **Not if you get there early** · **as soon as I have breakfast** (presente, aunque sea futuro).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the tourist information office",
+      "situation": "Estás un fin de semana en San Francisco, con un presupuesto limitado. Vas a la oficina de turismo para planear el sábado.",
+      "you": "Una turista que quiere un plan A y un plan B.",
+      "goals": [
+        "Pregunta qué hacer si hace buen tiempo y si llueve.",
+        "Pregunta cómo llegar y cómo ahorrar dinero.",
+        "Confirma tu plan con *If…, I'll… / When…, I'll…*"
+      ],
+      "moves": [
+        "What can I do if…?",
+        "If it rains, …",
+        "If I buy…, will I…?",
+        "When I get there, …",
+        "As soon as…",
+        "I'll… unless…"
+      ],
+      "swap": "Ahora tú trabajas en la oficina de turismo.",
+      "secret": {
+        "them": "Agente de turismo. Si hace sol: el ferry a Alcatraz ($45) o cruzar el Golden Gate en bici ($35). Si llueve: el museo de ciencias ($40) o un tour de comida en Chinatown ($30).",
+        "twists": [
+          "Dile que para Alcatraz hay que reservar con días de anticipación y que mañana ya está lleno. Ella debe armar un nuevo plan con *If… / Unless…*"
+        ],
+        "check": [
+          "Usa el primer condicional sin *will* después de *if*.",
+          "Usa el presente después de *when / as soon as*.",
+          "Termina con un plan claro: plan A y plan B."
+        ]
+      }
+    }
+  ]
+}

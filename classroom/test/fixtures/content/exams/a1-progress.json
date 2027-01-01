@@ -1,0 +1,9 @@
+{ "id": "a1-progress", "course": "course1", "level": "A1", "title": "A1 Progress Test", "covers": "Units 1–6", "time": "45 minutes",
+  "parts": [
+    { "title": "Grammar", "points": 10, "sections": [{ "type": "exercise", "number": 1, "title": "Choose.", "kind": "choice", "items": [{ "n": 1, "prompt": "I ___ Ana.", "options": ["am", "is"], "answers": ["am"] }] }] },
+    { "title": "Listening", "points": 5, "script": "SECRET-EXAM-SCRIPT", "audio": null, "sections": [{ "type": "exercise", "title": "T/F", "kind": "truefalse", "items": [{ "n": 1, "prompt": "Yes?", "answers": ["T"] }] }] },
+    { "title": "Writing", "points": 15, "sections": [{ "type": "writing", "title": "Email", "body": "Write.", "model": "SECRET-EXAM-MODEL" }] },
+    { "title": "Speaking", "points": 15, "sections": [{ "type": "speaking", "title": "Talk", "body": "Talk to your teacher." }] }
+  ],
+  "teacher": { "notes": "SECRET-EXAM-NOTES" }
+}

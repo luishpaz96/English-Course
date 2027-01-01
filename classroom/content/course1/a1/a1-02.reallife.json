@@ -1,0 +1,98 @@
+{
+  "id": "a1-02",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Signing up at the gym",
+      "setting": "Valeria quiere inscribirse en un gimnasio en Houston. El chico de la recepción llena una ficha con sus datos.",
+      "lines": [
+        {
+          "speaker": "Clerk",
+          "text": "Hi! Do you want to sign up?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, please."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "OK. What's your first name?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Valeria."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "And your last name?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "López. L-O-P-E-Z."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Where are you from?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'm from Mexico."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "What's your phone number?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "It's 713 555 0148."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "And your email address?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "It's vale.lopez@gmail.com."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Great. Welcome to the gym!"
+        }
+      ],
+      "notice": "**first name** (nombre) · **last name** (apellido) · **sign up** (inscribirse) · El teléfono se dice número por número: *seven one three, five five five…* · En el correo, @ = *at* y . = *dot*.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Signing up",
+      "situation": "Te quieres inscribir a una clase de yoga en Toronto. La recepcionista llena tu ficha.",
+      "you": "Tú misma, con tus datos reales (o inventados, si prefieres).",
+      "goals": [
+        "Contesta todas las preguntas de la ficha.",
+        "Deletrea tu apellido y tu correo.",
+        "Al final, pregunta tú algo: *What time is the class?*"
+      ],
+      "moves": [
+        "My first name is…",
+        "My last name is…",
+        "It's L-O-P-E-Z.",
+        "I'm from…",
+        "It's… (teléfono)",
+        "It's … at … dot com."
+      ],
+      "swap": "Ahora tú llenas la ficha de tu profesor.",
+      "secret": {
+        "them": "Recepcionista con una ficha: *first name, last name, nationality, phone number, email, age*.",
+        "twists": [],
+        "check": [
+          "Contesta con frases completas (*I'm from…, It's…*).",
+          "Dice el teléfono número por número y el correo con *at* y *dot*.",
+          "Al cambiar papeles, pregunta bien con *What's…? / Where…? / How old…?*"
+        ]
+      }
+    }
+  ]
+}

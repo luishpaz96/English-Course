@@ -1,0 +1,78 @@
+{
+  "id": "a1-07",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I love dancing!",
+      "setting": "Valeria quiere tomar una clase de baile en un centro comunitario de Austin. Habla con la instructora.",
+      "lines": [
+        {
+          "speaker": "Instructor",
+          "text": "Hi! Are you here for the salsa class?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes! I love dancing, but I'm not very good."
+        },
+        {
+          "speaker": "Instructor",
+          "text": "Don't worry! How often do you dance?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hmm, I hardly ever dance. Sometimes at parties."
+        },
+        {
+          "speaker": "Instructor",
+          "text": "That's OK. The class is on Tuesdays and Thursdays at seven."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. Do you have bachata classes too?"
+        },
+        {
+          "speaker": "Instructor",
+          "text": "Yes, on Saturdays. Do you like bachata?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I love it!"
+        }
+      ],
+      "notice": "**I love dancing** (con -ing) · **How often…?** · **I hardly ever…** (casi nunca) · **on Tuesdays** (los martes) · **I love it!**",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "A new class",
+      "situation": "Quieres inscribirte a una actividad nueva en un centro comunitario (baile, yoga, cocina o pintura). Hablas con el instructor.",
+      "you": "Una persona con ganas de probar algo nuevo.",
+      "goals": [
+        "Di qué te gusta y qué no te gusta hacer.",
+        "Pregunta qué días y a qué hora es la clase.",
+        "Di con qué frecuencia puedes ir."
+      ],
+      "moves": [
+        "I love / like / don't like …-ing",
+        "I usually…",
+        "I hardly ever…",
+        "How often…?",
+        "What days…?",
+        "once / twice a week"
+      ],
+      "swap": "Ahora tú eres la instructora y tu profesor quiere inscribirse.",
+      "secret": {
+        "them": "Instructor/a amable que pregunta *Do you like…? How often do you…?*",
+        "twists": [],
+        "check": [
+          "Usa -ing después de *love / like / hate*.",
+          "Pone el adverbio de frecuencia antes del verbo (*I usually go*).",
+          "Usa *on* con los días."
+        ]
+      }
+    }
+  ]
+}

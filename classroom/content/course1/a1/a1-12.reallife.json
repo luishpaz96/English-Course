@@ -1,0 +1,74 @@
+{
+  "id": "a1-12",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "How was your weekend?",
+      "setting": "Valeria hace un intercambio en un hospital de Dallas. Es lunes y su compañera Jen le pregunta por el fin de semana.",
+      "lines": [
+        {
+          "speaker": "Jen",
+          "text": "Hi, Valeria! How was your weekend?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "It was great, thanks! On Saturday I went to a concert."
+        },
+        {
+          "speaker": "Jen",
+          "text": "Oh, cool! Who did you see?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "A Mexican band. It was amazing! And you?"
+        },
+        {
+          "speaker": "Jen",
+          "text": "It was quiet. I stayed at home and watched movies."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That sounds nice. Did you go out on Sunday?"
+        },
+        {
+          "speaker": "Jen",
+          "text": "Yes, I had lunch with my parents."
+        }
+      ],
+      "notice": "**How was your weekend?** (se contesta con *It was…*) · **I went / I stayed / I watched** · **Did you…?** · **That sounds nice!** para reaccionar.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Monday morning",
+      "situation": "Es lunes y llegas al trabajo (o a la escuela). Un compañero te pregunta por tu fin de semana.",
+      "you": "Tú, con tu fin de semana real (o uno inventado, más emocionante 😄).",
+      "goals": [
+        "Cuenta 3 cosas que hiciste el fin de semana.",
+        "Pregunta por el fin de semana de tu compañero.",
+        "Reacciona con interés."
+      ],
+      "moves": [
+        "How was your weekend?",
+        "It was great / OK / quiet.",
+        "I went… / I had… / I watched…",
+        "Did you…?",
+        "Really?",
+        "That sounds nice / fun!"
+      ],
+      "swap": "Ahora tú preguntas primero.",
+      "secret": {
+        "them": "Compañero/a de trabajo simpático. Su fin de semana: fue a la playa, comió mariscos y vio un partido.",
+        "twists": [],
+        "check": [
+          "Usa el pasado de regulares (*watched*) e irregulares (*went, had, ate*).",
+          "Pregunta con *Did you…?* + el verbo en forma base.",
+          "Reacciona (*Really? That sounds fun!*)."
+        ]
+      }
+    }
+  ]
+}

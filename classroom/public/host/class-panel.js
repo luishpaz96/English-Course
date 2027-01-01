@@ -1,0 +1,63 @@
+// Left column: join link, raised hands and participants.
+import { h, fill, clock } from '../shared/dom.js';
+import { repaintSpeaking } from '../shared/speaking.js';
+import { state, students } from './state.js';
+
+const button = (label, onclick, cls = '') => h('button', { type: 'button', class: `btn small ${cls}`, onclick }, label);
+
+function joinCard() {
+  const url = state.urls[0];
+  if (!url) return null;
+  return h('div', { class: 'card' },
+    h('p', { class: 'eyebrow' }, 'Students join here'),
+    h('img', { class: 'join-qr', alt: 'QR code with the student link', src: `/api/qr?text=${encodeURIComponent(url)}` }),
+    state.urls.map((u) => h('p', { class: 'url' }, u)),
+    button('Copy link', () => navigator.clipboard?.writeText(url)));
+}
+
+const roomName = (id) => state.breakouts?.rooms.find((r) => r.id === id)?.name || id;
+
+const waited = (p) => clock(Date.now() - p.handTime);
+
+export function tickQueue() {
+  for (const el of document.querySelectorAll('[data-since]')) el.textContent = clock(Date.now() - Number(el.dataset.since));
+}
+
+let join = { key: '', el: null };
+
+export function renderClassPanel(el) {
+  const key = state.urls.join();
+  if (join.key !== key || !join.el) join = { key, el: joinCard() };
+  const queue = students().filter((p) => p.handRaised).sort((a, b) => a.handTime - b.handTime);
+  fill(el,
+    join.el,
+    h('div', { class: 'card', id: 'queue' },
+      h('h3', {}, `✋ Raised hands (${queue.length})`),
+      queue.length
+        ? h('ol', { class: 'people', 'aria-live': 'polite' }, queue.map((p) => h('li', {}, h('div', { class: 'who' },
+          h('strong', {}, p.name),
+          h('span', { class: 'muted', dataset: { since: p.handTime } }, waited(p)),
+          button('Give floor', () => state.send('floor', { id: p.id, give: true }), 'primary')))))
+        : h('p', { class: 'muted' }, 'Nobody is waiting.')),
+    h('div', { class: 'card', id: 'participants' },
+      h('h3', {}, `Students (${students().length})`),
+      h('ul', { class: 'people' }, students().map((p) => h('li', { dataset: { name: p.name } },
+        h('div', { class: 'who' },
+          h('span', { class: `dot${p.online ? ' on' : ''}`, role: 'img', 'aria-label': p.online ? 'online' : 'offline' }),
+          h('span', { class: 'speaker', dataset: { speaker: p.shortId } }),
+          h('strong', {}, p.name),
+          p.handRaised ? h('span', { class: 'tag' }, '✋ hand') : null,
+          p.hasFloor ? h('span', { class: 'tag' }, '🗣 has the floor') : null,
+          p.micOn ? h('span', { class: 'tag' }, '🎙 mic') : null,
+          p.muted ? h('span', { class: 'tag' }, '🔇 muted') : null,
+          p.space !== 'main' ? h('span', { class: 'tag' }, roomName(p.space)) : null),
+        h('div', { class: 'actions' },
+          p.hasFloor
+            ? button('Take floor', () => state.send('floor', { id: p.id, give: false }))
+            : button('Give floor', () => state.send('floor', { id: p.id, give: true })),
+          p.muted
+            ? button('Unmute', () => state.send('mute', { id: p.id, muted: false }))
+            : p.micOn || p.hasFloor ? button('Mute', () => state.send('mute', { id: p.id })) : null,
+          button('Remove', () => { if (confirm(`Remove ${p.name} from the class?`)) state.send('kick', { id: p.id }); }, 'danger')))))));
+  repaintSpeaking();
+}

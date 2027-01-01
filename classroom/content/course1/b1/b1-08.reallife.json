@@ -1,0 +1,96 @@
+{
+  "id": "b1-08",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Can I take a message?",
+      "setting": "Valeria answers her colleague Tom's phone at the office. Later, she tells him about the call.",
+      "lines": [
+        {
+          "speaker": "Valeria",
+          "text": "Tom Baker's phone, Valeria speaking."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Oh, hi. Is Tom there? It's Karen Wong from Northside Printing."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'm afraid he's in a meeting. Can I take a message?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Yes, please. Tell him the brochures will be ready on Friday, not Thursday. And could he call me back today?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Sure. Can I take your number?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "It's 416 555 0187."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Let me read that back: 416 555 0187. I'll make sure he gets the message."
+        },
+        {
+          "note": "An hour later…"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Any calls while I was out?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, Karen Wong from Northside Printing called. She said the brochures would be ready on Friday, not Thursday."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Oh no. Did she say why?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No, she didn't. But she asked you to call her back today. I left her number on your desk."
+        }
+      ],
+      "notice": "**She said (that) the brochures would be ready…** — *will* becomes *would*. **She asked you to call her back** — requests use *ask + person + to*. *Can I take a message?* and *Let me read that back* are essential on the phone.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Taking a message",
+      "situation": "You're house-sitting for a friend in Chicago. The phone rings and someone wants to speak to your friend. Later, you call your friend to pass on the message.",
+      "you": "A helpful friend who answers the phone and passes on messages accurately.",
+      "goals": [
+        "Take the message: who called, what they said and what they want.",
+        "Check the spelling of the name and the number.",
+        "Report the message to your friend later, using reported speech."
+      ],
+      "moves": [
+        "I'm afraid he isn't here right now.",
+        "Can I take a message?",
+        "Could you spell that, please?",
+        "Let me read that back.",
+        "He said that…",
+        "He asked you to…"
+      ],
+      "swap": "You're the caller with a complicated message. Your teacher takes it.",
+      "secret": {
+        "them": "First, the caller: a plumber called Mike Ostrowski who needs to change an appointment. Then, the friend (on the phone, later).",
+        "twists": [
+          "As the caller, speak fast and give a long surname and a phone number with an extension. She should ask you to slow down and spell it.",
+          "As the friend, ask follow-up questions: \"Did he say why? What time exactly? Did he ask me to do anything?\""
+        ],
+        "check": [
+          "Takes the message accurately (name, number, reason, request).",
+          "Uses reported speech correctly: *He said (that)…, He asked you to…, He wanted to know if…*",
+          "Checks the details instead of guessing."
+        ]
+      }
+    }
+  ]
+}

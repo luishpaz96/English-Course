@@ -1,0 +1,396 @@
+{
+  "id": "c1-01",
+  "course": "advanced",
+  "level": "C1",
+  "number": 1,
+  "title": "Talk to Anyone",
+  "subtitle": "The art of conversation · Real life: asking for directions",
+  "language": "Discourse markers · softening & hedging (I was wondering if…)",
+  "vocabulary": "Conversation idioms · directions & public transport",
+  "realLife": "Asking for and giving directions · getting around a city",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Use discourse markers to steer a conversation (mind you, as it happens, that said…).",
+    "Soften requests and opinions so you sound polite, not abrupt.",
+    "Stop a stranger, ask for directions, check details and repeat them back.",
+    "Give clear directions with landmarks and cope when plans change.",
+    "Explain a TED talk and a film scene in your own words."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": ["vocab-1", "vocab-2", "grammar-1", "grammar-2", "pron-1", "ex-1", "ex-2", "ex-3", "ex-4", "ex-5"]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": ["reading-1", "explain-1", "explain-2", "speaking-1"]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": ["dialogue-1", "text-1", "roleplay-1", "roleplay-2", "text-2", "writing-1", "tips-1", "media-1", "homework-1"]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Conversation & small talk",
+      "items": [
+        { "term": "strike up a conversation", "gloss": "start talking to someone you don't know", "example": "" },
+        { "term": "break the ice", "gloss": "make people feel relaxed at the start", "example": "" },
+        { "term": "make small talk", "gloss": "have light, polite conversation", "example": "" },
+        { "term": "keep the conversation going", "gloss": "stop it from dying", "example": "" },
+        { "term": "an awkward silence", "gloss": "an uncomfortable pause", "example": "" },
+        { "term": "get a word in edgeways (UK) / edgewise (US)", "gloss": "manage to speak when someone talks non-stop", "example": "" },
+        { "term": "talk someone's ear off", "gloss": "talk to someone for far too long", "example": "" },
+        { "term": "go off on a tangent", "gloss": "suddenly start talking about something else", "example": "" },
+        { "term": "be on the same wavelength", "gloss": "understand each other easily", "example": "" },
+        { "term": "wrap up (a conversation)", "gloss": "bring it to a polite end", "example": "" },
+        { "term": "read the room", "gloss": "understand the mood of the people around you", "example": "" }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Directions & getting around",
+      "items": [
+        { "term": "Could you point me in the right direction?", "gloss": "show me which way to go", "example": "" },
+        { "term": "It's a stone's throw from…", "gloss": "very close to", "example": "" },
+        { "term": "It's a bit of a trek.", "gloss": "it's quite a long walk", "example": "" },
+        { "term": "You can't miss it.", "gloss": "it's very easy to see", "example": "" },
+        { "term": "take the second turning on the left (UK) / the second left (US)", "gloss": "the second street", "example": "" },
+        { "term": "carry on / keep going until you get to…", "gloss": "continue", "example": "" },
+        { "term": "at the lights / at the roundabout (UK), traffic circle (US)", "gloss": "at the traffic lights / where the traffic goes round in a circle", "example": "" },
+        { "term": "change at… / the platform / the line", "gloss": "get off and take another train at… / where you wait for the train / a metro or train route", "example": "" },
+        { "term": "a single, a return (UK) · one-way, round-trip (US)", "gloss": "ticket types", "example": "" },
+        { "term": "off-peak / peak time", "gloss": "cheaper, quieter hours / rush hour", "example": "" },
+        { "term": "the service is suspended · a replacement bus", "gloss": "trains aren't running · a bus instead", "example": "" }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Discourse markers: steering the conversation",
+      "body": "Discourse markers don't add information — they tell your listener where the conversation is going. Using them well is one of the clearest signs of C1 fluency.\n\n| Function | Markers | Example |\n|---|---|---|\n| Changing topic | By the way · Incidentally · Speaking of which · That reminds me | Speaking of which, have you tried the new place on Fifth? |\n| Adding a contrasting thought | Mind you · Then again · That said · Having said that | It's pricey. Mind you, the view is incredible. |\n| Correcting / the real situation | Actually · In fact · As a matter of fact | Actually, it's the other way. |\n| Coincidence | As it happens · Funnily enough | As it happens, I'm going that way myself. |\n| Returning to the point | Anyway · Where was I? · As I was saying | Anyway, as I was saying… |\n| Summing up | So basically · In short · All in all · At the end of the day | So basically, you can't go wrong. |\n| Buying time | Well… · Let me see… · How can I put it? | Let me see… it's about ten minutes on foot. |\n\n**Watch out:** actually means in fact / really. It's a false friend: for Spanish *actualmente*, say *currently*, *at the moment*, *nowadays*."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Softening: polite distance & hedging",
+      "body": "English speakers make requests and opinions less direct to sound polite. Three tools:\n\n1. **Past tenses for distance** (they don't refer to the past — they add politeness): *I was wondering if you could help me.* · *I was hoping you could tell me where the station is.* · *(Shop assistant) Did you want a bag with that?*\n2. **Distancing phrases:** *Would you mind showing me on the map?* (→ *Not at all* = happy to help) · *Would it be possible to…?* · *Is there any chance you could…?* · *Could you possibly…?*\n3. **Hedging opinions and facts:** *It seems / appears to be closed.* · *It might be quicker to walk.* · *I'd say it's about ten minutes.* · *It's a bit / slightly / rather out of the way.* · *It's not exactly close.* (= it's far) · *As far as I know…* · *If I'm not mistaken…* · *I may be wrong, but…*\n\n| Too direct | Softened |\n|---|---|\n| Tell me where the museum is. | Sorry to bother you — I was wondering if you could tell me where the museum is. |\n| You're wrong. | I'm not sure that's quite right, actually. |\n| It's far. | It's a bit of a trek, to be honest. |"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Friendly intonation · could you / would you",
+      "body": "In English, flat intonation sounds bored or rude, even when your words are polite. Use a wider range than in Spanish: start high on the key word and let your voice fall. *Sorry to ↗BOther you ↘… I was ↗WONdering if you could help me ↘.*\n\nIn fast speech, /d/ + *you* joins: *could you* → \"cou-jew\", *would you* → \"wou-jew\", *did you* → \"di-jew\". *Don't you* → \"don-chew\".\n\nPractise: *Would you mind…?* · *Could you show me…?* · *Did you say left?*"
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with a discourse marker. Use each one once.",
+      "kind": "gap",
+      "bank": ["Mind you", "As it happens", "Speaking of which", "Anyway", "Actually", "That reminds me", "Where was I", "All in all"],
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "The hotel was lovely. ___, breakfast was a bit disappointing.", "answers": ["Mind you"], "options": [], "model": "" },
+        { "n": 2, "prompt": "A: Do you know a good mechanic? — B: ___, my brother's one!", "answers": ["As it happens"], "options": [], "model": "" },
+        { "n": 3, "prompt": "I went to Lisbon last month. ___, have you booked your summer trip yet?", "answers": ["Speaking of which"], "options": [], "model": "" },
+        { "n": 4, "prompt": "Sorry, my phone… OK, ___? Oh yes, the museum.", "answers": ["Where was I"], "options": [], "model": "" },
+        { "n": 5, "prompt": "A: Is the station far? — B: ___, it's just round the corner.", "answers": ["Actually"], "options": [], "model": "" },
+        { "n": 6, "prompt": "You mentioned coffee. ___ — I need to buy some on the way home.", "answers": ["That reminds me"], "options": [], "model": "" },
+        { "n": 7, "prompt": "___, it was a great trip, despite the rain.", "answers": ["All in all"], "options": [], "model": "" },
+        { "n": 8, "prompt": "… and that's why I hate the Tube. ___, how was your day?", "answers": ["Anyway"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Make these more polite. Use the word in brackets.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "Where's the post office? (wondering)", "answers": ["I was wondering if you could tell me where the post office is."], "options": [], "model": "I was wondering if you could tell me where the post office is." },
+        { "n": 2, "prompt": "Show me on the map. (mind)", "answers": ["Would you mind showing me on the map?"], "options": [], "model": "Would you mind showing me on the map?" },
+        { "n": 3, "prompt": "I want to leave my suitcase here. (possible)", "answers": ["Would it be possible to leave my suitcase here?"], "options": [], "model": "Would it be possible to leave my suitcase here?" },
+        { "n": 4, "prompt": "The restaurant is far. (bit)", "answers": ["The restaurant is a bit far.", "The restaurant is a bit of a trek, to be honest."], "options": [], "model": "The restaurant is a bit far / a bit of a trek, to be honest." },
+        { "n": 5, "prompt": "You're on the wrong platform. (afraid / might)", "answers": ["I'm afraid you might be on the wrong platform."], "options": [], "model": "I'm afraid you might be on the wrong platform." },
+        { "n": 6, "prompt": "This map is wrong. (seems)", "answers": ["This map seems to be wrong.", "This map seems to be out of date."], "options": [], "model": "This map seems to be wrong / out of date." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete the idioms.",
+      "kind": "gap",
+      "bank": ["ice", "edgeways", "tangent", "wavelength", "ear", "strike", "wrap", "room"],
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "He talked non-stop; I couldn't get a word in ___.", "answers": ["edgeways"], "options": [], "model": "" },
+        { "n": 2, "prompt": "A good joke at the start can break the ___.", "answers": ["ice"], "options": [], "model": "" },
+        { "n": 3, "prompt": "Sorry, I've gone off on a ___. Back to the point.", "answers": ["tangent"], "options": [], "model": "" },
+        { "n": 4, "prompt": "We're on the same ___ — we always agree.", "answers": ["wavelength"], "options": [], "model": "" },
+        { "n": 5, "prompt": "My neighbour talked my ___ off about his garden.", "answers": ["ear"], "options": [], "model": "" },
+        { "n": 6, "prompt": "It isn't easy to ___ up a conversation on the Tube.", "answers": ["strike"], "options": [], "model": "" },
+        { "n": 7, "prompt": "Let's ___ up — it's getting late.", "answers": ["wrap"], "options": [], "model": "" },
+        { "n": 8, "prompt": "Before telling that joke, read the ___!", "answers": ["room"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Open cloze. Write one word in each gap.",
+      "kind": "cloze",
+      "text": "Most of us were told as children never to talk to strangers, and many adults still follow that advice [[1]] the letter. On a crowded train, most of us would [[2]] stare at our phones than say hello to the person next to us. Yet research suggests we are wrong [[3]] assume that others don't want to chat. In one study, commuters who started a conversation enjoyed their journey far more [[4]] those who sat in silence. The reason we avoid these encounters is not [[5]] much that they are unpleasant, but that we underestimate how interested other people will [[6]]. Of course, not every chat turns [[7]] to be fascinating. [[8]] said, the risk is small and the reward can be surprisingly large.",
+      "items": [
+        { "n": 1, "prompt": "", "answers": ["to"], "options": [], "model": "" },
+        { "n": 2, "prompt": "", "answers": ["rather"], "options": [], "model": "" },
+        { "n": 3, "prompt": "", "answers": ["to"], "options": [], "model": "" },
+        { "n": 4, "prompt": "", "answers": ["than"], "options": [], "model": "" },
+        { "n": 5, "prompt": "", "answers": ["so"], "options": [], "model": "" },
+        { "n": 6, "prompt": "", "answers": ["be"], "options": [], "model": "" },
+        { "n": 7, "prompt": "", "answers": ["out"], "options": [], "model": "" },
+        { "n": 8, "prompt": "", "answers": ["That"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–6 words, don't change it).",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "Can you tell me the way to the station? WONDERING → I ___ tell me the way to the station.", "answers": ["was wondering if you could"], "options": [], "model": "I was wondering if you could tell me the way to the station." },
+        { "n": 2, "prompt": "Please could you turn the music down? MIND → Would ___ the music down?", "answers": ["you mind turning"], "options": [], "model": "Would you mind turning the music down?" },
+        { "n": 3, "prompt": "You will definitely see the museum. MISS → The museum is impossible ___.", "answers": ["to miss"], "options": [], "model": "The museum is impossible to miss." },
+        { "n": 4, "prompt": "The hotel is very close to the beach. THROW → The hotel is only ___ the beach.", "answers": ["a stone's throw from"], "options": [], "model": "The hotel is only a stone's throw from the beach." },
+        { "n": 5, "prompt": "It's possible that the line is closed today. MIGHT → The line ___ today.", "answers": ["might be closed"], "options": [], "model": "The line might be closed today." },
+        { "n": 6, "prompt": "He talked so much that I couldn't say anything. WORD → He talked so much that I couldn't ___ edgeways.", "answers": ["get a word in"], "options": [], "model": "He talked so much that I couldn't get a word in edgeways." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Hello, Stranger",
+      "body": "On a cold morning in Chicago, a group of commuters were given an unusual instruction before boarding their train: talk to the person next to you. A second group was told to keep to themselves, and a third simply did whatever they normally did. The researchers, Nicholas Epley and Juliana Schroeder, had first asked a separate group of commuters to predict how each option would feel. The prediction was clear: chatting to a stranger would be awkward, and sitting in silence would be the most pleasant way to travel.\n\nThe prediction was wrong. The commuters who struck up a conversation reported the most enjoyable journeys of all, and reports of being snubbed were rare. So why do we avoid these encounters so consistently? According to Epley, it is a problem of mistaken expectations: we assume that other people are less interested in talking than they really are, and that a conversation will be harder to start — and to escape — than it actually is. Because we never test the assumption, we never discover that it is false.\n\nA related phenomenon has been called the \"liking gap\". In a 2018 study, pairs of strangers chatted for a few minutes and then rated how much they liked their partner and how much they thought their partner liked them. Again and again, people underestimated how much they had been liked. We leave conversations replaying our clumsy moments, while the other person is usually remembering something quite different: that we were pleasant, interested and easy to talk to.\n\nThe psychologist Gillian Sandstrom, one of the authors of that study, has spent years researching what she calls our \"weak ties\" — the barista, the neighbour, the person we chat to at the gym. In one experiment, customers at a coffee shop were asked either to be as efficient as possible or to have a genuine, if brief, interaction with the person who served them: a smile, a little eye contact, a few words. The second group left feeling happier and more connected. Weak ties, it seems, are not so weak after all.\n\nNone of this means that everyone wants to chat all the time. Culture matters, and so does context. When an American living in London handed out badges inviting fellow passengers to \"Tube chat\", the reaction from many Londoners was swift and not entirely friendly: within days, parody badges had appeared, politely suggesting that people keep their thoughts to themselves. Reading the room is a skill in itself. Headphones, a book held close to the face or one-word answers are fairly clear signals, and respecting them is part of good conversation too.\n\nStill, the research points firmly in one direction: most of us would benefit from taking the small risk more often. Asking for directions instead of checking your phone, commenting on the weather at a bus stop, thanking the driver: these tiny moments never make the news, but they add up. Mind you, the next time you get lost in a foreign city, you might discover the most practical benefit of all — the stranger you stop may know a shortcut that no app has ever heard of.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "items": [
+          { "n": 1, "prompt": "What did the commuters predict, and what actually happened?", "answers": [], "options": [], "model": "They predicted that talking to a stranger would be unpleasant and silence the most pleasant option; in fact, those who talked had the most enjoyable journeys." },
+          { "n": 2, "prompt": "According to Epley, why do people avoid talking to strangers?", "answers": [], "options": [], "model": "Because of mistaken expectations: we underestimate other people's interest and overestimate how hard the conversation will be — and we never test it." },
+          { "n": 3, "prompt": "Explain the \"liking gap\" as if to a 12-year-old.", "answers": [], "options": [], "model": "After talking to someone new, we think they liked us less than they really did." },
+          { "n": 4, "prompt": "What does the coffee shop experiment suggest about \"weak ties\"?", "answers": [], "options": [], "model": "Brief, genuine contact with people we don't know well makes us happier and more connected." },
+          { "n": 5, "prompt": "Why does the writer mention the \"Tube chat\" badges?", "answers": [], "options": [], "model": "To show that culture and context matter: not everyone welcomes conversation, so we need to read the room." },
+          { "n": 6, "prompt": "What is the writer's overall attitude: neutral, mildly encouraging or strongly critical? Justify.", "answers": [], "options": [], "model": "Mildly encouraging: the writer accepts the limits (culture, context) but recommends taking the small risk more often." }
+        ],
+        "grading": "teacher"
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Celeste Headlee · 10 ways to have a better conversation (TEDx)",
+      "body": "A radio journalist shares what years of interviewing taught her about real conversation. About 12 minutes · English subtitles available.\n\n**Before you watch**\n- How many of your daily conversations are real conversations?\n- Predict three of her ten tips.\n\n**While you watch**\n- List the ten tips (two or three words each).\n- Which tip does she say matters most?\n\n**Explain it in your own words**\n1. Explain the talk in 90 seconds to someone who hasn't seen it: main idea → three tips → your opinion.\n2. Choose two tips and illustrate each one with an example from your own life.\n3. Which tip is hardest for you, and why?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · Lost in Translation (2003) · the whisky commercial",
+      "body": "An American actor in Tokyo films a whisky advert. The director gives long, passionate instructions in Japanese… and the interpreter \"translates\" them into a few words. Watch the scene (about 3 min); ideally, the whole film with English subtitles.\n\n**Before you watch**\n- Have you ever felt lost in a conversation in another language? How did it feel?\n\n**While you watch**\n- What does the director seem to be saying? What does the interpreter actually say?\n- Watch Bob's face and pauses. What is he thinking?\n\n**Explain it in your own words**\n1. Retell the scene from the interpreter's point of view.\n2. Explain why the scene is funny — and why it is also a little sad.\n3. What does it say about translation and communication?"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- Do you talk to strangers? Where would you do it — and where never?\n- In Mexico, is it normal to chat in a lift, a queue or a taxi? How might that be different in London or New York?\n- Tell the story of a conversation with a stranger that you still remember.\n- What signals tell you that someone doesn't want to talk?\n- **Mini-debate (2 minutes each):** Smartphones have killed small talk. Use discourse markers and hedging."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "\"Sorry to bother you…\"",
+      "setting": "Laura, a tourist, has just come out of King's Cross station in London. The Tube line she needs is closed, so she stops a woman at a bus stop.",
+      "lines": [
+        { "speaker": "Laura", "text": "Sorry to bother you — I was wondering if you could point me in the right direction. I'm trying to get to the British Museum." },
+        { "speaker": "Woman", "text": "Oh, sure. Well, normally you'd just hop on the Piccadilly line to Russell Square, but it's not running this weekend, is it?" },
+        { "speaker": "Laura", "text": "No, that's the problem. They said something about a replacement bus, but I couldn't find it." },
+        { "speaker": "Woman", "text": "Honestly, I wouldn't bother with the bus. It's only about a twenty-minute walk — twenty-five at most." },
+        { "speaker": "Laura", "text": "Oh, that's not too bad. Which way would I go?" },
+        { "speaker": "Woman", "text": "Right. So you head down Euston Road — that big, busy road there — and take the second turning on the left." },
+        { "speaker": "Laura", "text": "Sorry, did you say the second left or the second right?" },
+        { "speaker": "Woman", "text": "Second left. Then keep going straight for, I'd say, ten minutes, until you get to a big square with trees. That's Russell Square. You can't miss it." },
+        { "speaker": "Laura", "text": "So, just to check: second left, straight on to Russell Square… and then?" },
+        { "speaker": "Woman", "text": "Then cross the square, and the museum's a stone's throw away. Just follow the signs." },
+        { "speaker": "Laura", "text": "Brilliant. Is it OK to walk around here?" },
+        { "speaker": "Woman", "text": "Oh, absolutely. Mind you, Euston Road's a bit of a nightmare to cross, so use the lights." },
+        { "speaker": "Laura", "text": "Will do. Thanks so much — you've saved my day." },
+        { "speaker": "Woman", "text": "No worries. Actually, as it happens, I've got a few minutes. Do you want me to show you on your map?" },
+        { "speaker": "Laura", "text": "That would be amazing, if you don't mind." }
+      ],
+      "notice": "How Laura stops someone (*Sorry to bother you*), checks (*Sorry, did you say…?*) and repeats back the steps (*So, just to check…*). The woman hedges (*I'd say*, *at most*), uses discourse markers (*Mind you*, *Actually*, *as it happens*) and natural directions (*the second turning*, *a stone's throw*).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · Asking for and giving directions",
+      "body": "**Stopping someone**\n- Sorry to bother you, but…\n- Excuse me — you wouldn't happen to know where… is?\n- I wonder if you could help me. I'm a bit lost.\n\n**Asking the way**\n- Could you point me in the right direction for…?\n- What's the best way to get to…?\n- Is it within walking distance?\n- Roughly how long does it take on foot?\n\n**Checking & clarifying**\n- Sorry, did you say the second left or the second right?\n- So, just to check: I go…, and then…?\n- Sorry, I didn't quite catch that. Could you say it a bit more slowly?\n- Could you show me on the map?\n\n**Giving directions**\n- Head down… / Carry on until you get to…\n- Take the second turning on the left.\n- You'll see… on your right. You can't miss it.\n- It's a stone's throw from… / It's a bit of a trek, to be honest.\n\n**When plans change**\n- The line's closed — is there another way?\n- Is there a replacement bus?\n- I think I've missed my stop. Where should I get off?\n- Would I be better off getting a taxi?\n\n**Ending politely**\n- That's really kind of you — you've saved my day.\n- I'm afraid I'm not from around here, sorry.\n- No worries. / Not at all. / Enjoy the rest of your day!"
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Lost in a new city",
+      "situation": "You're in Edinburgh for a job interview at 10:00. It's 9:25, your phone has just died, and you need to get to the “Castle Street Business Centre”.",
+      "you": "A visitor in a hurry. Stop a local politely, get directions, check every detail and decide on the fastest option (walk, bus or taxi).",
+      "goals": [
+        "Get clear directions and repeat them back.",
+        "Find out how long it takes and the best option.",
+        "Ask one extra question (a café, a cash machine, a pharmacy on the way)."
+      ],
+      "moves": ["Sorry to bother you", "I was wondering if…", "Sorry, did you say…?", "So, just to check…", "Would I be better off…?", "I'm so sorry, I'm in a bit of a rush"],
+      "swap": "Now you're the local. Give directions from your home to your favourite place in your city, using landmarks.",
+      "secret": {
+        "them": "A friendly local who gives directions too fast, with lots of detail and local names. Very helpful, but very chatty.",
+        "twists": [
+          "Give the first directions very fast. Only slow down if she asks politely.",
+          "Suddenly realise you sent her the wrong way: “Oh no, sorry — I meant left, not right!”",
+          "The street is closed for a festival. She has to find an alternative (a bus? a taxi?).",
+          "Start telling her about your cousin who lives in Mexico (go off on a tangent). She must wrap up politely — she's late!"
+        ],
+        "check": [
+          "Stop you politely (no flat Excuse me, where is…?).",
+          "Check information (Sorry, did you say…?) and repeat the directions back.",
+          "End the conversation politely when you go off on a tangent (I'm so sorry, I'm in a bit of a rush…)."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "At the ticket office",
+      "situation": "You're in London and want to spend the day in Oxford. You want the cheapest ticket that still gets you there before lunch.",
+      "you": "A traveller at a station ticket office.",
+      "goals": [
+        "Find out the ticket options (single or return, off-peak, railcard).",
+        "Get the departure time, the platform and whether you need to change.",
+        "Make a decision and pay."
+      ],
+      "moves": ["What's the cheapest way to…?", "Is that a single or a return?", "Do I need to change?", "Which platform does it leave from?", "In that case, I'll…"],
+      "swap": "",
+      "secret": {
+        "them": "A busy ticket office clerk. Efficient, a bit impatient, uses jargon: off-peak day return, anytime return, railcard, change at Didcot.",
+        "twists": [
+          "The next cheap train is in two hours; the one leaving in ten minutes costs three times as much.",
+          "Her card is declined: “Sorry, the machine's having issues today. Have you got another card, or cash?”"
+        ],
+        "check": [
+          "Ask what the jargon means (Sorry, what's an off-peak return?).",
+          "Compare options and decide clearly (In that case, I'll…)."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Plan a real route",
+      "body": "Use a real journey planner in English: Google Maps, Citymapper or the Transport for London website.\n\n1. Choose two real places in London, New York or a city you'd love to visit.\n2. Plan the route: walking, public transport and a plan B if a line is closed.\n3. Explain the route to your teacher as if he were a tourist: landmarks, times, changes.\n4. Your teacher \"gets lost\" and phones you. Guide him back without looking at his map.\n\n**Deliverable:** A 2-minute spoken explanation + a list of 8 phrases you used."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Getting to our place (220–260 words)",
+      "body": "Some English-speaking friends are visiting you for the first time. Write an email explaining how to get from the airport to your home. Give two options (e.g. taxi and public transport), with landmarks, approximate times and one tip or warning. Use softening and discourse markers so it sounds warm and natural.",
+      "model": "Hi Tom and Jess, We're so excited you're finally coming! Getting to our place from the airport is pretty straightforward, but here are the two best options. The easiest one, especially after a long flight, is a taxi. As you come out of arrivals, you'll see a row of \"authorised taxi\" booths. Pay there before you leave the building — it's a fixed price, so there won't be any nasty surprises. Show the driver our address (I'll send it in a separate message), and he'll take it from there. Depending on the traffic, it should take about forty minutes, although on a Friday evening it might be closer to an hour, to be honest. If you're feeling adventurous and travelling light, you could take the airport bus instead. It leaves from right outside the terminal every twenty minutes or so, and it's a fraction of the price. Get off at the last stop, by the big cathedral, and give us a call: we're a stone's throw from there, and one of us will come and meet you. You can't miss us — we'll be the ones waving like crazy. One word of warning, though: there are always people inside the terminal offering \"cheap taxis\". They're not exactly dangerous, but they're not official either, so I wouldn't risk it. Anyway, don't worry too much — if anything goes wrong, just call us. Mind you, knowing you two, you'll probably make friends with the driver and arrive with a restaurant recommendation! Can't wait to see you, Laura"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- *Actually* = in fact. It doesn't mean \"nowadays\" (Spanish *actualmente*): for that, say *currently* / *at the moment* / *nowadays*.\n- *Would you mind…?* → if you agree, say *Not at all* / *Of course not*. *Yes* means you DO mind!\n- UK: the first turning on the left; US: take the first left, make a right on Main Street.\n- Repeating back directions isn't rude — it's exactly what proficient speakers do.\n- Flat intonation sounds rude in English. Exaggerate your melody a little more than you would in Spanish.\n- British people say *Sorry to interrupt*, to ask for repetition and to apologise. Use it generously in the UK."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        { "kind": "yt", "title": "", "query": "Celeste Headlee 10 ways to have a better conversation", "note": "The talk from Session B, to shadow at home." },
+        { "kind": "yt", "title": "", "query": "Gillian Sandstrom talking to strangers", "note": "Interviews and talks on the science of talking to strangers." },
+        { "kind": "yt", "title": "", "query": "asking for directions London real conversation", "note": "Real people giving directions: compare accents and speed." },
+        { "kind": "movie", "title": "Paddington (2014)", "note": "A polite bear gets lost in London: very British English, very funny, perfect for directions and politeness." },
+        { "kind": "series", "title": "Ted Lasso (season 1)", "note": "An American coach in London: small talk, culture shock and two very different senses of humour." },
+        { "kind": "book", "title": "Nicholas Epley, Mindwise (2014)", "note": "An accessible book by one of the researchers in the reading." },
+        { "kind": "web", "title": "Transport for London · Journey Planner", "url": null, "note": "Plan real routes in English (and check closures)." }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch the whole of Lost in Translation (or two episodes of Ted Lasso) with English subtitles. Prepare a 1-minute oral summary.",
+        "Shadowing: choose one minute of Celeste Headlee's talk and shadow it five times.",
+        "Anki: add 15 cards from this unit (phrase + your own example sentence).",
+        "Talk to one stranger in English this week (a tourist, an online game, a language-exchange app). Note one discourse marker you used.",
+        "Write the email Getting to our place."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she steers conversations with discourse markers (mind you, that said, anyway, as it happens) and softens requests and opinions so she sounds polite and natural (I was wondering if…, It's a bit of a trek).\n\n**Watch before class (for you):** YouTube: “discourse markers English conversation advanced”. Native examples of mind you, that said, anyway.\n\n**Before Saturday**\n- ☐ Write 5 exaggerated opinions for the Mind you game: Mexico City is the best city in the world. Coffee is a waste of money…\n- ☐ Prepare your \"grumpy receptionist\" role for the softening block.\n- ☐ Have a notebook ready for the warm-up: you'll write down 5 of her correct-but-basic sentences for upgrades.\n- ☐ Session B: Celeste Headlee's TED talk and the Lost in Translation scene. Session C: Google Maps or Citymapper on your phone.\n\n### 1 · The language, for you\nDiscourse markers are road signs. They don't add information; they tell the listener where the conversation is going. Spanish has them too, which helps:\n\n| Function | English | Spanish |\n|---|---|---|\n| changing topic | by the way, speaking of which | \"por cierto\", \"hablando de eso\" |\n| contrast | mind you, that said, then again | \"eso sí\", \"dicho esto\", \"aunque\" |\n| correcting | actually, in fact | \"de hecho\", \"en realidad\" |\n| coincidence | as it happens, funnily enough | \"casualmente\" |\n| back to the point | anyway, as I was saying | \"en fin\", \"bueno, como te decía\" |\n\n**THE false friend:** actually = \"en realidad / de hecho\". It never means \"actualmente\", which is currently / at the moment / nowadays.\n\n**Softening.** English makes requests and opinions less direct to be polite, with three tools:\n1. Past tenses for distance, not for past time: I was wondering if…, Did you want a bag?\n2. Distancing phrases: Would you mind…? Could you possibly…? Is there any chance…?\n3. Hedging: a bit, rather, not exactly, I'd say, as far as I know.\n\nThe key insight for her: in Mexican Spanish, \"Me da un café, por favor\" is perfectly polite. Translated word for word, Give me a coffee, please sounds bossy in English. Politeness lives in different places in each language.\n\n**The Would you mind…? trap:** it means \"Do you object?\". So to say yes, I'll help, you answer No, not at all or Sure! Answering Yes means \"I do mind.\"\n\n**Why it \"sounds wrong\"**\n- Actually I work in a hospital (to mean \"nowadays\") → Currently / At the moment, I work…\n- Give me a latte, please → sounds bossy; Could I get / Can I have a latte, please?\n- Would you mind helping me? — Yes! (meaning \"sure\") → No, not at all!\n- Polite words with flat intonation → still sounds bored or rude.\n\n### 2 · How to teach it (Session A, step by step)\n1. **Upgrades from the warm-up (5 min).** Show her 3 of her correct-but-basic sentences and ask for better versions. This is the routine for the whole advanced course.\n2. **Discourse markers (25 min).** Board:\n   - 💬 By the way / Speaking of which → por cierto\n   - ⚖️ Mind you / That said → eso sí / dicho esto: It's pricey. Mind you, the view is amazing.\n   - ✋ Actually → de hecho / en realidad (≠ actualmente = currently)\n   - 🎯 Anyway → en fin (back to the point)\n3. **Mind you game:** you give an exaggerated opinion; she qualifies it: That said… / Mind you… / Then again…\n4. **Softening (20 min).** Show the too direct → softened table, then play your grumpy receptionist. She can only get what she wants by asking in a softened way.\n5. **Pronunciation (10 min).** Record her asking Sorry to bother you, could you…? with flat intonation and then with a friendly melody. Listen together. The difference convinces her better than any explanation.\n\n**Concept-check questions**\n- Actually, it's the other way: is actually about time? → No, it corrects information.\n- I was wondering if you could help me: is it about the past? → No, it's polite and about now.\n- Would you mind opening the window?: if I want to help, do I say yes or no? → No, not at all.\n- It's not exactly close: is it close? → No, it's far (said politely).\n\n### 3 · Sessions B and C: what matters\n- **The 4/3/2 technique (Session B):** she tells the same story in 4, then 3, then 2 minutes. Each round is more fluent. Don't correct between rounds.\n- **Watch & Explain:** she explains the talk in 90 seconds. Compare her explanation with the key points in your guide.\n- **Session C:** in Lost in a new city, bring in your twists one at a time. Record the second round and give 3 things she did well + 3 upgrades.\n\n### 4 · If she asks…\n- **Is actually always \"de hecho\"?** It can also introduce a polite contrast: Actually, I'd rather stay in. It never means \"currently.\"\n- **Isn't softening a bit fake?** No, it's the normal politeness system of English. Being too direct sounds rude, even when you don't mean it.\n- **What does a bit of a trek mean?** A long, tiring walk. It's understatement: English often says less than it means.\n- **How many discourse markers should I use?** Two or three per minute sounds natural. More sounds rehearsed.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Welcome to C1", "notes": "Talk about her B2 final results and read \"How the advanced course works\" together. Agree on her weekly input log." },
+          { "min": 15, "activity": "Warm-up", "notes": "10 minutes of free conversation about her week. Note down 5 sentences that are correct but basic; at the end, ask her to upgrade them." },
+          { "min": 20, "activity": "Vocabulary", "notes": "Conversation idioms: she guesses the meaning from context before looking at the table. Ex. 3." },
+          { "min": 25, "activity": "Discourse markers", "notes": "Table + Ex. 1. Mind you game: you give an exaggerated opinion; she qualifies it with Mind you / That said / Then again." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 20, "activity": "Softening", "notes": "The too direct → softened table and Ex. 2. You play a grumpy receptionist; she can only ask for things in a softened way." },
+          { "min": 10, "activity": "Pronunciation", "notes": "Friendly vs flat intonation (record her and compare) and could you / would you → \"cou-jew\"." },
+          { "min": 10, "activity": "Wrap-up", "notes": "Ex. 5 (transformations) aloud. Ex. 4 for homework. Explain what shadowing is and how to do it." }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up 4/3/2", "notes": "She tells the story of a memorable conversation with a stranger in 4 minutes; then the same story in 3 and in 2. Notice how her fluency improves." },
+          { "min": 30, "activity": "Reading", "notes": "Hello, Stranger: skim for gist (3 min), then read in detail and do Ex. 6. She explains the liking gap without looking at the text." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 30, "activity": "Watch & Explain · TED", "notes": "Celeste Headlee (12 min). She notes down the 10 tips while watching, then explains the talk in 90 seconds. Compare with the key points in your guide." },
+          { "min": 25, "activity": "Watch & Explain · film", "notes": "The Lost in Translation scene twice (the second time without subtitles). She retells it from the interpreter's point of view + question 3." },
+          { "min": 15, "activity": "Discussion", "notes": "Mini-debate Smartphones have killed small talk: 2 minutes each + 3 minutes of free rebuttal." }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "How well do you know your city? She gives directions from memory between two places you choose." },
+          { "min": 15, "activity": "Model dialogue", "notes": "Read it aloud twice, swapping roles. Underline what the Notice box points out. Then cover the text and rebuild it from memory." },
+          { "min": 15, "activity": "Useful language", "notes": "You describe a situation (you didn't understand, the line is closed…); she answers with the right phrase as fast as she can." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 30, "activity": "Role-plays", "notes": "Lost in a new city with your secret twists (one at a time) + At the ticket office. Record the second round on your phone." },
+          { "min": 25, "activity": "Real-world task", "notes": "Plan a real route with Google Maps or Citymapper + the \"lost tourist\" phone call." },
+          { "min": 15, "activity": "Feedback", "notes": "Listen to the recording: 3 things she did well + 3 upgrades. Plan the homework email together." }
+        ]
+      }
+    ],
+    "notes": "**Switching gears at C1.** From today, the class is 100% in English. Your role changes: you explain less; now you're a coach. She produces, you listen, take notes and give her upgrades: when she says something correct but basic (The station is far), give her the C1 version (It's a bit of a trek, to be honest) and ask her to repeat it and use it in her next sentence.\n\n**How the role-plays with twists work.** Read your secret card before class. Start normally and bring in one twist at a time, without warning. Don't rescue her: if she gets stuck, wait 5 seconds. If it really doesn't work, pause the role-play, give her a useful phrase and start again from the beginning. The second round always goes better — that's where the learning happens.\n\n**Errors you will hear**\n- *Actually* used to mean \"nowadays\" (from Spanish *actualmente*).\n- \"Excuse me, where is the station?\" with a flat tone → sounds abrupt. Practise *Sorry to bother you…* with a friendly melody.\n- Answering *Yes* to *Would you mind…?* when she means \"sure, no problem\".\n- \"Explain me the way\" → *Could you tell me the way?* / *Could you explain the way to me?*\n\n**Online version.** Share your screen with Google Maps in Street View: she \"walks\" the route while you give directions; then swap. For the lost-tourist call, turn your cameras off: it feels like a real phone call.\n\n**Watch & Explain: what her explanation should include** (in her own words, not copied phrases).\n- *Celeste Headlee (TEDx):* main idea: we are increasingly bad at conversation (distracted, polarised); the solution is to be present and genuinely interested. Tips: don't multitask; don't pontificate; use open-ended questions; go with the flow; if you don't know, say so; don't equate your experience with theirs; try not to repeat yourself; stay out of the weeds (skip unnecessary details); listen; be brief. Most important: listen — and go into every conversation assuming you have something to learn. Good answers include examples (e.g. asking \"What was that like?\" instead of a yes/no question).\n- *Lost in Translation (2003), whisky commercial:* Bob Harris (Bill Murray), a famous American actor, is in Tokyo to shoot a whisky commercial. The director speaks at length and with great emotion; the interpreter gives Bob only a very short instruction (look at the camera, with intensity). Bob is confused that so much has disappeared and asks if that's really all; the humour comes from the mismatch. Deeper point: tone, culture and context get \"lost in translation\"; it also shows Bob's isolation, a central theme of the film."
+  }
+}

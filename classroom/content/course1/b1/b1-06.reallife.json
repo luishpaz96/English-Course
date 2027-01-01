@@ -1,0 +1,100 @@
+{
+  "id": "b1-06",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Do I have to return it with a full tank?",
+      "setting": "Valeria is picking up a rental car at Orlando airport.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "text": "Good morning! Do you have a reservation?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, under Ríos. A compact car for five days."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Here it is. Can I see your driver's license and a credit card, please?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Sure, here you are."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Thank you. We'll put a $200 hold on your card — it's released when you return the car."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK. Do I have to return it with a full tank?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Yes, you do. If you don't, we charge for the fuel, and it's more expensive than at a gas station."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Got it. Am I allowed to drive to another state?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Yes, you can drive anywhere in the US, but you aren't allowed to take it out of the country."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's fine. Do I need to add my partner as a driver?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Yes, everyone who drives has to be on the contract. It's $13 a day."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK, let's add him. And where do I return it?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Right here, level 2 of the parking garage. You don't need to come back to the desk — just leave the keys with the attendant."
+        }
+      ],
+      "notice": "**Do I have to…? / Am I allowed to…? / Do I need to…?** are the key questions about rules. **You don't need to come back** = it isn't necessary. **You aren't allowed to** = it's prohibited.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Picking up a rental car",
+      "situation": "You've just landed in Los Angeles and you're picking up the rental car you booked online for a week.",
+      "you": "A careful traveller who wants to know all the rules before signing.",
+      "goals": [
+        "Find out what you have to do (fuel, return time, documents) and what you aren't allowed to do.",
+        "Find out what you don't need to pay for.",
+        "Get the keys without paying for anything you don't need."
+      ],
+      "moves": [
+        "Do I have to…?",
+        "Am I allowed to…?",
+        "Do I need to…?",
+        "Is that included?",
+        "I don't think I need that, thanks."
+      ],
+      "swap": "You're the rental agent. Your teacher is the customer.",
+      "secret": {
+        "them": "A rental agent who is friendly but keeps trying to sell extras.",
+        "twists": [
+          "Insist that she \"really should\" take the extra insurance ($25 a day). She should ask what it covers before she decides.",
+          "Tell her the car must be back by 10 a.m.; after that, there's an extra day's charge."
+        ],
+        "check": [
+          "Uses *have to / need to / be allowed to* correctly in questions and answers.",
+          "Distinguishes *don't need to* (not necessary) from *aren't allowed to* (prohibited).",
+          "Says no to extras politely, or accepts only what she really needs."
+        ]
+      }
+    }
+  ]
+}

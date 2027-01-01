@@ -1,0 +1,88 @@
+{
+  "id": "a2-09",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I think there's a mistake",
+      "setting": "Valeria está pagando en un supermercado de Chicago y el total le parece demasiado alto.",
+      "lines": [
+        {
+          "speaker": "Cashier",
+          "text": "That's $64.80, please."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Sorry, that seems too much. Can I see the receipt?"
+        },
+        {
+          "speaker": "Cashier",
+          "text": "Sure, here you are."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Look, the strawberries were on sale: two for $5. But you charged $4.99 each."
+        },
+        {
+          "speaker": "Cashier",
+          "text": "Oh, you're right. Let me fix that."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "And I only bought one bag of rice, not two."
+        },
+        {
+          "speaker": "Cashier",
+          "text": "Sorry about that! The new total is $55.83."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. Can I pay by card?"
+        },
+        {
+          "speaker": "Cashier",
+          "text": "Of course. Would you like a bag?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No, thanks. I have enough bags."
+        }
+      ],
+      "notice": "**That seems too much** · **I think there's a mistake** · **you charged…** (me cobró…) · **on sale** (en oferta) · **two for $5** (dos por 5 dólares) · **I have enough…**",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the checkout",
+      "situation": "Estás pagando en una tienda de ropa de Los Ángeles. Compraste 3 cosas en oferta, pero el total es más alto de lo que esperabas.",
+      "you": "Una clienta atenta, que revisa el recibo.",
+      "goals": [
+        "Di que hay un error y explica cuál es.",
+        "Pide que corrijan el precio.",
+        "Paga y pide el recibo correcto."
+      ],
+      "moves": [
+        "Sorry, I think there's a mistake.",
+        "This was on sale.",
+        "You charged me twice for…",
+        "It's too much.",
+        "Can I see the receipt?",
+        "Can I pay…?"
+      ],
+      "swap": "Ahora tú eres la cajera.",
+      "secret": {
+        "them": "Cajero/a: cobró una blusa al precio normal ($40 en vez de $28) y cobró dos veces unos calcetines ($6).",
+        "twists": [
+          "Dile que la oferta terminó ayer. Ella debe señalar el letrero de la tienda (*The sign says…*) o pedir hablar con el gerente (*Can I speak to the manager?*)."
+        ],
+        "check": [
+          "Usa bien *too much / too many / enough*.",
+          "Explica el problema con cortesía y claridad.",
+          "No se rinde con el giro de la oferta."
+        ]
+      }
+    }
+  ]
+}

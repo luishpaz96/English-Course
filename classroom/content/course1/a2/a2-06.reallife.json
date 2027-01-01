@@ -1,0 +1,89 @@
+{
+  "id": "a2-06",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Have you been to the Grand Canyon?",
+      "setting": "Valeria está en un hotel de Las Vegas y pregunta en el módulo de tours qué excursión hacer.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "text": "Hi! Are you looking for a tour?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes. What do you recommend?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Have you been to the Grand Canyon?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No, I haven't. I've seen photos, but I've never been there."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Then you have to go! We have a day trip by bus or a helicopter tour."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Have you done the helicopter tour?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Yes, I have. I did it last year. It was amazing!"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "How much is it?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "The bus tour is $120 and the helicopter is $350."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hmm… I'll take the bus tour!"
+        }
+      ],
+      "notice": "**Have you been to…?** (experiencia) · **I've never been there** · **Have you done…? — Yes, I have. I did it last year.** (con fecha, pasado simple) · **What do you recommend?**",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the tour desk",
+      "situation": "Estás en Cancún y vas a la recepción del hotel a preguntar por tours. Tienes un día libre y 150 dólares.",
+      "you": "Una viajera que quiere hacer algo que nunca ha hecho.",
+      "goals": [
+        "Cuenta qué has hecho y qué nunca has hecho en otros viajes.",
+        "Pregunta por 2–3 tours y si el agente los ha hecho.",
+        "Elige un tour y resérvalo."
+      ],
+      "moves": [
+        "Have you ever…?",
+        "I've never…",
+        "I've already…",
+        "Have you done it?",
+        "When did you go?",
+        "What was it like?",
+        "I'll take…"
+      ],
+      "swap": "Ahora tú eres la agente de tours.",
+      "secret": {
+        "them": "Agente de tours. Opciones: snorkel en Isla Mujeres ($90), Chichén Itzá ($120), parque de cenotes ($140).",
+        "twists": [
+          "Cuando ya haya elegido, dile que ese tour está lleno mañana. Ella debe preguntar por otro día o elegir otro tour."
+        ],
+        "check": [
+          "Usa *Have you ever…?* y *I've never…* (sin doble negación).",
+          "Cambia al pasado simple cuando dice cuándo (*I went last year*).",
+          "Usa bien los participios (*been, done, seen*)."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "b1-12",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I should have checked",
+      "setting": "Valeria forgot her friend Nadia's birthday dinner last night. She calls her the next morning.",
+      "lines": [
+        {
+          "speaker": "Nadia",
+          "text": "Hello?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Nadia, it's me. I'm so sorry about last night. I completely forgot about your dinner."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Yeah… we waited for you for half an hour."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I know. I feel terrible. I'd written it in my diary for Saturday, not Friday. I should have checked."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "You could have answered my messages, at least."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "You're right. My phone was on silent. If I'd seen your messages, I would have come straight away."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Well… it's OK. These things happen."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Let me make it up to you. Can I take you out for lunch this weekend? My treat."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "OK — but you're paying for dessert too!"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Deal. And happy birthday — a day late!"
+        }
+      ],
+      "notice": "**I should have checked** (regret) · **You could have answered** (criticism) · **If I'd seen your messages, I would have come** (third conditional). A good apology has three parts: *I'm so sorry* + an explanation + an offer (*Let me make it up to you*).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Making it up to someone",
+      "situation": "You promised to feed a friend's cat while she was away for the weekend, but you got the days wrong and the cat spent a day alone. The cat is fine — but your friend is upset.",
+      "you": "A friend who made a mistake and wants to apologise properly.",
+      "goals": [
+        "Apologise sincerely and explain what happened.",
+        "Accept the criticism without making excuses.",
+        "Offer to make it up to her — and keep the friendship."
+      ],
+      "moves": [
+        "I'm so sorry about…",
+        "I should have…",
+        "If I had…, I would have…",
+        "You're right.",
+        "Let me make it up to you."
+      ],
+      "swap": "You're the upset friend. Your teacher apologises.",
+      "secret": {
+        "them": "The friend: upset at first, but fair.",
+        "twists": [
+          "Bring up another time: \"And you forgot my birthday last year!\" She should acknowledge it without getting defensive.",
+          "Refuse her first offer (\"I don't want a present\"). She should offer something more personal."
+        ],
+        "check": [
+          "Uses *should have / could have* and the third conditional naturally.",
+          "Apologises sincerely (no \"but it wasn't my fault\").",
+          "Offers a concrete way to make it up and ends on good terms."
+        ]
+      }
+    }
+  ]
+}

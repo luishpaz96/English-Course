@@ -1,0 +1,270 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { createRequire } from 'node:module';
+import { mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+
+// Playwright is not a dependency of the app: without it (e.g. on the teacher's PC) these tests are skipped.
+let chromium = null;
+try { ({ chromium } = createRequire(import.meta.url)('playwright')); } catch { /* not installed */ }
+const root = path.join(import.meta.dirname, '..');
+
+function startServer(dataDir) {
+  const child = spawn(process.execPath, [path.join(root, 'server', 'index.js')], {
+    env: { ...process.env, PORT: '0', HTTPS_PORT: '0', NO_OPEN: '1', DATA_DIR: dataDir, CONTENT_DIR: path.join(root, 'test', 'fixtures', 'content') },
+  });
+  let out = '';
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error(`server did not start:\n${out}`)), 20_000);
+    child.stderr.on('data', (d) => { out += d; });
+    child.stdout.on('data', (d) => {
+      out += d;
+      const hostUrl = /http:\/\/localhost:\d+\/host\?key=\S+/.exec(out)?.[0];
+      const httpsPort = /https:\/\/[^\s:]+:(\d+)\//.exec(out)?.[1];
+      if (hostUrl && httpsPort) {
+        clearTimeout(timer);
+        resolve({ child, hostUrl, studentUrl: `https://localhost:${httpsPort}/` });
+      }
+    });
+    child.on('exit', (status) => reject(new Error(`server exited ${status}:\n${out}`)));
+  });
+}
+
+/** A server, a browser, a started class and a way to add students. */
+async function classroom(t) {
+  const dataDir = mkdtempSync(path.join(os.tmpdir(), 'se-data-'));
+  const server = await startServer(dataDir);
+  const browser = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] });
+  t.after(async () => {
+    await browser.close();
+    server.child.kill();
+    rmSync(dataDir, { recursive: true, force: true });
+  });
+  const errors = [];
+  const open = async (url, viewport) => {
+    const context = await browser.newContext({ ignoreHTTPSErrors: true, viewport, permissions: ['microphone'] });
+    const page = await context.newPage();
+    await context.addInitScript(() => { window.__SE_TEST__ = true; });
+    page.setDefaultTimeout(10_000);
+    page.on('pageerror', (e) => errors.push(e.message));
+    page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+    page.on('dialog', (d) => d.accept());
+    await page.goto(url);
+    return page;
+  };
+
+  const host = await open(server.hostUrl, { width: 1400, height: 900 });
+  await host.locator('.unitcard[data-ref="course1/a1/a1-01"]').click();
+  await host.getByRole('button', { name: 'Start class' }).click();
+  const code = (await host.locator('#room-code').textContent()).trim();
+  assert.match(code, /^\d{4}$/);
+  assert.ok(!host.url().includes('key='), 'the key is removed from the address bar');
+  await host.locator('.join-qr').evaluate((img) => img.decode());
+
+  const join = async (name) => {
+    const page = await open(`${server.studentUrl}?code=${code}`, { width: 390, height: 780 });
+    await page.getByLabel('Your name').fill(name);
+    await page.getByRole('button', { name: 'Join the class' }).click();
+    await page.getByText('Waiting for your teacher…').waitFor();
+    return page;
+  };
+  return { dataDir, host, join, errors, code };
+}
+
+test('a class from start to results', { timeout: 120_000, skip: !chromium && 'playwright is not installed' }, async (t) => {
+  const { dataDir, host, join, errors } = await classroom(t);
+  const ana = await join('Ana');
+  const ben = await join('Ben');
+
+  // Raise hand -> give floor.
+  await ana.getByRole('button', { name: 'Raise hand' }).click();
+  await host.locator('#queue').getByText('Ana').waitFor();
+  await host.locator('#queue').getByRole('button', { name: 'Give floor' }).click();
+  await ana.getByText('You have the floor').waitFor();
+  assert.equal(await ben.getByText('You have the floor').isVisible(), false);
+  await host.locator('#participants li[data-name="Ana"]').getByRole('button', { name: 'Take floor' }).click();
+  await ana.getByText('You have the floor').waitFor({ state: 'hidden' });
+
+  // Push an exercise; one right answer, one wrong.
+  await host.locator('.lesson-card[data-section="ex-1"]').getByRole('button', { name: 'Start exercise' }).click();
+  await ana.getByLabel('Item 1', { exact: true }).fill('am');
+  await ana.getByLabel('Item 2', { exact: true }).fill('is');
+  await ben.getByLabel('Item 1', { exact: true }).fill('is');
+  await ana.getByRole('button', { name: 'Check my answers' }).click();
+  await ben.getByRole('button', { name: 'Check my answers' }).click();
+  await ana.locator('.mark.correct').first().waitFor();
+  await ben.locator('.mark.wrong').first().waitFor();
+
+  const cells = async (name, expected) => {
+    for (const [i, status] of expected.entries()) {
+      await host.locator(`#results tr[data-student="${name}"] .cell.${status}:not(.draft)`).nth(expected.slice(0, i).filter((s) => s === status).length).waitFor();
+    }
+  };
+  await cells('Ana', ['correct', 'correct']);
+  await cells('Ben', ['wrong', 'wrong']);
+
+  // Override a cell: the student sees the new mark.
+  await host.locator('#results tr[data-student="Ben"] .cell').first().click();
+  await host.locator('dialog').getByRole('button', { name: /correct/ }).click();
+  await ben.locator('.mark.correct').waitFor();
+
+  // A refresh keeps the student's work.
+  await ana.reload();
+  await ana.getByRole('button', { name: /Submitted/ }).waitFor();
+  assert.equal(await ana.getByLabel('Item 1', { exact: true }).inputValue(), 'am');
+
+  await host.getByRole('button', { name: 'Reveal answers' }).click();
+  await host.getByRole('button', { name: 'Answers revealed' }).waitFor();
+
+  // Self-study from the Library, without leaking host material.
+  await ben.getByRole('tab', { name: 'Library' }).click();
+  await ben.getByRole('button', { name: /Fixture unit/ }).click();
+  await ben.getByText('Real life · Role-play').first().waitFor({ state: 'attached' });
+  await ben.locator('details[data-section="reading-1"] > summary').click();
+  await ben.getByRole('button', { name: 'True', exact: true }).click();
+  await ben.locator('details[data-section="reading-1"]').getByRole('button', { name: 'Check my answers' }).click();
+  await ben.locator('details[data-section="reading-1"] .mark.correct').waitFor();
+  await ben.locator('details[data-section="roleplay-1"] > summary').click();
+  assert.equal(await ben.getByText('SECRET').count(), 0);
+  await host.getByRole('tab', { name: 'Teacher notes' }).click();
+  await host.getByText('SECRET-TEACHER-PREP').waitFor();
+
+  // Exam: writing goes to the teacher, who gives the points.
+  await host.getByLabel('Unit of this class').selectOption('exams/a1-progress');
+  await host.getByRole('button', { name: 'Start exam for students' }).click();
+  await ana.getByRole('button', { name: 'am', exact: true }).click();
+  await ana.getByRole('button', { name: 'Submit this part' }).click();
+  await ana.getByRole('button', { name: /Submitted/ }).waitFor();
+  assert.equal(await ana.locator('.mark').count(), 0, 'no marks in an exam before the reveal');
+  await host.getByRole('tab', { name: 'Live results' }).click();
+  await host.getByRole('button', { name: 'Ana, Writing points' }).click();
+  await host.locator('dialog').getByLabel('Points').fill('12');
+  await host.locator('dialog').getByRole('button', { name: 'Save' }).click();
+  await host.locator('#results tr[data-student="Ana"]').getByText('22 / 45').waitFor();
+
+  await host.getByRole('button', { name: 'End class' }).click();
+  await ana.getByText('The class has ended').waitFor();
+  const saved = readdirSync(path.join(dataDir, 'results'));
+  assert.ok(saved.some((f) => f.endsWith('a1-01.json')));
+  assert.match(readFileSync(path.join(dataDir, 'results', saved.find((f) => f.endsWith('a1-01.json'))), 'utf8'), /"Ana"/);
+  assert.deepEqual(errors, []);
+});
+
+test('voice reaches only the people who should hear it', { timeout: 120_000, skip: !chromium && 'playwright is not installed' }, async (t) => {
+  const { host, join, errors } = await classroom(t);
+  const ana = await join('Ana');
+  const ben = await join('Ben');
+  const cat = await join('Cat');
+
+  // Short ids follow the join order: teacher 1, Ana 2, Ben 3, Cat 4.
+  const HOST = 1;
+  const ANA = 2;
+  const heard = (page, source) => page.evaluate((id) => window.__seAudio.received[id] || 0, source);
+  /** Frames from `source` arrive during the next moment. */
+  const hears = async (page, source) => {
+    const start = await heard(page, source);
+    await page.waitForFunction(([id, n]) => (window.__seAudio.received[id] || 0) > n + 10, [source, start]);
+  };
+  const silent = async (page, source) => {
+    await page.waitForTimeout(400); // frames already on their way
+    const start = await heard(page, source);
+    await page.waitForTimeout(700);
+    assert.equal(await heard(page, source), start, `unexpected audio from ${source}`);
+  };
+
+  // (a) Teacher -> students.
+  await silent(ana, HOST);
+  await host.locator('button.talk').click();
+  for (const page of [ana, ben, cat]) await hears(page, HOST);
+  await ana.waitForFunction(() => window.__seAudio.played > 0); // the jitter buffer really plays them
+  await ana.locator('.speakers [data-speaker="1"].speaking').waitFor();
+  await host.locator('button.talk').click();
+  await silent(ana, HOST);
+
+  // Push-to-talk.
+  await host.locator('h2').first().click();
+  await host.keyboard.down('Space');
+  await hears(ana, HOST);
+  await host.keyboard.up('Space');
+  await silent(ana, HOST);
+
+  // (b) Student -> teacher only while holding the floor.
+  await silent(host, ANA);
+  const anaRow = host.locator('#participants li[data-name="Ana"]');
+  await anaRow.getByRole('button', { name: 'Give floor' }).click();
+  await ana.getByText('You have the floor — your microphone is on').waitFor();
+  await hears(host, ANA);
+  await hears(ben, ANA);
+  await anaRow.locator('.tag', { hasText: 'mic' }).waitFor();
+  await ana.getByRole('button', { name: 'Mute', exact: false }).click();
+  await silent(host, ANA);
+  await ana.getByRole('button', { name: 'Unmute' }).click();
+  await hears(host, ANA);
+  await anaRow.getByRole('button', { name: 'Take floor' }).click();
+  await silent(host, ANA);
+
+  // Even a modified client without the floor is dropped by the server.
+  await ana.evaluate(() => new Promise((resolve) => {
+    const ws = new WebSocket(`wss://${location.host}/ws`);
+    ws.onopen = () => { ws.send(new Uint8Array(324).fill(1)); setTimeout(() => { ws.close(); resolve(); }, 100); };
+  }));
+  await silent(host, ANA);
+
+  // (c) Breakout rooms: Ana and Ben together, Cat alone.
+  await host.getByRole('tab', { name: 'Breakout rooms' }).click();
+  await host.getByRole('button', { name: '+ Add room' }).click();
+  await host.getByRole('button', { name: '+ Add room' }).click();
+  await host.getByLabel('Move Ana').selectOption({ label: 'Room 1' });
+  await host.getByLabel('Move Ben').selectOption({ label: 'Room 1' });
+  // Drag and drop works too.
+  await host.locator('.chip[data-name="Cat"] .name').dragTo(host.locator('.roomcard[data-room="r2"]'));
+  await host.getByLabel('Activity for Room 1').selectOption({ label: 'Role-play: Meet' });
+  await host.getByRole('button', { name: 'Open rooms' }).click();
+  await ana.getByText(/You're in Room 1 with Ben · 0[45]:\d\d left/).waitFor();
+  await cat.getByText(/You're in Room 2 · /).waitFor();
+  await ana.getByRole('heading', { name: 'Meet' }).waitFor();
+  assert.equal(await ana.getByText('SECRET').count(), 0);
+
+  await hears(ben, ANA);
+  await silent(cat, ANA);
+  await silent(host, ANA);
+
+  const room1 = host.locator('.roomcard[data-room="r1"]');
+  await room1.getByRole('button', { name: 'Join' }).click();
+  await ana.getByText(/with Ben and your teacher|with your teacher and Ben/).waitFor();
+  await hears(host, ANA);
+  await silent(cat, ANA);
+  await host.locator('button.talk').click();
+  await hears(ana, HOST);
+  await silent(cat, HOST);
+  await host.locator('button.talk').click();
+
+  // Hold to talk to everyone, and a text to every room.
+  await host.getByRole('button', { name: /Hold to talk/ }).hover();
+  await host.mouse.down();
+  await hears(cat, HOST);
+  await host.mouse.up();
+  await silent(cat, HOST);
+  await host.getByLabel('Message to every room').fill('Two minutes left');
+  await host.getByRole('button', { name: 'Send message' }).click();
+  await cat.getByText('Teacher: Two minutes left').waitFor();
+
+  // A refresh inside a room comes back to the same room.
+  await ben.reload();
+  await ben.getByText(/You're in Room 1 with/).waitFor();
+
+  await host.getByRole('button', { name: 'Close rooms' }).click();
+  await ana.getByText(/You're in Room/).waitFor({ state: 'hidden' });
+  await silent(ben, ANA);
+
+  // 1-to-1 shortcut.
+  await host.locator('.chip[data-name="Cat"]').getByRole('button', { name: '1-to-1' }).click();
+  await cat.getByText(/You're in Room \d with your teacher/).waitFor();
+  await hears(host, 4);
+  await silent(ana, 4);
+
+  assert.deepEqual(errors, []);
+});
+

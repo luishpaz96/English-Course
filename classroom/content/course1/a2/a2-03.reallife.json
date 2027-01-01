@@ -1,0 +1,79 @@
+{
+  "id": "a2-03",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Which plan is better?",
+      "setting": "Valeria va a vivir unos meses en Toronto y necesita un plan de celular. Está en una tienda de telefonía.",
+      "lines": [
+        {
+          "speaker": "Clerk",
+          "text": "Hi! How can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi. I need a phone plan. Which one is the best for me?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Well, the Basic plan is the cheapest: $35 a month with 10 gigs of data."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "And the other ones?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "The Plus plan is a bit more expensive, $50, but you get 40 gigs."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hmm. Is it as fast as the Premium plan?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Not really. The Premium is faster, but it's much more expensive: $75."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I use a lot of data, but I don't need the fastest one. I'll take the Plus."
+        }
+      ],
+      "notice": "**the cheapest / the best** (superlativos) · **a bit more expensive / much more expensive** · **Is it as fast as…?** · **I'll take…** (me quedo con…) · **gigs** = gigas.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Choosing a phone plan",
+      "situation": "Te vas a vivir 6 meses a Chicago y necesitas un plan de celular. Tu presupuesto es de 60 dólares al mes.",
+      "you": "Una clienta que compara todo antes de decidir.",
+      "goals": [
+        "Pregunta por 3 planes y compáralos (precio, datos, velocidad).",
+        "Explica qué necesitas (videollamadas a México, redes sociales…).",
+        "Elige uno y explica por qué."
+      ],
+      "moves": [
+        "Which one is cheaper / better?",
+        "Is it as… as…?",
+        "It's a bit / much more…",
+        "the cheapest / the best…",
+        "I'll take…"
+      ],
+      "swap": "Ahora tú eres la vendedora y quieres vender el plan más caro.",
+      "secret": {
+        "them": "Vendedor/a. Planes: Basic $30 (5 GB); Smart $55 (30 GB, con llamadas a México incluidas); Max $80 (ilimitado).",
+        "twists": [
+          "Cuando ya haya elegido, dile que el plan Smart requiere un contrato de 2 años. Ella debe preguntar si hay otra opción sin contrato."
+        ],
+        "check": [
+          "Usa bien comparativos y superlativos (*cheaper, the best*; nunca *more cheaper*).",
+          "Usa *(not) as… as*.",
+          "Justifica su decisión."
+        ]
+      }
+    }
+  ]
+}

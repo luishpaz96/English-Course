@@ -1,0 +1,75 @@
+
+
+
+
+
+Este calendario supone que empiezan el sábado 7 de noviembre de 2026 y salta el 26 de diciembre y el 2 de
+enero. Las filas amarillas son exámenes y las azules, repasos generales. Es una guía: si un sábado no hay
+clase, el calendario simplemente se recorre.
+                   1 7 nov 26 A1     U1 Hello!                              36 24 jul 27 B1    U3 It had already started · sesión B
+                   2 14 nov 26 A1    U2 Where are you from?                 37 31 jul 27 B1    U4 What will the future hold? · sesión A
+                   3 21 nov 26 A1    U3 What's this?                        38 7 ago 27 B1     U4 What will the future hold? · sesión B
+                   4 28 nov 26 A1    U4 My family                           39 14 ago 27 B1    U5 If I won the lottery… · sesión A
+                   5 5 dic 26 A1     U5 My day                              40 21 ago 27 B1    U5 If I won the lottery… · sesión B
+                   6 12 dic 26 A1    U6 Work and free time                  41 28 ago 27 B1    U6 You're not allowed to… · sesión A
+                   7 19 dic 26 A1    Repaso U1–6 + Examen parcial A1        42 4 sep 27 B1     U6 You're not allowed to… · sesión B
+                   8 9 ene 27 A1     U7 I love it!                          43 11 sep 27 B1    Repaso U1–6 + Examen parcial B1
+                   9 16 ene 27 A1    U8 Food and drink                      44 18 sep 27 B1    U7 It was made in… · sesión A
+                 10 23 ene 27 A1     U9 Home sweet home                     45 25 sep 27 B1    U7 It was made in… · sesión B
+                  11 30 ene 27 A1    U10 Yes, you can!                      46 2 oct 27 B1     U8 She told me that… · sesión A
+                 12 6 feb 27 A1      U11 What are you doing?                47 9 oct 27 B1     U8 She told me that… · sesión B
+                 13 13 feb 27 A1     U12 Last weekend                       48 16 oct 27 B1    U9 You are what you eat · sesión A
+                 14 20 feb 27 A1     Repaso general A1 (autoevaluación)     49 23 oct 27 B1    U9 You are what you eat · sesión B
+                 15 27 feb 27 A1     Examen final A1 + ¡celebración!        50 30 oct 27 B1    U10 It must be… · sesión A
+                 16 6 mar 27 A2      U1 My last vacation                    51 6 nov 27 B1     U10 It must be… · sesión B
+                  17 13 mar 27 A2    U2 What were you doing?                52 13 nov 27 B1    U11 We get along really well · sesión A
+                 18 20 mar 27 A2     U3 Bigger, better, the best            53 20 nov 27 B1    U11 We get along really well · sesión B
+                 19 27 mar 27 A2     U4 What are you going to do?           54 27 nov 27 B1    U12 If I had known… · sesión A
+                 20 3 abr 27 A2      U5 I promise I'll call                 55 4 dic 27 B1     U12 If I had known… · sesión B
+                 21 10 abr 27 A2     U6 Have you ever…?                     56 11 dic 27 B1    Repaso general B1 (autoevaluación)
+                 22 17 abr 27 A2     Repaso U1–6 + Examen parcial A2        57 18 dic 27 B1    Examen final B1 + ¡celebración!
+                 23 24 abr 27 A2     U7 Have you done it yet?               58 25 dic 27 B2    U1 You're new here, aren't you? · sesión
+                 24 1 may 27 A2      U8 You should see a doctor                                A
+                 25 8 may 27 A2      U9 How much is it?                     59 1 ene 28   B2   U1 You're new here, aren't you? · sesión
+                                                                                               B
+                 26 15 may 27 A2     U10 The person who…
+                                                                            60 8 ene 28 B2     U2 By 2030, I'll have… · sesión A
+                 27 22 may 27 A2     U11 I used to…
+                                                                            61 15 ene 28 B2    U2 By 2030, I'll have… · sesión B
+                 28 29 may 27 A2     U12 If it rains…
+                                                                            62 22 ene 28 B2    U3 I'm getting used to it · sesión A
+                 29 5 jun 27 A2      Repaso general A2 (autoevaluación)
+                                                                            63 29 ene 28 B2    U3 I'm getting used to it · sesión B
+                 30 12 jun 27 A2     Examen final A2 + ¡celebración!
+                                                                            64 5 feb 28 B2     U4 It is said that… · sesión A
+                 31 19 jun 27 B1     U1 Getting to know you · sesión A
+                                                                            65 12 feb 28 B2    U4 It is said that… · sesión B
+                 32 26 jun 27 B1     U1 Getting to know you · sesión B
+                                                                            66 19 feb 28 B2    U5 It must have been… · sesión A
+                 33 3 jul 27   B1    U2 How long have you been…? · sesión
+                                     A                                      67 26 feb 28 B2    U5 It must have been… · sesión B
+                 34 10 jul 27   B1   U2 How long have you been…? · sesión   68 4 mar 28 B2     U6 I wish I had… · sesión A
+                                     B                                      69 11 mar 28 B2    U6 I wish I had… · sesión B
+                 35 17 jul 27   B1   U3 It had already started · sesión A   70 18 mar 28 B2    Repaso U1–6 + Examen parcial B2
+
+
+
+
+Saturday English · Guía del profesor                                                                                                 23
+  71 25 mar 28 B2 U7 She persuaded me to… · sesión A    77 6 may 28 B2  U10 Although it's difficult… · sesión A
+  72 1 abr 28 B2 U7 She persuaded me to… · sesión B     78 13 may 28 B2 U10 Although it's difficult… · sesión B
+  73 8 abr 28 B2 U8 The scientist whose idea changed    79 20 may 28 B2 U11 Let's call it a day · sesión A
+                  everything · sesión A                 80 27 may 28 B2 U11 Let's call it a day · sesión B
+  74 15 abr 28 B2 U8 The scientist whose idea changed   81 3 jun 28 B2  U12 The more you practice, the better ·
+                  everything · sesión B                                 sesión A
+  75 22 abr 28 B2 U9 Remember to… or remember …ing? ·   82 10 jun 28 B2 U12 The more you practice, the better ·
+                  sesión A                                              sesión B
+  76 29 abr 28 B2 U9 Remember to… or remember …ing? ·   83 17 jun 28 B2 Repaso general B2 (autoevaluación)
+                  sesión B
+                                                        84 24 jun 28 B2 Examen final B2 + ¡celebración!
+
+
+
+
+Saturday English · Guía del profesor                                                                          24
+Banco de juegos

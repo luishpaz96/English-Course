@@ -1,0 +1,373 @@
+{
+  "id": "c1-02",
+  "course": "advanced",
+  "level": "C1",
+  "number": 2,
+  "title": "Make It Work",
+  "subtitle": "Work & careers · Real life: a job interview",
+  "language": "Inversion for emphasis (Never have I…, Not only did…, Little did I know…)",
+  "vocabulary": "Careers & the workplace · interview language",
+  "realLife": "A job interview · rescheduling by phone · following up",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Use inversion after negative adverbials to add emphasis and drama.",
+    "Talk about your career, skills and achievements with precision.",
+    "Answer tough interview questions with the STAR method.",
+    "Reschedule an appointment by phone and write a strong cover letter.",
+    "Explain a talk on body language — and evaluate the science behind it."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": ["vocab-1", "vocab-2", "grammar-1", "pron-1", "ex-1", "ex-2", "ex-3", "ex-4"]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": ["reading-1", "explain-1", "explain-2", "speaking-1"]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": ["dialogue-1", "text-1", "roleplay-1", "roleplay-2", "text-2", "writing-1", "tips-1", "media-1", "homework-1"]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Careers & the workplace",
+      "items": [
+        { "term": "climb the career ladder", "gloss": "move up to more senior jobs", "example": "" },
+        { "term": "a career break", "gloss": "time away from work (travel, study, family)", "example": "" },
+        { "term": "be headhunted", "gloss": "be approached by a recruiter for a job", "example": "" },
+        { "term": "burnout / burn out", "gloss": "exhaustion from too much work", "example": "" },
+        { "term": "a hybrid role", "gloss": "partly remote, partly in the office", "example": "" },
+        { "term": "a probation period", "gloss": "the first months, to see if you're suitable", "example": "" },
+        { "term": "perks and benefits", "gloss": "extras: insurance, gym, bonuses", "example": "" },
+        { "term": "hand in your notice · a notice period", "gloss": "resign formally · time you must still work", "example": "" },
+        { "term": "step up", "gloss": "take on more responsibility", "example": "" },
+        { "term": "pull your weight", "gloss": "do your fair share of the work", "example": "" },
+        { "term": "go the extra mile", "gloss": "do more than is expected", "example": "" },
+        { "term": "a steep learning curve", "gloss": "a lot to learn quickly", "example": "" }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Interview language",
+      "items": [
+        { "term": "I'm keen to… / I'm passionate about…", "gloss": "I really want to / I love", "example": "" },
+        { "term": "I thrive under pressure.", "gloss": "I work well when things are intense", "example": "" },
+        { "term": "a track record of…", "gloss": "a proven history of success in…", "example": "" },
+        { "term": "I was in charge of / responsible for…", "gloss": "I managed… / it was my job to…", "example": "" },
+        { "term": "I spearheaded…", "gloss": "I led (strong, formal)", "example": "" },
+        { "term": "transferable skills", "gloss": "skills useful in many jobs", "example": "" },
+        { "term": "an area for development", "gloss": "a weakness (diplomatic)", "example": "" },
+        { "term": "That's a great question — let me think.", "gloss": "buying time", "example": "" },
+        { "term": "What drew me to this role is…", "gloss": "why you applied", "example": "" },
+        { "term": "When can I expect to hear back?", "gloss": "asking about the next steps", "example": "" }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Inversion for emphasis",
+      "body": "After certain negative or limiting expressions at the start of a sentence, we invert subject and auxiliary, like in a question. It sounds formal, dramatic and very C1 — perfect for interviews, speeches and storytelling.\n\n| Expression | Example |\n|---|---|\n| Never (before) · Rarely · Seldom | Never have I worked with such a talented team. |\n| Not only… but (also) | Not only did she meet the deadline, but she also cut costs by 20%. |\n| Hardly / Scarcely… when | Hardly had I sat down when the phone rang. |\n| No sooner… than | No sooner had I accepted the offer than another company called. |\n| Little | Little did I know that the job would change my life. |\n| Under no circumstances · On no account | Under no circumstances should you lie on your CV. |\n| Only when / Only after / Only then | Only when I left did I realise how much I'd learned. |\n| Not until | Not until the end of the interview did they mention the salary. |\n| At no time | At no time was I told about the night shifts. |\n\n- No auxiliary? Use do / does / did: Rarely does he arrive on time.\n- With only when / not until, the inversion goes in the second clause: Only when I left did I realise…\n- Formal so/such: So successful was the campaign that they doubled my budget.\n- Don't overuse it. One inversion in a story is powerful; three sound like a politician."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Word stress in word families",
+      "body": "Stress often moves inside a word family — a classic problem for Spanish speakers.\n\n| Verb / noun | Noun | Adjective |\n|---|---|---|\n| ANalyse · ANalyst | aNALysis | anaLYTical |\n| PHOtograph | phoTOGraphy · phoTOGrapher | photoGRAPHic |\n| comPETE | compeTItion | comPETitive |\n| eCONomy | eCONomist | ecoNOMic |\n| reSPONsible | responsiBILity | — |\n\nRule of thumb: with -tion, -sion, -ic, -ical, -ity, the stress falls on the syllable just before the ending: compeTItion, ecoNOMic, creAtivity."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Rewrite the sentences, starting with the words in brackets.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "I have never seen such a disorganised office. (Never)", "answers": ["Never have I seen such a disorganised office."], "options": [], "model": "Never have I seen such a disorganised office." },
+        { "n": 2, "prompt": "She speaks four languages, and she also codes. (Not only)", "answers": ["Not only does she speak four languages, but she also codes."], "options": [], "model": "Not only does she speak four languages, but she also codes." },
+        { "n": 3, "prompt": "I had just started the presentation when the projector died. (Hardly)", "answers": ["Hardly had I started the presentation when the projector died."], "options": [], "model": "Hardly had I started the presentation when the projector died." },
+        { "n": 4, "prompt": "I didn't know they were going to promote me. (Little)", "answers": ["Little did I know that they were going to promote me.", "Little did I know they were going to promote me."], "options": [], "model": "Little did I know that they were going to promote me." },
+        { "n": 5, "prompt": "You must not share this information in any circumstances. (Under no circumstances)", "answers": ["Under no circumstances must you share this information.", "Under no circumstances should you share this information."], "options": [], "model": "Under no circumstances must / should you share this information." },
+        { "n": 6, "prompt": "I only understood how stressed I was when I went on holiday. (Only when)", "answers": ["Only when I went on holiday did I understand how stressed I was."], "options": [], "model": "Only when I went on holiday did I understand how stressed I was." },
+        { "n": 7, "prompt": "They didn't tell us about the restructuring until the last day. (Not until)", "answers": ["Not until the last day did they tell us about the restructuring."], "options": [], "model": "Not until the last day did they tell us about the restructuring." },
+        { "n": 8, "prompt": "As soon as I sent the email, I noticed the typo. (No sooner)", "answers": ["No sooner had I sent the email than I noticed the typo."], "options": [], "model": "No sooner had I sent the email than I noticed the typo." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Complete with a word from the box.",
+      "kind": "gap",
+      "bank": ["ladder", "notice", "headhunted", "burnout", "perks", "probation", "weight", "mile", "curve", "step"],
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "After six months of 70-hour weeks, she was close to ___.", "answers": ["burnout"], "options": [], "model": "" },
+        { "n": 2, "prompt": "He handed in his ___ on Monday and leaves in a month.", "answers": ["notice"], "options": [], "model": "" },
+        { "n": 3, "prompt": "The salary's average, but the ___ are great: free lunch and a gym.", "answers": ["perks"], "options": [], "model": "" },
+        { "n": 4, "prompt": "Everyone in the team has to pull their ___.", "answers": ["weight"], "options": [], "model": "" },
+        { "n": 5, "prompt": "She was ___ by a company she had never applied to.", "answers": ["headhunted"], "options": [], "model": "" },
+        { "n": 6, "prompt": "The first year was a steep learning ___.", "answers": ["curve"], "options": [], "model": "" },
+        { "n": 7, "prompt": "Our best people always go the extra ___ for clients.", "answers": ["mile"], "options": [], "model": "" },
+        { "n": 8, "prompt": "When the manager left, Ana was ready to ___ up.", "answers": ["step"], "options": [], "model": "" },
+        { "n": 9, "prompt": "You'll be on ___ for the first three months.", "answers": ["probation"], "options": [], "model": "" },
+        { "n": 10, "prompt": "He climbed the career ___ from intern to CEO.", "answers": ["ladder"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Word formation. Use the word in capitals to form a word that fits the gap.",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "Her ___ to detail impressed the panel. (ATTEND)", "answers": ["attention"], "options": [], "model": "" },
+        { "n": 2, "prompt": "We need someone with strong ___ skills. (ANALYSE)", "answers": ["analytical"], "options": [], "model": "" },
+        { "n": 3, "prompt": "The job involves a high level of ___. (RESPONSIBLE)", "answers": ["responsibility"], "options": [], "model": "" },
+        { "n": 4, "prompt": "His answer was completely ___ — he hadn't prepared at all. (CONVINCE)", "answers": ["unconvincing"], "options": [], "model": "" },
+        { "n": 5, "prompt": "Flexible working has improved staff ___. (RETAIN)", "answers": ["retention"], "options": [], "model": "" },
+        { "n": 6, "prompt": "The company is ___ hiring, so apply soon. (ACTIVE)", "answers": ["actively"], "options": [], "model": "" },
+        { "n": 7, "prompt": "Candidates must show ___ in at least one foreign language. (FLUENT)", "answers": ["fluency"], "options": [], "model": "" },
+        { "n": 8, "prompt": "Shorter weeks may boost ___. (PRODUCT)", "answers": ["productivity"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Key word transformations. Use the word in bold (3–6 words).",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "I have never received such a generous offer. NEVER → ___ such a generous offer.", "answers": ["Never have I received"], "options": [], "model": "Never have I received such a generous offer." },
+        { "n": 2, "prompt": "She didn't realise the interview was being recorded. LITTLE → ___ that the interview was being recorded.", "answers": ["Little did she realise / Little did she know"], "options": [], "model": "Little did she realise that the interview was being recorded." },
+        { "n": 3, "prompt": "He not only designed the app but also marketed it. ONLY → Not ___ the app, but he also marketed it.", "answers": ["only did he design"], "options": [], "model": "Not only did he design the app, but he also marketed it." },
+        { "n": 4, "prompt": "You shouldn't accept the first offer in any circumstances. ACCOUNT → On ___ accept the first offer.", "answers": ["no account should you"], "options": [], "model": "On no account should you accept the first offer." },
+        { "n": 5, "prompt": "They only told me the salary at the end of the interview. UNTIL → Not ___ did they tell me the salary.", "answers": ["until the end of the interview"], "options": [], "model": "Not until the end of the interview did they tell me the salary." },
+        { "n": 6, "prompt": "Everyone has to do their fair share of the work. WEIGHT → Everyone has to ___.", "answers": ["pull their weight"], "options": [], "model": "Everyone has to pull their weight." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Four Days, Full Pay?",
+      "body": "For most of the twentieth century, the five-day week seemed as fixed as the laws of physics. Then, between June and December 2022, sixty-one British companies — from a fish-and-chip shop to software firms and marketing agencies — agreed to try something radical. Around 2,900 employees would work four days instead of five, on full pay. The deal was summed up in three numbers: 100 per cent of the pay, for 80 per cent of the time, in exchange for 100 per cent of the output.\n\nWhen the results came in, the organisers were jubilant. Fifty-six of the sixty-one companies said they would continue with the shorter week, and eighteen announced that the change was permanent. Staff reported lower levels of stress and burnout, fewer people quit, and — crucially for sceptical bosses — revenue remained broadly stable over the trial. Not only were employees happier, the argument went, but businesses had lost nothing.\n\nHow is that possible? Supporters point to the old observation that work expands to fill the time available. Faced with a hard limit, the participating firms attacked wasted time: meetings were shortened or abolished, notifications switched off, and blocks of uninterrupted \"deep work\" protected. The trial, supporters argue, forced managers to ask a question many had never asked before: how many of our hours are genuinely productive?\n\nCritics, however, are far from convinced. The companies that volunteered were, almost by definition, the ones most likely to succeed: small, flexible and led by enthusiastic managers. A hospital, a school or a factory production line cannot simply skip meetings to save time. Six months is also a short period; a new policy often produces a burst of goodwill that fades once the novelty wears off. And in some firms, a \"four-day week\" turned out to mean four longer, more intense days — hardly the relaxing reform its name suggests.\n\nThere is also a question of fairness. If office workers enjoy three-day weekends while nurses, drivers and supermarket staff do not, the policy could deepen a divide that the pandemic had already exposed between those who can work flexibly and those who cannot. Some economists argue that the real lesson of the trial is not about days at all, but about trust: workers who are given control over how they reach their targets tend to find better ways of working.\n\nIceland is often cited as proof that shorter hours can work at scale. Following large public-sector trials between 2015 and 2019, in which hours were cut without a cut in pay, unions negotiated new agreements, and a large majority of the country's workforce has since gained the right to shorter hours. Yet Iceland is a small, wealthy country with a strong tradition of collective bargaining, and what works in Reykjavík may not travel easily to Mexico City or Manchester.\n\nSo, is the four-day week the future of work or a privilege for a lucky few? The honest answer is that we don't yet know. What the experiments have shown, beyond reasonable doubt, is that the number of hours we spend at work and the value we create there are not the same thing — a discovery that every employer, whatever the length of their week, would do well to take seriously.",
+      "audio": null,
+      "questions": {
+        "id": "ex-5",
+        "type": "exercise",
+        "number": 5,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "items": [
+          { "n": 1, "prompt": "What do the three numbers \"100–80–100\" refer to?", "answers": [], "options": [], "model": "100% of the pay, for 80% of the time, in exchange for 100% of the output." },
+          { "n": 2, "prompt": "Why were the organisers \"jubilant\"?", "answers": [], "options": [], "model": "56 of 61 companies continued (18 permanently), staff were less stressed, fewer people quit and revenue stayed stable." },
+          { "n": 3, "prompt": "According to supporters, how did companies keep the same output?", "answers": [], "options": [], "model": "By cutting wasted time: fewer/shorter meetings, notifications off, protected deep work." },
+          { "n": 4, "prompt": "Give three reasons why critics are sceptical.", "answers": [], "options": [], "model": "Self-selection of suitable companies; it doesn't fit all sectors; six months is short (novelty effect); some got longer, more intense days." },
+          { "n": 5, "prompt": "What fairness problem does the writer mention?", "answers": [], "options": [], "model": "A divide between those who can work flexibly (office workers) and those who can't (nurses, drivers, shop staff)." },
+          { "n": 6, "prompt": "Why might Iceland's experience not \"travel easily\"?", "answers": [], "options": [], "model": "It's small, wealthy and has a strong tradition of collective bargaining." },
+          { "n": 7, "prompt": "What does the writer think the experiments have proved?", "answers": [], "options": [], "model": "That hours worked and value created are not the same thing." },
+          { "n": 8, "prompt": "Find a phrase in paragraph 4 meaning \"when something stops being new and exciting\".", "answers": [], "options": [], "model": "once the novelty wears off" }
+        ],
+        "grading": "teacher"
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Amy Cuddy · Your body language may shape who you are (TED)",
+      "body": "A social psychologist argues that holding \"power poses\" for two minutes can change how confident we feel — for example, before a job interview. About 21 min. Watch with a critical eye: later research questioned part of her findings.\n\n**Before you watch**\n- What does your body do when you're nervous? And when you feel powerful?\n- Do you think posture can change how you feel? Why (not)?\n\n**While you watch**\n- What are \"high-power\" and \"low-power\" poses? Give two examples of each.\n- Describe the experiment: what did participants do, and what was measured?\n- What personal story does she tell, and how does it connect to her message?\n\n**Explain it in your own words**\n1. Explain her main argument in 90 seconds.\n2. Later studies only partly supported her claims. What would you tell a friend who wants to use her advice before an interview?\n3. Write a 60–80-word summary of the talk."
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · The Intern (2015) · Ben's application and interviews",
+      "body": "Ben, a 70-year-old widower and retired executive, applies for a \"senior intern\" programme at an online fashion start-up. Watch his video application and the interview scenes (about 4 min) — or the whole film.\n\n**Before you watch**\n- What are the pros and cons of hiring someone much older (or much younger) than the rest of the team?\n\n**While you watch**\n- Why does Ben apply? How does he present himself in his video?\n- How do the young interviewers behave? Which question sounds funny at his age?\n\n**Explain it in your own words**\n1. Retell Ben's application as if you were the recruiter reporting to the CEO.\n2. Explain what makes Ben a strong candidate, using at least two interview phrases from this unit.\n3. What does the film suggest about age and work?"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- Would you choose a four-day week with longer days, or five shorter ones? Why?\n- What's the strangest interview question you've ever heard of?\n- Should companies offer \"senior internships\"? What can each generation teach the other?\n- Is the CV dead? What will hiring look like in 2035?\n- **Two-minute challenge:** tell the story of your career so far using at least two inversions."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "\"Tell me a bit about yourself\"",
+      "setting": "Valeria has a video interview for a Project Coordinator role at Northbridge, a logistics company in Toronto. The interviewer is Mark, the hiring manager.",
+      "lines": [
+        { "speaker": "Mark", "text": "Thanks for making time, Valeria. So, to start with, could you tell me a bit about yourself?" },
+        { "speaker": "Valeria", "text": "Of course. I've spent the last four years coordinating projects for a marketing agency in Guadalajara. I'm in charge of a team of six, and I've got a track record of delivering on time — even when the brief changes halfway through, which, as you can imagine, happens a lot." },
+        { "speaker": "Mark", "text": "I can imagine! Can you give me an example of a time things didn't go to plan?" },
+        { "speaker": "Valeria", "text": "Sure. Last year, two weeks before a product launch, our main supplier went out of business. My task was to find a solution without delaying the launch. So I contacted five alternative suppliers in 48 hours, renegotiated the budget with the client and reorganised the schedule. In the end, we launched on time and 8% under budget. Not only did we keep the client, but they doubled their contract the following year." },
+        { "speaker": "Mark", "text": "Impressive. And what would you say is your biggest weakness?" },
+        { "speaker": "Valeria", "text": "That's a good question. I used to find it hard to delegate — I wanted to control every detail. So I've been working on it: I now agree clear goals with the team and check in weekly instead of daily. It's freed up a lot of my time." },
+        { "speaker": "Mark", "text": "That's honest. What are your salary expectations?" },
+        { "speaker": "Valeria", "text": "I'd like to learn a bit more about the responsibilities first, but from my research, I understand that roles like this are in the range of 65 to 75 thousand. I'm sure we can find a figure that works for both of us." },
+        { "speaker": "Mark", "text": "Fair enough. Do you have any questions for me?" },
+        { "speaker": "Valeria", "text": "Yes, a couple. What would you say is the biggest challenge for the person in this role in the first six months? And how do you measure success in the team?" },
+        { "speaker": "Mark", "text": "Great questions. Honestly, the biggest challenge is our new warehouse system…" },
+        { "speaker": "Valeria", "text": "That's really helpful, thank you. And when can I expect to hear back?" },
+        { "speaker": "Mark", "text": "We're aiming to make a decision by the end of next week." },
+        { "speaker": "Valeria", "text": "Perfect. Thanks again — I really enjoyed our conversation." }
+      ],
+      "notice": "The STAR structure in her example (Situation → Task → Action → Result, with numbers), the inversion for emphasis (*Not only did we…*), the diplomatic weakness (a real one + what she's doing about it), and how she handles salary without giving a single number first.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · Job interviews",
+      "body": "**Opening & small talk**\n- Thanks for having me. / Thanks for making time.\n- It's great to finally meet you.\n- I've heard great things about the team.\n\n**Talking about yourself**\n- I've spent the last… years -ing…\n- I'm currently responsible for…\n- What drew me to this role is…\n- I'd describe myself as someone who…\n\n**STAR answers**\n- The situation was that… / I was tasked with…\n- What I did was… / So I decided to…\n- As a result, … / In the end, we managed to…\n- What I learned from that was…\n\n**Tricky questions**\n- That's a great question — let me think for a second.\n- I used to struggle with…, so I've been working on it by…\n- I'd rather not give a figure until I know more about…\n- I'm looking for a role where I can… (never criticise your old boss)\n\n**Your questions**\n- What would a typical week look like?\n- What's the biggest challenge in the first six months?\n- How do you measure success in this role?\n- What are the next steps in the process?\n\n**Rescheduling by phone**\n- I'm calling about my interview on Thursday at ten.\n- Something's come up — would it be possible to reschedule?\n- Would Friday morning work for you?\n- Could you confirm that by email? Thanks for being so flexible."
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "The interview",
+      "situation": "You're applying for a job you'd really like (bring a real job ad from LinkedIn or Indeed). The interview lasts 15 minutes.",
+      "you": "A candidate who really wants the job.",
+      "goals": [
+        "Answer \"Tell me about yourself\" in under 90 seconds.",
+        "Give at least two STAR examples with results.",
+        "Ask two smart questions and find out the next steps."
+      ],
+      "moves": ["What drew me to this role is…", "The situation was…", "As a result…", "That's a great question — let me think", "I'd rather not give a figure until…", "What are the next steps?"],
+      "swap": "Now you interview your teacher for the job of \"Head of Saturday Fun\". Ask at least three follow-up questions.",
+      "secret": {
+        "them": "A demanding hiring manager: polite but direct. Follow every vague answer with \"Can you give me a specific example?\"",
+        "twists": [
+          "Ask an unexpected question: \"If you were an animal, which one would you be, and why?\"",
+          "Interrupt one answer: \"Sorry, I'm going to stop you there — what exactly was YOUR role?\"",
+          "Ask an inappropriate (in many countries, discriminatory) question: \"Are you planning to have children?\"",
+          "Ask for her salary expectations twice, insisting on one specific number."
+        ],
+        "check": [
+          "Use STAR, with numbers and results — \"I\", not \"we\", for her own actions.",
+          "Deflect the inappropriate question politely (I'd prefer to focus on my experience — I'm fully committed to this role).",
+          "Ask about next steps and close warmly."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "Rescheduling the interview",
+      "situation": "Your interview is tomorrow at 10:00, but you've just been told you need a medical test at exactly the same time. You call the company.",
+      "you": "The candidate.",
+      "goals": [
+        "Explain briefly and politely (no need for too much detail).",
+        "Suggest two alternatives and get a new time confirmed.",
+        "Ask for a confirmation by email."
+      ],
+      "moves": ["I'm calling about…", "Something's come up", "Would it be possible to…?", "Would… work for you?", "Just to confirm…", "Thanks for being so flexible"],
+      "swap": "",
+      "secret": {
+        "them": "A friendly receptionist, but the manager's calendar is very full.",
+        "twists": [
+          "The only options are today at 6 p.m. or in two weeks' time.",
+          "The line is bad: \"Sorry, you're breaking up — what was your name again?\" She has to spell it."
+        ],
+        "check": [
+          "Give her name and the reason within the first 15 seconds.",
+          "Negotiate a time and repeat back the date, time and place / link."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Your interview toolkit",
+      "body": "Find a real job ad in English (LinkedIn, Indeed or Glassdoor) for a job you'd genuinely like.\n\n1. Highlight the five key requirements.\n2. Prepare one STAR story for each of three requirements (notes, not full sentences).\n3. Record yourself answering \"Tell me about yourself\" (max. 90 seconds). Listen, improve it once, and record it again.\n4. Prepare three questions for the interviewer.\n\n**Deliverable:** The ad + your STAR notes + your best recording."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Cover letter (240–280 words)",
+      "body": "Write a cover letter for the job ad from the task. Explain why you're applying, give one or two concrete achievements, show what you know about the company, and end with a confident closing. Use at least one inversion.",
+      "model": "Dear Mr Thompson, I am writing to apply for the position of Project Coordinator advertised on LinkedIn. With four years' experience leading projects in a fast-paced marketing agency, I am confident that I would be a valuable addition to your team. In my current role at Ámbar Comunicación in Guadalajara, I coordinate a team of six and manage up to twelve projects at a time. Last year, when our main supplier went out of business two weeks before a major launch, I sourced and negotiated with five alternative providers in 48 hours. Not only did we launch on time, but we finished 8% under budget, and the client doubled its contract the following year. What particularly attracts me to Northbridge is your commitment to more sustainable supply chains. I would welcome the chance to bring my experience in planning, stakeholder management and problem-solving to an industry that is changing as quickly as logistics. I am fluent in Spanish and English, have a working knowledge of Portuguese, and am fully comfortable with tools such as Asana, Jira and Excel. I would also be available to relocate to Toronto from September. I have attached my CV and would be delighted to discuss how I could contribute to your team. Thank you for considering my application. Yours sincerely, Valeria Ríos"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- Attend an interview / a meeting. Assist means \"help\".\n- My current job (not my actual job). Actual means \"real\".\n- Your career is your working life. What you study at university is a degree (not a career).\n- Never say \"I'm a perfectionist\" as a weakness: interviewers have heard it a thousand times.\n- Yours sincerely (UK, when you know the name) · Yours faithfully (UK, Dear Sir or Madam) · Sincerely (US).\n- In the US, UK and Canada, no photo, age or marital status on your CV / résumé."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        { "kind": "yt", "title": "", "query": "Amy Cuddy your body language may shape who you are TED", "note": "The talk from Session B, to shadow at home." },
+        { "kind": "yt", "title": "", "query": "Simon Sinek how great leaders inspire action TED", "note": "\"Start with why\": a classic talk on leadership and motivation." },
+        { "kind": "yt", "title": "", "query": "STAR method interview answers examples", "note": "How to structure interview answers, with real examples." },
+        { "kind": "movie", "title": "Moneyball (2011)", "note": "A baseball manager challenges an entire industry with data: leadership, negotiation and very fast dialogue." },
+        { "kind": "series", "title": "Succession (season 1)", "note": "Power, ambition and terrible bosses in a media empire. Sharp, fast — and often rude — English." },
+        { "kind": "book", "title": "Cal Newport, Deep Work (2016)", "note": "How to focus in a distracted world: a perfect partner for the four-day-week debate." }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch The Intern (or Moneyball) with English subtitles. Prepare a 1-minute review.",
+        "Shadowing: the first two minutes of Amy Cuddy's talk.",
+        "Complete Your interview toolkit and write the cover letter.",
+        "Anki: 15 cards (careers + interview language).",
+        "Input log: at least 4 hours this week (series, podcasts, reading for pleasure)."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she uses inversion for emphasis after negative or limiting expressions (Never have I…, Not only did…, Little did I know…) without overusing it, and she stresses word families correctly (AN-alyse, a-NAL-ysis).\n\n**Watch before class (for you):** YouTube: “inversion for emphasis advanced English grammar”. Clear examples of Never have I / Not only did / Little did I know.\n\n**Before Saturday**\n- ☐ Write 8 normal sentences for the \"dramatise it\" game: I've never eaten so much. I didn't know that… She met the deadline and she also cut costs.\n- ☐ Ask her to bring a real job ad she likes (Session C).\n- ☐ Session B: Amy Cuddy's TED talk and the interview scenes from The Intern. Read the key points in your guide, including the debate about the replication of the studies.\n- ☐ Session C: prepare your interviewer role and a phone to video the interview.\n\n### 1 · The language, for you\nInversion. After a negative or limiting word at the start of a sentence, English uses question order (auxiliary before subject): Never have I worked with such a talented team.\n\nIt works like starting a question:\n- If there's no auxiliary, use do / does / did: Not only did she meet the deadline…\n- With only when / not until, the inversion goes in the second part: Only when I left did I realise…\n\nLittle did I know = I had no idea. It's typical in stories, for surprises and irony.\n\nWhy she'll get it wrong: Spanish word order is free (\"Nunca he visto…\"), so she'll say Never I have seen ✗.\n\nWhen to use it: inversion is a special effect, like slow motion in a film. It belongs in speeches, interviews, storytelling and writing. In normal conversation, the normal order is better: I've never worked with such a talented team. One inversion per story is powerful; three sound like a politician.\n\n**Word stress in families.** The stress moves: ANalyse → aNALysis → anaLYTical; PHOtograph → phoTOGraphy.\n\nRule of thumb: before -tion, -sion, -ic, -ical, -ity, the stress falls on the syllable just before the ending.\n\n**Why it \"sounds wrong\"**\n- Never I have seen such a mess ✗ → Never have I seen…\n- Not only she speaks English but… ✗ → Not only does she speak…\n- Only when I left I realised ✗ → Only when I left did I realise.\n- I assisted to a meeting ✗ → I attended a meeting (assist = help).\n- a-na-LY-sis ✗ → a-NAL-y-sis.\n\n### 2 · How to teach it (Session A, step by step)\n1. **A dramatic story (2 min).** Little did I know that this interview would change my life. Not only did they offer me the job, but they also doubled the salary!\n2. **Inversion (30 min).** Board:\n   - I have never worked with such a great team. → Never have I worked with such a great team. (question order)\n   - She met the deadline and she also cut costs. → Not only did she meet the deadline, but she also cut costs. (no auxiliary → did)\n   - I didn't know that… → Little did I know that…\n   - Only when I left did I realise… (inversion in the second part)\n\n**Concept-check questions**\n- Never have I worked with such a talented team: have I worked with a better team? → No\n- Why have I and not I have? → Because never is at the start (question order)\n- Little did I know…: did I know? → No, not at all\n- Is it common in casual chat? → No: it's for emphasis, speeches, interviews and writing\n\n3. **\"Dramatise it\" game.** You say a normal sentence (I've never eaten so much!); she makes it dramatic (Never have I eaten so much!). Then Ex. 1.\n4. **Word families (15 min).** She marks the stress and says them; record her. Then Ex. 3–4.\n\n### 3 · Sessions B and C: what matters\n- **Amy Cuddy:** besides explaining the talk, she should mention the critical point (other researchers couldn't fully replicate the results). Critical thinking is part of C1.\n- **The interview (Session C):** practise STAR answers (Situation, Task, Action, Result). Video it and watch 3 minutes together: body language, fillers, STAR structure.\n\n### 4 · If she asks…\n- **Is inversion old-fashioned?** No, but it's marked: formal or dramatic. Use it once in a story or speech for impact.\n- **Why does English invert here?** Older English inverted after negative adverbs; it survives today as a way to add emphasis.\n- **Can I use Hardly had I… when I speak?** In storytelling, yes. It sounds literary, but natural.\n- **What's the difference between assist and attend?** Attend = go to (a meeting, a class). Assist = help. A classic false friend.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Dream job or nightmare job? She describes her ideal job and the worst one imaginable, in detail." },
+          { "min": 20, "activity": "Vocabulary", "notes": "Careers: she sorts the expressions into \"good news / bad news / it depends\". Ex. 2." },
+          { "min": 30, "activity": "Inversion", "notes": "Explain it with dramatic examples. Ex. 1. Game: you say a normal sentence (I've never eaten so much); she \"dramatises\" it with inversion." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 15, "activity": "Pronunciation", "notes": "Word families: she marks the stressed syllable and says them aloud. Record her and listen together." },
+          { "min": 20, "activity": "Word formation", "notes": "Ex. 3 and 4." },
+          { "min": 15, "activity": "Wrap-up", "notes": "Interview language: she introduces herself in 60 seconds using 5 phrases from the table." }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up 4/3/2", "notes": "Her career story in 4, then 3, then 2 minutes." },
+          { "min": 30, "activity": "Reading", "notes": "Four Days, Full Pay?: gist in 3 minutes, questions, and a table of arguments for and against." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 35, "activity": "Watch & Explain · TED", "notes": "Amy Cuddy (21 min; if you prefer, watch up to minute 13 in class and the rest at home). 90-second explanation + the critical question about the replication of the studies." },
+          { "min": 20, "activity": "Watch & Explain · film", "notes": "The interview scenes from The Intern. She retells them as a recruiter reporting to the CEO." },
+          { "min": 15, "activity": "Discussion", "notes": "Discussion questions, especially the four-day week." }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Rapid-fire interview questions: 1 minute per answer." },
+          { "min": 15, "activity": "Model dialogue", "notes": "Read it aloud, notice, and analyse the STAR structure of Valeria's answer." },
+          { "min": 15, "activity": "Useful language", "notes": "She prepares two STAR stories of her own with the key phrases." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 35, "activity": "Role-plays", "notes": "A full 15-minute interview with your twists + the rescheduling call. Video the interview." },
+          { "min": 20, "activity": "Real-world task", "notes": "Go through the real job ad she brought and her toolkit." },
+          { "min": 15, "activity": "Feedback", "notes": "Watch 3 minutes of the recording: body language, fillers, STAR. Three upgrades." }
+        ]
+      }
+    ],
+    "notes": "**The interview: the STAR role-play.** You can repeat this role-play at any time, especially before a real interview. Use the bank of typical questions (see the appendix) and change them every time.\n\n**Inversion in moderation.** Explain that inversion is for public speaking, writing and storytelling. In everyday conversation, one inversion impresses; three make you sound like a politician on the campaign trail.\n\n**Errors you will hear**\n- Never I have seen… → Never have I seen…\n- Not only she speaks… → Not only does she speak…\n- I assisted to a meeting → I attended a meeting.\n- I have four years working in… → I've been working in… for four years.\n- My actual job → my current job.\n\n**An important cultural difference.** In the US, Canada and the UK, people are expected to talk about their achievements with numbers (I increased sales by 20%). Many Mexicans play themselves down or say \"we\" out of modesty. Encourage her to say \"I\" when she describes her own actions.\n\n**Online version.** Perfect! Many real interviews are online now. Practise camera position, lighting, looking at the camera (not the screen) and keeping notes out of shot.\n\n**Watch & Explain: what her explanation should include** (in her own words, not copied phrases).\n- *Amy Cuddy (TED):* main idea: nonverbal behaviour affects not only how others see us but how we see ourselves; open, expansive \"power poses\" may help people feel more confident. Experiment: participants held high- or low-power poses for two minutes; she reported changes in risk-taking and in hormone levels (testosterone up, cortisol down) and better performance in mock interviews. Personal story: after a serious car accident as a young woman, she was told her IQ had dropped and later felt like an impostor at university; her advice is to keep acting confident until it becomes real (\"fake it till you become it\"). Critical point: later studies failed to replicate the hormone effects, and one of the original co-authors publicly said she no longer believed in them. Feeling more confident may still be possible, but the strong claims are disputed. A C1 explanation mentions this nuance.\n- *The Intern (2015):* Ben Whittaker (Robert De Niro), 70, is a widower who retired after a long career in a company that printed phone directories; he is bored and wants to feel useful again. He applies to a senior-intern programme at About The Fit, an online fashion start-up founded by Jules Ostin (Anne Hathaway). His application is a sincere, old-fashioned video cover letter; he is then interviewed by much younger staff, whose start-up style questions contrast with his experience, calm manner and humour. Themes: experience, emotional intelligence and good manners are valuable; learning goes both ways between generations."
+  }
+}

@@ -1,0 +1,110 @@
+
+/* ================= Advanced course (C1–C2) ================= */
+.lv-c1 { --c: #1d4ed8; --c-soft: #eaf0ff; --c-dark: #1e3a8a; --c-mid: #b7c8f6; }
+.lv-c2 { --c: #a3123a; --c-soft: #fcebf0; --c-dark: #6e0c27; --c-mid: #efb3c4; }
+
+/* session band = one Saturday */
+.session-band { display: flex; align-items: center; gap: 10px; background: var(--c-dark); color: #fff; border-radius: 12px;
+  padding: 7px 14px; margin: 6px 0 8px; break-after: avoid; }
+.session-band .sl { font-family: 'Poppins'; font-weight: 700; font-size: 8.6pt; letter-spacing: .14em; background: rgba(255,255,255,.18);
+  border-radius: 7px; padding: 1px 8px; white-space: nowrap; }
+.session-band .st { font-family: 'Poppins'; font-weight: 700; font-size: 12.6pt; }
+.session-band .ss { margin-left: auto; font-size: 8.8pt; opacity: .88; text-align: right; }
+.session-band.s-B, .session-band.s-C { break-before: page; margin-top: 0; }
+
+/* vocab: 3rd column = Spanish */
+.advanced .vocab td.pr { font-style: italic; color: #4a5562; font-size: 8.6pt; }
+.advanced .vocab.v3 td.en { width: 34%; }
+.advanced .vocab.v3 td.es { width: 44%; color: #2f3a46; }
+.advanced .vocab.v3 td.pr { width: 22%; }
+
+/* model dialogue */
+.dialogue { border: 1.2px solid #e1e5ea; border-radius: 14px; padding: 9px 14px 8px; margin: 6px 0 10px; background: #fff; }
+.dlg-h { font-family: 'Poppins'; font-weight: 700; font-size: 10.8pt; color: #14202b; margin-bottom: 1px; }
+.dlg-setting { font-size: 9pt; color: #56616d; font-style: italic; margin-bottom: 6px; }
+.dlg-row { display: flex; margin: 3.5px 0; break-inside: avoid; }
+.dlg-row.r { justify-content: flex-end; }
+.dlg-b { max-width: 84%; border-radius: 12px; padding: 3px 10px 5px; font-size: 9.5pt; line-height: 1.4; background: #f2f4f7; }
+.dlg-row.l .dlg-b { border-top-left-radius: 3px; }
+.dlg-row.r .dlg-b { background: var(--c-soft); border-top-right-radius: 3px; }
+.dlg-n { display: block; font-size: 7.2pt; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--c-dark); }
+.dlg-note { font-size: 8.6pt; color: #6a7380; font-style: italic; text-align: center; margin: 3px 0; }
+.dlg-notice { margin-top: 7px; font-size: 8.9pt; border-top: 1px dashed var(--c-mid); padding-top: 5px; color: #2f3a46; break-inside: avoid; }
+
+/* phrase bank */
+.phrases { margin: 4px 0 10px; }
+.ph-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+.ph-g { border: 1.2px solid var(--c-mid); border-radius: 11px; padding: 5px 11px 3px; break-inside: avoid; background: #fff; }
+.ph-g h5 { margin: 0 0 2px; font-size: 8.4pt; color: var(--c-dark); text-transform: uppercase; letter-spacing: .05em; }
+.ph-g ul { margin: 0 0 3px; padding-left: 14px; font-size: 9.1pt; line-height: 1.36; }
+.ph-g li { margin: 1.5px 0; }
+
+/* role-play */
+.roleplay { border: 2px solid var(--c); border-radius: 14px; padding: 9px 14px 9px; margin: 6px 0 10px; break-inside: avoid;
+  background: color-mix(in srgb, var(--c) 4%, #fff); }
+.rp-top { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.rp-tag { background: var(--c); color: #fff; font-size: 7.3pt; font-weight: 800; letter-spacing: .1em; border-radius: 6px; padding: 1px 7px; }
+.rp-title { font-family: 'Poppins'; font-weight: 700; font-size: 11pt; color: #14202b; }
+.rp-sit { font-size: 9.5pt; margin-bottom: 6px; }
+.rp-cols { display: flex; gap: 8px; }
+.rp-card { flex: 1; background: #fff; border: 1px solid var(--c-mid); border-radius: 10px; padding: 5px 10px 4px; font-size: 9.1pt; }
+.rp-lab { font-size: 7.2pt; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--c-dark); margin-bottom: 2px; }
+.rp-card ul { margin: 0; padding-left: 15px; }
+.rp-secret { margin-top: 6px; font-size: 8.7pt; color: #5a4a00; background: #fff6d8; border-radius: 8px; padding: 3px 9px; }
+.rp-swap { margin-top: 6px; font-size: 9pt; }
+.moves-h { font-size: 7.3pt; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--c-dark); margin: 6px 0 2px; }
+.moves { display: flex; flex-wrap: wrap; gap: 4px; }
+.moves span { background: #fff; border: 1px solid var(--c-mid); border-radius: 999px; padding: 0 8px; font-size: 8.6pt; }
+
+/* real-world task */
+.task { border: 1.6px dashed var(--c); border-radius: 13px; padding: 8px 14px 7px; margin: 6px 0 10px; break-inside: avoid; }
+.task ol { margin: 3px 0 4px; }
+.task p { margin-bottom: 3px; }
+.deliver { font-size: 9.1pt; background: var(--c-soft); border-radius: 8px; padding: 3px 9px; margin-top: 4px; }
+
+/* watch & explain */
+.explain { border: 1.2px solid #dfe3e8; border-radius: 14px; padding: 9px 14px 7px; margin: 6px 0 10px; break-inside: avoid; background: #fff; }
+.xp-top { display: flex; gap: 12px; }
+.xp-main { flex: 1; min-width: 0; }
+.xp-kind { font-size: 7.3pt; font-weight: 800; letter-spacing: .1em; color: var(--c-dark); }
+.xp-title { font-family: 'Poppins'; font-weight: 700; font-size: 11.2pt; line-height: 1.25; margin: 1px 0 2px; }
+.xp-title a { color: #14202b; border-bottom: 1px solid var(--c-mid); }
+.xp-info { font-size: 8.9pt; color: #46515e; line-height: 1.38; }
+.xp-qr { flex: none; width: 62px; }
+.xp-qr svg { width: 62px; height: 62px; display: block; }
+.xp-cols { display: flex; gap: 10px; margin-top: 6px; }
+.xp-cols > div { flex: 1; background: #f6f7f9; border-radius: 10px; padding: 5px 10px 2px; }
+.explain h5 { margin: 0 0 2px; font-size: 8.1pt; text-transform: uppercase; letter-spacing: .06em; color: var(--c-dark); }
+.xp-cols ul { margin: 0 0 3px; padding-left: 14px; font-size: 8.9pt; }
+.xp-after { margin-top: 6px; background: var(--c-soft); border-radius: 10px; padding: 5px 10px 2px; }
+.xp-after ol { margin: 0 0 3px; padding-left: 18px; font-size: 9.1pt; }
+
+/* teacher cards */
+.tkey { border: 1px solid #e3e7ec; border-radius: 10px; padding: 6px 12px 4px; margin: 0 0 7px; font-size: 9pt; break-inside: avoid; }
+.tkey p { margin: 2px 0 3px; }
+.tkey-h { font-weight: 700; color: var(--c-dark); font-size: 9.3pt; margin-bottom: 1px; }
+.tkey-h a { border-bottom: 1px solid var(--c-mid); }
+.tkey-sub { font-size: 8.3pt; color: #6a7380; margin: 2px 0 1px; font-weight: 600; }
+.tkey ul, .tkey ol { margin: 1px 0 3px; padding-left: 18px; }
+.tkey li { margin: 1px 0; }
+.rp-t { background: #fffaf0; border-color: #f1dfb5; }
+.advanced .tinfo > div:nth-child(4) { grid-column: auto; }
+.advanced .tinfo > div:last-child { grid-column: 1 / -1; }
+
+/* course map */
+.map td.t .msub { font-weight: 400; color: #5b6573; font-size: 7.8pt; }
+
+/* reading at C-level: allow long texts to break across pages */
+.advanced .reading { break-inside: auto; }
+.advanced .reading p { orphans: 3; widows: 3; }
+.advanced .reading .src { font-family: 'Inter'; font-size: 8pt; color: #7a838e; }
+
+/* covers */
+.c-adv_student { background: linear-gradient(150deg, #552a73 0%, #1d4ed8 52%, #a3123a 100%); }
+.c-adv_teacher { background: linear-gradient(150deg, #1c2733 0%, #1e3a8a 55%, #a3123a 100%); }
+.c-adv_exams { background: linear-gradient(150deg, #a3123a 0%, #6e0c27 48%, #1e3a8a 100%); }
+.cv-adv { font-family: 'Poppins'; font-weight: 700; font-size: 30pt; letter-spacing: .04em; margin-top: 2px; opacity: .95;
+  text-transform: uppercase; }
+.cv-levels { align-items: center; }
+.cv-levels span.dim { opacity: .6; }
+.cv-levels span.arrow { background: none; border: none; padding: 6px 0; opacity: .85; font-size: 18pt; }

@@ -1,0 +1,93 @@
+{
+  "id": "a1-11",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I'm looking for a jacket",
+      "setting": "Valeria está en una tienda de ropa en Denver. Hace mucho frío y necesita una chamarra.",
+      "lines": [
+        {
+          "speaker": "Clerk",
+          "text": "Hi! Can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, I'm looking for a jacket. It's really cold today!"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "It is! What size are you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Medium, I think."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "How about this one? It's very warm."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "It's nice. Can I try it on?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Of course. The fitting rooms are over there."
+        },
+        {
+          "note": "Unos minutos después"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "How is it?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "It's perfect. How much is it?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "It's $89, but it's on sale today: $65."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great! I'll take it."
+        }
+      ],
+      "notice": "**I'm looking for…** (busco… — presente continuo) · **What size are you?** · **Can I try it on?** (¿me la puedo probar?) · **on sale** (en oferta) · **I'll take it** (me la llevo).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Shopping for clothes",
+      "situation": "Estás en una tienda de Nueva York en invierno. Necesitas una chamarra o un suéter, y unos guantes. Tienes 120 dólares.",
+      "you": "Una clienta que sabe lo que quiere.",
+      "goals": [
+        "Explica qué buscas y por qué (*It's snowing!*).",
+        "Di tu talla y el color que quieres, y pide probártelo.",
+        "Pregunta el precio y decide."
+      ],
+      "moves": [
+        "I'm looking for…",
+        "I'm a size…",
+        "Do you have it in black?",
+        "Can I try it on?",
+        "How much is it?",
+        "I'll take it. / I'm just looking, thanks."
+      ],
+      "swap": "Ahora tú eres la vendedora.",
+      "secret": {
+        "them": "Vendedor/a. Tiene chamarras ($95, y una de $140 en oferta a $110), suéteres ($45) y guantes ($20). Tallas S, M y L.",
+        "twists": [],
+        "check": [
+          "Usa *I'm looking for…* (presente continuo).",
+          "Usa bien colores y tallas (*a black jacket, size medium*).",
+          "Pide probarse la ropa y pregunta el precio."
+        ]
+      }
+    }
+  ]
+}

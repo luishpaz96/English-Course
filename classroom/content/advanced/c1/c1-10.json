@@ -1,0 +1,416 @@
+{
+  "id": "c1-10",
+  "course": "advanced",
+  "level": "C1",
+  "number": 10,
+  "title": "Lost and Found",
+  "subtitle": "Culture, identity & language · Real life: at the airport",
+  "language": "Concession & contrast (albeit, notwithstanding, much as, tired as I was) · participle clauses",
+  "vocabulary": "Culture & identity · air travel",
+  "realLife": "Check-in · immigration · missed connections · lost luggage",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Link complex ideas with concession and contrast (albeit, much as, even so, be that as it may).",
+    "Write and speak more concisely with participle clauses (Having missed our flight, we…).",
+    "Talk about identity, culture and language with nuance.",
+    "Check in, go through security and answer immigration questions with confidence.",
+    "Deal with a missed connection and lost luggage — and get what you're entitled to."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": ["vocab-1", "vocab-2", "grammar-1", "grammar-2", "pron-1", "ex-1", "ex-2", "ex-3", "ex-4", "ex-5"]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": ["reading-1", "explain-1", "explain-2", "speaking-1"]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": ["dialogue-1", "text-1", "roleplay-1", "roleplay-2", "text-2", "writing-1", "tips-1", "media-1", "homework-1"]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Culture & identity",
+      "items": [
+        { "term": "cultural identity", "gloss": "the culture you feel you belong to", "example": "" },
+        { "term": "heritage", "gloss": "traditions passed down from earlier generations", "example": "" },
+        { "term": "a stereotype", "gloss": "a fixed, oversimplified idea about a group", "example": "" },
+        { "term": "stereotypical", "gloss": "matching that idea", "example": "" },
+        { "term": "a \"single story\"", "gloss": "one simplistic version of a people or a place", "example": "" },
+        { "term": "culture shock", "gloss": "the confusion of living in a new culture", "example": "" },
+        { "term": "reverse culture shock", "gloss": "the same feeling when you return home", "example": "" },
+        { "term": "fit in", "gloss": "feel accepted by a group", "example": "" },
+        { "term": "stand out", "gloss": "be noticeably different", "example": "" },
+        { "term": "be torn between two cultures", "gloss": "feel that you belong to both — and to neither", "example": "" },
+        { "term": "assimilate", "gloss": "become like the majority", "example": "" },
+        { "term": "integrate", "gloss": "take part while keeping your own identity", "example": "" },
+        { "term": "code-switching", "gloss": "changing languages in the middle of a conversation", "example": "" },
+        { "term": "a native / non-native speaker", "gloss": "someone who learnt the language as a child / later in life", "example": "" },
+        { "term": "an accent", "gloss": "the way you pronounce it", "example": "" },
+        { "term": "get lost in translation", "gloss": "lose meaning when moving between languages", "example": "" },
+        { "term": "broaden your horizons", "gloss": "discover new ideas and experiences", "example": "" }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Air travel",
+      "items": [
+        { "term": "check in online / at the desk", "gloss": "register for your flight and drop off your bags", "example": "" },
+        { "term": "a boarding pass", "gloss": "the document you need to get on the plane", "example": "" },
+        { "term": "hand luggage / carry-on", "gloss": "the bag you take on board", "example": "" },
+        { "term": "checked luggage", "gloss": "bags that travel in the hold", "example": "" },
+        { "term": "excess baggage", "gloss": "bags over the weight limit", "example": "" },
+        { "term": "the gate", "gloss": "where you get on the plane", "example": "" },
+        { "term": "boarding", "gloss": "getting on", "example": "" },
+        { "term": "final call", "gloss": "the last announcement before the door closes", "example": "" },
+        { "term": "security: take out your liquids and laptop", "gloss": "the check where they scan you and your bags", "example": "" },
+        { "term": "immigration / passport control", "gloss": "where they check your passport", "example": "" },
+        { "term": "customs", "gloss": "where they check what you bring into the country", "example": "" },
+        { "term": "What's the purpose of your visit?", "gloss": "why are you visiting?", "example": "" },
+        { "term": "Anything to declare?", "gloss": "do you have goods you must declare or pay tax on?", "example": "" },
+        { "term": "a layover (US) / stopover", "gloss": "a stop between two flights", "example": "" },
+        { "term": "a connecting flight", "gloss": "the next flight of your journey", "example": "" },
+        { "term": "miss a connection", "gloss": "arrive too late for your next flight", "example": "" },
+        { "term": "rebook", "gloss": "change to another flight", "example": "" },
+        { "term": "delayed / cancelled / diverted", "gloss": "late / not happening / sent to another airport", "example": "" },
+        { "term": "the baggage carousel", "gloss": "the moving belt with the suitcases", "example": "" },
+        { "term": "baggage reclaim", "gloss": "the area where you collect them", "example": "" },
+        { "term": "a lost luggage report", "gloss": "the form you fill in when your bag doesn't arrive", "example": "" },
+        { "term": "a reference number", "gloss": "the code for your case", "example": "" },
+        { "term": "a meal / hotel voucher", "gloss": "a paper that pays for a meal / a hotel", "example": "" },
+        { "term": "be entitled to (compensation)", "gloss": "have the right to (money for a problem)", "example": "" },
+        { "term": "jet lag", "gloss": "tiredness after flying across time zones", "example": "" },
+        { "term": "an aisle / window seat", "gloss": "next to the corridor / the window", "example": "" },
+        { "term": "legroom", "gloss": "space for your legs", "example": "" }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Concession & contrast: advanced linkers",
+      "body": "| Linker | Pattern | Example |\n|---|---|---|\n| although / though / even though | + clause | Even though I'd checked in online, I had to queue for an hour. |\n| despite / in spite of | + noun / -ing | Despite having a visa, she was questioned for an hour. |\n| albeit (formal) | + adjective / adverb / noun (no verb!) | We arrived, albeit six hours late. |\n| notwithstanding (formal) | + noun (before or after it) | Notwithstanding the delays, the trip was a success. |\n| much as | + clause (= although… very much) | Much as I love travelling, I hate airports. |\n| adjective / adverb + as + subject + verb | emphatic | Tired as we were, we went straight to the museum. · Hard as I tried, I couldn't sleep. |\n| even so · nevertheless · nonetheless | start a new sentence | The flight was cancelled. Even so, the airline was very helpful. |\n| be that as it may (formal) | = even if that's true | Rules are rules. Be that as it may, you could make an exception. |\n| whereas · while | contrast two facts | My mother is Mexican, whereas my father is Canadian. |"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Participle clauses",
+      "body": "They make your English shorter and more elegant — very common in writing.\n\n- **-ing (same time or reason):** Having no luggage, we left the airport quickly. (= Because we had…)\n- **Having + pp (one action before another):** Having missed our connection, we had to spend the night in Dallas.\n- **Past participle (passive meaning):** Delayed by the storm, the flight landed at midnight. · Born in Lagos, she grew up between two cultures.\n- **After conjunctions:** While waiting for my bags, I called the hotel. · Before boarding, check your gate. · Once checked in, you can go through security.\n\n**Watch out:** the subject must be the same in both parts! ✗ Waiting for my bags, my phone died. (the phone wasn't waiting!) → ✓ While I was waiting for my bags, my phone died."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Accents of English",
+      "body": "At airports you'll hear every accent. Some key differences:\n\n- **Rhotic** (US, Canada, Scotland, Ireland — you hear the r in *car*, *here*) vs **non-rhotic** (most of England, Australia: *cah*, *heah*).\n- **T-flapping** (US / Canada): *water* → \"wader\", *better* → \"bedder\", *get on* → \"geddon\".\n- **Glottal stop** (many UK accents): *water* → \"wa'er\", *Gatwick* → \"Ga'wick\".\n- **Trap–bath split:** *bath*, *last*, *can't* with a long /ɑː/ in southern England vs /æ/ in the US.\n- **Schedule:** UK /ˈʃedjuːl/ vs US /ˈskedʒuːl/.\n\nYour goal isn't to change your accent — it's to be clear, and to understand all of them."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Join the sentences, using the words in brackets.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "I love travelling. I hate airports. (Much as)", "answers": ["Much as I love travelling, I hate airports."], "options": [], "model": "Much as I love travelling, I hate airports." },
+        { "n": 2, "prompt": "We arrived. We were six hours late. (albeit)", "answers": ["We arrived, albeit six hours late."], "options": [], "model": "We arrived, albeit six hours late." },
+        { "n": 3, "prompt": "We were exhausted. We went straight to the beach. (Exhausted as)", "answers": ["Exhausted as we were, we went straight to the beach."], "options": [], "model": "Exhausted as we were, we went straight to the beach." },
+        { "n": 4, "prompt": "The flight was delayed. The trip was a success. (Notwithstanding)", "answers": ["Notwithstanding the delay, the trip was a success."], "options": [], "model": "Notwithstanding the delay, the trip was a success." },
+        { "n": 5, "prompt": "She had a valid visa. She was taken to a separate room for questioning. (Despite)", "answers": ["Despite having a valid visa, she was taken to a separate room for questioning."], "options": [], "model": "Despite having a valid visa, she was taken to a separate room for questioning." },
+        { "n": 6, "prompt": "I speak English at work. I speak Spanish at home. (whereas)", "answers": ["I speak English at work, whereas I speak Spanish at home."], "options": [], "model": "I speak English at work, whereas I speak Spanish at home." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Rewrite with a participle clause.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "Because we had missed the connection, we had to stay in Dallas.", "answers": ["Having missed the connection, we had to stay in Dallas."], "options": [], "model": "Having missed the connection, we had to stay in Dallas." },
+        { "n": 2, "prompt": "The suitcase, which was found in Madrid, was sent to my hotel.", "answers": ["Found in Madrid, the suitcase was sent to my hotel."], "options": [], "model": "Found in Madrid, the suitcase was sent to my hotel." },
+        { "n": 3, "prompt": "While I was waiting at the gate, I met an old school friend.", "answers": ["While waiting at the gate, I met an old school friend."], "options": [], "model": "While waiting at the gate, I met an old school friend." },
+        { "n": 4, "prompt": "As I didn't have any cash, I paid by card.", "answers": ["Not having any cash, I paid by card."], "options": [], "model": "Not having any cash, I paid by card." },
+        { "n": 5, "prompt": "After she had checked in, she went for a coffee.", "answers": ["Having checked in, she went for a coffee."], "options": [], "model": "Having checked in, she went for a coffee." },
+        { "n": 6, "prompt": "She was born in Lagos, and she grew up in the US.", "answers": ["Born in Lagos, she grew up in the US."], "options": [], "model": "Born in Lagos, she grew up in the US." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Correct the \"dangling\" participles.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "Waiting for my bags, my phone died.", "answers": ["While I was waiting for my bags, my phone died."], "options": [], "model": "While I was waiting for my bags, my phone died." },
+        { "n": 2, "prompt": "Having landed, the seatbelt sign was switched off.", "answers": ["After we had landed, the seatbelt sign was switched off.", "Having landed, the captain switched off the seatbelt sign."], "options": [], "model": "After we had landed, the seatbelt sign was switched off. / Having landed, the captain switched off the seatbelt sign." },
+        { "n": 3, "prompt": "Delayed by four hours, the airline offered us a meal voucher.", "answers": ["As our flight was delayed by four hours, the airline offered us a meal voucher."], "options": [], "model": "As our flight was delayed by four hours, the airline offered us a meal voucher." },
+        { "n": 4, "prompt": "Walking through the airport, the duty-free shops tempted me.", "answers": ["Walking through the airport, I was tempted by the duty-free shops."], "options": [], "model": "Walking through the airport, I was tempted by the duty-free shops." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with a word from the box.",
+      "kind": "gap",
+      "bank": ["carousel", "layover", "entitled", "declare", "aisle", "boarding", "rebook", "diverted", "jet lag", "carry-on"],
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "Do you have anything to ___?", "answers": ["declare"], "options": [], "model": "" },
+        { "n": 2, "prompt": "We had a four-hour ___ in Houston.", "answers": ["layover"], "options": [], "model": "" },
+        { "n": 3, "prompt": "Our flight was ___ to another airport because of fog.", "answers": ["diverted"], "options": [], "model": "" },
+        { "n": 4, "prompt": "My suitcase never appeared on the ___.", "answers": ["carousel"], "options": [], "model": "" },
+        { "n": 5, "prompt": "In the EU, passengers are ___ to compensation for long delays.", "answers": ["entitled"], "options": [], "model": "" },
+        { "n": 6, "prompt": "I always ask for an ___ seat so I can stretch my legs.", "answers": ["aisle"], "options": [], "model": "" },
+        { "n": 7, "prompt": "___ will begin in ten minutes at gate B12.", "answers": ["Boarding"], "options": [], "model": "" },
+        { "n": 8, "prompt": "Can you ___ me on the next flight?", "answers": ["rebook"], "options": [], "model": "" },
+        { "n": 9, "prompt": "I can't sleep — the ___ is terrible.", "answers": ["jet lag"], "options": [], "model": "" },
+        { "n": 10, "prompt": "Liquids in your ___ must be in containers of 100 ml or less.", "answers": ["carry-on"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–6 words).",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "Although I tried hard, I couldn't sleep on the plane. AS → Hard ___, I couldn't sleep on the plane.", "answers": ["as I tried"], "options": [], "model": "Hard as I tried, I couldn't sleep on the plane." },
+        { "n": 2, "prompt": "We had missed our flight, so we had to buy new tickets. HAVING → ___ our flight, we had to buy new tickets.", "answers": ["Having missed"], "options": [], "model": "Having missed our flight, we had to buy new tickets." },
+        { "n": 3, "prompt": "I love my country very much, but I couldn't live there again. MUCH → ___ my country, I couldn't live there again.", "answers": ["Much as I love"], "options": [], "model": "Much as I love my country, I couldn't live there again." },
+        { "n": 4, "prompt": "The trip was a success despite the delays. NOTWITHSTANDING → ___, the trip was a success.", "answers": ["Notwithstanding the delays"], "options": [], "model": "Notwithstanding the delays, the trip was a success." },
+        { "n": 5, "prompt": "It was a short visit, but it was intense. ALBEIT → It was an intense visit, ___.", "answers": ["albeit a short one"], "options": [], "model": "It was an intense visit, albeit a short one." },
+        { "n": 6, "prompt": "Passengers have the right to a meal voucher. ENTITLED → Passengers ___ a meal voucher.", "answers": ["are entitled to"], "options": [], "model": "Passengers are entitled to a meal voucher." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Who Are You in English?",
+      "body": "Ask people who speak two languages fluently whether they feel like the same person in both, and many will hesitate. Some say they are funnier in one language and more serious in the other; some feel more polite, more direct or more emotional. Is this just an impression, or does the language we speak really change how we think and behave?\n\nThe question has fascinated researchers for decades. In a classic study in the 1960s, the linguist Susan Ervin-Tripp asked Japanese-American women who were fluent in both languages to complete the same unfinished sentences, first in one language and then in the other. The answers often differed strikingly. Asked to finish the sentence \"When my wishes conflict with my family's…\", one woman wrote, in Japanese, that it was a time of great unhappiness; in English, she wrote that she did what she wanted. Same person, same question — two different answers.\n\nMore recent research has looked at the influence of grammar itself. The cognitive scientist Lera Boroditsky and her colleagues studied speakers of languages that give genders to nouns. The word for \"bridge\" is masculine in Spanish but feminine in German. When asked to describe a bridge in English, German speakers were more likely to choose words such as \"beautiful\" and \"elegant\", whereas Spanish speakers more often chose \"strong\" and \"long\". The effect is small, and some later studies have struggled to replicate findings of this kind, but it suggests that grammar may nudge our perceptions in subtle ways.\n\nPerhaps the most practical discovery concerns emotion. Many bilinguals report that a foreign language feels emotionally \"cooler\" than their mother tongue: swearing seems less offensive, \"I love you\" feels less intense, and painful memories can be easier to talk about. This distance may even affect our decisions. In experiments by Albert Costa and his colleagues, participants faced a version of a famous moral dilemma in which you can save five people by pushing one person in front of a train. Significantly more people said they would push the man when the dilemma was presented in a foreign language than in their native one, apparently because the foreign language reduced their emotional reaction.\n\nNone of this means that languages are prisons. Speakers of every language can think any thought; they may simply find some thoughts easier to reach than others. Nor does a second language create a fake personality. Many researchers believe that what changes is not who we are, but which parts of ourselves we have practised in which language, and with whom. If you learned English at school and use it mainly at work, your English self may be more formal; if you fell in love in English, it may be the language of your tenderest moments.\n\nFor language learners, this can be both unsettling and liberating. It is common to feel, at some point, that you are \"not yourself\" in English — less witty, less precise, less you. The good news is that this gap narrows with use. Every conversation, joke and argument in a new language adds to the self you can express in it. Mixing languages, or code-switching, which was once seen as a sign of confusion, is now widely recognised by linguists as a sophisticated skill.\n\nSo, who are you in English? Perhaps the best answer is: someone you are still getting to know.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "items": [
+          { "n": 1, "prompt": "What did Ervin-Tripp's study show?", "answers": [], "options": [], "model": "The same bilingual women gave different answers depending on the language they used." },
+          { "n": 2, "prompt": "Explain the \"bridge\" study in your own words.", "answers": [], "options": [], "model": "The grammatical gender of \"bridge\" in each language seemed to influence the adjectives people chose." },
+          { "n": 3, "prompt": "Why does the writer say the effect should be treated with caution?", "answers": [], "options": [], "model": "It's small, and some later studies failed to replicate similar findings." },
+          { "n": 4, "prompt": "What did Costa's experiments suggest?", "answers": [], "options": [], "model": "People made colder, more \"practical\" moral decisions in a foreign language, probably because they felt less emotion." },
+          { "n": 5, "prompt": "According to many researchers, what really changes when we switch languages?", "answers": [], "options": [], "model": "Not who we are, but which parts of ourselves we've practised in each language." },
+          { "n": 6, "prompt": "How has the view of code-switching changed?", "answers": [], "options": [], "model": "From a sign of confusion to a sophisticated skill." },
+          { "n": 7, "prompt": "What's the tone of the last sentence?", "answers": [], "options": [], "model": "Warm, reassuring and reflective." },
+          { "n": 8, "prompt": "Find two participle clauses in the text.", "answers": [], "options": [], "model": "\"Asked to finish the sentence…\"; \"When asked to describe a bridge…\"" }
+        ],
+        "grading": "teacher"
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Chimamanda Ngozi Adichie · The danger of a single story (TED)",
+      "body": "A Nigerian novelist explains how hearing only one story about a person, a people or a country creates stereotypes — and tells how she herself fell into the trap… in Mexico. About 19 min.\n\n**Before you watch**\n- What \"single story\" do people abroad often have about Mexico?\n- What single stories might you have about other countries?\n\n**While you watch**\n- What did she write about as a child, and why?\n- What surprised her about her American roommate at university?\n- What happened when she visited Guadalajara?\n\n**Explain it in your own words**\n1. Explain \"the danger of a single story\" in 90 seconds, with two of her examples.\n2. Why does she say stereotypes are dangerous even when they are not completely untrue?\n3. Tell a story about Mexico that breaks a single story."
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · The Terminal (2004) · stuck at JFK",
+      "body": "Viktor Navorski lands at JFK airport in New York, but while he was in the air, there was a coup in his country. His passport is no longer valid: he can't enter the US — or go home. Watch the scene with the airport official (about 4 min); the whole film is great listening practice.\n\n**Before you watch**\n- What's the most stressful thing that's ever happened to you at an airport?\n\n**While you watch**\n- Why can't Viktor enter the country or fly home?\n- How does the official try to explain the situation? Does it work?\n\n**Explain it in your own words**\n1. Explain Viktor's situation clearly to someone who hasn't seen the film.\n2. How does the film show language as both a barrier and a bridge?\n3. What does Viktor's story say about identity: who are you without a valid passport?"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- Do you feel like a different person in English? In what way?\n- What \"single stories\" do people have about Mexico? And Mexicans about other countries?\n- Is it possible to be fully bicultural?\n- Should immigrants assimilate, integrate, or keep their culture separate?\n- Accents: is it important to sound \"native\"? Why do so many learners worry about it?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "A missed connection and a lost suitcase",
+      "setting": "Valeria is flying from Guadalajara to Toronto via Dallas. Her first flight lands late, she misses her connection — and when she finally gets to Toronto, her suitcase doesn't.",
+      "lines": [
+        { "speaker": "Agent", "text": "Next, please. How can I help?" },
+        { "speaker": "Valeria", "text": "Hi. My flight from Guadalajara was delayed by two hours, so I've missed my connection to Toronto." },
+        { "speaker": "Agent", "text": "I'm sorry about that. May I see your boarding pass and passport?" },
+        { "speaker": "Valeria", "text": "Here you are. Is there another flight tonight?" },
+        { "speaker": "Agent", "text": "Let me take a look… The last one tonight is full, I'm afraid. I can rebook you on the first flight tomorrow, at 7:05 a.m." },
+        { "speaker": "Valeria", "text": "Much as I'd prefer to fly tonight, I suppose I don't have a choice. Since the delay was caused by the airline, will you be covering a hotel?" },
+        { "speaker": "Agent", "text": "Yes. As it was a mechanical issue, you're entitled to a hotel voucher, plus meal vouchers for dinner and breakfast." },
+        { "speaker": "Valeria", "text": "Thank you. And my checked bag — will it go straight to Toronto, or do I need to collect it?" },
+        { "speaker": "Agent", "text": "It's checked through to Toronto, so it'll be transferred automatically." },
+        { "speaker": "Valeria", "text": "Great. Could you confirm the new booking by email?" },
+        { "note": "The next day, at baggage services in Toronto…" },
+        { "speaker": "Valeria", "text": "Hi. My suitcase hasn't come out on the carousel. I flew in from Dallas this morning." },
+        { "speaker": "Clerk", "text": "I'm sorry to hear that. Do you have your baggage tag?" },
+        { "speaker": "Valeria", "text": "Yes, it's on the back of my boarding pass." },
+        { "speaker": "Clerk", "text": "Thank you… It looks like your bag is still in Dallas. It should arrive on this evening's flight, and we'll deliver it to your address within 24 hours." },
+        { "speaker": "Valeria", "text": "OK. Could you give me a file reference? And in the meantime, can I buy some essentials — toiletries, a change of clothes?" },
+        { "speaker": "Clerk", "text": "Yes, just keep your receipts and submit them with your claim. Here's your reference number: YYZ-48812." },
+        { "speaker": "Valeria", "text": "Thanks. And if it doesn't turn up within 24 hours, who should I contact?" },
+        { "speaker": "Clerk", "text": "Call the number on this form, or track it online with your reference." }
+      ],
+      "notice": "How Valeria explains the situation in one sentence, asks what she's entitled to, uses a concession (Much as I'd prefer…), checks where her bag will go, and gets a reference number and the next steps.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · At the airport",
+      "body": "**Check-in & security**\n- I'd like to check in for the flight to Toronto.\n- Could I have an aisle / a window seat?\n- Is my carry-on within the size limit?\n- Do I need to take my laptop out?\n\n**Immigration**\n- I'm here on holiday / for a conference / to visit family.\n- I'll be staying for two weeks, at the… Hotel.\n- Here's my return ticket / my hotel booking.\n- I'm sorry, could you repeat the question?\n\n**Delays & cancellations**\n- My flight was delayed, and I've missed my connection.\n- Is there another flight today?\n- What am I entitled to? Will you cover a hotel / meals?\n- Could you put me on a flight with another airline?\n\n**Lost luggage**\n- My suitcase hasn't arrived.\n- Here's my baggage tag / my boarding pass.\n- It's a medium-sized black suitcase with a red ribbon on the handle.\n- Could I have a reference number?\n\n**Claiming**\n- Can I buy essentials? Will they be reimbursed?\n- How long will it take?\n- Who should I contact if…?\n- I'd like to make a claim for compensation.\n\n**Keeping calm**\n- I understand it's not your fault, but…\n- I'd really appreciate any help you can give me.\n- Is there anyone else who could help?"
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Passport control",
+      "situation": "You're arriving in London for a two-week holiday — but you'll also be attending two job interviews.",
+      "you": "A traveller at passport control.",
+      "goals": [
+        "Answer the questions clearly and honestly.",
+        "Explain the purpose of your visit without contradicting yourself.",
+        "Stay calm if the officer seems suspicious."
+      ],
+      "moves": ["I'm here on holiday / to attend…", "I'll be staying at…", "Here's my return ticket", "Sorry, could you repeat that?", "To be completely honest…"],
+      "swap": "Now you're the officer. Your teacher is a nervous traveller with a very strange story.",
+      "secret": {
+        "them": "A border officer. Short, direct questions; a serious face; lots of follow-up questions.",
+        "twists": [
+          "\"You said you're on holiday. So why is there a business suit in your luggage?\"",
+          "\"Where exactly are you staying? Can you show me?\" (Her phone battery is at 2%.)",
+          "Speak very fast, or with a strong regional accent. She has to ask you to repeat."
+        ],
+        "check": [
+          "Answer briefly and consistently — no unnecessary information, but no lies either.",
+          "Ask for repetition politely.",
+          "Show documents and explain the interviews honestly."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "The cancelled flight",
+      "situation": "Your flight from Madrid to Mexico City has been cancelled. There are 200 people in the queue — and you're at the front. You need to be in Mexico City for a wedding the day after tomorrow.",
+      "you": "A determined passenger.",
+      "goals": [
+        "Get rebooked on the earliest possible flight (any airline).",
+        "Find out what you're entitled to: hotel, meals, compensation.",
+        "Get everything in writing."
+      ],
+      "moves": ["What am I entitled to?", "Even so…", "Be that as it may…", "Could you check other airlines?", "Is a 45-minute connection realistic?", "Could I have that in writing?"],
+      "swap": "",
+      "secret": {
+        "them": "A tired airline agent. Offers a flight in three days' time and says the cancellation is due to \"weather\" (so, no compensation).",
+        "twists": [
+          "She finds out (on her phone) that other flights from the same airport are leaving normally: the \"weather\" excuse looks doubtful.",
+          "Offer a flight via Paris that arrives just in time — but with a 45-minute connection."
+        ],
+        "check": [
+          "Use concession and contrast to argue (Even so… · Be that as it may…).",
+          "Ask about her rights (EU rules on cancellations, or simply \"What am I entitled to?\").",
+          "Get the final agreement in writing."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Airport survival guide",
+      "body": "Choose a real airport you might use (for example Dallas/Fort Worth, London Heathrow or Toronto Pearson) and explore its website in English.\n\n1. Find out how to get from the airport to the city, the baggage rules of one airline, and what to do if your bag is lost.\n2. Create a one-page \"survival guide\" for a friend who's travelling for the first time.\n3. Present it to your teacher, who asks tricky questions as the nervous friend.\n\n**Deliverable:** A one-page guide in English + a 2-minute presentation."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Article: Who I am in English (220–260 words)",
+      "body": "An English-language blog for language learners is looking for personal articles with the title \"Who I am in English\". Describe a moment when you felt like a different person in English, reflect on why, and say how your \"English self\" has changed. Use concession and at least one participle clause.",
+      "model": "Who I Am When I Speak English. The first time I realised I was a slightly different person in English, I was standing at an airport desk in Dallas at eleven o'clock at night, having just missed my connection. In Spanish, I would probably have been charming, persuasive and — let's be honest — a little dramatic. In English, I was something else: calm, precise and surprisingly firm. \"What am I entitled to?\" I heard myself ask, as if I had been reading consumer law all my life. Twenty minutes later, I had a hotel voucher, two meal vouchers and a seat on the first flight in the morning. Much as I'd like to say this was pure talent, I think it had more to do with distance. My English self doesn't carry the weight of my childhood, my family's expectations or the fear of sounding rude to my grandmother. It's a newer version of me, built in classrooms, films and conversations — albeit with fewer jokes and a smaller vocabulary, at least at first. Over the years, though, the two selves have started to meet. I now make jokes in English and, strangely, I've become more direct in Spanish. Friends who know me in both languages say they can hear one in the other. So, am I a different person in English? Not exactly. I'm the same person, wearing a different coat — one that I chose myself, and that fits me better every year."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- At the airport, you check in your bags and get a boarding pass.\n- A stop between flights is a layover (US) / stopover; the next flight is a connecting flight.\n- *Luggage* / *baggage* are uncountable: one suitcase, two bags — never two luggages.\n- Customs checks what you bring in; immigration / passport control checks who you are.\n- At immigration, short, clear, honest answers are best. Jokes are a very bad idea!\n- You wait for your flight at the gate (not the door)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        { "kind": "yt", "title": "", "query": "Chimamanda Ngozi Adichie the danger of a single story TED", "note": "The talk from Session B, to shadow at home." },
+        { "kind": "yt", "title": "", "query": "Lera Boroditsky how language shapes the way we think TED", "note": "Another great talk on language and thought." },
+        { "kind": "yt", "title": "", "query": "airport English conversation check in immigration", "note": "Listening practice: real airport conversations." },
+        { "kind": "movie", "title": "Arrival (2016)", "note": "A linguist has to communicate with aliens — and discovers that learning their language changes how she experiences time." },
+        { "kind": "movie", "title": "Up in the Air (2009)", "note": "A man who flies constantly for work: airports, loyalty cards and loneliness." },
+        { "kind": "series", "title": "Emily in Paris (season 1)", "note": "An American marketing executive in Paris: culture clashes and stereotypes (on both sides!), in fast, light English." },
+        { "kind": "book", "title": "Eva Hoffman, Lost in Translation: A Life in a New Language (1989)", "note": "A beautiful memoir about becoming someone new in another language." }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch The Terminal (or Arrival). Prepare a 2-minute explanation + your opinion.",
+        "Shadowing: the first two minutes of Adichie's talk. Notice her Nigerian English: clear, elegant — neither American nor British.",
+        "Complete the Airport survival guide and write the article.",
+        "Anki: 15 cards.",
+        "Prepare for the C1 review: complete your self-assessment honestly."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she connects contrasting ideas elegantly (albeit, much as, tired as we were, be that as it may) and writes compact sentences with participle clauses (Having missed our connection…, Delayed by the storm…), without dangling participles.\n\n**Watch before class (for you):** YouTube: “albeit much as notwithstanding concession advanced English”. Advanced linkers of contrast.\n\n**Before Saturday**\n- ☐ Prepare 6 pairs of opposing ideas for the linker game: I love travelling / I hate airports.\n- ☐ Find 4 short clips of different accents (search \"English accents comparison\").\n- ☐ Session C: your passport-control officer role, boarding passes, and the cancelled-flight twist.\n\n### 1 · The language, for you\n**Contrast and concession.** First, a review:\n- *although* + clause\n- *despite / in spite of* + noun or -ing\n\nNew linkers:\n- *albeit* + adjective, adverb or noun, never a verb: *We arrived, albeit late.* It's a reduced \"aunque\".\n- *notwithstanding* + noun (formal): *Notwithstanding the delays, it was a success.*\n- *much as* + clause = \"por mucho que\": *Much as I love travelling, I hate airports.*\n- *adjective + as + subject + verb* = \"por cansados que estuviéramos\": *Tired as we were, we went to the museum.*\n- *be that as it may* = even if that's true, \"sea como sea\".\n\n**Participle clauses** make writing shorter and more elegant:\n- -ing → same time or reason: *Having no luggage, we left quickly.*\n- *having + participle* → one action before another: *Having missed our connection…*\n- past participle → passive meaning: *Delayed by the storm, the flight…*\n\n**THE rule:** the subject must be the same in both parts. Otherwise it's a \"dangling participle\", and a funny one: *Waiting for my bags, my phone died* (the phone was waiting?).\n\n**👂 Why it \"sounds wrong\"**\n- *Despite of the delay* ✗ → *Despite the delay.*\n- *Although the delay…* ✗ → *Despite the delay…* or *Although the flight was delayed…*\n- *Albeit it was late* ✗ → *albeit late.*\n- *Waiting for my bags, my phone died* ✗ → *While I was waiting for my bags, my phone died.*\n- *luggages, baggages* ✗ → *luggage, baggage* (uncountable).\n\n### 2 · How to teach it (Session A, step by step)\n1. **Two opposing ideas (3 min):** *I love travelling. I hate airports.* Show 4 ways to join them.\n2. **Concession (25 min).** Board:\n   - *I love travelling, but I hate airports.*\n   - → *Much as I love travelling, I hate airports.* (por mucho que…)\n   - → *Although I love… / Despite loving travelling…*\n   - *We were tired, but we went out.* → *Tired as we were, we went out.*\n   - *We arrived late.* → *We arrived, albeit late.* (no verb after *albeit*!)\n\n**❓ Concept-check questions**\n- *We arrived, albeit late*: did we arrive? → Yes, but late.\n- *Tired as we were, we went out*: were we tired? → Yes. Did we go out? → Yes.\n- *¿Albeit it was late?* → No: *albeit late.*\n- *Having missed our connection, we stayed in Dallas*: what happened first? → We missed the connection.\n\n3. **The linker game + Ex. 1.** You say two opposing ideas; she joins them with the linker you choose.\n4. **Participle clauses (20 min).** Ex. 2–3. Read some dangling participles aloud and let her explain why they're funny: it's the best way to remember the rule.\n\n### 3 · Sessions B and C: what matters\n- **Accents:** the goal isn't to change her accent, but to be clear and to understand them all.\n- **The cancelled flight (Session C):** a classic situation that needs firmness and the right questions (rebooking, a hotel voucher, compensation).\n\n### 4 · If she asks…\n- **Is *albeit* common?** In writing and formal speech. In conversation, *although* is more common.\n- **What's a dangling participle?** When the subject of the participle isn't the subject of the main clause: *Walking home, the rain started* (the rain wasn't walking).\n- **Which accent should I use?** Your own, clear and easy to understand. Understanding many accents is the real goal.\n- **Luggage or baggage?** The same meaning; both are uncountable. Say *a piece of luggage* or *two bags*.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Travel disasters: her worst travel experience." },
+          { "min": 15, "activity": "Vocabulary", "notes": "Identity and culture." },
+          { "min": 25, "activity": "Concession & contrast", "notes": "Table + Ex. 1. Game: you say two opposing ideas; she joins them with the linker you choose." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 20, "activity": "Participle clauses", "notes": "Ex. 2 and 3 (dangling participles are very funny!)." },
+          { "min": 15, "activity": "Pronunciation", "notes": "Listen to short clips of 4 accents (US, England, Scotland, Australia) and she identifies the differences." },
+          { "min": 25, "activity": "Use of English", "notes": "Ex. 4, 5 and airport vocabulary." }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up 4/3/2", "notes": "A time I felt like a foreigner: 4, 3 and 2 minutes." },
+          { "min": 30, "activity": "Reading", "notes": "Who Are You in English?: gist, questions and her personal experience." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 35, "activity": "Watch & Explain · TED", "notes": "Adichie (19 min) + a 90-second explanation with two examples." },
+          { "min": 20, "activity": "Watch & Explain · film", "notes": "The scene from The Terminal + an explanation of Viktor's situation." },
+          { "min": 15, "activity": "Discussion", "notes": "Discussion questions." }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Airport vocabulary race: 2 minutes to say every word she can." },
+          { "min": 15, "activity": "Model dialogue", "notes": "Read it aloud, notice, then cover it and rebuild it." },
+          { "min": 15, "activity": "Useful language", "notes": "Quick airport situations." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 35, "activity": "Role-plays", "notes": "Passport control (keep a straight face) + The cancelled flight." },
+          { "min": 20, "activity": "Real-world task", "notes": "Airport survival guide." },
+          { "min": 15, "activity": "Feedback", "notes": "3 things that worked + 3 upgrades. Plan the article." }
+        ]
+      }
+    ],
+    "notes": "**Closing C1.** This is the last C1 unit. Next come the review, the self-assessment and the final test (see the calendar). Use the self-assessment honestly to decide what to review.\n\n**Errors you will hear**\n- *Despite of* → *despite / in spite of.*\n- *Although the delay…* → *Despite the delay…* (although + a full clause).\n- *Albeit it was late* → *albeit late.*\n- Dangling participles in writing.\n- *luggages, baggages* ✗.\n\n**Accents.** Use the pronunciation section to normalise her own accent: the goal at C1 is to be clear, not to sound American or British. Adichie is a perfect model.\n\n**Online version.** For immigration, sit up straight, put on a serious face and use a virtual \"immigration office\" background.\n\n**Watch & Explain: what her explanation should include** (in her own words, not copied phrases).\n\n*Chimamanda Ngozi Adichie (TED):* As a child in Nigeria, she read British and American books, so she wrote stories about white children who ate apples and talked about the weather — she didn't think people like her could exist in literature. Fide, the boy who worked in her family's home: she only knew the story of his family's poverty, and was surprised to see a beautiful basket his brother had made. Her American roommate had a single story of Africa: she was surprised that Adichie spoke English so well, expected \"tribal music\" and felt pity before even knowing her. Her own single story: after hearing so much negative news about Mexican immigration in the US, she visited Guadalajara and felt ashamed when she realised she had believed a single story about Mexicans. Stereotypes are not necessarily untrue, but incomplete; single stories are linked to power, rob people of dignity and emphasise how we are different rather than how we are similar.\n\n*The Terminal (2004):* Viktor Navorski (Tom Hanks) arrives from the fictional country of Krakozhia; during his flight there is a coup, the US no longer recognises his government, and his passport becomes invalid — he can't enter the US or fly back. The airport official, Frank Dixon (Stanley Tucci), explains with bureaucratic language and then with gestures and visual comparisons, but Viktor speaks very little English and barely understands. Viktor has to stay in the international transit area; he ends up living in the terminal for months, learning English, making friends and finding work. Themes: bureaucracy, being stateless, the kindness of strangers, and language as both a barrier and a bridge."
+  }
+}

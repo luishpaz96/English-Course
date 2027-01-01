@@ -1,0 +1,80 @@
+{
+  "id": "a2-04",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Are you free on Saturday?",
+      "setting": "Valeria llama por teléfono a su amiga Megan, que vive en Austin, para invitarla a salir.",
+      "lines": [
+        {
+          "speaker": "Megan",
+          "text": "Hello?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi, Megan! It's Valeria. Are you free on Saturday?"
+        },
+        {
+          "speaker": "Megan",
+          "text": "Hmm, I'm working in the morning. Why?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'm going to see a concert in the park in the afternoon. Would you like to come?"
+        },
+        {
+          "speaker": "Megan",
+          "text": "I'd love to! What time does it start?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "At five. How about meeting at the café next to the park at 4:30?"
+        },
+        {
+          "speaker": "Megan",
+          "text": "Perfect. I'm having lunch with my sister, but I can come after that."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great! See you on Saturday!"
+        }
+      ],
+      "notice": "**Are you free on…?** · **I'm working / I'm having lunch…** (citas ya organizadas) · **I'm going to…** (un plan) · **Would you like to come?** · **How about …-ing?** · **I'd love to!**",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "A phone invitation",
+      "situation": "Quieres invitar a alguien a hacer algo este fin de semana (cine, una comida, un concierto). Llamas por teléfono.",
+      "you": "Una persona entusiasta que no se rinde fácilmente.",
+      "goals": [
+        "Pregunta si tu amigo está libre y explica tu plan.",
+        "Si no puede, propón otro día u otra hora.",
+        "Confirmen el lugar y la hora."
+      ],
+      "moves": [
+        "Are you free on…?",
+        "I'm going to…",
+        "Would you like to come?",
+        "How about…?",
+        "What about Sunday?",
+        "See you on…!"
+      ],
+      "swap": "Ahora tú recibes la invitación, y tienes la agenda llena.",
+      "secret": {
+        "them": "Amigo/a con agenda: el sábado *I'm working until 3* e *I'm having dinner with my parents at 8*; el domingo, libre en la tarde.",
+        "twists": [
+          "Acepta, pero a mitad de la llamada di que acabas de acordarte de algo: *Oh no, I'm taking my cat to the vet at that time!* Ella debe proponer otro horario."
+        ],
+        "check": [
+          "Usa el presente continuo para las citas (*I'm meeting…*).",
+          "Usa *going to* para su plan.",
+          "Propone alternativas con *How about…? / What about…?*"
+        ]
+      }
+    }
+  ]
+}

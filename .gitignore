@@ -1,0 +1,9 @@
+node_modules/
+classroom/data/
+classroom/bin/
+classroom/dist/
+*.log
+__pycache__/
+.DS_Store
+.venv/
+classroom/public/vendor/

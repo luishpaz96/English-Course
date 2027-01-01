@@ -1,0 +1,95 @@
+{
+  "id": "a2-01",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Checking in for a flight",
+      "setting": "Valeria vuela de Los Ángeles a Vancouver. Está en el mostrador de la aerolínea.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "text": "Good morning. Where are you flying today?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "To Vancouver."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Can I see your passport, please?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Here you are."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Thank you. Are you checking any bags?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, one suitcase."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Did you pack it yourself?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, I did."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Would you like a window or an aisle seat?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "A window seat, please."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Here's your boarding pass. Boarding is at 10:40, at gate 23."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you!"
+        }
+      ],
+      "notice": "**Are you checking any bags?** (¿va a documentar maletas?) · **Did you pack it yourself?** → *Yes, I did.* · **window / aisle seat** (ventana / pasillo) · **boarding pass** (pase de abordar) · **gate** (sala).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the check-in desk",
+      "situation": "Vas de la Ciudad de México a Chicago y estás en el mostrador para documentar.",
+      "you": "Una viajera con una maleta grande y una de mano.",
+      "goals": [
+        "Da tus documentos y contesta las preguntas de seguridad.",
+        "Pide el asiento que prefieres.",
+        "Confirma la hora de abordar y la sala."
+      ],
+      "moves": [
+        "Here you are.",
+        "Yes, I did. / No, I didn't.",
+        "Can I have a window / an aisle seat?",
+        "What time is boarding?",
+        "Which gate is it?"
+      ],
+      "swap": "Ahora tú eres la agente de la aerolínea.",
+      "secret": {
+        "them": "Agente de aerolínea, eficiente y formal.",
+        "twists": [
+          "La maleta pesa 26 kilos y el límite es de 23: dile que tiene que pagar 75 dólares o sacar cosas. Ella debe preguntar qué opciones tiene y decidir."
+        ],
+        "check": [
+          "Contesta las preguntas en pasado con respuestas cortas (*Yes, I did*).",
+          "Pide con cortesía (*Can I have…?*).",
+          "Resuelve el problema de la maleta sin bloquearse."
+        ]
+      }
+    }
+  ]
+}

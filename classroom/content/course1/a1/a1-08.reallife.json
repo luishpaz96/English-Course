@@ -1,0 +1,90 @@
+{
+  "id": "a1-08",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "A latte for Valeria",
+      "setting": "Valeria pide un café en una cafetería de Nueva York. Ahí se pide en la barra y te preguntan tu nombre para escribirlo en el vaso.",
+      "lines": [
+        {
+          "speaker": "Barista",
+          "text": "Hi! What can I get you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi! Can I have a latte, please?"
+        },
+        {
+          "speaker": "Barista",
+          "text": "Sure. What size? Small, medium or large?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Medium, please. And I'd like a blueberry muffin."
+        },
+        {
+          "speaker": "Barista",
+          "text": "For here or to go?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "To go, please."
+        },
+        {
+          "speaker": "Barista",
+          "text": "Can I get a name for the order?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Valeria. V-A-L-E-R-I-A."
+        },
+        {
+          "speaker": "Barista",
+          "text": "That's $9.75."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Here you are."
+        },
+        {
+          "speaker": "Barista",
+          "text": "Thanks! Your order is ready at the end of the counter."
+        }
+      ],
+      "notice": "**What can I get you?** (¿qué le sirvo?) · **Can I have…? / I'd like…** · **For here or to go?** (¿para tomar aquí o para llevar?) · **Can I get a name?** (para el vaso) · **Here you are** (aquí tiene).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the coffee shop",
+      "situation": "Estás en una cafetería de Chicago. Quieres un café y algo de comer. Tienes 15 dólares.",
+      "you": "Una clienta educada (¡nada de *I want*!).",
+      "goals": [
+        "Pide una bebida (con tamaño) y algo de comer.",
+        "Di si es para tomar ahí o para llevar.",
+        "Deletrea tu nombre para el vaso y paga."
+      ],
+      "moves": [
+        "Can I have…?",
+        "I'd like…",
+        "Small / medium / large, please.",
+        "For here. / To go.",
+        "How much is it?",
+        "Here you are."
+      ],
+      "swap": "Ahora tú eres la barista.",
+      "secret": {
+        "them": "Barista rápido y amable. Menú: coffee $3 / $4 / $5; latte $4.50 / $5.25 / $6; tea $3; muffin $3.75; bagel $4.",
+        "twists": [],
+        "check": [
+          "Pide con *Can I have…? / I'd like…*, nunca con *I want*.",
+          "Entiende el total y paga.",
+          "Deletrea su nombre sin errores."
+        ]
+      }
+    }
+  ]
+}

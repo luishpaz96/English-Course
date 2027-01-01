@@ -1,0 +1,27 @@
+{
+  "id": "a1-00",
+  "course": "course1",
+  "level": "A1",
+  "number": 0,
+  "title": "Sample unit",
+  "subtitle": "Development sample — shown only while there is no real content",
+  "goals": ["Try every kind of section in the classroom."],
+  "sections": [
+    { "id": "vocab-1", "type": "vocab", "title": "Conversation idioms",
+      "items": [{ "term": "break the ice", "gloss": "start a conversation in a relaxed way", "example": "" }] },
+    { "id": "grammar-1", "type": "grammar", "title": "Discourse markers", "body": "Use **Mind you** to add a contrast.\n\n- It was expensive. *Mind you*, it was good." },
+    { "id": "ex-1", "type": "exercise", "number": 1, "title": "Complete the sentence.", "kind": "gap", "bank": ["Mind you", "As it happens"],
+      "items": [{ "n": 1, "prompt": "The hotel was lovely. ___, breakfast was a bit disappointing.", "answers": ["Mind you"] }], "grading": "auto" },
+    { "id": "ex-2", "type": "exercise", "number": 2, "title": "Put the words in order.", "kind": "order",
+      "items": [{ "n": 1, "prompt": "a / have / I / reservation", "answers": ["I have a reservation."] }], "grading": "auto" },
+    { "id": "dialogue-1", "type": "dialogue", "title": "Checking in", "setting": "Valeria arrives at a hotel in San Antonio…",
+      "lines": [{ "speaker": "Receptionist", "text": "Good evening! Welcome to the River Hotel." }, { "speaker": "Valeria", "text": "Hi! I have a reservation." }, { "note": "A few minutes later" }],
+      "notice": "**I have a reservation.**", "audio": null, "cues": null },
+    { "id": "roleplay-1", "type": "roleplay", "title": "Check-in at a hotel", "situation": "You arrive at a hotel.", "you": "The guest.",
+      "goals": ["Check in."], "moves": ["Good evening!", "I have a reservation."], "swap": "Now you are the receptionist.",
+      "secret": { "them": "A tired receptionist.", "twists": ["The booking is missing."], "check": ["Stays polite."] } },
+    { "id": "media-1", "type": "media", "items": [{ "kind": "web", "title": "Cambridge Dictionary", "url": "https://dictionary.cambridge.org", "note": "" }] },
+    { "id": "homework-1", "type": "homework", "items": ["Write three sentences about your last trip."] }
+  ],
+  "teacher": { "prep": "Development sample.", "plans": [], "notes": "" }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "a2-08",
+  "sections": [
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "At the pharmacy",
+      "setting": "Valeria está en Seattle y tiene gripa. Va a una farmacia a pedir algo.",
+      "lines": [
+        {
+          "speaker": "Pharmacist",
+          "text": "Hi, how can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi. I have a sore throat and a bad cough."
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "How long have you had it?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Since Monday. And I have a headache too."
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "Do you have a fever?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No, I don't think so."
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "OK. You should take these tablets every six hours, and this syrup for the cough."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Do I have to take them with food?"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "Yes, you do. And you shouldn't drive after the syrup. It can make you sleepy."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Got it. Thank you!"
+        }
+      ],
+      "notice": "**I have a sore throat / a cough / a headache** · **How long have you had it?** · **You should… / You shouldn't…** · **Do I have to…?** · **every six hours** (cada seis horas).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the pharmacy",
+      "situation": "Estás de viaje en Boston y te sientes mal (tú eliges: gripa, dolor de estómago o una alergia). Vas a la farmacia.",
+      "you": "Una turista que se siente mal y quiere entender bien las instrucciones.",
+      "goals": [
+        "Explica tus síntomas y desde cuándo los tienes.",
+        "Pide algo para sentirte mejor.",
+        "Pregunta cómo tomar la medicina y qué no debes hacer."
+      ],
+      "moves": [
+        "I have a…",
+        "I feel…",
+        "Since…",
+        "What should I take?",
+        "How often do I have to take it?",
+        "Can I…?",
+        "Should I see a doctor?"
+      ],
+      "swap": "Ahora tú eres la farmacéutica.",
+      "secret": {
+        "them": "Farmacéutico/a profesional que da instrucciones claras con *should / have to / mustn't*.",
+        "twists": [
+          "Dile que esa medicina necesita receta (*You need a prescription for this.*). Ella debe pedir otra opción sin receta o preguntar dónde hay un doctor."
+        ],
+        "check": [
+          "Describe sus síntomas con *I have a…* (¡no *I'm constipated* para la gripa! 😄).",
+          "Pregunta con *Should I…? / Do I have to…?*",
+          "Repite las instrucciones para confirmar."
+        ]
+      }
+    }
+  ]
+}

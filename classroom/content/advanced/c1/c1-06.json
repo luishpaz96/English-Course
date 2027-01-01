@@ -1,0 +1,411 @@
+{
+  "id": "c1-06",
+  "course": "advanced",
+  "level": "C1",
+  "number": 6,
+  "title": "Live Well",
+  "subtitle": "Health & happiness · Real life: at the doctor's and the pharmacy",
+  "language": "Perfect & continuous infinitives · gerund or infinitive with a change of meaning",
+  "vocabulary": "Wellbeing · symptoms, treatment & medicines",
+  "realLife": "Booking an appointment · describing symptoms · at the pharmacy",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Use perfect and continuous infinitives (I seem to have caught…, You appear to be recovering…).",
+    "Choose between gerund and infinitive when the meaning changes (stop, remember, try, regret…).",
+    "Book a medical appointment and describe your symptoms precisely.",
+    "Understand a diagnosis, instructions and a prescription — and ask the right questions.",
+    "Explain a talk on happiness and a documentary on longevity."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": ["vocab-1", "vocab-2", "grammar-1", "grammar-2", "pron-1", "ex-1", "ex-2", "ex-3", "ex-4", "ex-5"]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": ["reading-1", "explain-1", "explain-2", "speaking-1"]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": ["dialogue-1", "text-1", "roleplay-1", "roleplay-2", "text-2", "writing-1", "tips-1", "media-1", "homework-1"]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Wellbeing",
+      "items": [
+        { "term": "wellbeing", "gloss": "feeling well and happy", "example": "" },
+        { "term": "mental health", "gloss": "the health of your mind", "example": "" },
+        { "term": "feel run-down / under the weather", "gloss": "tired, a bit ill", "example": "" },
+        { "term": "burn the candle at both ends", "gloss": "work too hard and sleep too little", "example": "" },
+        { "term": "recharge your batteries", "gloss": "rest to get your energy back", "example": "" },
+        { "term": "a sedentary lifestyle", "gloss": "sitting a lot, little exercise", "example": "" },
+        { "term": "life expectancy", "gloss": "how long people live on average", "example": "" },
+        { "term": "longevity", "gloss": "living a long life", "example": "" },
+        { "term": "loneliness", "gloss": "feeling alone", "example": "" },
+        { "term": "social isolation", "gloss": "having little contact with other people", "example": "" },
+        { "term": "a support network", "gloss": "people who help you", "example": "" },
+        { "term": "cut down on / cut out (sugar)", "gloss": "reduce / stop completely", "example": "" },
+        { "term": "get a good night's sleep", "gloss": "sleep well and long enough", "example": "" },
+        { "term": "be on the mend", "gloss": "be recovering", "example": "" }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "At the doctor's",
+      "items": [
+        { "term": "make an appointment", "gloss": "book a time to see the doctor", "example": "" },
+        { "term": "a GP (UK) / family doctor", "gloss": "your general doctor", "example": "" },
+        { "term": "a sore throat", "gloss": "it hurts when you swallow", "example": "" },
+        { "term": "a temperature (fever)", "gloss": "a high body temperature", "example": "" },
+        { "term": "a rash", "gloss": "red spots on the skin", "example": "" },
+        { "term": "a cough", "gloss": "you keep coughing", "example": "" },
+        { "term": "nausea", "gloss": "feeling sick", "example": "" },
+        { "term": "dizziness", "gloss": "feeling that the room is spinning", "example": "" },
+        { "term": "a runny / blocked nose", "gloss": "a nose that drips / is stuffed up", "example": "" },
+        { "term": "a sharp / dull / throbbing pain", "gloss": "sudden and strong / constant but not strong / beating like a pulse", "example": "" },
+        { "term": "It hurts when I…", "gloss": "saying when the pain comes", "example": "" },
+        { "term": "It's getting worse.", "gloss": "it isn't improving", "example": "" },
+        { "term": "Are you allergic to anything?", "gloss": "the standard question before any medicine", "example": "" },
+        { "term": "a check-up", "gloss": "a general examination", "example": "" },
+        { "term": "a blood test", "gloss": "a test of your blood", "example": "" },
+        { "term": "an X-ray", "gloss": "a picture of your bones", "example": "" },
+        { "term": "a scan", "gloss": "an image of the inside of your body", "example": "" },
+        { "term": "a prescription · over-the-counter (OTC)", "gloss": "needs a doctor / doesn't", "example": "" },
+        { "term": "the dose", "gloss": "how much to take", "example": "" },
+        { "term": "side effects", "gloss": "unwanted effects", "example": "" },
+        { "term": "take with food", "gloss": "take it while eating", "example": "" },
+        { "term": "antibiotics", "gloss": "medicine for infections", "example": "" },
+        { "term": "painkillers", "gloss": "medicine for pain", "example": "" },
+        { "term": "an antihistamine", "gloss": "medicine for allergies", "example": "" },
+        { "term": "a referral (to a specialist)", "gloss": "when your doctor sends you to a specialist", "example": "" },
+        { "term": "a sick note (UK) / doctor's note", "gloss": "a document saying you were too ill to work or study", "example": "" }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Perfect & continuous infinitives",
+      "body": "After *seem*, *appear*, *pretend*, *claim*, *be said*, *be supposed to*, *would like / love*, the infinitive can show time:\n\n| Form | Use | Example |\n|---|---|---|\n| to + verb | present / general | She seems to be fine. |\n| to be + -ing | in progress now | You appear to be recovering well. |\n| to have + past participle | earlier, completed | I seem to have caught a cold. · He claims to have run ten marathons. |\n| to have been + -ing | a longer earlier activity | She seems to have been working too hard. |\n| would love / like to have + pp | an unreal past wish | I'd love to have seen his face! |\n\n**Passive:** The results were supposed to have been sent yesterday."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Gerund or infinitive? When the meaning changes",
+      "body": "| Verb | + -ing | + to-infinitive |\n|---|---|---|\n| **stop** | stop doing it: I stopped smoking. | stop in order to: I stopped to buy water. |\n| **remember / forget** | a memory of the past: I remember taking the pill. | a duty: Remember to take the pill. |\n| **try** | an experiment: Try drinking more water. | an effort: I tried to sleep, but I couldn't. |\n| **regret** | sorry about the past: I regret eating that. | (formal) sorry to announce: We regret to inform you… |\n| **go on** | continue the same: She went on coughing. | move on to the next thing: She went on to become a surgeon. |\n| **mean** | involve: Surgery means staying a week. | intend: I meant to call you. |\n| **need** | passive meaning: The bandage needs changing. | I need to rest. |"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Medical words: the stress trap",
+      "body": "Many medical words look like Spanish but are stressed differently:\n\ndiaGNOsis · preSCRIPtion · PHARmacy · antiBIOTics · aLLERgic (but ALlergy) · STOMach /ˈstʌmək/ · MUScle (silent c) · SURgeon · NAUsea.\n\nTricky sounds: throat /θrəʊt/ · cough /kɒf/ · ache /eɪk/ (headache = HED-ake) · vitamin: UK VIT-amin / US VAI-tamin."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Rewrite with a perfect or continuous infinitive. Start with the words in brackets.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "It seems that I've caught your cold. (I seem…)", "answers": ["I seem to have caught your cold."], "options": [], "model": "I seem to have caught your cold." },
+        { "n": 2, "prompt": "It appears that the medicine is working. (The medicine appears…)", "answers": ["The medicine appears to be working."], "options": [], "model": "The medicine appears to be working." },
+        { "n": 3, "prompt": "He says that he climbed Everest. (He claims…)", "answers": ["He claims to have climbed Everest."], "options": [], "model": "He claims to have climbed Everest." },
+        { "n": 4, "prompt": "It seems that she has been sleeping badly for weeks. (She seems…)", "answers": ["She seems to have been sleeping badly for weeks."], "options": [], "model": "She seems to have been sleeping badly for weeks." },
+        { "n": 5, "prompt": "What a pity I didn't see the doctor's face when you told him! (I'd love…)", "answers": ["I'd love to have seen the doctor's face!"], "options": [], "model": "I'd love to have seen the doctor's face!" },
+        { "n": 6, "prompt": "The results should have arrived yesterday. (The results were supposed…)", "answers": ["The results were supposed to have arrived yesterday.", "The results were supposed to arrive yesterday."], "options": [], "model": "The results were supposed to have arrived / to arrive yesterday." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Gerund or infinitive? Choose the correct option.",
+      "kind": "choice",
+      "items": [
+        { "n": 1, "prompt": "I'll never forget ___ the Himalayas for the first time.", "answers": ["seeing"], "options": ["seeing", "to see"], "model": "" },
+        { "n": 2, "prompt": "Remember ___ the tablets after meals.", "answers": ["to take"], "options": ["taking", "to take"], "model": "" },
+        { "n": 3, "prompt": "She stopped ___ sugar a year ago, and she feels great.", "answers": ["eating"], "options": ["eating", "to eat"], "model": "" },
+        { "n": 4, "prompt": "On the way to work, I stopped ___ some painkillers.", "answers": ["to buy"], "options": ["buying", "to buy"], "model": "" },
+        { "n": 5, "prompt": "If you can't sleep, try ___ camomile tea.", "answers": ["drinking"], "options": ["drinking", "to drink"], "model": "" },
+        { "n": 6, "prompt": "I tried ___ the clinic, but the line was busy all morning.", "answers": ["to call"], "options": ["calling", "to call"], "model": "" },
+        { "n": 7, "prompt": "We regret ___ you that the clinic will be closed on Friday.", "answers": ["to inform"], "options": ["informing", "to inform"], "model": "" },
+        { "n": 8, "prompt": "After medical school, she went on ___ a famous surgeon.", "answers": ["to become"], "options": ["becoming", "to become"], "model": "" },
+        { "n": 9, "prompt": "Living abroad means ___ for private health insurance.", "answers": ["paying"], "options": ["paying", "to pay"], "model": "" },
+        { "n": 10, "prompt": "Your bandage needs ___.", "answers": ["changing"], "options": ["changing", "to change"], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Match the problem with the advice.",
+      "kind": "match",
+      "items": [
+        { "n": 1, "prompt": "I've got a splitting headache.", "answers": ["Take a painkiller and lie down in a dark room."], "options": ["Sit down slowly and drink some water.", "Try to get a good night's sleep and recharge your batteries.", "Take a painkiller and lie down in a dark room.", "It sounds like an allergy — try an antihistamine.", "Gargle with salt water and drink something warm.", "Don't scratch it — try an anti-itch cream."], "model": "" },
+        { "n": 2, "prompt": "My throat is really sore.", "answers": ["Gargle with salt water and drink something warm."], "options": ["Sit down slowly and drink some water.", "Try to get a good night's sleep and recharge your batteries.", "Take a painkiller and lie down in a dark room.", "It sounds like an allergy — try an antihistamine.", "Gargle with salt water and drink something warm.", "Don't scratch it — try an anti-itch cream."], "model": "" },
+        { "n": 3, "prompt": "I feel dizzy when I stand up.", "answers": ["Sit down slowly and drink some water."], "options": ["Sit down slowly and drink some water.", "Try to get a good night's sleep and recharge your batteries.", "Take a painkiller and lie down in a dark room.", "It sounds like an allergy — try an antihistamine.", "Gargle with salt water and drink something warm.", "Don't scratch it — try an anti-itch cream."], "model": "" },
+        { "n": 4, "prompt": "I've got an itchy rash on my arm.", "answers": ["Don't scratch it — try an anti-itch cream."], "options": ["Sit down slowly and drink some water.", "Try to get a good night's sleep and recharge your batteries.", "Take a painkiller and lie down in a dark room.", "It sounds like an allergy — try an antihistamine.", "Gargle with salt water and drink something warm.", "Don't scratch it — try an anti-itch cream."], "model": "" },
+        { "n": 5, "prompt": "I've been really run-down lately.", "answers": ["Try to get a good night's sleep and recharge your batteries."], "options": ["Sit down slowly and drink some water.", "Try to get a good night's sleep and recharge your batteries.", "Take a painkiller and lie down in a dark room.", "It sounds like an allergy — try an antihistamine.", "Gargle with salt water and drink something warm.", "Don't scratch it — try an anti-itch cream."], "model": "" },
+        { "n": 6, "prompt": "I can't stop sneezing.", "answers": ["It sounds like an allergy — try an antihistamine."], "options": ["Sit down slowly and drink some water.", "Try to get a good night's sleep and recharge your batteries.", "Take a painkiller and lie down in a dark room.", "It sounds like an allergy — try an antihistamine.", "Gargle with salt water and drink something warm.", "Don't scratch it — try an anti-itch cream."], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Word formation. Use the word in capitals to form a word that fits the gap.",
+      "kind": "gap",
+      "items": [
+        { "n": 1, "prompt": "Regular exercise reduces the ___ of heart disease. (LIKELY)", "answers": ["likelihood"], "options": [], "model": "" },
+        { "n": 2, "prompt": "You need a ___ for antibiotics. (PRESCRIBE)", "answers": ["prescription"], "options": [], "model": "" },
+        { "n": 3, "prompt": "Loneliness can be as ___ as smoking. (HARM)", "answers": ["harmful"], "options": [], "model": "" },
+        { "n": 4, "prompt": "Most colds clear up ___ within a week. (NATURE)", "answers": ["naturally"], "options": [], "model": "" },
+        { "n": 5, "prompt": "He made a full ___ after the operation. (RECOVER)", "answers": ["recovery"], "options": [], "model": "" },
+        { "n": 6, "prompt": "The ___ of the study surprised everyone. (FIND)", "answers": ["findings"], "options": [], "model": "" },
+        { "n": 7, "prompt": "Laughter is said to have many health ___. (BENEFICIAL)", "answers": ["benefits"], "options": [], "model": "" },
+        { "n": 8, "prompt": "Lack of sleep can make you ___. (IRRITATE)", "answers": ["irritable"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–6 words).",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "It seems that you've lost weight. SEEM → You ___ weight.", "answers": ["seem to have lost"], "options": [], "model": "You seem to have lost weight." },
+        { "n": 2, "prompt": "Don't forget to take your medicine. REMEMBER → ___ your medicine.", "answers": ["Remember to take"], "options": [], "model": "Remember to take your medicine." },
+        { "n": 3, "prompt": "I no longer drink coffee after 4 p.m. STOPPED → I've ___ coffee after 4 p.m.", "answers": ["stopped drinking"], "options": [], "model": "I've stopped drinking coffee after 4 p.m." },
+        { "n": 4, "prompt": "Apparently, the patient is recovering well. APPEARS → The patient ___ well.", "answers": ["appears to be recovering"], "options": [], "model": "The patient appears to be recovering well." },
+        { "n": 5, "prompt": "Why don't you see if a different pillow helps? TRY → You could ___ a different pillow.", "answers": ["try using / try sleeping on"], "options": [], "model": "You could try using a different pillow." },
+        { "n": 6, "prompt": "I'm really sorry I didn't see a doctor sooner. REGRET → I ___ a doctor sooner.", "answers": ["regret not seeing / regret not having seen"], "options": [], "model": "I regret not seeing a doctor sooner." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The Loneliness Prescription",
+      "body": "Imagine going to your doctor with persistent headaches, poor sleep and a vague feeling that something isn't right — and leaving not with a prescription for pills, but for a choir, a gardening club or a weekly walking group. In parts of the United Kingdom, this is no longer a thought experiment. It is called social prescribing, and it is based on a growing body of evidence that our relationships may matter as much to our health as our diet or our blood pressure.\n\nDoctors have long known that patients who are socially isolated tend to fare worse. What has changed is the scale of the concern. In 2023, the US Surgeon General, Vivek Murthy, published an advisory describing an \"epidemic of loneliness and isolation\". Drawing on research by the psychologist Julianne Holt-Lunstad, it warned that the health risks of a lack of social connection may be comparable to those of smoking up to fifteen cigarettes a day. Loneliness has been linked to higher rates of heart disease, stroke, depression and dementia. Governments have started to take note: the UK appointed its first minister for loneliness in 2018, and Japan followed in 2021.\n\nUnder social prescribing, a GP who believes that a patient's problems are partly social can refer them to a \"link worker\". Rather than offering medical treatment, the link worker spends time finding out what matters to the patient and connects them with local activities and services: anything from art classes and volunteering to debt advice and help with housing. The aim is not to replace medicine, but to treat the person rather than just the symptoms.\n\nDoes it work? The honest answer is that the evidence is promising but not yet conclusive. Many patients report feeling less isolated and more in control of their lives, and some studies suggest that visits to the GP fall after people are referred. However, researchers have pointed out that many evaluations have been small, short or lacking a proper comparison group, which makes it hard to know how much of the improvement is due to the scheme itself. Critics also warn that a choir cannot fix the deeper causes of loneliness, such as poverty, long working hours or the closure of libraries and community centres.\n\nStill, the idea fits neatly with one of the longest-running studies in the history of psychology. Since 1938, the Harvard Study of Adult Development has followed hundreds of men — and, later, their families — throughout their lives. Its conclusion, repeated by its directors in lectures and books, is remarkably simple: the people who stayed healthiest and happiest into old age were not necessarily the richest or the most successful, but those with the warmest relationships.\n\nNone of this means that doctors should stop prescribing antibiotics. But it does suggest a change in how we think about health. If loneliness can make us ill, then a phone call to an old friend, a regular coffee with a neighbour or joining a club might be among the most effective things we ever do for our bodies — and, unlike most medicines, they come with very few side effects.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "items": [
+          { "n": 1, "prompt": "What is social prescribing?", "answers": [], "options": [], "model": "A doctor refers a patient (through a link worker) to non-medical activities and services in the community." },
+          { "n": 2, "prompt": "What comparison did the 2023 advisory make?", "answers": [], "options": [], "model": "The health risk of lacking social connection may be comparable to smoking up to 15 cigarettes a day." },
+          { "n": 3, "prompt": "What does a link worker do?", "answers": [], "options": [], "model": "Finds out what matters to the patient and connects them with local activities and services." },
+          { "n": 4, "prompt": "Why is the evidence \"not yet conclusive\"?", "answers": [], "options": [], "model": "Many studies were small, short or had no proper comparison group." },
+          { "n": 5, "prompt": "What deeper causes of loneliness do critics mention?", "answers": [], "options": [], "model": "Poverty, long working hours and the closure of libraries and community centres." },
+          { "n": 6, "prompt": "What is the main conclusion of the Harvard study?", "answers": [], "options": [], "model": "Warm relationships predict health and happiness in old age more than wealth or success." },
+          { "n": 7, "prompt": "What's the tone of the last sentence?", "answers": [], "options": [], "model": "Light and slightly humorous (side effects), but with a serious message." },
+          { "n": 8, "prompt": "Find a verb in paragraph 2 meaning \"to do well or badly in a situation\".", "answers": [], "options": [], "model": "fare" }
+        ],
+        "grading": "teacher"
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Robert Waldinger · What makes a good life? Lessons from the longest study on happiness (TEDx)",
+      "body": "The director of the Harvard Study of Adult Development shares what decades of following people's lives have taught us about happiness. About 13 min.\n\n**Before you watch**\n- If you asked 20-year-olds what they need for a good life, what do you think they'd say?\n- What do you think makes a good life?\n\n**While you watch**\n- Who were the two groups of men in the study?\n- Note the three big lessons about relationships.\n- What practical suggestions does he give at the end?\n\n**Explain it in your own words**\n1. Explain the study and its three lessons in 90 seconds.\n2. Which lesson surprised you most, and why?\n3. Connect the talk with the reading: how does it support the idea of social prescribing?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · Live to 100: Secrets of the Blue Zones (Netflix, 2023)",
+      "body": "The explorer Dan Buettner visits five places where people live unusually long lives: Okinawa (Japan), Sardinia (Italy), Nicoya (Costa Rica), Ikaria (Greece) and Loma Linda (California). Watch the trailer and episode 1.\n\n**Before you watch**\n- Who's the oldest person you know? What's their secret?\n\n**While you watch**\n- Note one habit from each place.\n- Which habits are about food, which about movement and which about relationships?\n\n**Explain it in your own words**\n1. Explain the \"Blue Zones\" idea in 90 seconds.\n2. Which habits could you realistically adopt in your city? Which couldn't you?\n3. Some researchers say the Blue Zones story is too simple. Why might that be?"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- What does \"a good life\" mean to you? Has your answer changed in the last five years?\n- How lonely is life in big cities in Mexico? What helps?\n- Would you accept a \"social prescription\" from your doctor? Which activity would you want?\n- Which Blue Zones habit could you adopt this month?\n- Are friends more important than family for happiness?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "What seems to be the problem?",
+      "setting": "Valeria is visiting a friend in Manchester. She has had a sore throat and a temperature for four days, so she goes to an urgent treatment centre.",
+      "lines": [
+        { "speaker": "Doctor", "text": "Hello, I'm Dr Patel. Come in, take a seat. What seems to be the problem?" },
+        { "speaker": "Valeria", "text": "Hi. I've had a really sore throat for about four days, and since yesterday I've had a temperature — thirty-eight point five this morning." },
+        { "speaker": "Doctor", "text": "OK. Any other symptoms? A cough, a runny nose, earache?" },
+        { "speaker": "Valeria", "text": "A slight cough, and it hurts when I swallow. I also seem to have lost my appetite." },
+        { "speaker": "Doctor", "text": "Have you been in contact with anyone who's been ill?" },
+        { "speaker": "Valeria", "text": "Possibly — I've been travelling, so I've been on a lot of planes and trains." },
+        { "speaker": "Doctor", "text": "Right. Are you taking any medication at the moment? And are you allergic to anything?" },
+        { "speaker": "Valeria", "text": "Just paracetamol for the fever. And I'm allergic to penicillin — I came out in a rash once when I was a child." },
+        { "speaker": "Doctor", "text": "That's really important, thank you. Let me have a look… Open wide and say \"ah\"… Your tonsils are quite swollen. I'd like to do a quick swab to check for a bacterial infection." },
+        { "speaker": "Valeria", "text": "Sure. Does that mean I'll need antibiotics?" },
+        { "speaker": "Doctor", "text": "Possibly. The result takes about ten minutes. If it's bacterial, I'll prescribe an antibiotic that's safe with your penicillin allergy. If it's viral, antibiotics won't help — you'll just need rest, fluids and painkillers." },
+        { "note": "Ten minutes later…" },
+        { "speaker": "Doctor", "text": "OK, it's bacterial, so I'm going to prescribe clarithromycin. Take one tablet twice a day for five days, preferably with food. Make sure you finish the course, even if you feel better." },
+        { "speaker": "Valeria", "text": "Twice a day for five days, with food — got it. Are there any side effects I should look out for?" },
+        { "speaker": "Doctor", "text": "Some people get an upset stomach or a funny taste in their mouth. If you get a rash or any swelling, stop taking it and get help straight away." },
+        { "speaker": "Valeria", "text": "OK. And can I still fly home on Sunday?" },
+        { "speaker": "Doctor", "text": "If your temperature has gone down by then, you should be fine. If not, come back and see us." }
+      ],
+      "notice": "How Valeria describes her symptoms precisely (how long, how bad, what makes it worse), mentions her allergy, repeats the instructions back and asks about side effects and travel.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · At the doctor's and the pharmacy",
+      "body": "**Booking**\n- I'd like to make an appointment to see a doctor, please.\n- Is there anything available today? It's quite urgent.\n- Do you have any cancellations?\n\n**Describing symptoms**\n- I've had a… for three days. / It started on Monday.\n- It's a sharp / dull / throbbing pain.\n- It hurts when I swallow / breathe / walk.\n- It's getting worse. / It comes and goes.\n- On a scale of one to ten, it's about a seven.\n\n**Medical history**\n- I'm allergic to…\n- I'm currently taking…\n- I've had this before. / It runs in my family.\n\n**Understanding the doctor**\n- Sorry, what does that mean exactly?\n- Is it serious? Is it contagious?\n- How long will it take to clear up?\n- Do I need to come back for a check-up?\n\n**Treatment**\n- How often should I take it? Before or after meals?\n- Are there any side effects I should look out for?\n- Can I drink alcohol while I'm taking it?\n- So, just to confirm: twice a day for five days.\n\n**At the pharmacy**\n- Could you recommend something for a dry cough?\n- Will it make me drowsy?\n- Do I need a prescription for this?\n- Is there a cheaper generic version?"
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the urgent care clinic",
+      "situation": "You're on a trip to Chicago and you've been feeling ill for two days: stomach pain, nausea and a slight fever, after eating seafood. You go to an urgent care clinic.",
+      "you": "The patient. (You can invent details — this is a role-play, not your real medical history!)",
+      "goals": [
+        "Describe your symptoms precisely: when, where, how bad, what makes it worse.",
+        "Mention your medical history: allergies, medication.",
+        "Understand the diagnosis and the treatment — and confirm the instructions."
+      ],
+      "moves": ["I've had… for…", "It hurts when…", "On a scale of one to ten…", "I'm allergic to…", "Sorry, what does that mean exactly?", "So, just to confirm…"],
+      "swap": "Now you're the doctor. Your teacher is a very dramatic patient who thinks a cold is the end of the world.",
+      "secret": {
+        "them": "A busy doctor. Asks quick questions and uses some medical jargon (gastroenteritis, stay hydrated, the BRAT diet, over-the-counter).",
+        "twists": [
+          "Use a term she won't know: \"It's probably gastroenteritis — keep yourself hydrated and try the BRAT diet.\" She has to ask what it means. (BRAT = bananas, rice, applesauce, toast.)",
+          "Ask an unexpected routine question: \"Is there any chance you could be pregnant?\"",
+          "Prescribe something she's allergic to. She must notice and say so."
+        ],
+        "check": [
+          "Ask what jargon means (Sorry, what's the BRAT diet?).",
+          "Mention her allergy and current medicines — and catch your mistake.",
+          "Repeat the instructions back: dose, frequency, duration."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "At the pharmacy",
+      "situation": "You've got hay fever (sneezing, itchy eyes), and tomorrow you're taking a long bus journey. You go to a pharmacy.",
+      "you": "A customer who needs something that won't make her sleepy… or maybe it should, for the bus?",
+      "goals": [
+        "Explain your symptoms and ask for a recommendation.",
+        "Ask about drowsiness, the dose and the price.",
+        "Compare two options and decide."
+      ],
+      "moves": ["Could you recommend something for…?", "Will it make me drowsy?", "Is there a generic version?", "How many should I take? Do I need a prescription?"],
+      "swap": "",
+      "secret": {
+        "them": "A pharmacist who asks safety questions (other medication, pregnancy, driving).",
+        "twists": [
+          "The product you recommend is out of stock; the alternative may cause drowsiness.",
+          "Don't mention that there's a much cheaper generic version — she has to ask."
+        ],
+        "check": [
+          "Ask about side effects and whether it's suitable for her.",
+          "Ask about a generic and compare prices."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Health in English",
+      "body": "Go to the official health website of an English-speaking country — for example, the NHS website in the UK (nhs.uk) — and look up a common condition: a cold, flu, food poisoning or a migraine.\n\n1. Read the page: symptoms, what you can do yourself and when to see a doctor.\n2. Explain the condition to your teacher in your own words (no reading!).\n3. Your teacher plays a worried patient and asks three follow-up questions.\n\n**Deliverable:** A 2-minute \"doctor's explanation\" + eight medical words you learned."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Proposal: a wellbeing programme (220–260 words)",
+      "body": "Your manager has asked for proposals to improve staff wellbeing. Write a proposal with headings: describe the current situation, make three or four practical recommendations and explain their benefits. Use at least two perfect infinitives.",
+      "model": "Proposal: Improving staff wellbeing at Ámbar Comunicación.\n\nIntroduction: The aim of this proposal is to suggest practical ways of improving staff wellbeing, following last month's survey, in which 62% of employees described themselves as \"often stressed\" and almost half said they rarely took a proper lunch break.\n\nCurrent situation: Long hours appear to have become the norm, particularly before deadlines. Many staff eat at their desks, and the lack of shared spaces means that colleagues from different departments seldom interact. Several employees also seem to have been suffering from back pain, which is likely to be related to poor workstations.\n\nRecommendations: First, I recommend introducing a \"no meetings\" hour between 1 and 2 p.m., so that everyone can have lunch away from their screens. Second, the unused storage room on the third floor could be converted into a relaxation area, with comfortable seating and plants. Third, the company could subsidise a weekly yoga or stretching session, which would cost considerably less than the days lost to back problems. Finally, managers should be encouraged to stop sending emails after 7 p.m., except in genuine emergencies.\n\nConclusion: None of these measures would require significant investment, yet together they could make a real difference to morale and productivity. I would suggest trying them for three months and then repeating the survey to measure their impact."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- What a doctor gives you is a prescription. A recipe is for cooking!\n- If you have a cold, say *I've got a cold*. *Constipated* means you can't go to the toilet!\n- *I've got a headache* / *My head hurts* (not *my head pains me*).\n- Your general doctor is a GP (UK) or a family doctor / primary care physician (US).\n- Where you buy medicine: a pharmacy; UK: a chemist's; US: a drugstore.\n- In the US, temperatures are in Fahrenheit: 98.6 °F = 37 °C; 100.4 °F = 38 °C."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        { "kind": "yt", "title": "", "query": "Robert Waldinger what makes a good life TED", "note": "The talk from Session B, to shadow at home." },
+        { "kind": "yt", "title": "", "query": "Live to 100 Secrets of the Blue Zones trailer", "note": "The documentary series from Session B." },
+        { "kind": "yt", "title": "", "query": "doctor patient conversation describing symptoms English", "note": "Listening practice: real-life medical appointments." },
+        { "kind": "movie", "title": "Good Will Hunting (1997)", "note": "A brilliant but troubled young man and his therapist: one of the best films ever made about mental health and trust." },
+        { "kind": "series", "title": "Scrubs (season 1)", "note": "A comedy about young hospital doctors: lots of medical English, and very funny." },
+        { "kind": "book", "title": "Robert Waldinger & Marc Schulz, The Good Life (2023)", "note": "The book of the Harvard study, written by its directors." },
+        { "kind": "web", "title": "NHS · Health A to Z", "url": "https://www.nhs.uk/", "note": "Clear explanations of symptoms and treatments in plain English." }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch episode 1 of Live to 100 (or Good Will Hunting). Prepare a 2-minute explanation.",
+        "Shadowing: one minute of Robert Waldinger's talk.",
+        "Complete Health in English and write the proposal.",
+        "Anki: 15 cards (symptoms, treatments, verb patterns).",
+        "Wellbeing challenge: call or meet someone you've lost touch with this week."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she shows time with infinitives after seem, appear, claim, be supposed to (I seem to have caught a cold; She seems to have been working too hard), and she masters the verbs that change meaning with -ing or to (stop, remember, try, need…).\n\n**Watch before class (for you):** YouTube: “perfect infinitive seem to have advanced English”. How to have done shows an earlier action.\n\n**Before Saturday**\n- ☐ Prepare 6 photos or situations for the gossip game: a sunburnt person, someone with a cast on their arm, a very tired colleague…\n- ☐ Make a list of the medical words with their stress (diaGNOsis, preSCRIPtion, PHARmacy) to drill.\n- ☐ Session C props: medicine boxes, an appointment form, a “pharmacy counter”.\n\n### 1 · The language, for you\nAfter seem, appear, claim, pretend, be said, be supposed to, the infinitive shows the time:\n\n| Form | Time | Example |\n|---|---|---|\n| to + verb | now, or general | She seems to be fine. |\n| to be + -ing | in progress now | You appear to be recovering well. |\n| to have + participle | earlier | I seem to have caught a cold. |\n| to have been + -ing | a longer earlier activity | She seems to have been working too hard. |\n\n**The Spanish bridge:** Spanish says \"Parece que me resfrié\". English can say *It seems that I've caught a cold*, but the personal form *I seem to have caught a cold* is more concise and natural. *I'd love to have seen his face* = \"me hubiera encantado ver su cara\": a past that didn't happen.\n\n**Verbs that change meaning** (a review of B2, Unit 9): *stop, remember, forget, try, regret, go on, mean*: -ing looks back; to looks forward. New: *need* + -ing has a passive meaning: *The bandage needs changing* (= needs to be changed).\n\n**Medical false friends:** *recipe* = a cooking recipe; \"receta médica\" = prescription. *constipated* = estreñida; \"resfriada\" = I've got a cold.\n\n**👂 Why it \"sounds wrong\"**\n- *I seem to catch a cold* (she already caught it) → *I seem to have caught a cold.*\n- *He claims to run ten marathons* (in the past) → *He claims to have run…*\n- *I have pain of head* ✗ → *I've got a headache.*\n- *Recipe* for \"receta médica\" ✗ → *prescription.*\n- *The bandage needs to change* ✗ → *needs changing* or *needs to be changed.*\n\n### 2 · How to teach it (Session A, step by step)\n1. **The gossip game (5 min).** Show a photo of a sunburnt man: *He seems to have spent the whole day at the beach.* She continues with the next photos.\n2. **Perfect and continuous infinitives (25 min).** Board:\n   - *She seems to be fine.* (now)\n   - *You appear to be recovering well.* (in progress)\n   - *I seem to have caught a cold.* (earlier) · Parece que me resfrié.\n   - *She seems to have been working too hard.* (a long earlier activity)\n   - *I'd love to have seen his face!* (me hubiera encantado…)\n\n**❓ Concept-check questions**\n- *I seem to have caught a cold*: when did I catch it? → Before now.\n- *He claims to have run ten marathons*: is he running now? → No: he says he did it in the past.\n- *She seems to have been working too hard*: is it about a period in the past? → Yes, until recently.\n- *The bandage needs changing*: who changes it? → Someone (passive meaning).\n\n3. **Ex. 1.** Then the gerund / infinitive table (25 min): she tells mini-stories with *stop*, *remember* and *try* in both meanings. Ex. 2.\n4. **Medical words (15 min).** She marks the stress and says them; record her.\n\n### 3 · Sessions B and C: what matters\n- **Session C, At the urgent care clinic:** describing symptoms precisely (when it started, how it feels, what makes it worse) is the real skill. Your twists: insurance questions, a form she doesn't understand.\n- **At the pharmacy:** she should confirm the instructions by repeating them (*So, twice a day with food?*).\n\n### 4 · If she asks…\n- **Is *It seems that I've caught a cold* wrong?** No, it's correct. *I seem to have caught a cold* is just shorter and very natural.\n- **What does *be supposed to have* mean?** Something expected that didn't happen, or something people say: *The results were supposed to have arrived yesterday.*\n- **Why *needs changing*?** After *need*, -ing has a passive meaning (= needs to be changed). It's very common in British English.\n- **Is *I've got* British?** Mostly, but Americans use it in speech too. *I have a headache* is fine everywhere.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "How healthy was your week? Sleep, food, exercise, people." },
+          { "min": 20, "activity": "Vocabulary", "notes": "Wellbeing and symptoms. Ex. 3 (match)." },
+          { "min": 25, "activity": "Perfect & continuous infinitives", "notes": "Explanation + Ex. 1. Gossip game: She seems to have…, He's said to have…" },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 25, "activity": "Gerund or infinitive?", "notes": "Table + Ex. 2. She tells mini-stories with stop / remember / try in both meanings." },
+          { "min": 15, "activity": "Pronunciation", "notes": "Medical words: she marks the stress and says them. Record her." },
+          { "min": 15, "activity": "Use of English", "notes": "Ex. 4 and 5." }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up 4/3/2", "notes": "The healthiest (or oldest) person I know: 4, 3 and 2 minutes." },
+          { "min": 30, "activity": "Reading", "notes": "The Loneliness Prescription: gist, questions and opinion (Ex. 6)." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 30, "activity": "Watch & Explain · TED", "notes": "Robert Waldinger (13 min) + a 90-second explanation. Compare with the key points in your guide." },
+          { "min": 25, "activity": "Watch & Explain · documentary", "notes": "Trailer + 10 minutes of episode 1 of Live to 100." },
+          { "min": 15, "activity": "Discussion", "notes": "Discussion questions." }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Symptom charades: you act, she describes the symptom precisely." },
+          { "min": 15, "activity": "Model dialogue", "notes": "Read it aloud and notice. Cover it and rebuild the doctor's instructions." },
+          { "min": 15, "activity": "Useful language", "notes": "Quick situations: she answers with the right phrase." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 35, "activity": "Role-plays", "notes": "At the urgent care clinic (with twists) + At the pharmacy." },
+          { "min": 20, "activity": "Real-world task", "notes": "Health in English: her \"doctor's\" explanation." },
+          { "min": 15, "activity": "Feedback", "notes": "3 things that worked + 3 upgrades. Plan the proposal." }
+        ]
+      }
+    ],
+    "notes": "**Handle with care.** Health can be a personal topic. In the role-plays, she should invent the symptoms; never push her to talk about her real medical history.\n\n**Errors you will hear**\n- *I have pain of head* → *I've got a headache.*\n- *I'm constipated* (meaning she has a cold) → *I've got a cold.*\n- Recipe instead of prescription.\n- *I stopped to smoke* (meaning she quit) → *I stopped smoking.*\n- *I remember to see him* (a memory) → *I remember seeing him.*\n\n**Cultural context.** In the US, healthcare is expensive: it's always worth asking *Is this covered by my insurance?* and keeping receipts. In the UK, seeing a GP is free for residents; in England prescriptions have a fixed charge, while in Scotland and Wales they are free.\n\n**Online version.** Use things from your home as \"medicines\" (vitamins, a plaster). For the pharmacy, she \"walks into\" your kitchen through the camera.\n\n**Watch & Explain: what her explanation should include** (in her own words, not copied phrases).\n\n*Robert Waldinger (TEDx):* The Harvard Study of Adult Development began in 1938 and, at the time of the talk, had followed 724 men for about 75 years: one group of Harvard students and one group of boys from poor Boston neighbourhoods. Many young people say they want wealth or fame; the study shows that good relationships keep us happier and healthier. Lesson 1: social connections are good for us, and loneliness is toxic. Lesson 2: it's the quality of close relationships that matters, not the number (high-conflict relationships are bad for health). Lesson 3: good relationships protect our brains — memory stays sharper when you can count on someone. Practical advice: replace screen time with people time, revive old relationships, reach out to someone you haven't spoken to in years.\n\n*Live to 100: Secrets of the Blue Zones (Netflix, 2023):* Blue Zones are regions with an unusually high number of people who live to 100; Buettner looks for the habits they share. Common habits: natural movement (walking, gardening) rather than gyms; a mostly plant-based diet with lots of beans; stopping eating when about 80% full (the Okinawan idea of *hara hachi bu*); strong family and social circles; a sense of purpose (*ikigai* in Okinawa, *plan de vida* in Nicoya); belonging to a community. Examples: in Okinawa, *moai* — lifelong groups of friends who support each other; in Loma Linda, a community of Seventh-day Adventists. Critical angle: some researchers have questioned the age records in some regions, and it's hard to separate lifestyle from genes, wealth and environment."
+  }
+}

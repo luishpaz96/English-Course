@@ -1,0 +1,1114 @@
+{
+  "id": "c1-08",
+  "course": "advanced",
+  "level": "C1",
+  "number": 8,
+  "title": "Make Your Case",
+  "subtitle": "Persuasion & critical thinking · Real life: complaining at a hotel",
+  "language": "Reporting verbs and their patterns (insist on, deny, urge, concede that…) · distancing (allegedly, reportedly)",
+  "vocabulary": "Argument & persuasion · hotels & complaints",
+  "realLife": "Complaining at a hotel · overbooking · asking for compensation",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Use reporting verbs with the right patterns to report what people said — and meant.",
+    "Recognise persuasion techniques and common logical fallacies.",
+    "Complain effectively at a hotel: stay calm, be clear, escalate and get compensation.",
+    "Write a formal letter of complaint.",
+    "Explain a talk on motivated reasoning and a satirical film scene."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": [
+        "vocab-1",
+        "vocab-2",
+        "grammar-1",
+        "pron-1",
+        "ex-1",
+        "ex-2",
+        "ex-3",
+        "ex-4",
+        "ex-5"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": [
+        "reading-1",
+        "explain-1",
+        "explain-2",
+        "speaking-1"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": [
+        "dialogue-1",
+        "text-1",
+        "roleplay-1",
+        "roleplay-2",
+        "text-2",
+        "writing-1",
+        "tips-1",
+        "media-1",
+        "homework-1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Argument & persuasion",
+      "items": [
+        {
+          "term": "make a case for / against",
+          "gloss": "argue in favour of / against",
+          "example": ""
+        },
+        {
+          "term": "a compelling / convincing argument",
+          "gloss": "an argument that is hard to resist",
+          "example": ""
+        },
+        {
+          "term": "back up a claim (with evidence)",
+          "gloss": "support it",
+          "example": ""
+        },
+        {
+          "term": "a sweeping generalisation",
+          "gloss": "a claim that is far too broad",
+          "example": ""
+        },
+        {
+          "term": "cherry-pick (data)",
+          "gloss": "choose only the evidence that supports you",
+          "example": ""
+        },
+        {
+          "term": "a straw man",
+          "gloss": "misrepresenting someone's argument to attack it",
+          "example": ""
+        },
+        {
+          "term": "an ad hominem attack",
+          "gloss": "attacking the person, not the argument",
+          "example": ""
+        },
+        {
+          "term": "a slippery slope",
+          "gloss": "claiming one step will inevitably lead to disaster",
+          "example": ""
+        },
+        {
+          "term": "a false dilemma",
+          "gloss": "presenting two options when there are more",
+          "example": ""
+        },
+        {
+          "term": "an appeal to emotion",
+          "gloss": "persuading through feelings",
+          "example": ""
+        },
+        {
+          "term": "an appeal to authority",
+          "gloss": "persuading by quoting an expert",
+          "example": ""
+        },
+        {
+          "term": "spin",
+          "gloss": "presenting facts to create a favourable impression",
+          "example": ""
+        },
+        {
+          "term": "play devil's advocate",
+          "gloss": "argue the opposite side on purpose",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Hotels & complaints",
+      "items": [
+        {
+          "term": "check in",
+          "gloss": "register when you arrive",
+          "example": ""
+        },
+        {
+          "term": "check out",
+          "gloss": "pay and leave",
+          "example": ""
+        },
+        {
+          "term": "a late check-out",
+          "gloss": "leaving later than the usual time",
+          "example": ""
+        },
+        {
+          "term": "a booking (UK) / reservation (US)",
+          "gloss": "a room or table you have reserved",
+          "example": ""
+        },
+        {
+          "term": "a confirmation number",
+          "gloss": "the code that proves it",
+          "example": ""
+        },
+        {
+          "term": "overbooked",
+          "gloss": "they sold more rooms than they have",
+          "example": ""
+        },
+        {
+          "term": "be \"walked\" (to another hotel)",
+          "gloss": "moved to another hotel",
+          "example": ""
+        },
+        {
+          "term": "a twin room",
+          "gloss": "two beds",
+          "example": ""
+        },
+        {
+          "term": "a double room",
+          "gloss": "one big bed",
+          "example": ""
+        },
+        {
+          "term": "an upgrade",
+          "gloss": "a better room",
+          "example": ""
+        },
+        {
+          "term": "The room hasn't been made up.",
+          "gloss": "it hasn't been cleaned",
+          "example": ""
+        },
+        {
+          "term": "facing the street",
+          "gloss": "the window looks onto the street",
+          "example": ""
+        },
+        {
+          "term": "overlooking the pool",
+          "gloss": "with a view down onto the pool",
+          "example": ""
+        },
+        {
+          "term": "the front desk",
+          "gloss": "reception",
+          "example": ""
+        },
+        {
+          "term": "the duty manager",
+          "gloss": "the manager in charge at that moment",
+          "example": ""
+        },
+        {
+          "term": "compensation",
+          "gloss": "something given to make up for a problem",
+          "example": ""
+        },
+        {
+          "term": "a partial refund",
+          "gloss": "part of your money back",
+          "example": ""
+        },
+        {
+          "term": "complimentary",
+          "gloss": "free of charge",
+          "example": ""
+        },
+        {
+          "term": "a goodwill gesture",
+          "gloss": "something offered to show good intentions",
+          "example": ""
+        },
+        {
+          "term": "escalate a complaint · put it in writing",
+          "gloss": "take it to a higher level",
+          "example": ""
+        },
+        {
+          "term": "I'm afraid that's not acceptable.",
+          "gloss": "firm but polite",
+          "example": ""
+        },
+        {
+          "term": "What do you propose to do about it?",
+          "gloss": "a firm way of asking for a solution",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Reporting verbs",
+      "body": "Reporting verbs tell us how something was said — and each one has its own pattern.\n\n| Pattern | Verbs | Example |\n|---|---|---|\n| verb + to-infinitive | agree, offer, refuse, threaten, promise, claim | The manager offered to upgrade us. |\n| verb + object + to-infinitive | urge, advise, warn, persuade, remind, encourage | She urged us to complain in writing. |\n| verb + -ing | deny, admit, suggest, recommend | He denied making the mistake. · She suggested moving to another room. |\n| verb + preposition + -ing | apologise for, insist on, accuse sb of, blame sb for, object to | The guest insisted on speaking to the manager. · They accused the hotel of misleading customers. |\n| verb + that-clause | concede, admit, claim, insist, point out, explain, argue | The receptionist conceded that the room wasn't ready. |\n| verb + that + (should) + base form | suggest, recommend, insist, demand | She insisted that the hotel (should) refund the night. |\n\n**Watch out:** *suggest* never takes *to*: ✗ He suggested me to complain → ✓ He suggested (that) I complain / He suggested complaining.\n\n**Distancing** (when you're not sure something is true): The hotel *allegedly* overbooked on purpose. · *Reportedly* / *supposedly* / *apparently*, the manager knew."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Persuasive delivery: pausing and chunking",
+      "body": "Persuasive speakers pause before key information and stress the contrast: We booked a quiet room | facing the garden. | What we got | was a room above the nightclub.\n\nWhen you're angry in a foreign language, you tend to speak faster and higher. Do the opposite: slower pace + lower pitch = more authority. Practise reading the complaint above three times: angry, nervous and calm-but-firm."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Report what was said, using the verb in brackets.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "\"I'll give you a free breakfast.\" (offer)",
+          "answers": [
+            "He offered to give us a free breakfast."
+          ],
+          "options": [],
+          "model": "He offered to give us a free breakfast."
+        },
+        {
+          "n": 2,
+          "prompt": "\"You should complain in writing.\" (advise)",
+          "answers": [
+            "She advised me to complain in writing."
+          ],
+          "options": [],
+          "model": "She advised me to complain in writing."
+        },
+        {
+          "n": 3,
+          "prompt": "\"I didn't lose your booking.\" (deny)",
+          "answers": [
+            "He denied losing my booking."
+          ],
+          "options": [],
+          "model": "He denied losing my booking."
+        },
+        {
+          "n": 4,
+          "prompt": "\"OK, the room wasn't clean.\" (admit)",
+          "answers": [
+            "She admitted that the room hadn't been clean.",
+            "She admitted the room hadn't been clean."
+          ],
+          "options": [],
+          "model": "She admitted (that) the room hadn't been clean."
+        },
+        {
+          "n": 5,
+          "prompt": "\"I must speak to the manager!\" (insist on)",
+          "answers": [
+            "He insisted on speaking to the manager."
+          ],
+          "options": [],
+          "model": "He insisted on speaking to the manager."
+        },
+        {
+          "n": 6,
+          "prompt": "\"You overcharged me!\" (accuse)",
+          "answers": [
+            "She accused the hotel of overcharging her."
+          ],
+          "options": [],
+          "model": "She accused the hotel of overcharging her."
+        },
+        {
+          "n": 7,
+          "prompt": "\"Why don't you try the hotel next door?\" (suggest)",
+          "answers": [
+            "He suggested trying the hotel next door.",
+            "He suggested that we try the hotel next door.",
+            "He suggested we try the hotel next door."
+          ],
+          "options": [],
+          "model": "He suggested trying the hotel next door / suggested that we try the hotel next door."
+        },
+        {
+          "n": 8,
+          "prompt": "\"Don't forget to leave a review.\" (remind)",
+          "answers": [
+            "She reminded me to leave a review."
+          ],
+          "options": [],
+          "model": "She reminded me to leave a review."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Correct the mistakes.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The manager suggested us to change rooms.",
+          "answers": [
+            "The manager suggested that we change rooms.",
+            "The manager suggested changing rooms.",
+            "The manager suggested we change rooms."
+          ],
+          "options": [],
+          "model": "The manager suggested (that) we change rooms / suggested changing rooms."
+        },
+        {
+          "n": 2,
+          "prompt": "She insisted to speak to someone in charge.",
+          "answers": [
+            "She insisted on speaking to someone in charge."
+          ],
+          "options": [],
+          "model": "She insisted on speaking to someone in charge."
+        },
+        {
+          "n": 3,
+          "prompt": "They apologised for to lose our booking.",
+          "answers": [
+            "They apologised for losing our booking."
+          ],
+          "options": [],
+          "model": "They apologised for losing our booking."
+        },
+        {
+          "n": 4,
+          "prompt": "He denied to have made the mistake.",
+          "answers": [
+            "He denied making the mistake.",
+            "He denied having made the mistake."
+          ],
+          "options": [],
+          "model": "He denied making / having made the mistake."
+        },
+        {
+          "n": 5,
+          "prompt": "I recommended him to stay somewhere else.",
+          "answers": [
+            "I recommended that he stay somewhere else.",
+            "I recommended staying somewhere else.",
+            "I recommended he stay somewhere else.",
+            "I recommended that he should stay somewhere else."
+          ],
+          "options": [],
+          "model": "I recommended (that) he stay somewhere else / recommended staying somewhere else."
+        },
+        {
+          "n": 6,
+          "prompt": "The hotel accused me for damaging the TV.",
+          "answers": [
+            "The hotel accused me of damaging the TV."
+          ],
+          "options": [],
+          "model": "The hotel accused me of damaging the TV."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Name the fallacy.",
+      "kind": "match",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "\"If we let guests check out late, soon everyone will want to stay until midnight.\"",
+          "answers": [
+            "slippery slope"
+          ],
+          "options": [
+            "ad hominem",
+            "straw man",
+            "slippery slope",
+            "false dilemma",
+            "cherry-picking"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "\"You're just a tourist — what do you know about hotels?\"",
+          "answers": [
+            "ad hominem"
+          ],
+          "options": [
+            "ad hominem",
+            "straw man",
+            "slippery slope",
+            "false dilemma",
+            "cherry-picking"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "\"Either you accept this room, or you sleep in the street.\"",
+          "answers": [
+            "false dilemma"
+          ],
+          "options": [
+            "ad hominem",
+            "straw man",
+            "slippery slope",
+            "false dilemma",
+            "cherry-picking"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "\"So you're saying we're the worst hotel in the world?\"",
+          "answers": [
+            "straw man"
+          ],
+          "options": [
+            "ad hominem",
+            "straw man",
+            "slippery slope",
+            "false dilemma",
+            "cherry-picking"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "\"Our reviews are excellent — look at these three five-star comments.\"",
+          "answers": [
+            "cherry-picking"
+          ],
+          "options": [
+            "ad hominem",
+            "straw man",
+            "slippery slope",
+            "false dilemma",
+            "cherry-picking"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with a word from the box.",
+      "kind": "gap",
+      "bank": [
+        "overbooked",
+        "upgrade",
+        "duty",
+        "complimentary",
+        "goodwill",
+        "escalate",
+        "made up",
+        "facing",
+        "confirmation",
+        "walked"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I'm sorry, the hotel is ___ tonight. We have no rooms left.",
+          "answers": [
+            "overbooked"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "As a ___ gesture, we'd like to offer you a free dinner.",
+          "answers": [
+            "goodwill"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Could I speak to the ___ manager, please?",
+          "answers": [
+            "duty"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Breakfast is ___ — there's no charge.",
+          "answers": [
+            "complimentary"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "If they don't help, I'll ___ the complaint to head office.",
+          "answers": [
+            "escalate"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "It's 4 p.m. and our room still hasn't been ___.",
+          "answers": [
+            "made up"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "We'd like a room ___ the garden, not the street.",
+          "answers": [
+            "facing"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "Here's my ___ number: QX-4471.",
+          "answers": [
+            "confirmation"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 9,
+          "prompt": "They gave us a free ___ to a suite!",
+          "answers": [
+            "upgrade"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 10,
+          "prompt": "When a hotel is full, guests are sometimes ___ to a nearby hotel.",
+          "answers": [
+            "walked"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–6 words).",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "\"I'm sorry I lost your booking,\" the receptionist said. APOLOGISED → The receptionist ___ our booking.",
+          "answers": [
+            "apologised for losing"
+          ],
+          "options": [],
+          "model": "The receptionist apologised for losing our booking."
+        },
+        {
+          "n": 2,
+          "prompt": "\"You really should write to head office,\" she told us. URGED → She ___ to head office.",
+          "answers": [
+            "urged us to write"
+          ],
+          "options": [],
+          "model": "She urged us to write to head office."
+        },
+        {
+          "n": 3,
+          "prompt": "He said he hadn't damaged the room. DENIED → He ___ the room.",
+          "answers": [
+            "denied damaging / denied having damaged"
+          ],
+          "options": [],
+          "model": "He denied damaging the room."
+        },
+        {
+          "n": 4,
+          "prompt": "\"I won't pay for the minibar,\" she said. REFUSED → She ___ for the minibar.",
+          "answers": [
+            "refused to pay"
+          ],
+          "options": [],
+          "model": "She refused to pay for the minibar."
+        },
+        {
+          "n": 5,
+          "prompt": "The guest kept demanding a refund. INSISTED → The guest ___ a refund.",
+          "answers": [
+            "insisted on getting / insisted on a"
+          ],
+          "options": [],
+          "model": "The guest insisted on getting a refund."
+        },
+        {
+          "n": 6,
+          "prompt": "People say that the owner is planning to sell the hotel. SAID → The owner ___ planning to sell the hotel.",
+          "answers": [
+            "is said to be"
+          ],
+          "options": [],
+          "model": "The owner is said to be planning to sell the hotel."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The Art of the Complaint",
+      "body": "Most of us are bad at complaining. Either we say nothing, smile politely and then tell everyone we know how awful the experience was — or we explode at the first person in a uniform, who usually had nothing to do with the problem. Neither approach tends to work. Yet for businesses, an angry customer can be an unexpected opportunity, and for customers, a complaint made well can turn a disaster into something surprisingly pleasant.\n\nIn 1992, two researchers, Michael McCollough and Sundar Bharadwaj, gave a name to a curious phenomenon: the service recovery paradox. In some cases, they argued, customers whose problem was solved quickly and generously ended up more loyal than customers who had never had a problem at all. A guest whose room was flooded, but who was moved to a suite, offered dinner and sent a handwritten apology, might become the hotel's greatest fan. The idea became popular in the hospitality industry, where staff are often trained with simple acronyms — Listen, Apologise, Solve, Thank — to deal with complaints.\n\nLater studies have been more cautious. The paradox seems to appear only under certain conditions: the original problem must not be too serious, it must not happen repeatedly, and the solution must be fast and genuinely generous. A second failure destroys the effect completely. And of course, no business can rely on breaking things in order to fix them beautifully.\n\nSo what makes a complaint effective from the customer's side? Psychologists distinguish between expressive complaining — venting frustration to make ourselves feel better — and instrumental complaining, which aims to change something. The first is natural but rarely useful; the second requires a strategy. Experienced complainers tend to follow a few rules. They speak to someone who has the power to solve the problem, rather than repeating the story to everyone at the front desk. They separate the facts (what was promised, what happened) from their feelings, and they describe the impact concretely: \"We booked a quiet room because my husband works nights; we were given a room above the bar, and neither of us slept.\" Crucially, they ask for something specific. \"I'm very unhappy\" gives the manager nothing to work with; \"I'd like to be moved tonight, and I'd like a refund for last night\" does.\n\nTone matters as much as content. Raising your voice may relieve tension, but it allows the other side to focus on your behaviour instead of their mistake. Calm persistence — repeating your request politely, asking \"What can you offer me?\" and escalating step by step — is far harder to dismiss. So is a quiet mention that you will be putting your complaint in writing, a sentence that tends to work wonders in hotels that depend on online reviews.\n\nThe final rule is the most underrated: be gracious when things are put right. A thank-you note, or a fair review that mentions how well the problem was handled, closes the circle. It rewards good service, and it reminds us that the person behind the desk is not the enemy — just someone who, on a good day, can turn a bad night into a great story.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What two bad ways of complaining does the writer describe?",
+            "answers": [],
+            "options": [],
+            "model": "Saying nothing and complaining to others later; exploding at a staff member who isn't responsible."
+          },
+          {
+            "n": 2,
+            "prompt": "Explain the service recovery paradox.",
+            "answers": [],
+            "options": [],
+            "model": "A customer whose problem is solved very well can become more loyal than one who never had a problem."
+          },
+          {
+            "n": 3,
+            "prompt": "Under what conditions does the paradox seem to work?",
+            "answers": [],
+            "options": [],
+            "model": "The problem isn't too serious or repeated, and the solution is fast and generous."
+          },
+          {
+            "n": 4,
+            "prompt": "What's the difference between expressive and instrumental complaining?",
+            "answers": [],
+            "options": [],
+            "model": "Venting to feel better vs complaining strategically to change something."
+          },
+          {
+            "n": 5,
+            "prompt": "Why is \"I'm very unhappy\" not effective?",
+            "answers": [],
+            "options": [],
+            "model": "It doesn't say what you want; there's no specific request."
+          },
+          {
+            "n": 6,
+            "prompt": "Why can raising your voice be counterproductive?",
+            "answers": [],
+            "options": [],
+            "model": "The other side can focus on your behaviour instead of their mistake."
+          },
+          {
+            "n": 7,
+            "prompt": "What is \"the most underrated\" rule?",
+            "answers": [],
+            "options": [],
+            "model": "Being gracious when the problem is solved (a thank-you, a fair review)."
+          },
+          {
+            "n": 8,
+            "prompt": "Find an expression in paragraph 5 meaning \"to have an excellent effect\".",
+            "answers": [],
+            "options": [],
+            "model": "work wonders"
+          }
+        ],
+        "grading": "teacher"
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Julia Galef · Why you think you're right — even if you're wrong (TEDx)",
+      "body": "Why do intelligent people defend ideas even when the evidence is against them? A short, clear talk about two mindsets: the soldier and the scout. About 11 min.\n\n**Before you watch**\n- When was the last time you changed your mind about something important?\n- Why is it so hard to admit we're wrong?\n\n**While you watch**\n- What is the \"soldier mindset\"? And the \"scout mindset\"?\n- What historical case does she tell, and who is its hero?\n- According to her, what does scout mindset depend on: intelligence or feelings?\n\n**Explain it in your own words**\n1. Explain the two mindsets with an example from your own life.\n2. Retell the historical story in 60 seconds.\n3. How could scout mindset help you in an argument — or in a complaint?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · Thank You for Smoking (2005) · the ice-cream argument",
+      "body": "Nick Naylor is a lobbyist for the tobacco industry — his job is to defend cigarettes on TV. In this scene, he teaches his young son how to \"win\" an argument… using ice cream. About 2 min.\n\n**Before you watch**\n- Is it possible to win an argument without being right?\n\n**While you watch**\n- What's the \"debate\" about at the beginning? How does Nick change the topic?\n- What does Nick say is the real goal of an argument?\n\n**Explain it in your own words**\n1. Explain Nick's technique step by step, in your own words.\n2. Which techniques or fallacies from this unit is he using?\n3. Use the same technique to \"win\" a silly debate with your teacher (cats vs dogs, beach vs mountains…)."
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- What's the worst service experience you've ever had? Did you complain? How?\n- Who complains more — and better: Mexicans, Americans or the British?\n- Is it ever right to \"spin\" the truth? Think of lawyers, politicians, marketing…\n- Do you trust online reviews? Have you ever written a negative one?\n- **Devil's advocate (5 min):** your teacher gives you a side to defend — Hotels should be allowed to overbook, Tipping should be abolished, or Online reviews do more harm than good. He'll use fallacies on purpose: name them politely (That's a bit of a straw man…)."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "\"I'm afraid that's not acceptable\"",
+      "setting": "Valeria and Daniel arrive at their hotel in New Orleans at 11 p.m. after a delayed flight. Three months ago, they booked and paid for a king room with a balcony.",
+      "lines": [
+        {
+          "speaker": "Receptionist",
+          "text": "Good evening, welcome to The Magnolia. Checking in?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, under Ríos. We have a reservation for three nights — a king room with a balcony."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Let me see… Ah. I'm very sorry, ma'am, but it seems we're fully booked tonight."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Sorry? We booked this three months ago, and it's been paid in full. Here's the confirmation."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "I understand. Unfortunately, because of the late arrival, the room was… reassigned. What I can do is book you into our partner hotel, about twenty minutes away."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'm afraid that's not really acceptable. We're exhausted, and it's nearly midnight. Could I speak to the duty manager, please?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Of course. One moment."
+        },
+        {
+          "speaker": "Andre",
+          "text": "Good evening, I'm Andre, the night manager. I'm so sorry about this."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you. Let me be clear about what happened: we booked a king room with a balcony, we paid in advance, and we emailed the hotel to say our flight was delayed. What we've been offered is a room in another hotel, across town, at midnight."
+        },
+        {
+          "speaker": "Andre",
+          "text": "You're absolutely right, and I apologise. We overbooked tonight, and that's our responsibility, not yours."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I appreciate that. So, what do you propose?"
+        },
+        {
+          "speaker": "Andre",
+          "text": "Tonight, I can't create a room that doesn't exist. But I can pay for a room at our partner hotel and the taxi there and back, refund tonight in full, and tomorrow move you back here into a suite, at no extra cost, for the remaining two nights."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's a good start. Would you also be able to include breakfast, given the circumstances?"
+        },
+        {
+          "speaker": "Andre",
+          "text": "Absolutely — breakfast is on us for the whole stay."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you, that's fair. Could you send me all of that in an email before we leave, please?"
+        },
+        {
+          "speaker": "Andre",
+          "text": "I'll do it right now. And again, I'm sorry for the inconvenience."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thanks, Andre. You've handled it really well."
+        }
+      ],
+      "notice": "Valeria stays calm, escalates politely (Could I speak to the duty manager?), summarises the facts (Let me be clear about what happened…), asks What do you propose?, negotiates a little more (Would you also be able to…?) and gets it in writing.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · Complaining effectively",
+      "body": "**Opening**\n- I'm afraid there's a problem with…\n- I'd like to make a complaint about…\n- Could I speak to someone who can help with this?\n\n**Stating the facts**\n- Let me be clear about what happened: …\n- We booked… and we were promised…\n- What we actually got was…\n- This is the second time this has happened.\n\n**Explaining the impact**\n- As a result, we couldn't sleep / we missed…\n- It's really spoiled our trip.\n- I'm sure you can understand why we're disappointed.\n\n**Asking for a solution**\n- What do you propose to do about it?\n- What I'd like is…\n- Would you be able to…?\n- I'd expect at least a partial refund.\n\n**Being firm**\n- I'm afraid that's not acceptable.\n- I understand, but that doesn't solve the problem.\n- I'd like to escalate this, please.\n- Otherwise, I'll have to put my complaint in writing.\n\n**Closing**\n- Thank you — that seems fair.\n- Could you confirm that by email?\n- I appreciate the way you've handled this."
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Room 404",
+      "situation": "You're at a hotel in Cancún for a friend's wedding: three nights, $250 a night, sea view. Your room faces the car park, the air conditioning is very noisy and the room wasn't cleaned today.",
+      "you": "The guest. You want a better room — and some compensation.",
+      "goals": [
+        "Present the three problems clearly (facts + impact).",
+        "Get a room change today.",
+        "Get some compensation: a discount, a free night, a spa treatment…"
+      ],
+      "moves": [
+        "Let me be clear about what happened",
+        "What do you propose?",
+        "I'm afraid that's not acceptable",
+        "What I'd like is…",
+        "Would you be able to…?",
+        "Could you confirm that by email?"
+      ],
+      "swap": "Now you're the manager. Your teacher is an impossible guest who complains about everything — even the colour of the sea.",
+      "secret": {
+        "them": "The front-desk manager. Polite, but hides behind policy: \"The sea-view rooms are all occupied\" and \"We don't give refunds.\"",
+        "twists": [
+          "Blame the booking website: \"You booked through a third party, so the room type isn't guaranteed.\"",
+          "Offer only a free cocktail as compensation.",
+          "After she insists, offer a sea-view room… for $80 extra per night."
+        ],
+        "check": [
+          "Separate facts from impact, and ask \"What do you propose?\".",
+          "Reject unfair offers politely and make a counter-proposal.",
+          "Get the final agreement in writing."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "Calling customer relations",
+      "situation": "Back home after the Cancún trip, you still haven't received any compensation. You call the hotel chain's customer relations department.",
+      "you": "The guest, with your booking number and photos.",
+      "goals": [
+        "Summarise the problem in under a minute.",
+        "Reject a generic apology and ask for a specific refund.",
+        "Agree on a solution and a deadline."
+      ],
+      "moves": [
+        "I'm calling to follow up on…",
+        "I spoke to… on…",
+        "With respect, that's not really an apology",
+        "I'd like a refund of…",
+        "By when can I expect…?",
+        "Could I have that confirmed in writing?"
+      ],
+      "swap": "",
+      "secret": {
+        "them": "A customer relations agent who reads from a script and offers loyalty points instead of money.",
+        "twists": [
+          "Say \"We're sorry you feel that way\" (a non-apology). She should point it out politely.",
+          "Offer 2,000 loyalty points (\"worth $20\")."
+        ],
+        "check": [
+          "Summarise the facts concisely and refer to previous contact (names, dates).",
+          "Ask for a specific amount and a date."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Review detective",
+      "body": "Choose a real hotel on a review site in English (Tripadvisor, Google Maps or Booking.com).\n\n1. Read five negative reviews and the hotel's replies.\n2. Classify the complaints: expressive or instrumental? Which ones would get results?\n3. Evaluate the hotel's replies: a genuine apology, a \"non-apology\", or spin?\n4. Report your findings to your teacher, using at least six reporting verbs (The guest claimed…, The hotel denied…).\n\n**Deliverable:** A 2-minute report + the best and the worst hotel reply you found."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Letter of complaint (220–260 words)",
+      "body": "Write a formal email to the management of the hotel in Room 404. Explain what you booked and what you got, how the staff responded, the impact on your stay, and exactly what compensation you expect. Use at least four reporting verbs.",
+      "model": "Subject: Complaint regarding booking #QX-4471 (12–15 March). Dear Sir or Madam, I am writing to express my dissatisfaction with my recent stay at the Hotel Mar Azul in Cancún, and to request appropriate compensation. Three months ago, I booked a sea-view double room for three nights, at a cost of $750, which was paid in full. On arrival, however, we were given a room overlooking the car park. When I raised the issue, the receptionist claimed that sea-view rooms \"could not be guaranteed\", despite the fact that my confirmation clearly states the room type. Furthermore, the air-conditioning unit made a constant rattling noise, which made it almost impossible to sleep, and on 13 March the room was not cleaned at all. When I spoke to the front-desk manager, he refused to move us unless we paid an additional $80 per night, and offered a complimentary cocktail by way of compensation, which I do not consider a serious response. We were attending a close friend's wedding, and these problems spoiled what should have been a memorable trip. I would therefore like to request a refund of the difference between the room we paid for and the one we received, together with a partial refund for the night we were unable to sleep: $300 in total. I have attached copies of my booking confirmation and photographs of the room. I look forward to receiving your reply within 14 days. Should I not hear from you, I will have no choice but to take the matter further. Yours faithfully, Valeria Ríos"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- You complain; what you make is a complaint (not a complain).\n- *Reclaim* doesn't mean \"complain\" (a false friend of *reclamar*): use *complain* / *claim* (compensation) / *demand*.\n- *Demand* is strong — it means to insist. Taking someone to court is to *sue* them.\n- \"We're sorry you feel that way\" is a non-apology: it apologises for your feelings, not for their mistake.\n- The desk where you check in is reception / the front desk; the person in charge is the manager.\n- In US hotels, it's customary to leave a small tip for housekeeping."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Julia Galef why you think you're right even if you're wrong TED",
+          "note": "The talk from Session B, to shadow at home."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "logical fallacies explained examples",
+          "note": "Short animated videos about common fallacies."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "how to complain effectively at a hotel",
+          "note": "Practical advice from travel experts."
+        },
+        {
+          "kind": "series",
+          "title": "Fawlty Towers (1975)",
+          "note": "The rudest hotel owner in history: classic British comedy, full of guest complaints."
+        },
+        {
+          "kind": "movie",
+          "title": "The Grand Budapest Hotel (2014)",
+          "note": "A legendary concierge and his loyal lobby boy: elegant, witty English and impeccable service."
+        },
+        {
+          "kind": "book",
+          "title": "Julia Galef, The Scout Mindset (2021)",
+          "note": "The book behind the talk: how to think clearly and change your mind."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch Thank You for Smoking (or two episodes of Fawlty Towers). Explain the humour or the satire.",
+        "Shadowing: the opening of Julia Galef's talk (1 min).",
+        "Complete Review detective and write the letter of complaint.",
+        "Anki: 15 cards — reporting verbs with their patterns.",
+        "Real life: write a genuine review in English (Google Maps) of a place you've visited."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she reports precisely with reporting verbs (urged, conceded, insisted on…), distances herself from unverified claims (allegedly, reportedly) and complains firmly, with persuasive delivery.\n\n**Watch before class (for you):** YouTube: “reporting verbs patterns advanced English”. A review of the patterns, with new verbs.\n\n**Before Saturday**\n- ☐ Write 10 direct sentences for the gossip game: \"We'll give you a free night.\" · \"OK, we made a mistake.\" · \"You should complain in writing.\"\n- ☐ Prepare the devil's advocate positions for the debate.\n- ☐ Session C props: a booking confirmation, a hotel \"counter\", and your secret twists (the hotel is overbooked).\n\n### 1 · The language, for you\nReporting verbs (a review of B2, Unit 7, plus new verbs). Each verb has its own pattern:\n\n| Pattern | Verbs |\n|---|---|\n| + to + verb | agree, offer, refuse, threaten, promise, claim |\n| + person + to | urge, advise, warn, persuade, remind, encourage |\n| + -ing | deny, admit, suggest, recommend |\n| + preposition + -ing | apologise for, insist on, accuse sb of, object to |\n| + that | concede, claim, insist, point out, argue |\n| + that + (should) + base form | suggest, recommend, insist, demand: *She insisted that the hotel (should) refund the night.* |\n\nConcede that = admit reluctantly. Urge = strongly encourage. The last pattern is the subjunctive, which she'll see in depth in C2, Unit 2.\n\n**Distancing** (when something isn't proven):\n- *allegedly* → someone accuses or claims it (often legal)\n- *reportedly* → the news says so\n- *supposedly* → you doubt it\n- *apparently* → you heard it\n\n**Persuasive delivery:** when we're angry in a foreign language, we speak faster and higher. Teach her the opposite: slower and lower = more authority.\n\n**👂 Why it \"sounds wrong\"**\n- *He suggested me to complain* ✗ → *He suggested (that) I complain* or *suggested complaining.*\n- *She insisted to speak to the manager* ✗ → *insisted on speaking.*\n- *I want to make a complain* ✗ → *make a complaint.*\n- *I want to reclaim* (to mean \"quejarme\") ✗ → *complain.* (Reclaim = get something back, as in baggage reclaim.)\n- *I object to pay* ✗ → *I object to paying.*\n\n### 2 · How to teach it (Session A, step by step)\n1. **The gossip game (5 min).** You say a direct sentence (\"OK, we made a mistake.\"); she reports it with the most precise verb (*The receptionist admitted making a mistake*).\n2. **Reporting verbs (30 min).** Board:\n   - *offer / refuse / threaten + to:* The manager offered to upgrade us.\n   - *urge / warn / persuade + PERSON + to:* She urged us to complain.\n   - *deny / admit / suggest + -ing:* He denied making the mistake.\n   - *insist on / object to / accuse sb of + -ing*\n   - *concede that…:* She conceded that the room wasn't ready.\n\n**❓ Concept-check questions**\n- *She conceded that the room wasn't ready*: did she agree easily? → No, reluctantly.\n- *They urged us to complain*: was it a strong recommendation? → Yes.\n- *The hotel allegedly overbooked on purpose*: is it proven? → No.\n- *He insisted to pay?* → No: *insisted on paying.*\n\n3. **Ex. 1–2.**\n4. **Delivery (15 min).** She reads a complaint three times: angry, nervous, and calm and firm. Record all three; ask her which one would get a free night.\n\n### 3 · Sessions B and C: what matters\n- **The devil's advocate debate:** arguing the opposite of what you think trains critical thinking. Spot the fallacies together.\n- **Room 404 (Session C):** overbooking. The goal isn't to win the fight but to get a concrete solution (an upgrade, a refund, a free night) while staying polite.\n\n### 4 · If she asks…\n- **What's the difference between *allegedly* and *reportedly*?** *Allegedly* = someone accuses or claims it (often legal). *Reportedly* = the news says so. Both stop you from stating it as fact.\n- **Why *object to paying*?** Because *to* is a preposition here (like in *look forward to*).\n- **Can I say *She insisted that he refunds*?** In British English, yes. In formal and American English, *that he (should) refund* is preferred (the subjunctive, C2, Unit 2).\n- **What's a devil's advocate?** Someone who argues the opposite view on purpose, to test an argument.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Unpopular opinions: she defends an unpopular opinion for one minute."
+          },
+          {
+            "min": 20,
+            "activity": "Vocabulary",
+            "notes": "Argument and fallacies. Ex. 3."
+          },
+          {
+            "min": 30,
+            "activity": "Reporting verbs",
+            "notes": "Table + Ex. 1 and 2. The \"gossip\" game: you say direct sentences and she reports them with the most precise verb."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 15,
+            "activity": "Pronunciation",
+            "notes": "Pausing and stress: she reads a complaint three times (angry, nervous, calm and firm). Record her."
+          },
+          {
+            "min": 20,
+            "activity": "Use of English",
+            "notes": "Ex. 4 and 5."
+          },
+          {
+            "min": 15,
+            "activity": "Devil's advocate",
+            "notes": "The debate from the Discussion section (you can bring it forward to here), spotting fallacies."
+          }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up 4/3/2",
+            "notes": "The worst service experience of my life: 4, 3 and 2 minutes."
+          },
+          {
+            "min": 30,
+            "activity": "Reading",
+            "notes": "The Art of the Complaint: gist, questions and \"the rules\" in her own words."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Watch & Explain · TED",
+            "notes": "Julia Galef (11 min) + an explanation with a personal example."
+          },
+          {
+            "min": 25,
+            "activity": "Watch & Explain · film",
+            "notes": "The Thank You for Smoking scene + \"win a silly debate\" with the same technique."
+          },
+          {
+            "min": 15,
+            "activity": "Discussion",
+            "notes": "Discussion questions."
+          }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Rate my complaint: you make badly worded complaints and she improves them."
+          },
+          {
+            "min": 15,
+            "activity": "Model dialogue",
+            "notes": "Read it aloud, notice, then cover it and rebuild Valeria's phrases."
+          },
+          {
+            "min": 15,
+            "activity": "Useful language",
+            "notes": "Quick situations with the key phrases."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 35,
+            "activity": "Role-plays",
+            "notes": "Room 404 (with twists) + Calling customer relations (by phone, back to back)."
+          },
+          {
+            "min": 20,
+            "activity": "Real-world task",
+            "notes": "Review detective: her report using reporting verbs."
+          },
+          {
+            "min": 15,
+            "activity": "Feedback",
+            "notes": "3 things that worked + 3 upgrades. Plan the letter."
+          }
+        ]
+      }
+    ],
+    "notes": "**Firmness without aggression (level 2).** It's the same principle as in Unit 3, one level up: now she escalates the complaint and negotiates compensation. Watch her voice: when we get angry in another language, we speak faster and at a higher pitch. Train her to slow down and lower her voice.\n\n**Errors you will hear**\n- *suggested me to* → *suggested (that) I…*\n- *insisted to* → *insisted on -ing.*\n- *a complain* → *a complaint.*\n- *reclaim* used to mean \"complain\".\n\n**Fallacies in real life.** Bring an advert or an extract from a political speech and look for fallacies together. Keep it balanced: look for examples from different parties and sides.\n\n**Online version.** The call to customer relations works perfectly with the cameras off. Play 30 seconds of hold music before you \"answer\".\n\n**Watch & Explain: what her explanation should include** (in her own words, not copied phrases).\n\n*Julia Galef (TEDx):* Soldier mindset = motivated reasoning: we defend our beliefs and attack threatening evidence. Scout mindset = the motivation to see things as they really are, even when it's unpleasant. The Dreyfus affair (France, 1894): a Jewish army officer, Alfred Dreyfus, was wrongly convicted of spying; investigators \"found\" evidence because they were already convinced. Later, Colonel Georges Picquart examined the evidence honestly, realised Dreyfus was innocent and fought for the truth at great personal cost. Scout mindset isn't about intelligence but about emotions: feeling proud (not ashamed) when you discover you were wrong, being curious, being comfortable with uncertainty. Final question: what do you value more — defending your beliefs, or seeing the world as clearly as you can?\n\n*Thank You for Smoking (2005):* Nick Naylor (Aaron Eckhart) is a charming spokesman for \"Big Tobacco\"; the film is a satire about spin. Nick and his son Joey argue about chocolate vs vanilla; instead of defending vanilla, Nick changes the debate to freedom of choice (\"liberty\"). His point: you don't need to convince your opponent, but the people listening; if you argue \"correctly\", you're never wrong. Techniques: changing the frame of the debate, appealing to a value everyone accepts (freedom), and misrepresenting the other side (a kind of straw man / red herring)."
+  }
+}
