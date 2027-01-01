@@ -24,7 +24,8 @@ The teacher runs it on their own computer; students join from a phone, tablet or
 
 ## Windows package (no installation)
 
-1. Download `SaturdayEnglish-Windows.zip` and **extract all** of it.
+1. Download `SaturdayEnglish-Windows.zip` from the
+   [latest release](https://github.com/luishpaz96/English-Course/releases/latest) and **extract all** of it.
 2. Double-click `Saturday English.exe`. The app is not signed, so Windows SmartScreen may stop it:
    **More info → Run anyway**.
 3. If Windows asks about the firewall, **allow access on private networks**.
@@ -66,7 +67,8 @@ Recordings are synthetic voices: see [AUDIO_CREDITS.md](AUDIO_CREDITS.md).
 
 ## Guía rápida (Español)
 
-**Antes de la primera clase:** extrae todo el .zip y abre `Saturday English.exe`
+**Antes de la primera clase:** descarga `SaturdayEnglish-Windows.zip` de la
+[última versión](https://github.com/luishpaz96/English-Course/releases/latest), extrae todo el .zip y abre `Saturday English.exe`
 (si Windows lo bloquea: *Más información → Ejecutar de todas formas*; en el firewall, permite **redes privadas**).
 No cierres la ventana negra durante la clase. La aplicación está en inglés.
 
