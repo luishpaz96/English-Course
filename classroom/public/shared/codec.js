@@ -57,15 +57,16 @@ export function decodeFrame(buffer) {
 export function createVad({ threshold = 0.012, hangover = 15, preroll = 2 } = {}) {
   let left = 0;
   let before = [];
-  return (samples, level) => {
-    if (level > threshold) left = hangover + 1;
+  /** minimum: a higher bar while other voices are coming out of this device's speaker. */
+  return (samples, level, minimum = threshold) => {
+    if (level > Math.max(threshold, minimum)) left = hangover + 1;
     if (left > 0) {
       left -= 1;
       const out = [...before, samples];
       before = [];
       return out;
     }
-    before = [...before, samples].slice(-preroll);
+    before = preroll ? [...before, samples].slice(-preroll) : [];
     return [];
   };
 }

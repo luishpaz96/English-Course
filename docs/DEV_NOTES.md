@@ -32,6 +32,25 @@ npm test                                     # unit tests + Playwright e2e (need
 * Extra messages: `breakout`, `voiceBroadcast`, `speaking` (levels from rooms the teacher is not in).
 * Windows: the first `npm start` triggers a firewall prompt; allow Node.js on private networks.
 
-## For milestone 3
-* Not built yet: captions, transcript, chat, pronunciation scoring (rooms only show the sentence list),
-  synchronized media, YouTube share, tunnel, CSV export, launchers, `package` script, `tunnel.js`.
+## Audio generation
+```
+python tools/tts/make_audio.py --models DIR            # dialogues, listening sections, exam scripts
+python tools/tts/make_audio.py --dry-run               # cast and estimated length
+```
+Writes `content/audio/<id>/<section>.mp3` + `.cues.json`; exam parts are `part-N`. Unchanged sections are skipped,
+so rerun it after editing content or `voices.json`. The server picks the files up without a restart
+(reload the page). `--readings` also records reading texts.
+
+## Milestone 3 (done)
+* Server: `features.js` (captions, chat, media, pronunciation, tunnel, export), `media.js`, `pron-items.js`,
+  `export.js`, `tunnel.js`.
+* Client: `shared/speech.js`, `player.js`, `shared-media.js`, `captions.js`, `chat.js`, `pron-view.js`.
+* Speech recognition needs Chrome, Edge or Safari and internet; the browser sends the audio to its vendor's
+  service. Android phones may not allow recognition and the voice chat to use the microphone at once (untested).
+* The online link downloads `cloudflared` into `bin/` the first time. Anyone with the link and the class code
+  can join; lock the class once everyone is in.
+* Transcripts: `data/transcripts/`. A CSV of the class is also written to `data/results/` when it ends.
+* Recordings are served to anyone who knows their address, including exam listening files.
+
+## Still open
+* Launchers (`start-windows.bat` …), `package` script / single-file executables (milestone 4).

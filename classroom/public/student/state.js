@@ -7,6 +7,11 @@ export const state = {
   lesson: null, // the unit open in the Library
   activity: null,
   openMic: false,
+  captionsOn: false,
+  chatOn: true,
+  recognizer: null,
+  pron: new Map(), // "activityId|itemId" -> { last, best, heard, words }
+  pronTitles: new Map(),
   breakouts: null,
   breakoutActivity: null,
   selfMuted: false,
@@ -40,6 +45,8 @@ export function applyResult(result) {
 export function resetSession() {
   state.results.clear();
   state.answers.clear();
+  state.pron.clear();
+  state.captionsOn = false;
   state.content = state.lesson = state.activity = null;
   state.participants = [];
   state.breakouts = state.breakoutActivity = null;

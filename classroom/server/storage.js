@@ -1,6 +1,7 @@
 // Class results persisted as JSON in data/ (SPEC §13).
-import { mkdirSync, readFileSync, writeFileSync, renameSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync, renameSync, appendFileSync } from 'node:fs';
 import path from 'node:path';
+import { resultsCsv } from './export.js';
 
 const readJson = (file, fallback) => {
   try { return JSON.parse(readFileSync(file, 'utf8')); } catch { return fallback; }
@@ -12,7 +13,7 @@ function writeJson(file, data) {
   renameSync(`${file}.tmp`, file);
 }
 
-const today = () => {
+export const today = () => {
   const d = new Date();
   const p = (n) => String(n).padStart(2, '0');
   return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
@@ -41,6 +42,24 @@ export class Storage {
     try { this.save(room); } catch (err) { console.warn(`[storage] could not save results: ${err.message}`); }
   }
 
+  /** Final captions are appended as they arrive, one file per class. */
+  transcript(room, entry) {
+    const file = path.join(this.dataDir, 'transcripts', `${today()}-${room.code}.txt`);
+    try {
+      mkdirSync(path.dirname(file), { recursive: true });
+      appendFileSync(file, `[${new Date(entry.time).toLocaleTimeString('en-GB')}] ${entry.name}: ${entry.text}\n`);
+    } catch (err) { console.warn(`[storage] could not save the transcript: ${err.message}`); }
+  }
+
+  exportCsv(room) {
+    if (!Object.keys(room.results).length) return;
+    const file = path.join(this.dataDir, 'results', `${today()}-class-${room.code}.csv`);
+    try {
+      mkdirSync(path.dirname(file), { recursive: true });
+      writeFileSync(file, resultsCsv(room, today()));
+    } catch (err) { console.warn(`[storage] could not save the CSV: ${err.message}`); }
+  }
+
   save(room) {
     const date = today();
     const students = readJson(path.join(this.dataDir, 'students.json'), {});
@@ -54,8 +73,12 @@ export class Storage {
         const name = room.participants.get(studentId)?.name ?? room.formerNames.get(studentId) ?? studentId;
         const entry = (doc.students[name] ??= { activities: {} });
         const activity = (entry.activities[result.activityId] ??= { title: result.title, sections: {}, scores: {} });
-        for (const [sectionId, record] of Object.entries(sections)) activity.sections[sectionId] = record.items;
-        activity.scores = result.scores[studentId] || {};
+        if (result.kind === 'pronunciation') {
+          activity.pronunciation = result.items.filter((i) => sections[i.itemId]).map((i) => ({ text: i.text, ...sections[i.itemId] }));
+        } else {
+          for (const [sectionId, record] of Object.entries(sections)) activity.sections[sectionId] = record.items;
+          activity.scores = result.scores[studentId] || {};
+        }
         students[name] = { lastClass: date, lastUnit: unit };
       }
     }

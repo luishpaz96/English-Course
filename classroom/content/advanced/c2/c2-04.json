@@ -1,0 +1,395 @@
+{
+  "id": "c2-04",
+  "course": "advanced",
+  "level": "C2",
+  "number": 4,
+  "title": "Tell Me What Happened",
+  "subtitle": "Literature & storytelling · Real life: making an insurance claim",
+  "language": "Narrative techniques: narrative tenses, was about to / was to, would and used to, historic present, inverted openings",
+  "vocabulary": "Storytelling & literature · accidents, insurance & claims",
+  "realLife": "Reporting a car accident · making an insurance claim · reporting a burglary",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Master narrative tenses and literary techniques to tell stories vividly.",
+    "Control time in a story with was to, was about to, would and used to.",
+    "Read and analyse a classic short story.",
+    "Report an accident or a burglary and make an insurance claim, telling exactly what happened.",
+    "Explain a talk on storytelling and a film scene about a writer negotiating her book."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": ["vocab-1", "vocab-2", "grammar-1", "pron-1", "ex-1", "ex-2", "ex-3", "ex-4", "ex-5"]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": ["reading-1", "explain-1", "explain-2", "speaking-1"]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": ["dialogue-1", "text-1", "roleplay-1", "roleplay-2", "text-2", "writing-1", "tips-1", "media-1", "homework-1"]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Storytelling & literature",
+      "items": [
+        { "term": "the plot · a subplot · a twist (ending)", "gloss": "what happens in the story · a secondary storyline · a surprise (at the end)", "example": "" },
+        { "term": "the protagonist · the narrator", "gloss": "the main character · the voice telling the story", "example": "" },
+        { "term": "set the scene · build suspense", "gloss": "describe where and when · make the reader desperate to know what happens", "example": "" },
+        { "term": "a cliffhanger", "gloss": "an ending that leaves you desperate to know more", "example": "" },
+        { "term": "foreshadowing · a flashback", "gloss": "hints of what's to come · a scene from the past", "example": "" },
+        { "term": "a page-turner / gripping", "gloss": "a book you can't stop reading", "example": "" },
+        { "term": "a bittersweet / open ending", "gloss": "happy and sad at the same time / without a clear resolution", "example": "" },
+        { "term": "show, don't tell", "gloss": "let actions reveal emotions", "example": "" },
+        { "term": "dramatic irony", "gloss": "the reader knows something a character doesn't", "example": "" },
+        { "term": "to cut a long story short · to make matters worse", "gloss": "to get to the point · and then things got even worse", "example": "" },
+        { "term": "out of the blue · in the nick of time", "gloss": "suddenly · just in time", "example": "" },
+        { "term": "as luck would have it · the moral of the story", "gloss": "by chance (good or bad) · the lesson the story teaches", "example": "" }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Accidents, insurance & claims",
+      "items": [
+        { "term": "a fender bender (US) / a minor collision", "gloss": "a small car accident", "example": "" },
+        { "term": "rear-end someone · be rear-ended", "gloss": "hit the back of a car", "example": "" },
+        { "term": "a write-off (UK) / totaled (US)", "gloss": "too damaged to repair", "example": "" },
+        { "term": "liable · at fault / not at fault", "gloss": "legally responsible", "example": "" },
+        { "term": "make / file a claim · a claim number", "gloss": "officially ask your insurer to pay · the code for your claim", "example": "" },
+        { "term": "a (loss) adjuster", "gloss": "someone who assesses the damage", "example": "" },
+        { "term": "the policyholder · the premium", "gloss": "the person who is insured · what you pay for the insurance", "example": "" },
+        { "term": "the excess (UK) / the deductible (US)", "gloss": "what you pay before the insurer pays", "example": "" },
+        { "term": "comprehensive / third-party cover", "gloss": "insurance that covers your own car too / only damage to other people", "example": "" },
+        { "term": "exchange insurance details", "gloss": "give each other your insurer's name and policy number", "example": "" },
+        { "term": "a dashcam · photos of the damage · a police report", "gloss": "a camera in your car · pictures as evidence · the official record from the police", "example": "" },
+        { "term": "a courtesy car / rental coverage", "gloss": "a car you get while yours is repaired", "example": "" }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Narrative techniques",
+      "body": "**1. Narrative tenses working together:**\n\n| Tense | Function | Example |\n|---|---|---|\n| past simple | main events | I braked and turned the wheel. |\n| past continuous | background, interrupted actions | It was raining, and I was driving slowly. |\n| past perfect | earlier events | I'd just left the car park. |\n| past perfect continuous | duration before a past moment | I'd been driving for ten hours. |\n\n**2. Controlling time:**\n- **was about to / was on the point of:** I was about to brake when the van hit me.\n- **was to + infinitive** (future in the past, often destiny): She was to regret that decision for years. · It was to be his last journey.\n- **would** for repeated past actions (not states!): Every summer, we would drive to the coast. — but I used to have long hair (a state).\n\n**3. Literary techniques:**\n- **Historic present** for drama in speech: So I'm driving along, and this car comes out of nowhere…\n- **Participle openings:** Having counted the money three times, Della began to cry.\n- **Inversion after adverbs of place/direction:** In walked the manager. · Down came the rain.\n- **Free indirect speech** (a character's thoughts without \"she thought\"): Della looked at the coins. One dollar and eighty-seven cents. How could she possibly…?"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Your storytelling voice",
+      "body": "Good storytellers change speed and volume: slow down and lower your voice to build suspense; pause before the twist; speed up for action; use different voices for direct speech.\n\nTry it: tell the same one-minute anecdote twice — first with a flat voice, then like a storyteller. Record both and compare."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Choose the best option.",
+      "kind": "choice",
+      "items": [
+        { "n": 1, "prompt": "When I got to the station, the train ___ — I watched it disappear.", "answers": ["had left"], "options": ["left", "had left"], "model": "" },
+        { "n": 2, "prompt": "We ___ along the coast when the engine started making a strange noise.", "answers": ["were driving"], "options": ["drove", "were driving"], "model": "" },
+        { "n": 3, "prompt": "By the time the police arrived, the driver ___ for an hour.", "answers": ["had been waiting"], "options": ["had been waiting", "was waiting"], "model": "" },
+        { "n": 4, "prompt": "My grandfather ___ have a moustache.", "answers": ["used to"], "options": ["would", "used to"], "model": "" },
+        { "n": 5, "prompt": "Little did she know that the letter ___ change her life.", "answers": ["was to"], "options": ["was to", "would have"], "model": "" },
+        { "n": 6, "prompt": "I ___ brake when the other car hit me.", "answers": ["was about to"], "options": ["was about to", "was going"], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Rewrite using the technique in brackets.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "The manager walked in. (inversion: In…)", "answers": ["In walked the manager."], "options": [], "model": "In walked the manager." },
+        { "n": 2, "prompt": "After she had counted the money three times, she started to cry. (Having…)", "answers": ["Having counted the money three times, she started to cry."], "options": [], "model": "Having counted the money three times, she started to cry." },
+        { "n": 3, "prompt": "He didn't know it would be his last journey. (was to)", "answers": ["Little did he know that it was to be his last journey."], "options": [], "model": "Little did he know that it was to be his last journey." },
+        { "n": 4, "prompt": "The rain came down. (inversion: Down…)", "answers": ["Down came the rain."], "options": [], "model": "Down came the rain." },
+        { "n": 5, "prompt": "I was driving home, and suddenly a deer appeared. (historic present: So I'm…)", "answers": ["So I'm driving home, and suddenly a deer appears."], "options": [], "model": "So I'm driving home, and suddenly a deer appears." },
+        { "n": 6, "prompt": "As soon as I'd paid, I realised the price was wrong. (No sooner)", "answers": ["No sooner had I paid than I realised the price was wrong."], "options": [], "model": "No sooner had I paid than I realised the price was wrong." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with a word from the box.",
+      "bank": ["twist", "cliffhanger", "page-turner", "flashback", "nick", "blue", "cut", "matters", "luck", "moral"],
+      "kind": "gap",
+      "items": [
+        { "n": 1, "prompt": "The ending has an amazing ___ — I never saw it coming.", "answers": ["twist"], "options": [], "model": "" },
+        { "n": 2, "prompt": "Each episode ends on a ___ , so you have to watch the next one.", "answers": ["cliffhanger"], "options": [], "model": "" },
+        { "n": 3, "prompt": "I couldn't stop reading — it's a real ___ .", "answers": ["page-turner"], "options": [], "model": "" },
+        { "n": 4, "prompt": "The film opens with a ___ to the hero's childhood.", "answers": ["flashback"], "options": [], "model": "" },
+        { "n": 5, "prompt": "We caught the last train in the ___ of time.", "answers": ["nick"], "options": [], "model": "" },
+        { "n": 6, "prompt": "Out of the ___ , my old boss called me with a job offer.", "answers": ["blue"], "options": [], "model": "" },
+        { "n": 7, "prompt": "To ___ a long story short, we missed the wedding.", "answers": ["cut"], "options": [], "model": "" },
+        { "n": 8, "prompt": "To make ___ worse, it started to rain.", "answers": ["matters"], "options": [], "model": "" },
+        { "n": 9, "prompt": "As ___ would have it, the mechanic lived next door.", "answers": ["luck"], "options": [], "model": "" },
+        { "n": 10, "prompt": "The ___ of the story is: always read the small print.", "answers": ["moral"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with a word from the box.",
+      "bank": ["rear-ended", "liable", "claim", "excess", "write-off", "premium", "details", "courtesy", "dashcam", "adjuster"],
+      "kind": "gap",
+      "items": [
+        { "n": 1, "prompt": "I'd stopped at the lights when I was ___ by a van.", "answers": ["rear-ended"], "options": [], "model": "" },
+        { "n": 2, "prompt": "The other driver admitted she was ___ for the accident.", "answers": ["liable"], "options": [], "model": "" },
+        { "n": 3, "prompt": "I'd like to make a ___ for the damage to my car.", "answers": ["claim"], "options": [], "model": "" },
+        { "n": 4, "prompt": "My policy has an ___ of £250 — I pay that part myself.", "answers": ["excess"], "options": [], "model": "" },
+        { "n": 5, "prompt": "The car was so badly damaged that it was a ___ .", "answers": ["write-off"], "options": [], "model": "" },
+        { "n": 6, "prompt": "After the accident, my insurance ___ went up by 30%.", "answers": ["premium"], "options": [], "model": "" },
+        { "n": 7, "prompt": "Always exchange insurance ___ with the other driver.", "answers": ["details"], "options": [], "model": "" },
+        { "n": 8, "prompt": "They gave me a ___ car while mine was being repaired.", "answers": ["courtesy"], "options": [], "model": "" },
+        { "n": 9, "prompt": "Luckily, my ___ recorded the whole thing.", "answers": ["dashcam"], "options": [], "model": "" },
+        { "n": 10, "prompt": "An ___ will come to assess the damage next week.", "answers": ["adjuster"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–8 words).",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "He never imagined that he would become famous. LITTLE → ___ that he would become famous.", "answers": ["Little did he imagine"], "options": [], "model": "" },
+        { "n": 2, "prompt": "She didn't know then that she would regret it for years. WAS → She ___ it for years, though she didn't know it then.", "answers": ["was to regret"], "options": [], "model": "" },
+        { "n": 3, "prompt": "The moment I sat down, the phone rang. HARDLY → ___ when the phone rang.", "answers": ["Hardly had I sat down"], "options": [], "model": "" },
+        { "n": 4, "prompt": "A police officer came round the corner. ROUND → ___ a police officer.", "answers": ["Round the corner came"], "options": [], "model": "" },
+        { "n": 5, "prompt": "I was on the point of calling you when you arrived. ABOUT → I ___ you when you arrived.", "answers": ["was about to call"], "options": [], "model": "" },
+        { "n": 6, "prompt": "Luckily, there was a doctor among the passengers. LUCK → As ___ , there was a doctor among the passengers.", "answers": ["luck would have it"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The Gift of the Magi — O. Henry (1905, abridged)",
+      "body": "One dollar and eighty-seven cents. That was all. And sixty cents of it was in pennies. Pennies saved one and two at a time by bulldozing the grocer and the vegetable man and the butcher until one's cheeks burned with the silent imputation of parsimony that such close dealing implied. Three times Della counted it. One dollar and eighty-seven cents. And the next day would be Christmas.\n\nThere was clearly nothing to do but flop down on the shabby little couch and howl. So Della did it. Which instigates the moral reflection that life is made up of sobs, sniffles, and smiles, with sniffles predominating.\n\n[In the next part, we learn that Della and her young husband, Jim, live in a cheap furnished flat in New York. Jim's salary has recently been cut, and they have almost nothing. But they own two treasures.]\n\nNow, there were two possessions of the James Dillingham Youngs in which they both took a mighty pride. One was Jim's gold watch that had been his father's and his grandfather's. The other was Della's hair. Had the queen of Sheba lived in the flat across the airshaft, Della would have let her hair hang out the window some day to dry just to depreciate Her Majesty's jewels and gifts. Had King Solomon been the janitor, with all his treasures piled up in the basement, Jim would have pulled out his watch every time he passed, just to see him pluck at his beard from envy.\n\n[Desperate to buy Jim a worthy present, Della goes to a shop that buys hair, sells her beautiful long hair for twenty dollars, and spends the money on a simple, elegant platinum chain for Jim's precious watch. That evening, Jim comes home, sees her short hair and stares at her strangely, without anger, as if he cannot understand what has happened. Then he gives her his present: a set of beautiful tortoiseshell combs, with jewelled edges, that Della had admired for months in a shop window — combs for the long hair she no longer has. Della shows him the chain. Jim sits down on the couch and smiles.]\n\n\"Dell,\" said he, \"let's put our Christmas presents away and keep 'em a while. They're too nice to use just at present. I sold the watch to get the money to buy your combs. And now suppose you put the chops on.\"\n\nThe magi, as you know, were wise men—wonderfully wise men—who brought gifts to the Babe in the manger. They invented the art of giving Christmas presents. Being wise, their gifts were no doubt wise ones, possibly bearing the privilege of exchange in case of duplication. And here I have lamely related to you the uneventful chronicle of two foolish children in a flat who most unwisely sacrificed for each other the greatest treasures of their house. But in a last word to the wise of these days let it be said that of all who give gifts these two were the wisest. Of all who give and receive gifts, such as they are wisest. Everywhere they are wisest. They are the magi.\n\nAbout the author: O. Henry was the pen name of William Sydney Porter (1862–1910), an American writer famous for short stories with surprising \"twist\" endings. \"The Gift of the Magi\" was first published in 1905 and is now in the public domain.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "items": [
+          { "n": 1, "prompt": "What is Della's problem at the beginning of the story?", "answers": [], "options": [], "model": "She has only $1.87 to buy Jim a Christmas present." },
+          { "n": 2, "prompt": "What are the couple's two treasures?", "answers": [], "options": [], "model": "Jim's gold watch and Della's hair." },
+          { "n": 3, "prompt": "What does each of them sacrifice, and what do they buy?", "answers": [], "options": [], "model": "Della sells her hair to buy a chain for Jim's watch; Jim sells his watch to buy combs for Della's hair." },
+          { "n": 4, "prompt": "Explain the irony of the ending.", "answers": [], "options": [], "model": "Each gift is now useless because of the other's sacrifice (situational irony)." },
+          { "n": 5, "prompt": "How would you describe the narrator's voice? Give an example.", "answers": [], "options": [], "model": "Playful, ironic and warm; he speaks directly to the reader (\"as you know\") and makes humorous comments (\"sobs, sniffles, and smiles\")." },
+          { "n": 6, "prompt": "Find the two inversions in the \"treasures\" paragraph. What effect do they have?", "answers": [], "options": [], "model": "\"Had the queen of Sheba lived…\", \"Had King Solomon been…\" — exaggerated, formal hypotheticals that create humour." },
+          { "n": 7, "prompt": "Why does the narrator call the couple \"the wisest\"?", "answers": [], "options": [], "model": "Their gifts show love and sacrifice, which matter more than the objects themselves." },
+          { "n": 8, "prompt": "Is the ending happy, sad or bittersweet? Justify your answer.", "answers": [], "options": [], "model": "(Personal answer; most readers see it as bittersweet.)" }
+        ],
+        "grading": "teacher"
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Andrew Stanton · The clues to a great story (TED)",
+      "body": "The writer and director of Toy Story, Finding Nemo and WALL-E shares what he has learned about storytelling. About 19 min. Warning: it begins with a joke that contains adult language.\n\n**Before you watch**\n- What makes you care about a character in a film or a book?\n- What's the best story you've ever been told?\n\n**While you watch**\n- Why does he begin with a joke? What's the connection with storytelling?\n- What is the \"greatest story commandment\"?\n- What does he mean by \"2 + 2\"?\n\n**Explain it in your own words**\n1. Explain three of his storytelling \"clues\" in your own words, with examples from films you know.\n2. Apply them to \"The Gift of the Magi\": does O. Henry follow Stanton's rules?\n3. Which of his ideas could help you tell better stories in English?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · Little Women (2019) · Jo negotiates with her publisher",
+      "body": "In the 1860s, Jo March, a young writer, finally convinces a publisher to print her novel — but he insists the heroine must be married by the end. In this scene, Jo negotiates the terms of her contract. About 4 min.\n\n**Before you watch**\n- Who should decide how a story ends: the writer, the publisher or the audience?\n\n**While you watch**\n- What does the publisher want to change in the book, and why?\n- What does Jo ask for in return? What does she get?\n\n**Explain it in your own words**\n1. Explain the negotiation step by step in your own words.\n2. How does the scene play with the idea of a \"happy ending\"?\n3. Compare Jo's negotiation with the car negotiation in the previous unit. What tactics does she use?"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- What's the best story you've ever read or heard? Why does it stay with you?\n- Do you prefer happy, sad or open endings?\n- Is \"The Gift of the Magi\" romantic or ridiculous?\n- Who tells the best stories in your family? What makes them good?\n- In the age of 30-second videos, are long stories dying?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "\"Can you tell me exactly what happened?\"",
+      "setting": "Valeria's car was hit from behind at a red light in Toronto. Nobody was hurt. The next morning, she calls her insurance company to make a claim.",
+      "lines": [
+        { "speaker": "Karen", "text": "Good morning, Maple Insurance claims department, this is Karen. How can I help?" },
+        { "speaker": "Valeria", "text": "Hi, Karen. I'd like to make a claim. I was involved in a minor collision yesterday evening — another car rear-ended me." },
+        { "speaker": "Karen", "text": "I'm sorry to hear that. Is everyone OK?" },
+        { "speaker": "Valeria", "text": "Yes, thankfully nobody was hurt. Just a bit shaken up." },
+        { "speaker": "Karen", "text": "Glad to hear it. Could I have your policy number, please?" },
+        { "speaker": "Valeria", "text": "Sure, it's M-A-P, seven-seven-four, two-nine-one." },
+        { "speaker": "Karen", "text": "Thank you, Ms Ríos. In your own words, can you tell me exactly what happened?" },
+        { "speaker": "Valeria", "text": "Of course. At about ten past six, I was driving north on Spadina Avenue. It had been raining, so the road was wet. I'd stopped at a red light at the junction with College Street, and I'd been waiting for maybe ten seconds when I felt a bang from behind. Apparently, the other driver had been looking at her phone and hadn't noticed that the traffic had stopped." },
+        { "speaker": "Karen", "text": "I see. Did she admit liability?" },
+        { "speaker": "Valeria", "text": "Yes — she apologised straight away and said it was her fault. We exchanged insurance details, and I took photos of both cars and of her licence plate. A witness also gave me her phone number." },
+        { "speaker": "Karen", "text": "That's very helpful. Was the collision reported?" },
+        { "speaker": "Valeria", "text": "Yes, we reported it at a collision reporting centre, and I have the report number." },
+        { "speaker": "Karen", "text": "Excellent. And what's the damage to your vehicle?" },
+        { "speaker": "Valeria", "text": "The rear bumper is cracked, the boot — sorry, the trunk — won't close properly, and one of the rear lights is broken." },
+        { "speaker": "Karen", "text": "OK. Since the other driver was at fault, you shouldn't have to pay your deductible, and your premium shouldn't be affected. I'll open a claim, and an adjuster will contact you within 48 hours to arrange an appraisal." },
+        { "speaker": "Valeria", "text": "Great. Will I get a rental car while mine is being repaired?" },
+        { "speaker": "Karen", "text": "Your policy includes rental coverage of up to fifty dollars a day, so yes." },
+        { "speaker": "Valeria", "text": "Perfect. Could I have the claim number, please?" },
+        { "speaker": "Karen", "text": "It's C-L, four-four-eight-one-nine." },
+        { "speaker": "Valeria", "text": "CL-44819. Thank you, Karen — you've made this much easier than I expected." }
+      ],
+      "notice": "How Valeria tells the story in clear chronological order with narrative tenses (I was driving… I'd stopped… I'd been waiting… when I felt a bang), gives times and places, separates what she saw from what she was told (apparently), and collects the key numbers: policy, report, claim.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · Insurance claims",
+      "body": "**Starting the claim**\n- I'd like to make a claim.\n- I was involved in a minor collision.\n- My flat has been broken into.\n- My policy number is…\n\n**Telling what happened**\n- At about six o'clock, I was… -ing…\n- I'd just… when…\n- All of a sudden, … / Before I knew it, …\n- Apparently, the other driver had been…\n\n**Being precise**\n- I'm absolutely sure that…\n- As far as I can remember, …\n- I didn't actually see…, but I heard…\n- I'd estimate the speed at around…\n\n**Damage & evidence**\n- The rear bumper is cracked / dented.\n- I took photos of the damage and the other car's plate.\n- I've got a police report / a crime number.\n- There's a witness who saw everything.\n\n**Asking about cover**\n- Will I have to pay the excess / deductible?\n- Will this affect my premium?\n- Am I entitled to a courtesy car?\n- How long will the claim take?\n\n**Closing**\n- Could I have the claim number, please?\n- Could you email me a summary?\n- What happens next?"
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "The car park",
+      "situation": "Two days ago, your car was damaged in a supermarket car park: someone reversed into your door and drove away. You call your insurance company.",
+      "you": "The policyholder.",
+      "goals": [
+        "Tell exactly what happened, in chronological order, with times and places.",
+        "Explain what evidence you have (photos, a witness, possibly CCTV).",
+        "Find out what's covered, the excess / deductible and how long it will take."
+      ],
+      "moves": ["At about… I was…", "I'd just… when…", "I didn't actually see…, but…", "I'm absolutely certain that…", "Will I have to pay the excess?", "Could I have the claim number?"],
+      "swap": "Now you're the claims handler. Your teacher tells a very confusing — and slightly suspicious — story.",
+      "secret": {
+        "them": "Your role: A careful claims handler who asks detailed questions — and sometimes sounds sceptical. Use the twists one at a time, without warning.",
+        "twists": [
+          "\"Are you sure the damage wasn't already there?\"",
+          "\"Your policy is third-party only, so this isn't covered — unless we can identify the other driver.\" She must ask about options (the supermarket's CCTV, a police report).",
+          "Ask her to tell the whole story again \"from the beginning, slowly\" — and check for contradictions."
+        ],
+        "check": [
+          "Narrate with accurate tenses and clear sequencing.",
+          "Distinguish what she saw from what she was told.",
+          "Ask about cover, excess, premium and timing — and get a claim number."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "The burglary",
+      "situation": "You come home from a weekend away and find your flat has been broken into. Your laptop and some jewellery are missing. You call your home insurance company.",
+      "you": "The policyholder — upset, but you need to be precise.",
+      "goals": [
+        "Describe what happened and exactly what was stolen (value, age, proof of ownership).",
+        "Ask what to do next (police, locksmith, receipts).",
+        "Ask whether temporary repairs to the door are covered, and how payment works."
+      ],
+      "moves": ["My flat's been broken into", "The following items were stolen…", "I've reported it to the police; the crime number is…", "I don't have the receipt, but I have photos", "What do I need to do next?", "Are temporary repairs covered?"],
+      "swap": "",
+      "secret": {
+        "them": "Your role: An insurance agent: empathetic, but needs a crime number and lots of details. Use the twists one at a time, without warning.",
+        "twists": [
+          "The laptop belongs to her employer: \"Is it yours or your company's?\" (It may not be covered.)",
+          "The jewellery belonged to her grandmother and she has no receipts. What proof can she offer? (Photos, a valuation…)"
+        ],
+        "check": [
+          "Describe objects precisely (make, model, age, value).",
+          "Ask clarifying questions about cover and evidence."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Stories from your life",
+      "body": "Become a better storyteller in English.\n\n1. Write three six-word stories about your life (e.g. Left Guadalajara. Found myself. Came back.).\n2. Prepare a true story from your life (2–3 minutes): something funny, scary or surprising. Use at least three narrative techniques from this unit.\n3. Tell it to your teacher. Then he becomes an \"insurance agent\" and asks for precise details: times, places, who, what exactly.\n\n**Deliverable:** Your three six-word stories + a recording of your 3-minute story."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A short story with a twist (300–350 words)",
+      "body": "Write a short story in the style of O. Henry, with a surprising but believable ending. Use narrative tenses precisely and at least two of the techniques from this unit (was to, inversion, a participle opening, free indirect speech…).",
+      "model": "The Umbrella. Every morning for eleven years, Mr Okafor would take the 7:40 bus to the city centre, and every morning he would sit in the same seat — third row, by the window. He carried the same black umbrella, rain or shine, and he never spoke to anyone. For three of those years, Lucía, who got on two stops later, had watched him. She had invented a whole life for him: a widower, she decided, a retired teacher, perhaps, who still dressed for a job that no longer existed. She would smile at him; he would nod. That was all. One Tuesday in November, the rain came down so hard that the windows turned white. Lucía, who had left her umbrella at home, was soaked by the time she reached the bus stop. Mr Okafor looked at her, then at his umbrella. For the first time in three years, he spoke. \"Take it,\" he said. \"I won't be needing it.\" Before she could protest, he had pressed it into her hands and stepped off the bus, straight into the rain. He was not on the bus the next day, nor the day after. By Friday, Lucía was certain that something terrible had happened. Had he been ill? Had he moved away? On Monday, unable to bear it any longer, she asked the driver. \"Mr Okafor?\" The driver laughed. \"Retired last Tuesday. Forty years at the weather office, that man. Used to say an umbrella was the only forecast you could trust.\" Lucía looked down at the umbrella on her lap. Tied to the handle, where she had not noticed it until that moment, was a small paper label. In neat, old-fashioned handwriting, it said: For the young lady in the fourth row. Sunshine expected tomorrow — for both of us."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- A car accident is a crash / collision; a small one is a fender bender (US) / a bump (UK).\n- What you pay yourself before the insurance pays: the deductible (US) / excess (UK). What you pay for the policy: the premium.\n- In insurance, an incident is a claim / incident — never *sinister* (a false friend of *siniestro*)!\n- Parts of a car: trunk (US) / boot (UK) · bumper · hood (US) / bonnet (UK).\n- A long work of fiction is a novel; a TV drama full of passion is a soap opera. In English, a romance is a love story.\n- Something you read in class is a text or reading. A lecture is a talk at university!"
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        { "kind": "yt", "title": "", "query": "Andrew Stanton the clues to a great story TED", "note": "The talk from Session B, to shadow at home." },
+        { "kind": "yt", "title": "", "query": "The Moth storytelling", "note": "True stories told live: the best storytelling channel and podcast in English." },
+        { "kind": "yt", "title": "", "query": "The Gift of the Magi audiobook", "note": "Listen to the complete story read aloud." },
+        { "kind": "movie", "title": "Big Fish (2003)", "note": "A son tries to separate fact from fiction in his dying father's tall tales." },
+        { "kind": "book", "title": "O. Henry, The Four Million (1906)", "note": "The collection that includes \"The Gift of the Magi\" — free online." },
+        { "kind": "web", "title": "Project Gutenberg", "url": null, "note": "Thousands of classic books in English, free (including O. Henry)." }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch Little Women (2019) or Big Fish. Explain the ending(s).",
+        "Shadowing: two minutes of a story from The Moth.",
+        "Complete Stories from your life and write the short story.",
+        "Anki: 15 cards.",
+        "Read another O. Henry story (\"After Twenty Years\" or \"The Ransom of Red Chief\") on Project Gutenberg and retell it."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she tells stories like a writer: precise narrative tenses, the future in the past (was about to, was to), would for past habits, the historic present for drama, and literary openings (Having counted…, In walked the manager).\n\n**Watch before class (for you):** YouTube: “narrative tenses storytelling advanced English”. How writers control time in a story.\n\n**Before Saturday**\n- ☐ Prepare a 1-minute anecdote of your own and record it twice, flat and \"storyteller style\", as a model.\n- ☐ Prepare a minor-accident scenario with a quick diagram (who was where).\n- ☐ Session C: an insurance claim form and your twists for The car park and The burglary.\n\n### 1 · The language, for you\n**Narrative tenses working together (a review):**\n- past simple → the main events\n- past continuous → the background, and interrupted actions\n- past perfect → earlier events\n- past perfect continuous → duration before a past moment: I'd been driving for ten hours.\n\n**Controlling time:**\n- was about to = \"estaba a punto de\": I was about to brake when the van hit me.\n- was to + infinitive = destiny, \"habría de\": She was to regret it for years. It was to be his last journey.\n- would for repeated past actions, never states: Every summer we would drive to the coast. But I used to have long hair.\n\n**Literary techniques:**\n- Historic present in oral stories: So I'm driving along, and this car comes out of nowhere… Spanish does the same (\"y entonces llega y me dice…\"), so it will feel natural. The risk is jumping between present and past at random: once she starts in the present, she should stay there.\n- Participle openings: Having counted the money three times, Della began to cry.\n- Inversion after place and direction adverbs: In walked the manager. Down came the rain. With a pronoun there's no inversion: Here comes the bus / Here it comes.\n\n**Why it \"sounds wrong\"**\n- When I arrived, the train left (meaning it was already gone) → had left.\n- I would have long hair (a state) ✗ → I used to have long hair.\n- The sinister (from Spanish \"el siniestro\") ✗ → the claim or the accident (sinister = evil, threatening).\n- Jumping between present and past in the same story → choose one.\n\n### 2 · How to teach it (Session A, step by step)\n1. **Your anecdote (2 min), \"storyteller style\".** Ask: \"What did I do to keep you listening?\"\n2. **Narrative techniques (30 min).** Board:\n   - It was raining (background) and I'd been driving for ten hours (duration).\n   - I was about to brake when a van hit me. (almost… → event)\n   - It was to be my last trip in that car. (destiny)\n   - Every summer we would drive to the coast. (habit — never for states)\n   - In walked the manager. · Having counted the money, she cried.\n\n**Concept-check questions**\n- I was about to brake when the van hit me: did I brake? → No (almost)\n- It was to be his last journey: did he travel again? → No\n- Every summer we would drive to the coast: once or many times? → Many times\n- In walked the manager: normal word order? → No, inverted for drama\n\n3. **Chain story + Ex. 1–2.** Each of you adds a sentence using a different technique.\n4. **Storytelling voice (15 min).** She tells her anecdote twice, flat and then like a storyteller. Record both and compare.\n\n### 3 · Sessions B and C: what matters\n- **Literature (Session B):** she explains the story and analyses one technique the author used.\n- **The car park (Session C):** an accident and an insurance claim. Precision matters: who was where, when, how fast. The burglary report adds the passive (the window had been forced).\n\n### 4 · If she asks…\n- **Is the historic present correct?** Yes, in oral anecdotes and jokes. In formal written reports, use past tenses.\n- **Why Here comes the bus but Here it comes?** With a pronoun subject, there's no inversion.\n- **Was to or was going to?** Was going to = a plan (maybe it didn't happen). Was to = destiny or a formal arrangement.\n- **How do you say \"siniestro\" in insurance English?** A claim (the request) or an incident / accident. Never a sinister.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Tell me something that happened to you this week — and make it dramatic!" },
+          { "min": 20, "activity": "Vocabulary", "notes": "Narrative and literature. Ex. 3." },
+          { "min": 30, "activity": "Narrative techniques", "notes": "Table + Ex. 1 and 2. Chain story: each of you adds a sentence using a different technique." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 15, "activity": "Pronunciation", "notes": "Her anecdote twice: flat and \"storyteller style\". Record both and compare." },
+          { "min": 20, "activity": "Use of English", "notes": "Ex. 4 (insurance) and Ex. 5." },
+          { "min": 15, "activity": "Wrap-up", "notes": "She tells the story of a minor accident (real or invented) with the right narrative tenses." }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up 4/3/2", "notes": "The best story my family tells: 4, 3 and 2 minutes." },
+          { "min": 35, "activity": "Reading", "notes": "O. Henry: she reads the original extracts aloud; analyse the irony, the narrator and the inversions." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 30, "activity": "Watch & Explain · TED", "notes": "Andrew Stanton (in class up to minute 12) + an explanation of three \"clues\"." },
+          { "min": 20, "activity": "Watch & Explain · film", "notes": "The Little Women scene + an analysis of the negotiation." },
+          { "min": 15, "activity": "Discussion", "notes": "Discussion questions." }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Car and damage vocabulary: you point, she names." },
+          { "min": 15, "activity": "Model dialogue", "notes": "Read it aloud (as a phone call), notice and underline the narrative tenses." },
+          { "min": 15, "activity": "Useful language", "notes": "Quick claim situations." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 35, "activity": "Role-plays", "notes": "The car park + The burglary (back to back, like a call)." },
+          { "min": 20, "activity": "Real-world task", "notes": "Her real story + \"insurance agent\" questions." },
+          { "min": 15, "activity": "Feedback", "notes": "3 things that worked + 3 upgrades. Plan the short story." }
+        ]
+      }
+    ],
+    "notes": "**Storytelling is a superpower.** Telling stories in English with flair is one of the most valued social skills. Start an \"anecdote Friday\": she tells you one story a week, even as a voice message.\n\n**Literature at C2.** At C2 she can read unadapted literature. Start with short stories (O. Henry, Katherine Mansfield, Kate Chopin — all in the public domain and free on Project Gutenberg) and then move on to short novels.\n\n**Errors you will hear**\n- When I arrived, the train left (meaning it had already gone) → had left.\n- would for states: I would have long hair → I used to have long hair.\n- sinister for an insurance incident (from Spanish siniestro).\n- I made a claim to the insurance → I made a claim on my insurance / with my insurer.\n\n**Online version.** For the call to the insurer, she shares photos of a \"damaged car\" (find some online) and describes them.\n\n**Watch & Explain: what her explanation should include**\n\n*Andrew Stanton · The clues to a great story (TED)* — in her own words, not copied phrases:\n- He begins with a (rude) joke to show that storytelling is like joke-telling: knowing your punchline — your ending — and making everything lead towards it.\n- The greatest story commandment: \"Make me care\" — emotionally, intellectually, aesthetically.\n- The \"unifying theory of 2 + 2\": don't give the audience 4; give them 2 + 2 and let them work it out. Audiences want to work for their meal.\n- Well-drawn characters have a \"spine\": an inner motor, a dominant, often unconscious goal that drives them (e.g. Marlin in Finding Nemo wants to protect his son from all harm).\n- Change is fundamental in a story; and the best stories capture a truth from the storyteller's own experience.\n- Storytelling without dialogue (the opening of WALL-E) can be the purest form.\n\n*Little Women (2019) · Jo negotiates with her publisher* — in her own words, not copied phrases:\n- Jo March (Saoirse Ronan) is an ambitious young writer; her publisher, Mr Dashwood, insists that the heroine of her novel must end up married (or dead), because that's what sells.\n- Jo reluctantly agrees to change the ending — and in return negotiates better terms: a higher percentage of the profits (royalties) and, crucially, keeping the copyright of her own book.\n- The negotiation is intercut with a romantic \"happy ending\" scene, suggesting the romantic ending may have been imposed by the market — the film plays with what is \"real\".\n- Themes: women's economic independence, art vs commerce, and who owns a story.\n\n**Extra material for this unit**\n- VIDEO: Search on YouTube: \"Andrew Stanton the clues to a great story TED\" — the talk from Session B, to shadow at home.\n- VIDEO: Search on YouTube: \"The Moth storytelling\" — true stories told live: the best storytelling channel and podcast in English.\n- VIDEO: Search on YouTube: \"The Gift of the Magi audiobook\" — listen to the complete story read aloud.\n- FILM: Big Fish (2003) — a son tries to separate fact from fiction in his dying father's tall tales.\n- READ: O. Henry, The Four Million (1906) — the collection that includes \"The Gift of the Magi\" — free online.\n- WEB / APP: Project Gutenberg — thousands of classic books in English, free (including O. Henry)."
+  }
+}

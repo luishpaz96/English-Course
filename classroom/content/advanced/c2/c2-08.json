@@ -1,0 +1,1150 @@
+{
+  "id": "c2-08",
+  "course": "advanced",
+  "level": "C2",
+  "number": 8,
+  "title": "Small World",
+  "subtitle": "Globalisation & the future · Real life: customs, couriers and parcels",
+  "language": "Probability in formal language (in all likelihood, there's every chance, it's only a matter of time) · mixed conditionals",
+  "vocabulary": "Globalisation & trade · customs, shipping & couriers",
+  "realLife": "Going through customs · a parcel held at customs · a parcel that never arrived",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Express degrees of probability precisely (in all likelihood · a slim chance · it's bound to).",
+    "Use mixed conditionals to connect past causes with present results — and vice versa.",
+    "Discuss globalisation, trade and the future with nuance.",
+    "Answer customs questions and declare goods correctly.",
+    "Sort out a parcel held at customs — or one that never arrived."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": [
+        "vocab-1",
+        "vocab-2",
+        "grammar-1",
+        "grammar-2",
+        "pron-1",
+        "ex-1",
+        "ex-2",
+        "ex-3",
+        "ex-4",
+        "ex-5"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": [
+        "reading-1",
+        "explain-1",
+        "explain-2",
+        "speaking-1"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": [
+        "dialogue-1",
+        "text-1",
+        "roleplay-1",
+        "roleplay-2",
+        "text-2",
+        "writing-1",
+        "tips-1",
+        "media-1",
+        "homework-1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Globalisation & trade",
+      "items": [
+        {
+          "term": "interconnected",
+          "gloss": "linked to each other",
+          "example": ""
+        },
+        {
+          "term": "interdependent",
+          "gloss": "depending on each other",
+          "example": ""
+        },
+        {
+          "term": "a supply chain",
+          "gloss": "all the steps from raw material to customer",
+          "example": ""
+        },
+        {
+          "term": "a bottleneck",
+          "gloss": "a point where everything slows down",
+          "example": ""
+        },
+        {
+          "term": "a shortage",
+          "gloss": "not enough of something",
+          "example": ""
+        },
+        {
+          "term": "outsource · offshore",
+          "gloss": "move work to another company or country",
+          "example": ""
+        },
+        {
+          "term": "nearshoring",
+          "gloss": "moving production to a nearby country (e.g. Mexico)",
+          "example": ""
+        },
+        {
+          "term": "free trade",
+          "gloss": "trade without barriers",
+          "example": ""
+        },
+        {
+          "term": "a trade agreement",
+          "gloss": "a deal between countries",
+          "example": ""
+        },
+        {
+          "term": "tariffs",
+          "gloss": "taxes on imports",
+          "example": ""
+        },
+        {
+          "term": "a trade deficit / surplus",
+          "gloss": "importing more than you export / exporting more than you import",
+          "example": ""
+        },
+        {
+          "term": "a multinational",
+          "gloss": "a company in many countries",
+          "example": ""
+        },
+        {
+          "term": "a subsidiary",
+          "gloss": "a company owned by another one",
+          "example": ""
+        },
+        {
+          "term": "emerging economies",
+          "gloss": "countries whose economies are growing fast",
+          "example": ""
+        },
+        {
+          "term": "living standards",
+          "gloss": "how well people live",
+          "example": ""
+        },
+        {
+          "term": "a level playing field",
+          "gloss": "fair competition for everyone",
+          "example": ""
+        },
+        {
+          "term": "a race to the bottom",
+          "gloss": "competing by lowering wages or standards",
+          "example": ""
+        },
+        {
+          "term": "homogenise · cultural diversity",
+          "gloss": "make everything the same",
+          "example": ""
+        },
+        {
+          "term": "a global village",
+          "gloss": "the idea that the world feels small and connected",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Customs, shipping & couriers",
+      "items": [
+        {
+          "term": "Do you have anything to declare?",
+          "gloss": "the classic customs question",
+          "example": ""
+        },
+        {
+          "term": "the red / green channel",
+          "gloss": "the exit for people with / without things to declare",
+          "example": ""
+        },
+        {
+          "term": "the duty-free allowance",
+          "gloss": "how much you can bring in without paying tax",
+          "example": ""
+        },
+        {
+          "term": "exceed the allowance",
+          "gloss": "bring in more than that",
+          "example": ""
+        },
+        {
+          "term": "customs duties",
+          "gloss": "taxes on goods entering a country",
+          "example": ""
+        },
+        {
+          "term": "import tax",
+          "gloss": "tax on what you bring in",
+          "example": ""
+        },
+        {
+          "term": "a brokerage / handling fee",
+          "gloss": "what the courier charges for the paperwork",
+          "example": ""
+        },
+        {
+          "term": "a parcel (UK) / package (US)",
+          "gloss": "something sent by post",
+          "example": ""
+        },
+        {
+          "term": "a courier",
+          "gloss": "a delivery company",
+          "example": ""
+        },
+        {
+          "term": "a tracking number",
+          "gloss": "the code to follow your parcel",
+          "example": ""
+        },
+        {
+          "term": "\"held at customs\"",
+          "gloss": "stopped by customs",
+          "example": ""
+        },
+        {
+          "term": "\"awaiting clearance\"",
+          "gloss": "waiting for customs approval",
+          "example": ""
+        },
+        {
+          "term": "a commercial invoice",
+          "gloss": "the document showing what's inside and its price",
+          "example": ""
+        },
+        {
+          "term": "the declared value",
+          "gloss": "the value written on it",
+          "example": ""
+        },
+        {
+          "term": "a gift vs merchandise",
+          "gloss": "something given vs something to sell",
+          "example": ""
+        },
+        {
+          "term": "prohibited / restricted items",
+          "gloss": "things you can't bring / can only bring with permission",
+          "example": ""
+        },
+        {
+          "term": "confiscate",
+          "gloss": "take away officially",
+          "example": ""
+        },
+        {
+          "term": "a customs broker",
+          "gloss": "a professional who handles the customs paperwork for you",
+          "example": ""
+        },
+        {
+          "term": "a delivery attempt",
+          "gloss": "when the courier tried to deliver it",
+          "example": ""
+        },
+        {
+          "term": "return to sender",
+          "gloss": "send it back to whoever sent it",
+          "example": ""
+        },
+        {
+          "term": "signature required",
+          "gloss": "someone must sign for it",
+          "example": ""
+        },
+        {
+          "term": "leave it with a neighbour",
+          "gloss": "give it to the person next door",
+          "example": ""
+        },
+        {
+          "term": "damaged in transit",
+          "gloss": "broken on the way",
+          "example": ""
+        },
+        {
+          "term": "file a claim",
+          "gloss": "officially ask for compensation",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Probability in formal language",
+      "body": "| Very likely | Possible | Unlikely |\n|---|---|---|\n| X is bound to / is certain to happen. | X may well / could well happen. | X is unlikely to happen. |\n| In all likelihood, X will… | There's a good / fair chance that X… | There's little / a slim chance that X… |\n| There's every chance that X… | It's conceivable that X… | The odds are against X. |\n| It's only a matter of time before X… | X is liable to (+ a negative event) | X is highly improbable. |\n| X is expected / projected / set to… | | |\n\nAdverbs: almost certainly · in all probability · probably · conceivably · possibly.\n\nPosition: Prices will almost certainly rise. (after will) · They probably won't sign. (before won't)"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Mixed conditionals",
+      "body": "**Past cause → present result:** If globalisation hadn't happened, your phone would cost much more today. · If I had studied economics, I'd understand this better now.\n\n**Present / permanent cause → past result:** If I were more organised, I would have declared the gifts. · If she didn't speak English, she wouldn't have got the job.\n\n**With inversion (formal):** Had the canal not been blocked, prices wouldn't be so high now."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Numbers and data in presentations",
+      "body": "Say numbers in chunks, with a falling tone at the end of each item and a rise–fall on contrasts: In 2023, Mexico overtook China | as the largest source | of US imports.↘\n\nBig numbers: a hundred and fifty thousand (UK) / one hundred fifty thousand (US) · 2.4 billion = two point four billion.\n\nFractions and percentages: two-thirds · three-quarters · 4.5 per cent (UK) / percent (US).\n\nApproximations: roughly · just under · well over · in the region of."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Rewrite using the words in brackets.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Prices will almost certainly rise. (bound)",
+          "answers": [
+            "Prices are bound to rise."
+          ],
+          "options": [],
+          "model": "Prices are bound to rise."
+        },
+        {
+          "n": 2,
+          "prompt": "It's quite possible that the parcel will arrive tomorrow. (may well)",
+          "answers": [
+            "The parcel may well arrive tomorrow."
+          ],
+          "options": [],
+          "model": "The parcel may well arrive tomorrow."
+        },
+        {
+          "n": 3,
+          "prompt": "It's very unlikely that tariffs will fall. (slim chance)",
+          "answers": [
+            "There's only a slim chance that tariffs will fall.",
+            "There's a slim chance that tariffs will fall."
+          ],
+          "options": [],
+          "model": "There's only a slim chance that tariffs will fall."
+        },
+        {
+          "n": 4,
+          "prompt": "Sooner or later, the company will move production. (matter of time)",
+          "answers": [
+            "It's only a matter of time before the company moves production."
+          ],
+          "options": [],
+          "model": "It's only a matter of time before the company moves production."
+        },
+        {
+          "n": 5,
+          "prompt": "Experts predict that trade will grow by 3%. (projected)",
+          "answers": [
+            "Trade is projected to grow by 3%."
+          ],
+          "options": [],
+          "model": "Trade is projected to grow by 3%."
+        },
+        {
+          "n": 6,
+          "prompt": "Most probably, the dispute will be settled. (In all likelihood)",
+          "answers": [
+            "In all likelihood, the dispute will be settled."
+          ],
+          "options": [],
+          "model": "In all likelihood, the dispute will be settled."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Write mixed conditionals.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I didn't keep the receipt, so now I can't prove the value.",
+          "answers": [
+            "If I had kept the receipt, I could prove the value now."
+          ],
+          "options": [],
+          "model": "If I had kept the receipt, I could prove the value now."
+        },
+        {
+          "n": 2,
+          "prompt": "She isn't careful, so she forgot to declare the cheese.",
+          "answers": [
+            "If she were more careful, she wouldn't have forgotten to declare the cheese."
+          ],
+          "options": [],
+          "model": "If she were more careful, she wouldn't have forgotten to declare the cheese."
+        },
+        {
+          "n": 3,
+          "prompt": "The ship blocked the canal, so prices are higher now.",
+          "answers": [
+            "If the ship hadn't blocked the canal, prices wouldn't be so high now."
+          ],
+          "options": [],
+          "model": "If the ship hadn't blocked the canal, prices wouldn't be so high now."
+        },
+        {
+          "n": 4,
+          "prompt": "He doesn't speak Spanish, so he didn't understand the customs officer in Mexico.",
+          "answers": [
+            "If he spoke Spanish, he would have understood the customs officer."
+          ],
+          "options": [],
+          "model": "If he spoke Spanish, he would have understood the customs officer."
+        },
+        {
+          "n": 5,
+          "prompt": "They didn't invest in the port, so it's congested today.",
+          "answers": [
+            "If they had invested in the port, it wouldn't be congested today."
+          ],
+          "options": [],
+          "model": "If they had invested in the port, it wouldn't be congested today."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with a word from the box.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The pandemic exposed how fragile global ___ chains are.",
+          "answers": [
+            "supply"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Many companies are moving factories to Mexico — a trend known as ___.",
+          "answers": [
+            "nearshoring"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "New ___ on steel made imports much more expensive.",
+          "answers": [
+            "tariffs"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Small businesses want a ___ playing field with the giants.",
+          "answers": [
+            "level"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Critics fear a ___ to the bottom in wages and safety standards.",
+          "answers": [
+            "race"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "A single blocked port can create a ___ for a whole industry.",
+          "answers": [
+            "bottleneck"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "The company has a ___ in Monterrey.",
+          "answers": [
+            "subsidiary"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "Some people worry that global brands ___ local cultures.",
+          "answers": [
+            "homogenise"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 9,
+          "prompt": "___ standards in many emerging economies have risen dramatically.",
+          "answers": [
+            "living"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 10,
+          "prompt": "They ___ their customer service to a company in another country.",
+          "answers": [
+            "outsourced"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto",
+      "bank": [
+        "supply",
+        "nearshoring",
+        "tariffs",
+        "level",
+        "race",
+        "bottleneck",
+        "subsidiary",
+        "homogenise",
+        "living",
+        "outsourced"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with a word from the box.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Do you have anything to ___ ?",
+          "answers": [
+            "declare"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "You've exceeded your duty-free ___ .",
+          "answers": [
+            "allowance"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "My parcel has been ___ at customs for a week.",
+          "answers": [
+            "held"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "The tracking says \"awaiting customs ___ \".",
+          "answers": [
+            "clearance"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Please upload a commercial ___ showing the value.",
+          "answers": [
+            "invoice"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "You'll have to pay import ___ before delivery.",
+          "answers": [
+            "duties"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "For large shipments, it's easier to use a customs ___ .",
+          "answers": [
+            "broker"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "\"___ required\" — someone has to be at home.",
+          "answers": [
+            "signature"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 9,
+          "prompt": "The vase was damaged in ___ .",
+          "answers": [
+            "transit"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 10,
+          "prompt": "If nobody collects it within 14 days, it'll be returned to ___ .",
+          "answers": [
+            "sender"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto",
+      "bank": [
+        "declare",
+        "allowance",
+        "held",
+        "clearance",
+        "invoice",
+        "duties",
+        "broker",
+        "signature",
+        "transit",
+        "sender"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–8 words).",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "It's almost certain that the parcel will be delayed. BOUND → The parcel ___ delayed.",
+          "answers": [
+            "is bound to be"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Sooner or later, robots will do this job. MATTER → It's ___ robots do this job.",
+          "answers": [
+            "only a matter of time before"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "It's quite possible that prices will rise. WELL → Prices ___ rise.",
+          "answers": [
+            "may well"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "I didn't declare the cheese, so now I have to pay a fine. HAD → ___ the cheese, I wouldn't have to pay a fine.",
+          "answers": [
+            "Had I declared"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "It's very unlikely that the deal will be signed this year. SLIM → There's ___ the deal will be signed this year.",
+          "answers": [
+            "only a slim chance that"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "She speaks four languages, so she got the job abroad. SPOKE → If she ___ the job abroad.",
+          "answers": [
+            "didn't speak four languages, she wouldn't have got"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The Box That Shrank the World",
+      "audio": null,
+      "body": "On 26 April 1956, a converted wartime tanker called the Ideal X left Port Newark, New Jersey, bound for Houston. On its deck were fifty-eight large metal boxes. Few people paid attention. Yet the voyage, organised by a trucking entrepreneur named Malcom McLean, marked the beginning of a revolution that has arguably done as much to shape the modern world as the jet engine or the internet. The economist Marc Levinson called his history of it, simply, The Box.\n\nBefore the container, loading a ship was slow, expensive and dangerous. Cargo arrived at the docks in sacks, barrels, crates and bales of every size, and teams of dockworkers carried, stacked and secured each item by hand. A ship might spend as long in port being loaded and unloaded as it did at sea. Goods were frequently damaged, and theft was so common that it was regarded almost as a perk of the job. Transport costs were so high that, for many products, it simply made no sense to manufacture them far from where they would be sold.\n\nMcLean's insight was that the ship was not the point: the system was. If goods could be packed into standard boxes at the factory, moved by truck to the port, lifted by crane onto a ship and then onto a train or another truck at the other end — without ever being unpacked — the cost of moving them would plummet. And it did. By some estimates, loading the Ideal X cost a small fraction of what it would have cost to load the same goods by traditional methods: well under twenty cents a ton, compared with almost six dollars.\n\nThe real breakthrough, however, came with standardisation. During the 1960s, after fierce arguments between companies and countries, international standards were agreed for the size of containers and the fittings used to lift and lock them. A box could now travel from a factory in one country to a warehouse in another, using ships, cranes, trains and trucks owned by dozens of different companies. Today, the capacity of container ships is measured in \"twenty-foot equivalent units\", and the largest vessels can carry more than 24,000 of them.\n\nThe consequences were enormous — and not entirely benign. As shipping became cheap, it suddenly made sense to manufacture goods wherever labour and materials were cheapest, and to assemble them from parts made in several countries. Global supply chains, and the economic rise of much of East Asia, would have been almost unthinkable without the container. At the same time, traditional ports such as those of Liverpool and New York declined rapidly, and tens of thousands of dockworkers lost their jobs as automated terminals were built elsewhere.\n\nThe system's efficiency also makes it fragile. In March 2021, a single giant container ship, the Ever Given, ran aground in the Suez Canal and blocked it for six days, holding up billions of dollars' worth of trade every day. During the COVID-19 pandemic, closed factories, crowded ports and a shortage of empty containers caused freight rates to soar and shelves to empty around the world. The disruption convinced many companies that relying on a single, distant supplier was a risk they could no longer afford.\n\nOne result has been the rise of \"nearshoring\": moving production closer to the final market. Mexico has been one of the main beneficiaries. In 2023, it overtook China as the largest source of goods imported into the United States, helped by its location, its trade agreement with the US and Canada, and growing tensions between Washington and Beijing. Whether the shift will last is, in all likelihood, a question for the coming decades rather than the coming years.\n\nWhat seems certain is that the humble box is not going anywhere. It is so deeply woven into everyday life that we rarely notice it — until something goes wrong. The phone in your pocket, the coffee you drank this morning and the shoes on your feet have, in all probability, spent part of their lives inside one. Had McLean never had his idea, many of them would cost far more today — and some of them might not exist at all.",
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "grading": "teacher",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What happened on 26 April 1956?",
+            "answers": [],
+            "options": [],
+            "model": "The Ideal X carried 58 containers from Newark to Houston — the beginning of container shipping."
+          },
+          {
+            "n": 2,
+            "prompt": "How were ships loaded before containers?",
+            "answers": [],
+            "options": [],
+            "model": "By hand, item by item, in packages of all sizes: slow, expensive, with damage and theft."
+          },
+          {
+            "n": 3,
+            "prompt": "What was McLean's key insight?",
+            "answers": [],
+            "options": [],
+            "model": "That the whole transport system mattered, not the ship: goods could move from factory to destination without being unpacked."
+          },
+          {
+            "n": 4,
+            "prompt": "Why was standardisation \"the real breakthrough\"?",
+            "answers": [],
+            "options": [],
+            "model": "Standard boxes could move between different companies, countries and types of transport."
+          },
+          {
+            "n": 5,
+            "prompt": "Give two positive and two negative consequences of containers.",
+            "answers": [],
+            "options": [],
+            "model": "Cheap shipping, global supply chains, growth in Asia / decline of old ports, job losses, fragility."
+          },
+          {
+            "n": 6,
+            "prompt": "What do the Ever Given and the pandemic show?",
+            "answers": [],
+            "options": [],
+            "model": "The system is efficient but fragile: one problem can disrupt global trade."
+          },
+          {
+            "n": 7,
+            "prompt": "What is nearshoring, and why has Mexico benefited?",
+            "answers": [],
+            "options": [],
+            "model": "Moving production closer to the final market; Mexico has a good location, a trade agreement with the US and Canada, and benefits from US–China tensions."
+          },
+          {
+            "n": 8,
+            "prompt": "Find a mixed conditional in the last paragraph.",
+            "answers": [],
+            "options": [],
+            "model": "\"Had McLean never had his idea, many of them would cost far more today.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Yuval Noah Harari · What explains the rise of humans? (TED)",
+      "body": "The historian behind Sapiens asks a big question: why do humans control the planet, and not chimpanzees? His answer may surprise you. About 17 min.\n\n**Before you watch**\n- What do you think makes humans different from other animals?\n- Why do strangers trust a piece of paper called \"money\"?\n\n**While you watch**\n- What answers does he reject at the beginning?\n- What can humans do that bees, ants and chimpanzees can't?\n- What examples of \"imagined realities\" does he give?\n\n**Explain it in your own words**\n1. Explain his main argument in 2 minutes, using his examples.\n2. Do you agree that money, nations and companies are \"stories\"? Why (not)?\n3. Connect the talk with globalisation and the reading: what \"stories\" make global trade possible?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · American Factory (2019)",
+      "body": "In 2016, a Chinese glass company, Fuyao, opened a factory in a former General Motors plant in Dayton, Ohio, and hired around two thousand Americans. This Oscar-winning documentary follows what happened when two work cultures met. Watch the trailer and the first 20 minutes.\n\n**Before you watch**\n- What can go wrong when people from two very different work cultures work together?\n\n**While you watch**\n- Why was the factory so important for Dayton?\n- Note three cultural differences between the Chinese and the American workers or managers.\n\n**Explain it in your own words**\n1. Explain the story of the factory in 2 minutes.\n2. Who are the \"winners\" and \"losers\" of this kind of globalisation?\n3. Connect the film with nearshoring in Mexico: what might be similar or different?"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- Has globalisation been good for Mexico? For you personally?\n- Which things in your home came from the furthest away?\n- Should countries protect local industries with tariffs?\n- Will robots and AI \"de-globalise\" production?\n- Harari says money is a story. Do you agree?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Held at customs — action required",
+      "setting": "Valeria's mother has sent her a birthday parcel from Guadalajara to Toronto. The tracking says \"Held at customs — action required\". Valeria calls the courier.",
+      "lines": [
+        {
+          "speaker": "Nadia",
+          "text": "Thank you for calling SwiftExpress, this is Nadia. Could I have your tracking number, please?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi, Nadia. Sure — it's S-W, seven-two-nine, four-four-one, zero-eight. The status says it's been held at customs for five days, and nobody has contacted me."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Let me check… Yes, I see. Customs need more information before they can release it. The declared value on the label is \"zero\", and the description just says \"gift\"."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I see. It's a birthday present from my mother — some sweets, a book, a traditional dress and, I think, some jewellery."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Could you give me an approximate value for everything?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Roughly… the dress is about 1,500 pesos, the book 400, and there's a silver necklace — I'd say around 2,000 pesos. So about 4,000 pesos altogether."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "That's roughly three hundred Canadian dollars. Gifts over sixty dollars are subject to duties and taxes, so in all likelihood you'll have to pay something."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Fair enough. I suppose if my mother had declared it properly, it would be here by now."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Most likely, yes! What I need you to do is fill in a declaration form online, with a description and the value of each item. Once that's done, customs usually clear it within 24 to 48 hours."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "And the duties — roughly how much are we talking about?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "I can't give you an exact figure, but there's also a brokerage fee of $14.95 on our side. You'll pay everything online before delivery."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK. And what happens if I'm not at home when it's delivered?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "It needs a signature, so the driver will leave a card. You can redirect it to a pickup point."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Perfect. Could you email me the link to the form?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "It's on its way. Anything else I can help with?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No, that's all — thanks, Nadia. Next year, I'll ask my mother to send a card instead!"
+        }
+      ],
+      "notice": "How Valeria reads the tracking number in groups, estimates the value with hedging (roughly, I'd say, about… altogether), uses a mixed conditional (if my mother had declared it properly, it would be here by now) and asks about fees, signature and delivery options.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · Customs and couriers",
+      "body": "**At customs**\n- I have nothing to declare.\n- I'd like to declare these items.\n- They're gifts for my family, not for sale.\n- It's for personal use.\n\n**Answering questions**\n- I've got some sealed sweets and a bottle of wine.\n- The total value is roughly…\n- I bought it in Mexico — here's the receipt.\n- I wasn't aware that… was restricted.\n\n**Tracking a parcel**\n- I'm calling about a parcel that's been held at customs.\n- My tracking number is…\n- The status hasn't changed for five days.\n- What exactly do you need from me?\n\n**Duties & fees**\n- Roughly how much will I have to pay?\n- Is there a brokerage / handling fee?\n- Can I pay online before delivery?\n- It's a gift — does that make a difference?\n\n**Delivery options**\n- Could you redirect it to a pickup point?\n- Could you leave it with a neighbour?\n- Can I choose a delivery slot?\n- What happens if I'm not at home?\n\n**Problems**\n- The tracking says \"delivered\", but I never received it.\n- The parcel arrived damaged.\n- One of the items is missing.\n- I'd like to file a claim."
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "\"Anything to declare?\"",
+      "situation": "You're arriving in London after a trip to Mexico. In your suitcase: two bottles of tequila, a kilo of Chihuahua cheese, chocolates, three handmade dresses for friends and a new laptop.",
+      "you": "The traveller.",
+      "goals": [
+        "Choose the right channel and declare what's necessary.",
+        "Answer the officer's questions honestly and precisely.",
+        "Find out whether you have to pay anything — and how much."
+      ],
+      "moves": [
+        "I'd like to declare…",
+        "They're gifts, not for sale",
+        "I bought it in…",
+        "I wasn't aware that…",
+        "What's the allowance for…?",
+        "How much would I have to pay?"
+      ],
+      "swap": "Now you're the officer. Your teacher is a traveller with a very suspicious suitcase.",
+      "secret": {
+        "them": "Your role: A professional, thorough customs officer.",
+        "twists": [
+          "\"I'm afraid you can't bring meat or dairy products into the UK from most countries, including Mexico.\" The cheese will be confiscated.",
+          "The laptop looks new: \"Did you buy this abroad? Do you have a receipt?\"",
+          "\"Three identical dresses? Are you planning to sell them?\""
+        ],
+        "check": [
+          "Answer clearly and consistently; declare honestly.",
+          "Ask about allowances and amounts.",
+          "Accept the confiscation politely."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "The missing parcel",
+      "situation": "You ordered a new phone online from the US ($900). The tracking says \"Delivered\", but you never received it.",
+      "you": "The customer.",
+      "goals": [
+        "Explain the problem and give the details: tracking number, date, address.",
+        "Ask for proof of delivery (a photo, GPS data, a signature).",
+        "Get a refund or a replacement — or know exactly what happens next."
+      ],
+      "moves": [
+        "The tracking says \"delivered\", but…",
+        "Could you send me the proof of delivery?",
+        "Who exactly is responsible?",
+        "I'd like to escalate this",
+        "I'm not prepared to accept store credit",
+        "Could I have a case number?"
+      ],
+      "swap": "",
+      "secret": {
+        "them": "Your role: First the courier's agent (\"It's not our problem — contact the seller\"), then the seller's support (\"It's the courier's responsibility\").",
+        "twists": [
+          "The courier says it was \"left with a neighbour\" — but doesn't know which one.",
+          "Both companies blame each other.",
+          "The seller offers store credit instead of a refund."
+        ],
+        "check": [
+          "Give precise details and ask for evidence.",
+          "Avoid being passed back and forth: ask who exactly is responsible, and escalate.",
+          "Insist on a refund or a replacement."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Follow the box",
+      "body": "Choose one product you own — your phone, a T-shirt, your coffee — and research its journey in English.\n\n1. Where were its main parts made? Where was it assembled? How did it reach you?\n2. Draw a map of the route.\n3. Present the \"life story\" of the product to your teacher, using probability language where you're not sure (It was probably assembled in…, In all likelihood, the cotton came from…).\n\n**Deliverable:** A map + a 3-minute presentation."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Summarise and evaluate two texts (240–280 words)",
+      "body": "Read the two texts. Write an essay summarising and evaluating the key points of both, and give your own opinion. Use your own words as far as possible.\n\nText 1. Over the last half century, global trade has lifted hundreds of millions of people out of extreme poverty. Countries that opened their economies to foreign investment and exports, particularly in East Asia, saw living standards rise at a pace unprecedented in human history. Consumers everywhere benefit from cheaper goods and greater choice, while the exchange of ideas and technology accelerates innovation. Retreating from globalisation now, in the name of protecting national industries, would hurt the poorest most.\n\nText 2. The benefits of globalisation have been real, but unevenly shared. In many wealthy countries, entire industrial regions were left behind as factories moved abroad, fuelling resentment and political polarisation. In poorer countries, competition for investment has sometimes meant low wages, weak environmental rules and dangerous working conditions. The pandemic also revealed the fragility of long supply chains. The question is not whether to trade, but how to manage trade so that its gains reach more people.",
+      "model": "Both texts acknowledge that globalisation has brought substantial benefits, but they differ significantly in how they assess its costs and in what they conclude should be done. The first text presents an essentially optimistic view. It argues that international trade has been one of the most effective ways of reducing extreme poverty, pointing to the rapid improvement in living standards in East Asia, and highlights the advantages for consumers and for innovation. Its conclusion is that turning away from globalisation would be counterproductive, particularly for the poor. The second text does not dispute these gains, but it emphasises that they have been distributed unequally. It draws attention to the decline of industrial regions in wealthy countries, the risk of a race to the bottom in labour and environmental standards in poorer ones, and the vulnerability of long supply chains exposed by the pandemic. Rather than rejecting trade, it calls for it to be managed more fairly. In my view, the second text offers the more convincing analysis, precisely because it incorporates the strengths of the first while recognising its blind spots. The evidence that trade has reduced poverty is compelling; however, it would be naive to ignore the social and political consequences of communities that feel abandoned. The recent move towards nearshoring, from which Mexico has benefited, illustrates that the choice is not between globalisation and isolation, but between different ways of organising it. Ultimately, the most persuasive position is that globalisation should be reformed rather than reversed."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- A delivery company is a courier (company); what it brings is a parcel (UK) / package (US).\n- The code to follow it is the tracking number; following it is tracking it.\n- A tax on imports is a tariff / duty. Tax on what you buy: VAT (UK) / sales tax (US) / GST / HST (Canada).\n- Always declare food, plants and animal products when you travel — even small amounts. Fines can be high.\n- The professional who handles customs paperwork is a customs broker.\n- Globalisation (UK) / globalization (US): choose one spelling and be consistent."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Yuval Noah Harari what explains the rise of humans TED",
+          "note": "The talk from Session B, to shadow at home."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Hans Rosling the best stats you've ever seen TED",
+          "note": "Data that will change how you see the world."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "how container shipping works documentary",
+          "note": "Short documentaries about the world of containers."
+        },
+        {
+          "kind": "movie",
+          "title": "Captain Phillips (2013)",
+          "note": "A container ship is hijacked by pirates off the coast of Somalia — a true story."
+        },
+        {
+          "kind": "book",
+          "title": "Marc Levinson, The Box (2006)",
+          "note": "The history of the container from the reading."
+        },
+        {
+          "kind": "book",
+          "title": "Hans Rosling, Factfulness (2018)",
+          "note": "Why the world is (in many ways) better than we think."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch the whole of American Factory. Explain the main conflict in two minutes.",
+        "Shadowing: one minute of Harari's talk (notice his clear, slow, accented English).",
+        "Complete Follow the box and write the essay.",
+        "Anki: 15 cards — especially probability language.",
+        "Read the news in English about Mexico and nearshoring this week, and summarise one article."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she expresses probability precisely in formal language (in all likelihood, there's every chance, it's only a matter of time, is liable to), links past and present with mixed conditionals, and presents data clearly.\n\n**Watch before class (for you):** YouTube: “expressing probability formal English in all likelihood may well”. The probability scale, from certain to unlikely.\n\n**Before Saturday**\n- ☐ Prepare 6 predictions for her to rephrase with exactly the right probability: Will Mexico host another World Cup? Will robots drive all taxis by 2040?\n- ☐ Think of 3 decisions in your life to model mixed conditionals.\n- ☐ Session C: your customs-officer role, a customs form, and the missing parcel call (with a tracking number).\n\n### 1 · The language, for you\nFormal probability, from most to least likely:\n- **very likely:** is bound to / is certain to · in all likelihood · there's every chance that · it's only a matter of time before…\n- **possible:** may well / could well · there's a good / fair chance · it's conceivable that · is liable to (+ something negative)\n- **unlikely:** is unlikely to · there's little / a slim chance · the odds are against it\n\n*May well* is a fixed phrase meaning \"quite likely\". It's stronger than *may*.\n\n**Position of adverbs:** Prices will almost certainly rise (after will) · They probably won't sign (before won't).\n\n**Mixed conditionals** (a review of B2, Unit 6):\n- past cause → present result: If globalisation hadn't happened, your phone would cost more today.\n- present cause → past result: If I were more organised, I would have declared the gifts.\n- formal, with inversion: Had the canal not been blocked, prices wouldn't be so high now.\n\n**Data in presentations:** say numbers in chunks, with a falling tone. 2.4 billion = two point four billion (= 2 400 millones).\n\n### 2 · How to teach it (Session A, step by step)\n1. **Predictions (5 min).** Ask your 6 questions; she answers using the scale.\n2. **Probability (25 min).** Board: ✅✅ X is bound to happen · In all likelihood, X will… · It's only a matter of time before X · ✅ X may well happen · There's a good chance that X… · 🤔 It's conceivable that X… · X is liable to (+ something bad) · ❌ X is unlikely to happen · There's a slim chance that X… · Mixed: Had the canal not been blocked, prices wouldn't be so high now.\n\n**Concept-check questions**\n- Prices may well rise: is it likely? → Yes, quite likely (stronger than may)\n- There's a slim chance: is it likely? → No\n- It's only a matter of time before…: will it happen? → Yes; we just don't know when\n- Had the canal not been blocked, prices wouldn't be so high now: was the canal blocked? → Yes. Are prices high now? → Yes\n\n3. **Ex. 1.** She rephrases her own predictions with exactly the right probability.\n4. **Mixed conditionals (20 min).** Model with your 3 decisions; she describes 3 of hers. Then Ex. 2.\n5. **Data (15 min).** She presents 5 figures from the reading as if at a conference.\n\n### 3 · Sessions B and C: what matters\nGlobalisation (Session B): she should use hedging and probability in her explanation, not absolute statements.\n\n\"Anything to declare?\" (Session C): honest, clear and brief. The missing parcel: a phone call with a tracking number (NATO alphabet) and polite persistence.\n\n### 4 · If she asks…\n- **Likely or probable?** Same meaning, but likely is more common and more flexible: He's likely to come ✓ · He's probable to come ✗.\n- **Is may well \"may\" + \"well\"?** It's a fixed phrase meaning \"quite likely\".\n- **What does liable to mean?** Likely to do something bad: The road is liable to flood. (In law, it also means responsible.)\n- **How do I say 2.4 billion?** Two point four billion (= 2 400 millones).",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Predict 2040: she makes 5 predictions about Mexico and the world."
+          },
+          {
+            "min": 20,
+            "activity": "Vocabulary",
+            "notes": "Globalisation. Ex. 3."
+          },
+          {
+            "min": 25,
+            "activity": "Probability",
+            "notes": "Table + Ex. 1. She rephrases her predictions with exactly the right degree of probability."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Mixed conditionals",
+            "notes": "Ex. 2. She describes 3 decisions in her life using mixed conditionals."
+          },
+          {
+            "min": 15,
+            "activity": "Pronunciation",
+            "notes": "Numbers and data: she presents 5 figures from the reading as if at a conference."
+          },
+          {
+            "min": 20,
+            "activity": "Use of English",
+            "notes": "Ex. 4 and 5."
+          }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up 4/3/2",
+            "notes": "A product I love — and where it comes from: 4, 3 and 2 minutes."
+          },
+          {
+            "min": 35,
+            "activity": "Reading",
+            "notes": "The Box That Shrank the World: gist, questions and links to Mexico."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Watch & Explain · TED",
+            "notes": "Harari (17 min) + an explanation with his examples."
+          },
+          {
+            "min": 20,
+            "activity": "Watch & Explain · documentary",
+            "notes": "Trailer + 10 minutes of American Factory."
+          },
+          {
+            "min": 15,
+            "activity": "Discussion",
+            "notes": "Discussion questions."
+          }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Customs and courier vocabulary."
+          },
+          {
+            "min": 15,
+            "activity": "Model dialogue",
+            "notes": "Read it aloud (as a phone call), notice and how she estimates values."
+          },
+          {
+            "min": 15,
+            "activity": "Useful language",
+            "notes": "Quick situations."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 35,
+            "activity": "Role-plays",
+            "notes": "Anything to declare? + The missing parcel (two agents who blame each other)."
+          },
+          {
+            "min": 20,
+            "activity": "Real-world task",
+            "notes": "Follow the box: her presentation."
+          },
+          {
+            "min": 15,
+            "activity": "Feedback",
+            "notes": "3 things that worked + 3 upgrades. Explain the summary technique for the writing."
+          }
+        ]
+      }
+    ],
+    "notes": "**Summarising and evaluating two texts.** The writing task in this unit (in the style of Cambridge C2 Proficiency, Part 1) is demanding: summarise the two texts in her own words (without copying phrases), compare them and give her opinion. Technique: underline the key ideas → paraphrase → link them with contrast connectors → opinion with arguments.\n\n**Errors you will hear**\n- The parcel is retained in customs → held at customs.\n- I have nothing to declarate → declare.\n- There's a big probability → There's a high probability / a good chance.\n- If I would have declared it… → If I had declared it…\n\n**Mexican context.** Nearshoring is a real topic in Mexico today. If she works in business or logistics, connect it with her job.\n\n**Online version.** Share a real parcel-tracking page on screen (every courier has one) and build the role-play around it.\n\n**Watch & Explain: what her explanation should include**\n\n*Yuval Noah Harari · What explains the rise of humans? (TED)* — in her own words, not copied phrases:\n- He rejects the idea that our success is mainly due to individual intelligence or tools: one human alone is not much stronger or more capable than a chimpanzee.\n- The real difference: humans are the only animals that can cooperate flexibly in very large numbers. Bees and ants cooperate in large numbers but rigidly; chimpanzees cooperate flexibly, but only in small groups.\n- This is possible because of our imagination: we create and believe in shared fictions or \"imagined realities\" — gods, nations, money, human rights, companies — which exist only in our collective imagination.\n- Example: you could never convince a chimpanzee to give you a banana by promising it unlimited bananas after death in chimpanzee heaven; humans, however, cooperate around shared stories. Money may be the most successful story ever told.\n- These intersubjective realities are now as powerful as rivers and trees, and understanding them helps explain global cooperation — and conflict.\n\n*American Factory (2019)* — in her own words, not copied phrases:\n- Context: Dayton, Ohio, lost thousands of jobs when the General Motors plant closed in 2008; years later, the Chinese company Fuyao Glass opened a factory there and hired many former workers.\n- At first there is optimism and cultural exchange (American managers visit China; Chinese workers come to Ohio); then tension grows over productivity, long hours, safety, lower wages than at GM, and very different management styles.\n- There is a campaign to form a union (the United Auto Workers); the company opposes it, and the vote fails.\n- In the end, the factory becomes profitable — and automation starts replacing workers, a hint about the future of work.\n- The documentary was produced by Higher Ground, Barack and Michelle Obama's company, and won the Oscar for Best Documentary Feature.\n\n**Extra material for this unit**\n- VIDEO: search on YouTube “Yuval Noah Harari what explains the rise of humans TED” — the talk from Session B, to shadow at home.\n- VIDEO: search on YouTube “Hans Rosling the best stats you've ever seen TED” — data that will change how you see the world.\n- VIDEO: search on YouTube “how container shipping works documentary” — short documentaries about the world of containers.\n- FILM: Captain Phillips (2013) — a container ship is hijacked by pirates off the coast of Somalia — a true story.\n- READ: Marc Levinson, The Box (2006) — the history of the container from the reading.\n- READ: Hans Rosling, Factfulness (2018) — why the world is (in many ways) better than we think."
+  }
+}

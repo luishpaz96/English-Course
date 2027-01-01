@@ -4,7 +4,13 @@ import { Connection } from '../shared/ws-client.js';
 import { state } from './state.js';
 import { renderClassPanel, tickQueue } from './class-panel.js';
 import { renderLessonPanel, markLive } from './lesson-panel.js';
-import { renderTeachPanel } from './teach-panel.js';
+import { renderTeachPanel, setChat } from './teach-panel.js';
+import { captionsPanel, download } from './captions-panel.js';
+import { createCaptions } from '../shared/captions.js';
+import { createChat } from '../shared/chat.js';
+import { createSharedMedia } from '../shared/shared-media.js';
+import { anyPlaying } from '../shared/player.js';
+import { Recognizer, recognitionSupported, setSpeechCourse, NOTICE } from '../shared/speech.js';
 import { renderPicker } from './picker.js';
 import { tickBreakouts, timeLeft } from './breakouts.js';
 import { AudioEngine } from '../shared/audio-engine.js';
@@ -29,12 +35,38 @@ const audio = new AudioEngine({
   send: (frame) => connection?.sendAudio(frame),
   onSpeaking: speaking,
   onChange: () => renderAudio(),
+  isPlaying: anyPlaying,
 });
+
+const captions = createCaptions();
+captions.el.classList.add('floating');
+const recognizer = new Recognizer({
+  onCaption: (text, final) => connection?.send('caption', { text: text.slice(0, 600), final }),
+  onNotice: (text) => toast(text),
+});
+const shared = createSharedMedia({ isHost: true, send: (t, payload) => state.send(t, payload) });
+const chat = createChat({
+  send: (t, payload) => state.send(t, payload),
+  isHost: true,
+  me: () => 'host',
+  people: () => state.participants,
+  rooms: () => state.breakouts?.rooms || [],
+  visible: () => state.tab === 'chat',
+  onUnread: (n) => {
+    const button = shell?.right.querySelector('[data-tab="chat"]');
+    if (button) fill(button, 'Chat', n ? h('span', { class: 'badge' }, String(n)) : null);
+  },
+});
+setChat(chat);
+
+const talking = () => state.talk || state.ptt || state.broadcasting;
+const syncCaptions = () => recognizer.setActive(Boolean(state.room?.captionsOn) && talking());
 document.addEventListener('pointerdown', () => { if (shell) audio.unlock(); }, true);
 
 /** The teacher's microphone is on while Talk, Space or the broadcast button asks for it. */
 function syncMic() {
-  const on = Boolean(state.room) && (state.talk || state.ptt || state.broadcasting);
+  const on = Boolean(state.room) && talking();
+  syncCaptions();
   audio.setMic(on).then(() => {
     const live = audio.wantMic && Boolean(audio.stream) && !audio.error;
     if (live !== micReported && connection.send('mic', { on: live })) micReported = live;
@@ -123,6 +155,11 @@ function startScreen() {
   shell = null;
   state.talk = state.ptt = state.broadcasting = false;
   audio.release();
+  recognizer.setActive(false);
+  shared.update(null);
+  captions.clear();
+  chat.reset([]);
+  state.transcript = [];
   renderPicker(root, (ref) => {
     audio.unlock(); // while we still have the click
     state.send('createClass', { ref });
@@ -145,6 +182,21 @@ function classScreen() {
     timeUp: h('div', { class: 'alertbar', role: 'alert', hidden: true }, h('span', {}, 'Breakout time is up.'),
       h('button', { type: 'button', class: 'btn small primary', onclick: () => state.send('breakout', { op: 'close' }) }, 'Close rooms')),
     where: h('span', { class: 'tag' }),
+    captions: h('button', {
+      type: 'button', class: 'btn',
+      onclick: () => {
+        if (!state.room.captionsOn && !recognitionSupported()) toast(NOTICE);
+        state.send('captions', { on: !state.room.captionsOn });
+      },
+    }),
+    headphones: h('button', {
+      type: 'button', class: 'btn', title: 'When off, quiet sounds are not sent while a device is playing a voice (no echo from speakers).',
+      onclick: () => state.send('headphones', { on: !state.room.headphones }),
+    }),
+    online: h('button', {
+      type: 'button', class: 'btn',
+      onclick: () => state.send('tunnel', { on: !['downloading', 'starting', 'online'].includes(state.tunnel.state) }),
+    }),
     picker: h('span', {}),
     left: h('section', { 'aria-label': 'Class' }),
     centre: h('section', { 'aria-label': 'Lesson' }),
@@ -155,14 +207,15 @@ function classScreen() {
       h('span', {}, 'Class code ', h('span', { class: 'code', id: 'room-code' }, state.room.code)),
       shell.picker, shell.where, shell.status, h('span', { class: 'spacer' }),
       shell.talk, h('span', { class: 'meter', role: 'img', 'aria-label': 'Microphone level', dataset: { speaker: 'self' } }),
-      volumeSlider(audio), shell.enable, openMic, lock,
+      volumeSlider(audio), shell.enable, shell.captions, openMic, shell.headphones, shell.online, lock,
       h('button', { type: 'button', class: 'btn', onclick: () => state.send('activity', { activity: { kind: 'blank' } }) }, '👀 Eyes on me'),
       h('button', {
         type: 'button', class: 'btn danger',
         onclick: () => { if (confirm('End the class for everyone?')) state.send('end'); },
       }, 'End class')),
-    shell.micError, shell.timeUp,
-    h('main', { class: 'columns' }, shell.left, shell.centre, shell.right));
+    shell.micError, shell.timeUp, shared.audioBar,
+    h('main', { class: 'columns' }, shell.left, h('div', { class: 'middle' }, shared.videoBox, shell.centre), shell.right),
+    captions.el);
 }
 
 function renderBar() {
@@ -174,6 +227,17 @@ function renderBar() {
   const room = state.breakouts?.rooms.find((r) => r.id === space);
   shell.where.hidden = !room;
   shell.where.textContent = room ? `You are in ${room.name}` : '';
+  shell.captions.textContent = state.room.captionsOn ? '💬 Live captions: ON' : '💬 Live captions: OFF';
+  shell.captions.setAttribute('aria-pressed', String(state.room.captionsOn));
+  shell.headphones.textContent = state.room.headphones ? '🎧 Everyone uses headphones' : '🔈 Echo guard: ON';
+  shell.headphones.setAttribute('aria-pressed', String(state.room.headphones));
+  const status = state.tunnel.state;
+  shell.online.textContent = status === 'online' ? '🌐 Online: ON' : status === 'downloading' ? '🌐 Downloading…' : status === 'starting' ? '🌐 Connecting…' : '🌐 Online class';
+  shell.online.setAttribute('aria-pressed', String(status === 'online'));
+  audio.guard = !state.room.headphones;
+  if (!state.room.captionsOn) captions.clear();
+  syncCaptions();
+  chat.update(state.room.chatOn);
   renderAudio();
 }
 
@@ -185,6 +249,9 @@ function receive(t, msg, connection) {
     state.content = msg.content;
     state.activity = msg.activity;
     state.urls = msg.urls;
+    state.tunnel = msg.tunnel;
+    state.transcript = msg.transcript || [];
+    setSpeechCourse(msg.content?.course);
     state.breakouts = msg.breakouts;
     state.serverSkew = msg.serverTime - Date.now();
     micReported = false;
@@ -192,6 +259,8 @@ function receive(t, msg, connection) {
     state.sheetId = msg.activity && state.results[msg.activity.id] ? msg.activity.id : Object.keys(state.results).at(-1) ?? null;
     if (!state.room) return startScreen();
     classScreen();
+    shared.update(msg.media);
+    chat.reset(msg.chat || []);
     setLevel(state.content?.level);
     fill(shell.picker, unitPicker(state.room.ref, (e) => state.send('setUnit', { ref: e.target.value }), 'Unit of this class'));
     renderBar();
@@ -218,6 +287,24 @@ function receive(t, msg, connection) {
     renderClassPanel(shell.left);
     renderTeachPanel(shell.right, { onlyResults: true });
     repaintSpeaking();
+  } else if (t === 'caption') {
+    captions.add(msg);
+    if (msg.final) {
+      state.transcript.push({ time: Date.now(), name: msg.name, text: msg.text });
+      if (state.tab === 'captions') captionsPanel();
+    }
+  } else if (t === 'chat') {
+    chat.add(msg.message);
+  } else if (t === 'chatDelete') {
+    chat.remove(msg.id);
+  } else if (t === 'media') {
+    shared.update(msg);
+  } else if (t === 'tunnel') {
+    state.tunnel = msg;
+    renderBar();
+    renderClassPanel(shell.left);
+  } else if (t === 'file') {
+    download(msg.name, msg.content, msg.type);
   } else if (t === 'speaking') {
     const p = state.participants.find((x) => x.id === msg.id);
     if (p) speaking(p.shortId, msg.level);

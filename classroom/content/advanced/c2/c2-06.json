@@ -1,0 +1,1205 @@
+{
+  "id": "c2-06",
+  "course": "advanced",
+  "level": "C2",
+  "number": 6,
+  "title": "Body of Evidence",
+  "subtitle": "Health & science · Real life: at the ER and dealing with health insurance",
+  "language": "Complex noun phrases (pre- and post-modification) · the more…, the more… (comparative correlatives)",
+  "vocabulary": "Medicine & science · hospitals & health insurance",
+  "realLife": "At A&E / the ER · consent and discharge · disputing a medical bill",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Build and understand complex noun phrases (a highly contagious airborne virus with a long incubation period).",
+    "Use comparative correlatives (The sooner you treat it, the better the outcome).",
+    "Explain scientific ideas clearly to non-experts.",
+    "Deal with A&E / the ER: triage, consent and discharge instructions.",
+    "Understand health insurance and dispute a medical bill."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": [
+        "vocab-1",
+        "vocab-2",
+        "grammar-1",
+        "grammar-2",
+        "pron-1",
+        "ex-1",
+        "ex-2",
+        "ex-3",
+        "ex-4",
+        "ex-5"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": [
+        "reading-1",
+        "explain-1",
+        "explain-2",
+        "speaking-1"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": [
+        "dialogue-1",
+        "text-1",
+        "roleplay-1",
+        "roleplay-2",
+        "text-2",
+        "writing-1",
+        "tips-1",
+        "media-1",
+        "homework-1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Medicine & science",
+      "items": [
+        {
+          "term": "an outbreak",
+          "gloss": "a sudden rise in cases in one place",
+          "example": ""
+        },
+        {
+          "term": "an epidemic",
+          "gloss": "a disease spreading in a region",
+          "example": ""
+        },
+        {
+          "term": "a pandemic",
+          "gloss": "a disease spreading worldwide",
+          "example": ""
+        },
+        {
+          "term": "contagious / infectious",
+          "gloss": "easily passed between people",
+          "example": ""
+        },
+        {
+          "term": "airborne",
+          "gloss": "spread through the air",
+          "example": ""
+        },
+        {
+          "term": "the incubation period",
+          "gloss": "the time between infection and symptoms",
+          "example": ""
+        },
+        {
+          "term": "asymptomatic",
+          "gloss": "infected but with no symptoms",
+          "example": ""
+        },
+        {
+          "term": "a vaccine",
+          "gloss": "something that trains your body to fight a disease",
+          "example": ""
+        },
+        {
+          "term": "immunity",
+          "gloss": "protection",
+          "example": ""
+        },
+        {
+          "term": "herd immunity",
+          "gloss": "protection for everyone when most people are immune",
+          "example": ""
+        },
+        {
+          "term": "a clinical trial",
+          "gloss": "a test of a treatment on people",
+          "example": ""
+        },
+        {
+          "term": "a placebo",
+          "gloss": "a fake treatment used for comparison",
+          "example": ""
+        },
+        {
+          "term": "peer-reviewed",
+          "gloss": "checked by other experts before publication",
+          "example": ""
+        },
+        {
+          "term": "a breakthrough",
+          "gloss": "a major discovery",
+          "example": ""
+        },
+        {
+          "term": "cutting-edge research",
+          "gloss": "research at the most advanced level",
+          "example": ""
+        },
+        {
+          "term": "gene editing",
+          "gloss": "changing genes in a precise way",
+          "example": ""
+        },
+        {
+          "term": "DNA",
+          "gloss": "the molecule that carries genetic information",
+          "example": ""
+        },
+        {
+          "term": "an inherited disorder",
+          "gloss": "a disease passed down from parents",
+          "example": ""
+        },
+        {
+          "term": "side effects",
+          "gloss": "unwanted effects",
+          "example": ""
+        },
+        {
+          "term": "contraindications",
+          "gloss": "situations in which a treatment shouldn't be used",
+          "example": ""
+        },
+        {
+          "term": "a misdiagnosis",
+          "gloss": "a wrong diagnosis",
+          "example": ""
+        },
+        {
+          "term": "a second opinion",
+          "gloss": "asking another doctor to check",
+          "example": ""
+        },
+        {
+          "term": "evidence-based",
+          "gloss": "supported by research",
+          "example": ""
+        },
+        {
+          "term": "anecdotal evidence",
+          "gloss": "based on personal stories",
+          "example": ""
+        },
+        {
+          "term": "misinformation",
+          "gloss": "false information",
+          "example": ""
+        },
+        {
+          "term": "a quack",
+          "gloss": "a fake doctor",
+          "example": ""
+        },
+        {
+          "term": "snake oil",
+          "gloss": "a fake remedy",
+          "example": ""
+        },
+        {
+          "term": "bioethics",
+          "gloss": "the ethics of medicine and biology",
+          "example": ""
+        },
+        {
+          "term": "ethical concerns",
+          "gloss": "worries about what is right",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Hospitals & health insurance",
+      "items": [
+        {
+          "term": "A&E (UK) / the ER (US)",
+          "gloss": "emergency department",
+          "example": ""
+        },
+        {
+          "term": "triage",
+          "gloss": "deciding who's treated first",
+          "example": ""
+        },
+        {
+          "term": "be admitted",
+          "gloss": "be taken into hospital as a patient",
+          "example": ""
+        },
+        {
+          "term": "be discharged",
+          "gloss": "be allowed to go home",
+          "example": ""
+        },
+        {
+          "term": "a ward",
+          "gloss": "a room or section of a hospital",
+          "example": ""
+        },
+        {
+          "term": "the ICU (intensive care unit)",
+          "gloss": "where the most seriously ill patients are",
+          "example": ""
+        },
+        {
+          "term": "a consultant (UK) / attending physician (US)",
+          "gloss": "a senior specialist doctor",
+          "example": ""
+        },
+        {
+          "term": "give consent",
+          "gloss": "say yes officially",
+          "example": ""
+        },
+        {
+          "term": "a consent form",
+          "gloss": "the document you sign",
+          "example": ""
+        },
+        {
+          "term": "an X-ray",
+          "gloss": "a picture of your bones",
+          "example": ""
+        },
+        {
+          "term": "a CT scan",
+          "gloss": "a detailed 3D X-ray",
+          "example": ""
+        },
+        {
+          "term": "an MRI",
+          "gloss": "a scan that uses magnets",
+          "example": ""
+        },
+        {
+          "term": "stitches",
+          "gloss": "thread that closes a wound",
+          "example": ""
+        },
+        {
+          "term": "a cast",
+          "gloss": "the hard cover that holds a broken bone",
+          "example": ""
+        },
+        {
+          "term": "in-network / out-of-network (US)",
+          "gloss": "doctors with / without a contract with your insurer",
+          "example": ""
+        },
+        {
+          "term": "a deductible",
+          "gloss": "what you pay before the insurance pays",
+          "example": ""
+        },
+        {
+          "term": "a co-pay",
+          "gloss": "a fixed fee per visit",
+          "example": ""
+        },
+        {
+          "term": "out-of-pocket costs",
+          "gloss": "what you pay yourself",
+          "example": ""
+        },
+        {
+          "term": "pre-authorisation",
+          "gloss": "the insurer's approval before treatment",
+          "example": ""
+        },
+        {
+          "term": "an itemised bill",
+          "gloss": "a detailed bill",
+          "example": ""
+        },
+        {
+          "term": "an Explanation of Benefits (EOB)",
+          "gloss": "the insurer's statement",
+          "example": ""
+        },
+        {
+          "term": "appeal a decision",
+          "gloss": "officially ask them to change it",
+          "example": ""
+        },
+        {
+          "term": "a denied claim",
+          "gloss": "a claim they refused to pay",
+          "example": ""
+        },
+        {
+          "term": "travel insurance",
+          "gloss": "insurance for trips abroad",
+          "example": ""
+        },
+        {
+          "term": "emergency cover",
+          "gloss": "protection for urgent medical care",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Complex noun phrases",
+      "body": "Scientific and formal English packs a lot of information into noun phrases.\n\n**Before the noun (pre-modifiers):** a highly contagious respiratory virus · the first approved gene-editing treatment · a rapidly growing, largely preventable problem\n\n**Compound adjectives:** a life-threatening condition · a two-hour wait · evidence-based medicine · a long-awaited breakthrough\n\n**After the noun (post-modifiers):**\n- prepositional phrase: a vaccine against measles\n- reduced relative clause: patients admitted in the last 24 hours · a study published in 2023\n- to-infinitive: the decision to edit human embryos\n- -ing: people living with diabetes\n\nWatch out: in English, noun modifiers go before the noun and are usually singular: a ten-year-old boy (not ten-years-old), a blood test (not a test of blood)."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "The… the… (comparative correlatives)",
+      "body": "The earlier you treat it, the better the outcome.\n\nThe more people are vaccinated, the less the virus can spread.\n\nThe longer you wait, the harder it becomes.\n\n**Short fixed phrases:** The sooner, the better. · The more, the merrier."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Scientific words",
+      "body": "Many scientific words exist in Spanish — but with different sounds or stress:\nvirus /ˈvaɪrəs/ (\"VAI-rus\") · vaccine /ˈvæksiːn/ · bacteria /bækˈtɪəriə/ · genome /ˈdʒiːnəʊm/ · chromosome /ˈkrəʊməsəʊm/ · antibody /ˈæntibɒdi/ · immunity /ɪˈmjuːnəti/.\n\nStress shifts in word families: MOLecule → moLECular · SCIence → scienTIfic · ANalyse → aNALysis · Epidemic → epiDEMic (stress on DEM)."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Combine into one complex noun phrase.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a virus — it's contagious — it spreads through the air",
+          "answers": [
+            "a contagious airborne virus"
+          ],
+          "options": [],
+          "model": "a contagious airborne virus"
+        },
+        {
+          "n": 2,
+          "prompt": "a trial — it lasted two years — it involved 30,000 volunteers",
+          "answers": [
+            "a two-year trial involving 30,000 volunteers"
+          ],
+          "options": [],
+          "model": "a two-year trial involving 30,000 volunteers"
+        },
+        {
+          "n": 3,
+          "prompt": "a condition — it's rare — it can threaten your life",
+          "answers": [
+            "a rare, life-threatening condition"
+          ],
+          "options": [],
+          "model": "a rare, life-threatening condition"
+        },
+        {
+          "n": 4,
+          "prompt": "a study — it was published in 2023 — it was about sleep and memory",
+          "answers": [
+            "a study on sleep and memory published in 2023"
+          ],
+          "options": [],
+          "model": "a study on sleep and memory published in 2023"
+        },
+        {
+          "n": 5,
+          "prompt": "a girl — she's seven — she has an inherited disorder",
+          "answers": [
+            "a seven-year-old girl with an inherited disorder"
+          ],
+          "options": [],
+          "model": "a seven-year-old girl with an inherited disorder"
+        },
+        {
+          "n": 6,
+          "prompt": "a decision — they decided to approve the vaccine — it was controversial",
+          "answers": [
+            "the controversial decision to approve the vaccine"
+          ],
+          "options": [],
+          "model": "the controversial decision to approve the vaccine"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Rewrite with \"the… the…\".",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If you wait longer, the treatment becomes more difficult.",
+          "answers": [
+            "The longer you wait, the more difficult the treatment becomes."
+          ],
+          "options": [],
+          "model": "The longer you wait, the more difficult the treatment becomes."
+        },
+        {
+          "n": 2,
+          "prompt": "When more people wash their hands, fewer people get ill.",
+          "answers": [
+            "The more people wash their hands, the fewer people get ill."
+          ],
+          "options": [],
+          "model": "The more people wash their hands, the fewer people get ill."
+        },
+        {
+          "n": 3,
+          "prompt": "As the virus spreads faster, hospitals get busier.",
+          "answers": [
+            "The faster the virus spreads, the busier hospitals get."
+          ],
+          "options": [],
+          "model": "The faster the virus spreads, the busier hospitals get."
+        },
+        {
+          "n": 4,
+          "prompt": "If you sleep less, your immune system gets weaker.",
+          "answers": [
+            "The less you sleep, the weaker your immune system gets."
+          ],
+          "options": [],
+          "model": "The less you sleep, the weaker your immune system gets."
+        },
+        {
+          "n": 5,
+          "prompt": "If you start early, it's better.",
+          "answers": [
+            "The earlier you start, the better."
+          ],
+          "options": [],
+          "model": "The earlier you start, the better."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with a word from the box.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The ___ began in a small village and spread quickly.",
+          "answers": [
+            "outbreak"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Many infected people were ___, so they didn't know they were ill.",
+          "answers": [
+            "asymptomatic"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Half the volunteers were given a ___ — a pill with no active ingredient.",
+          "answers": [
+            "placebo"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Only trust studies that have been ___.",
+          "answers": [
+            "peer-reviewed"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "CRISPR was hailed as a scientific ___.",
+          "answers": [
+            "breakthrough"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Vaccinating most of the population can create ___ immunity.",
+          "answers": [
+            "herd"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "Measles is an ___ disease — it spreads through the air.",
+          "answers": [
+            "airborne"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "During the pandemic, ___ spread almost as fast as the virus.",
+          "answers": [
+            "misinformation"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 9,
+          "prompt": "The drug is still in a clinical ___.",
+          "answers": [
+            "trial"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 10,
+          "prompt": "If you're not sure about the diagnosis, get a ___.",
+          "answers": [
+            "second opinion"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto",
+      "bank": [
+        "outbreak",
+        "asymptomatic",
+        "placebo",
+        "peer-reviewed",
+        "breakthrough",
+        "herd",
+        "airborne",
+        "misinformation",
+        "trial",
+        "second opinion"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "US health insurance: match the terms with their meanings.",
+      "kind": "match",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "deductible",
+          "answers": [
+            "the amount you pay each year before your insurance starts paying"
+          ],
+          "options": [
+            "a fixed amount you pay for each visit or prescription",
+            "the insurer's approval before certain treatments",
+            "the amount you pay each year before your insurance starts paying",
+            "a statement showing what was billed, what the insurer paid and what you owe",
+            "a doctor or hospital without a contract with your insurer"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "co-pay",
+          "answers": [
+            "a fixed amount you pay for each visit or prescription"
+          ],
+          "options": [
+            "a fixed amount you pay for each visit or prescription",
+            "the insurer's approval before certain treatments",
+            "the amount you pay each year before your insurance starts paying",
+            "a statement showing what was billed, what the insurer paid and what you owe",
+            "a doctor or hospital without a contract with your insurer"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "out-of-network",
+          "answers": [
+            "a doctor or hospital without a contract with your insurer"
+          ],
+          "options": [
+            "a fixed amount you pay for each visit or prescription",
+            "the insurer's approval before certain treatments",
+            "the amount you pay each year before your insurance starts paying",
+            "a statement showing what was billed, what the insurer paid and what you owe",
+            "a doctor or hospital without a contract with your insurer"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "pre-authorisation",
+          "answers": [
+            "the insurer's approval before certain treatments"
+          ],
+          "options": [
+            "a fixed amount you pay for each visit or prescription",
+            "the insurer's approval before certain treatments",
+            "the amount you pay each year before your insurance starts paying",
+            "a statement showing what was billed, what the insurer paid and what you owe",
+            "a doctor or hospital without a contract with your insurer"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Explanation of Benefits (EOB)",
+          "answers": [
+            "a statement showing what was billed, what the insurer paid and what you owe"
+          ],
+          "options": [
+            "a fixed amount you pay for each visit or prescription",
+            "the insurer's approval before certain treatments",
+            "the amount you pay each year before your insurance starts paying",
+            "a statement showing what was billed, what the insurer paid and what you owe",
+            "a doctor or hospital without a contract with your insurer"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–8 words).",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If you leave it longer, it will be harder to treat. LONGER → ___ it will be to treat.",
+          "answers": [
+            "The longer you leave it, the harder"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "The virus is extremely contagious and spreads through the air. HIGHLY → It's ___ virus.",
+          "answers": [
+            "a highly contagious airborne"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The trial lasted three years and involved 5,000 patients. THREE-YEAR → The ___ 5,000 patients.",
+          "answers": [
+            "three-year trial involved"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "They let him go home from the hospital the next day. DISCHARGED → He ___ the next day.",
+          "answers": [
+            "was discharged from hospital"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "She asked another doctor to look at her case. OPINION → She ___ on her case.",
+          "answers": [
+            "got a second opinion",
+            "asked for a second opinion"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Most people considered the treatment a huge advance. BREAKTHROUGH → The treatment ___ by most people.",
+          "answers": [
+            "was considered a huge breakthrough"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Editing Life",
+      "audio": null,
+      "body": "In 2012, two scientists working on opposite sides of the Atlantic published a paper that would transform biology. Jennifer Doudna, an American biochemist, and Emmanuelle Charpentier, a French microbiologist, showed that a system bacteria use to defend themselves against viruses could be turned into a remarkably precise tool for cutting DNA at a chosen location. The system, known as CRISPR-Cas9, was quickly nicknamed \"molecular scissors\". Eight years later, the two women shared the Nobel Prize in Chemistry — the first time two women had won a science Nobel together without a male co-laureate.\n\nWhat made CRISPR revolutionary was not that it allowed scientists to edit genes, which had been possible before, but that it made editing cheap, fast and relatively easy. A technique that had once required years of work and specialised expertise could now be performed in ordinary university laboratories in a matter of weeks. The more accessible the technology became, the more urgent the ethical questions it raised.\n\nThose questions became impossible to ignore in November 2018, when a Chinese researcher named He Jiankui revealed — and then presented at an international summit in Hong Kong — that he had edited the genes of human embryos, resulting in the birth of twin girls. His stated aim was to make them resistant to HIV by disabling a gene that the virus uses to enter cells. The reaction from the scientific community was almost unanimous condemnation. The work had been carried out in secret, the medical justification was weak, the consent process was questionable, and nobody could predict the long-term effects on the children — or on their descendants, since changes made to embryos can be passed on to future generations. A Chinese court later sentenced He to three years in prison.\n\nThe case highlighted a distinction that is central to the ethics of gene editing. Somatic editing alters the cells of a single patient, and its effects die with that patient. Germline editing alters eggs, sperm or embryos, and its effects are inherited. Most scientists and regulators are cautiously open to the first and deeply wary of the second, not least because of the fear that therapies designed to cure disease could one day be used to \"enhance\" children — selecting for height, intelligence or appearance.\n\nMeanwhile, somatic therapies have advanced rapidly. In late 2023, regulators in the United Kingdom and then in the United States approved the first medicine based on CRISPR: a treatment for sickle cell disease, a painful and life-shortening inherited blood disorder that disproportionately affects people of African descent. The therapy involves removing a patient's own blood stem cells, editing them in a laboratory and returning them to the body, where they begin producing a healthier form of haemoglobin. For many patients in the early trials, the agonising crises that had dominated their lives disappeared. In 2025, doctors in Philadelphia went further, reporting that they had designed a personalised gene-editing treatment for a single baby born with a rare and often fatal metabolic disease.\n\nSuch successes raise a different kind of ethical problem: access. The sickle cell treatment carries a list price in the United States of over two million dollars per patient, and the process is long and demanding, requiring specialised hospitals and weeks of preparation. The disease, however, is most common in parts of sub-Saharan Africa, India and the Middle East, where few patients could hope to receive such a treatment in the foreseeable future. A medical breakthrough that only the wealthiest health systems can afford risks widening the very inequalities that medicine is supposed to reduce.\n\nNone of this suggests that the technology should be abandoned. On the contrary, the potential benefits — for inherited diseases, cancer and perhaps one day for common conditions such as heart disease — are enormous. But CRISPR is a reminder that scientific progress rarely arrives with instructions attached. The question is no longer whether we can rewrite parts of the human genome, but who should decide when, how and for whom we do so.",
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "grading": "teacher",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Where does CRISPR come from originally?",
+            "answers": [],
+            "options": [],
+            "model": "From a defence system that bacteria use against viruses."
+          },
+          {
+            "n": 2,
+            "prompt": "What made CRISPR revolutionary?",
+            "answers": [],
+            "options": [],
+            "model": "It made gene editing cheap, fast and relatively easy."
+          },
+          {
+            "n": 3,
+            "prompt": "Give three reasons why scientists condemned He Jiankui's experiment.",
+            "answers": [],
+            "options": [],
+            "model": "It was secret, medically unjustified, consent was questionable, and the long-term and inherited effects were unknown."
+          },
+          {
+            "n": 4,
+            "prompt": "Explain the difference between somatic and germline editing.",
+            "answers": [],
+            "options": [],
+            "model": "Somatic editing changes one patient's cells and isn't inherited; germline editing changes eggs, sperm or embryos and is passed on."
+          },
+          {
+            "n": 5,
+            "prompt": "How does the sickle cell treatment work?",
+            "answers": [],
+            "options": [],
+            "model": "The patient's own blood stem cells are removed, edited in a lab and returned, so they produce healthier haemoglobin."
+          },
+          {
+            "n": 6,
+            "prompt": "What \"different kind of ethical problem\" does the writer raise?",
+            "answers": [],
+            "options": [],
+            "model": "Access: the treatment is extremely expensive and unavailable where the disease is most common."
+          },
+          {
+            "n": 7,
+            "prompt": "Find three complex noun phrases in paragraph 5.",
+            "answers": [],
+            "options": [],
+            "model": "\"a painful and life-shortening inherited blood disorder\"; \"the first medicine based on CRISPR\"; \"a personalised gene-editing treatment\"."
+          },
+          {
+            "n": 8,
+            "prompt": "What is the writer's overall position?",
+            "answers": [],
+            "options": [],
+            "model": "Supportive of the technology, but concerned about ethics, regulation and fair access."
+          }
+        ]
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Bill Gates · The next outbreak? We're not ready (TED)",
+      "body": "In 2015 — five years before COVID-19 — Bill Gates warned that the world was not prepared for a pandemic. About 8 min. Watch it as a \"time capsule\".\n\n**Before you watch**\n- Who, if anyone, predicted the COVID-19 pandemic?\n- What did your country do well and badly in 2020?\n\n**While you watch**\n- What did people fear most when he was a child?\n- What does he think is the biggest risk now?\n- What did the Ebola epidemic of 2014 show about the world's preparation?\n- List the solutions he proposes.\n\n**Explain it in your own words**\n1. Explain his argument in 90 seconds.\n2. With hindsight, what did he get right? Was anything missing?\n3. Use three \"the… the…\" sentences to summarise his message."
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · Contagion (2011) · explaining \"R-naught\"",
+      "body": "A new virus spreads around the world in days. Scientists and public-health officials race to understand it, while fear and misinformation spread even faster. Watch the scene where an epidemiologist explains \"R-naught\" to local officials (about 3 min). Remember: the film was released in 2011.\n\n**Before you watch**\n- What do you remember about the first weeks of the COVID-19 pandemic?\n\n**While you watch**\n- What is \"R-naught\", according to the scene?\n- How do the officials react to the information?\n\n**Explain it in your own words**\n1. Explain R-naught (R0) to someone who knows nothing about science, with an example.\n2. Which parts of the film seem predictive now? Which are different from what really happened?\n3. Connect the film with Bill Gates' talk."
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- What did the COVID-19 pandemic change in your life permanently?\n- Should parents be allowed to edit their children's genes to prevent disease? To make them taller or smarter?\n- Who should get very expensive new treatments first?\n- How can you tell good science from misinformation online?\n- Would you take part in a clinical trial? Why (not)?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "A broken wrist in Miami",
+      "setting": "Valeria is visiting Miami. She falls off a rental bike and hurts her wrist. She goes to the emergency room. Three weeks later, she calls her travel insurance company about the bill.",
+      "lines": [
+        {
+          "speaker": "Jasmine",
+          "text": "Hi there, I'm Jasmine, the triage nurse. What brings you in today?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I fell off a bike about an hour ago and landed on my wrist. It's really swollen, and I can't move it without a sharp pain."
+        },
+        {
+          "speaker": "Jasmine",
+          "text": "OK. On a scale of one to ten, how bad is the pain?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "About an eight when I move it — maybe a five when it's still."
+        },
+        {
+          "speaker": "Jasmine",
+          "text": "Did you hit your head or lose consciousness at any point?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No, I was wearing a helmet, and I remember everything."
+        },
+        {
+          "speaker": "Jasmine",
+          "text": "Good. Any allergies or medical conditions? Are you taking any medication?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'm allergic to penicillin. No other conditions, and no medication."
+        },
+        {
+          "speaker": "Jasmine",
+          "text": "Thanks. We'll get you an X-ray to rule out a fracture. Are you a resident, or visiting?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Visiting — I live in Canada. I've got travel insurance through my employer. Here's the card."
+        },
+        {
+          "speaker": "Jasmine",
+          "text": "Perfect. Please sign this consent form for treatment, and this one, which allows us to bill your insurer. The wait to see a doctor is about two hours, I'm afraid."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Is there anything I can take for the pain in the meantime?"
+        },
+        {
+          "speaker": "Jasmine",
+          "text": "I'll ask the doctor to authorise something. Keep your arm raised — it'll help with the swelling."
+        },
+        {
+          "note": "Three weeks later, on the phone…"
+        },
+        {
+          "speaker": "Owen",
+          "text": "Northstar Travel Insurance, Owen speaking."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi, Owen. I'm calling about a claim. I've received a bill for $4,800 from a hospital in Miami, and your Explanation of Benefits says only $1,900 was covered."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Let me pull up your file… I see. The X-ray and the emergency visit were covered, but the specialist consultation was denied because it wasn't pre-authorised."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "With respect, it was part of an emergency. My policy says that emergency treatment doesn't require pre-authorisation."
+        },
+        {
+          "speaker": "Owen",
+          "text": "That's right — but the orthopaedic consultation took place the following day, so it was classified as follow-up care."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "The ER doctor told me the bone had to be set within 24 hours, or it might not heal properly. That's written in my discharge summary."
+        },
+        {
+          "speaker": "Owen",
+          "text": "In that case, you can appeal the decision. If you send us the discharge summary and a letter from the doctor, we'll review it."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. What's the deadline for the appeal? And could you add a note to my file saying that I've called?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "Sixty days from the date on the EOB. And yes, I've added a note. Your reference is NS-20931."
+        }
+      ],
+      "notice": "How Valeria describes her injury precisely (what happened, the pain scale, what makes it worse), gives her medical history, and later disputes the bill with facts, quotes her policy, refers to evidence (the discharge summary) and asks about the appeal process and the deadline.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · Hospitals and health insurance",
+      "body": "**At A&E / the ER**\n- I fell and landed on my wrist.\n- I think it might be broken / sprained.\n- I've cut myself badly — it won't stop bleeding.\n- How long is the wait?\n\n**Medical history**\n- I'm allergic to… / I have asthma / diabetes.\n- I'm not taking any medication.\n- I had knee surgery two years ago.\n\n**Understanding the doctor**\n- What exactly does the scan show?\n- What are the options, and what are the risks?\n- Is surgery absolutely necessary?\n- What should I look out for when I get home?\n\n**Consent & discharge**\n- What am I signing, exactly?\n- Could you explain that in simpler terms?\n- When can I go home?\n- Will I need a follow-up appointment?\n\n**Insurance**\n- Is this covered by my insurance?\n- Do I need pre-authorisation for this?\n- Could I have an itemised bill?\n- I'd like to appeal the decision.\n\n**Disputing a bill**\n- I've been charged for a service I didn't receive.\n- With respect, it was an emergency.\n- According to my policy, …\n- What's the deadline, and which documents do you need?"
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "In the ER",
+      "situation": "You're on holiday in Orlando. You cut your hand badly on a broken glass. You go to the ER.",
+      "you": "The patient.",
+      "goals": [
+        "Explain what happened and describe your symptoms precisely.",
+        "Give your medical history and your insurance details.",
+        "Understand the treatment, the consent form and the discharge instructions."
+      ],
+      "moves": [
+        "I cut my hand on…",
+        "It's still bleeding",
+        "I'm not sure when my last tetanus shot was",
+        "Could you explain that in simpler terms?",
+        "What am I signing, exactly?",
+        "So, just to confirm…"
+      ],
+      "swap": "Now you're the nurse. Your teacher is a patient who plays down his symptoms (\"It's just a scratch!\").",
+      "secret": {
+        "them": "Your role: A triage nurse, then a doctor. Efficient; uses medical terms (sutures, tetanus shot, sterile dressing, follow-up).",
+        "twists": [
+          "\"When was your last tetanus shot?\" She doesn't know.",
+          "The doctor gives fast discharge instructions full of jargon: \"Keep the dressing dry, sutures out in 7 to 10 days, watch for signs of infection.\" She must check she understands.",
+          "Ask her to sign a \"financial responsibility\" form she doesn't understand."
+        ],
+        "check": [
+          "Describe the injury clearly and give her medical history.",
+          "Ask for jargon to be explained, and repeat the instructions back.",
+          "Ask what she's signing before she signs."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "Disputing a medical bill",
+      "situation": "After your ER visit, you receive a bill for $3,200. Your travel insurance has paid only part of it. One item — \"Level 5 emergency visit\" — looks wrong: your visit was short and simple.",
+      "you": "The patient, calling the hospital's billing department.",
+      "goals": [
+        "Ask for an itemised bill and an explanation of each charge.",
+        "Challenge the charge you think is wrong.",
+        "Negotiate a discount or a payment plan for the remaining balance."
+      ],
+      "moves": [
+        "Could I have an itemised bill?",
+        "What exactly does this charge refer to?",
+        "With respect, that doesn't seem right",
+        "Could you review it?",
+        "Is there a discount for paying in full?",
+        "Could we set up a payment plan?"
+      ],
+      "swap": "",
+      "secret": {
+        "them": "Your role: A billing clerk: polite but bureaucratic; uses codes and jargon.",
+        "twists": [
+          "\"Level 5 depends on the complexity of the case, not on the time.\"",
+          "Mention (only if she asks) that there's a 20% discount if she pays in full within ten days."
+        ],
+        "check": [
+          "Ask for the itemised bill and clarify each charge.",
+          "Challenge politely, with facts.",
+          "Negotiate options: a review, a discount or a payment plan."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Explain it like I'm five",
+      "body": "Choose a scientific or medical topic you're curious about: how vaccines work, what CRISPR is, why antibiotics don't work against viruses, what a clinical trial is…\n\n1. Read an article or watch a video about it in English — from a reliable source (a university, the NHS, the WHO, a science magazine).\n2. Prepare a 2-minute explanation for a child (or a very curious grandmother).\n3. Your teacher plays the child and asks \"But why?\" at least five times.\n\n**Deliverable:** A 2-minute explanation + your source."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Appeal letter to an insurance company (250–300 words)",
+      "body": "Your insurer has refused to pay part of a medical bill. Write a formal appeal: identify the decision, summarise the facts, explain why the decision is wrong (quote your policy), list the documents you enclose and say what you expect.",
+      "model": "Subject: Appeal against partial denial of claim NS-20931\n\nDear Claims Review Team,\n\nI am writing to appeal against your decision, set out in the Explanation of Benefits dated 12 June, to deny coverage for the orthopaedic consultation I received at Bayview Medical Center, Miami, on 15 May. On 14 May, while visiting Miami, I attended the emergency department following a cycling accident. An X-ray confirmed a displaced fracture of my right wrist. The emergency physician referred me to an orthopaedic specialist for the following morning, stating in my discharge summary that the fracture needed to be treated within 24 hours to avoid long-term complications. Your decision appears to be based on the classification of this consultation as \"follow-up care\" requiring pre-authorisation. However, I would respectfully point out that Section 4.2 of my policy states that emergency treatment, including treatment immediately related to it, does not require prior approval. The consultation was not routine follow-up but an essential, time-sensitive part of the emergency treatment, as confirmed in the attached letter from the treating surgeon. I would therefore be grateful if you would reconsider your decision and cover the outstanding amount of $2,900.\n\nPlease find enclosed: the discharge summary from the emergency department; a letter from the orthopaedic surgeon; and the itemised hospital bill and the Explanation of Benefits. Should you require any further information, please do not hesitate to contact me. I look forward to receiving your decision within the 30-day period specified in your appeals procedure.\n\nYours faithfully,\n\nValeria Ríos"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- The emergency department: A&E (UK) / the ER (US) / Emergency (Canada).\n- Hospitals admit you and discharge you.\n- A wound is closed with stitches; a broken bone goes in a cast; a temporary support is a splint.\n- Scans and tests: a CT scan, an MRI (scan), a blood test.\n- Virus is pronounced /ˈvaɪrəs/ (\"VAI-rus\"), never \"BEE-roos\"!\n- They operated on him (not operated him)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Bill Gates the next outbreak we're not ready TED",
+          "note": "The talk from Session B, to shadow at home."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Jennifer Doudna how CRISPR lets us edit our DNA TED",
+          "note": "The co-inventor of CRISPR explains the technology and its ethics."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Kurzgesagt CRISPR genetic engineering",
+          "note": "Beautifully animated science explainers in clear English."
+        },
+        {
+          "kind": "series",
+          "title": "The Pitt (season 1)",
+          "note": "A realistic medical drama in \"real time\": each episode is one hour of a shift in a busy Pittsburgh ER."
+        },
+        {
+          "kind": "book",
+          "title": "Walter Isaacson, The Code Breaker (2021)",
+          "note": "The story of Jennifer Doudna and the CRISPR revolution."
+        },
+        {
+          "kind": "web",
+          "title": "World Health Organization · Fact sheets",
+          "url": null,
+          "note": "Clear, reliable information about diseases and health topics."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch Contagion (the whole film). Prepare a 2-minute comparison with COVID-19.",
+        "Shadowing: one minute of Bill Gates' talk.",
+        "Complete Explain it like I'm five and write the appeal letter.",
+        "Anki: 15 cards — especially complex noun phrases.",
+        "Read one science article in English this week (New Scientist, Scientific American, BBC Science)."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she packs information into precise noun phrases (a highly contagious respiratory virus; patients admitted in the last 24 hours) and uses the more…, the more… naturally.\n\n**Watch before class (for you):** YouTube: “complex noun phrases academic English pre-modification post-modification”. How scientific English builds long noun phrases.\n\n**Before Saturday**\n- ☐ Prepare 6 starting nouns for the \"longest noun phrase\" game: virus, test, study, patient, treatment, wait.\n- ☐ Practise the scientific words yourself: virus (\"VAI-rus\"), vaccine, bacteria, genome.\n- ☐ Session C: your ER triage-nurse role, and a \"medical bill\" with errors (make one and mark it SAMPLE) for the phone dispute.\n\n### 1 · The language, for you\nNoun phrases are how formal and scientific English packs information.\n\n**Before the noun (pre-modifiers):**\n- adjectives: a highly contagious respiratory virus\n- nouns used as adjectives, always singular: a blood test\n- compound adjectives with hyphens, also singular: a two-hour wait, a ten-year-old boy\n\n**After the noun (post-modifiers):**\n- prepositional phrases: a vaccine against measles\n- reduced relatives: patients admitted in the last 24 hours\n- to-infinitives: the decision to edit embryos\n- -ing: people living with diabetes\n\n**THE Spanish difference:** Spanish puts the information after the noun with \"de\" (\"una prueba de sangre\"). English puts it before, and the head noun goes last: a blood test. That's where a test of blood ✗ comes from.\n\n**The…, the…** (a review of B2, Unit 12): The earlier you treat it, the better the outcome. Choose the right comparative: The longer you wait, the harder it gets (not the more you wait).\n\n**Pronunciation:** many scientific words exist in Spanish with different sounds or stress: virus /ˈvaɪrəs/, MOLecule → moLECular.\n\n**Why it \"sounds wrong\"**\n- A test of blood ✗ → a blood test.\n- A three-years-old boy ✗ → a three-year-old boy.\n- The more you wait, the more is difficult ✗ → The longer you wait, the harder it gets.\n- Bacterias ✗ → bacteria (already plural; the singular is bacterium).\n- Virus said \"bee-roos\" → /ˈvaɪrəs/.\n\n### 2 · How to teach it (Session A, step by step)\n1. **Build it live (5 min).** Start with a virus and add one piece at a time: a respiratory virus → a highly contagious respiratory virus → …first identified in 2019 → …that spreads through the air.\n2. **Noun phrases (30 min).** Board: 🇲🇽 una prueba de sangre → a blood test (the head noun goes LAST); a two-hour wait · a ten-year-old boy (singular, with hyphens); BEFORE: a highly contagious respiratory virus; AFTER: patients admitted in the last 24 hours · people living with diabetes; The longer you wait, the harder it gets.\n3. **The longest-noun-phrase game + Ex. 1.** You give a noun; she adds modifiers until she has the longest correct phrase possible.\n4. **Ex. 2 and the scientific words (15 min).**\n\n**Concept-check questions**\n- A blood test: which word is the main noun? → Test (the last one)\n- A two-hour wait: why hour and not hours? → Compound adjectives are singular\n- Patients admitted in the last 24 hours: who admitted them? → The hospital (passive meaning)\n- ¿A test of blood? → No: a blood test\n\n### 3 · Sessions B and C: what matters\nScience (Session B): she explains a study or a discovery in 90 seconds, using two or three complex noun phrases.\n\nIn the ER (Session C): consent, discharge instructions and medication. Disputing a medical bill: a phone call with numbers, codes and polite firmness. Your twists are on your card.\n\n### 4 · If she asks…\n- **How many nouns can go before a noun?** Two or three is fine (a blood sugar test). More sounds like a newspaper headline.\n- **Why is the last noun the important one?** In English, the head noun comes last: a test tube is a tube; a tube test would be a test.\n- **Is data singular or plural?** Both are used. The data shows is common in general English; the data show in academic writing.\n- **ER or A&E?** ER in the US; A&E (Accident and Emergency) in the UK.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Science news you've heard recently: what does she know, and what doesn't she know?"
+          },
+          {
+            "min": 20,
+            "activity": "Vocabulary",
+            "notes": "Medicine and science. Ex. 3."
+          },
+          {
+            "min": 30,
+            "activity": "Complex noun phrases",
+            "notes": "Explanation + Ex. 1. Game: you give a noun; she adds modifiers until she has the longest correct phrase possible."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 15,
+            "activity": "The… the…",
+            "notes": "Ex. 2 + pronunciation of scientific words."
+          },
+          {
+            "min": 20,
+            "activity": "Use of English",
+            "notes": "Ex. 4 (insurance) and Ex. 5."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up",
+            "notes": "She describes a disease using five complex noun phrases."
+          }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up 4/3/2",
+            "notes": "My COVID-19 story: 4, 3 and 2 minutes."
+          },
+          {
+            "min": 35,
+            "activity": "Reading",
+            "notes": "Editing Life: gist, questions and an ethical debate."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Watch & Explain · TED",
+            "notes": "Bill Gates (8 min) + an explanation using the… the…"
+          },
+          {
+            "min": 30,
+            "activity": "Watch & Explain · film",
+            "notes": "The Contagion scene + an explanation of R0 + the link with Gates."
+          },
+          {
+            "min": 15,
+            "activity": "Discussion",
+            "notes": "Discussion questions."
+          }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Injury and body vocabulary: you point, she describes."
+          },
+          {
+            "min": 15,
+            "activity": "Model dialogue",
+            "notes": "Read it aloud (two scenes), notice and the structure of the claim."
+          },
+          {
+            "min": 15,
+            "activity": "Useful language",
+            "notes": "Quick hospital and insurance situations."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 35,
+            "activity": "Role-plays",
+            "notes": "In the ER (with twists) + Disputing a medical bill (by phone)."
+          },
+          {
+            "min": 20,
+            "activity": "Real-world task",
+            "notes": "Explain it like I'm five: you play a child who asks lots of questions."
+          },
+          {
+            "min": 15,
+            "activity": "Feedback",
+            "notes": "3 things that worked + 3 upgrades. Plan the letter of appeal."
+          }
+        ]
+      }
+    ],
+    "notes": "**Explaining science is a C2 skill.** Being able to explain something complex in simple words (teach-back) is one of the best proofs of real understanding, in any language. If she can do it in English, she's at C2.\n\n**Healthcare systems.** The US system (insurance, networks, deductibles) is extremely complicated, even for Americans. The goal is to know the vocabulary and the right questions, not the details. Compare it with Mexico (IMSS, ISSSTE, private insurance) so that it makes sense.\n\n**Errors you will hear**\n- a test of blood → a blood test; a three-years-old boy → a three-year-old boy.\n- The more you wait, the more is difficult → The longer you wait, the more difficult it is.\n- virus pronounced \"BEE-roos\".\n- They operated him → They operated on him.\n\n**Online version.** Find a sample Explanation of Benefits online, share it on screen and decode it together.\n\n**Watch & Explain: what her explanation should include**\n\n*Bill Gates · The next outbreak? We're not ready (TED)* — in her own words, not copied phrases:\n- As a child, he says, the disaster people feared most was nuclear war; today, the greatest risk of global catastrophe is more likely to be a highly infectious virus than a war.\n- The 2014 Ebola epidemic in West Africa showed that the world had no system ready: no team of epidemiologists, no medical teams, no plan. It didn't become a global disaster partly because of luck (Ebola isn't airborne, and it didn't spread widely in cities).\n- Next time we may not be so lucky: a virus that spreads through the air, or that lets infected people feel well enough to travel, could spread around the world very quickly (as in the 1918 flu).\n- Solutions: strong health systems in poor countries, a medical reserve corps, cooperation with the military for logistics, \"germ games\" (simulations) like war games, and more research on vaccines and diagnostics.\n- Message: there's no need to panic, but we need to act now — preparation is relatively cheap compared with the potential damage.\n\n*Contagion (2011) · explaining \"R-naught\"* — in her own words, not copied phrases:\n- Dr Erin Mears (Kate Winslet), an epidemiologist from the US Centers for Disease Control (CDC), explains to local officials how quickly the new virus could spread.\n- R-naught (R0) is the basic reproduction number: the average number of people that one infected person infects. If it's above 1, the outbreak grows; the higher it is, the faster it spreads.\n- She also explains how the virus spreads through surfaces (\"fomites\", like door handles) and why touching your face matters; the officials worry about cost and panic.\n- The film shows quarantine, vaccine development, social distancing, panic buying and misinformation (a blogger promoting a fake cure) — many parallels with COVID-19. At the end, it reveals the virus's origin: from a bat, to a pig, to a chef, to the first patient.\n\n**Extra material for this unit**\n- VIDEO: search on YouTube “Bill Gates the next outbreak we're not ready TED” — the talk from Session B, to shadow at home.\n- VIDEO: search on YouTube “Jennifer Doudna how CRISPR lets us edit our DNA TED” — the co-inventor of CRISPR explains the technology and its ethics.\n- VIDEO: search on YouTube “Kurzgesagt CRISPR genetic engineering” — beautifully animated science explainers in clear English.\n- SERIES: The Pitt (season 1) — a realistic medical drama in \"real time\": each episode is one hour of a shift in a busy Pittsburgh ER.\n- READ: Walter Isaacson, The Code Breaker (2021) — the story of Jennifer Doudna and the CRISPR revolution.\n- WEB / APP: World Health Organization · Fact sheets — clear, reliable information about diseases and health topics."
+  }
+}

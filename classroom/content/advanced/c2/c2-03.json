@@ -1,0 +1,395 @@
+{
+  "id": "c2-03",
+  "course": "advanced",
+  "level": "C2",
+  "number": 3,
+  "title": "Nudge",
+  "subtitle": "Behavioural economics · Real life: negotiating a big purchase",
+  "language": "Hedging (tend to, appear to, it could be argued, arguably) · nominalisation (decide → decision-making)",
+  "vocabulary": "Decisions & cognitive biases · negotiating & contracts",
+  "realLife": "Buying a car · negotiating the price · cancelling a subscription",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Hedge claims precisely (tend to, appear to, it could be argued, arguably).",
+    "Use nominalisation to write in a more academic, concise style.",
+    "Recognise anchoring, decoys and other sales tactics — and resist them.",
+    "Negotiate the price of a big purchase and read the small print.",
+    "Cancel a subscription despite the retention offers."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": ["vocab-1", "vocab-2", "grammar-1", "grammar-2", "pron-1", "ex-1", "ex-2", "ex-3", "ex-4", "ex-5"]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": ["reading-1", "explain-1", "explain-2", "speaking-1"]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": ["dialogue-1", "text-1", "roleplay-1", "roleplay-2", "text-2", "writing-1", "tips-1", "media-1", "homework-1"]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Decisions & cognitive biases",
+      "items": [
+        { "term": "a cognitive bias · a heuristic", "gloss": "a systematic error · a mental shortcut", "example": "" },
+        { "term": "anchoring · an anchor", "gloss": "the first number influences our judgement", "example": "" },
+        { "term": "a decoy (option)", "gloss": "an option designed to make another look better", "example": "" },
+        { "term": "loss aversion", "gloss": "losses feel worse than equal gains feel good", "example": "" },
+        { "term": "the default (option) · opt in / opt out", "gloss": "what happens if you do nothing · choose to join / choose to leave", "example": "" },
+        { "term": "a nudge", "gloss": "a small design change that influences behaviour", "example": "" },
+        { "term": "choice architecture", "gloss": "the way options are presented", "example": "" },
+        { "term": "the sunk cost fallacy", "gloss": "continuing because you've already invested", "example": "" },
+        { "term": "status quo bias", "gloss": "preferring things to stay as they are", "example": "" },
+        { "term": "overconfidence", "gloss": "believing you are better (or more right) than you really are", "example": "" },
+        { "term": "a dark pattern", "gloss": "a design that tricks users", "example": "" },
+        { "term": "the zero-price effect", "gloss": "our irrational attraction to \"free\"", "example": "" }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Negotiating & contracts",
+      "items": [
+        { "term": "the sticker / list price", "gloss": "the official price", "example": "" },
+        { "term": "a trade-in", "gloss": "your old car as part of the payment", "example": "" },
+        { "term": "a down payment · financing · the APR", "gloss": "the money you pay at the start · paying with a loan · the yearly cost of the loan, in %", "example": "" },
+        { "term": "monthly payments over 48 months", "gloss": "paying a fixed amount every month for four years", "example": "" },
+        { "term": "add-ons / extras · an extended warranty", "gloss": "optional things they add to the price · protection for longer than the normal guarantee", "example": "" },
+        { "term": "the small print / fine print", "gloss": "the conditions in tiny letters that nobody reads", "example": "" },
+        { "term": "a hidden fee · a cancellation fee", "gloss": "a charge they don't tell you about · what you pay if you cancel", "example": "" },
+        { "term": "haggle · drive a hard bargain", "gloss": "negotiate the price · negotiate very firmly", "example": "" },
+        { "term": "meet someone halfway · split the difference", "gloss": "each side gives up part of what it wants · agree on the price in the middle", "example": "" },
+        { "term": "walk away · a deal-breaker", "gloss": "leave the negotiation · a condition that would make you say no", "example": "" },
+        { "term": "the \"out-the-door\" price", "gloss": "the final price, including taxes and fees", "example": "" },
+        { "term": "a retention offer · auto-renew", "gloss": "an offer to stop you leaving · renew automatically", "example": "" }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Hedging: being precise about how sure you are",
+      "body": "| Tool | Examples |\n|---|---|\n| verbs | tend to, appear to, seem to, suggest, indicate — People tend to overvalue what they already own. |\n| modals | may, might, could — Defaults may have a bigger effect than incentives. |\n| adverbs | arguably, apparently, presumably, possibly, largely, to some extent |\n| adjectives & nouns | it is likely / possible that…, there is evidence to suggest that…, a tendency to… |\n| impersonal phrases | It could be argued that… · It would appear that… · It is widely believed that… |\n| limiting phrases | in most cases, under certain conditions, as far as we know |\n\nDon't over-hedge: It might possibly perhaps be… ✗ — choose one hedge."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Nominalisation: from verbs to nouns",
+      "body": "Academic and professional English often turns verbs and adjectives into nouns — it's denser and more formal.\n\n| Verbal style | Nominalised style |\n|---|---|\n| People decide badly when they're tired. | Fatigue impairs decision-making. |\n| When companies changed the default, many more people enrolled. | A change in the default led to a significant increase in enrolment. |\n| Because prices rose, people bought less. | Rising prices led to a fall in consumption. |\n\nUseful verbs to connect nominalised ideas: lead to · result in · give rise to · be attributable to · account for.\n\n*Watch out:* too much nominalisation sounds heavy and bureaucratic. In speech, prefer verbs; in reports, combine both."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Compound nouns: stress on the first word",
+      "body": "In compound nouns, the first word is usually stressed: CAR dealer · DOWN payment · TRADE-in · PRICE tag · CREdit score · SMALL print · canCELlation fee.\n\nCompare: a green HOUSE (a house that's green) vs a GREENhouse (un invernadero); a black BIRD vs a BLACKbird (un mirlo)."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Hedge these statements, using the words in brackets.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "Defaults change behaviour. (tend)", "answers": ["Defaults tend to change behaviour."], "options": [], "model": "Defaults tend to change behaviour." },
+        { "n": 2, "prompt": "The decoy made the expensive option more popular. (appear)", "answers": ["The decoy appears to have made the expensive option more popular."], "options": [], "model": "The decoy appears to have made the expensive option more popular." },
+        { "n": 3, "prompt": "People are irrational. (to some extent)", "answers": ["People are, to some extent, irrational."], "options": [], "model": "People are, to some extent, irrational." },
+        { "n": 4, "prompt": "This explains the result. (could · partly)", "answers": ["This could partly explain the result."], "options": [], "model": "This could partly explain the result." },
+        { "n": 5, "prompt": "Free offers change how we perceive value. (evidence · suggest)", "answers": ["There is evidence to suggest that free offers change how we perceive value."], "options": [], "model": "There is evidence to suggest that free offers change how we perceive value." },
+        { "n": 6, "prompt": "Most customers never read the terms. (widely believed)", "answers": ["It is widely believed that most customers never read the terms."], "options": [], "model": "It is widely believed that most customers never read the terms." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Rewrite in a more formal style, using the noun in brackets.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "When the company changed the default, many more employees saved. (change)", "answers": ["A change in the default led to a significant increase in employee savings."], "options": [], "model": "A change in the default led to a significant increase in employee savings." },
+        { "n": 2, "prompt": "The price was high at first, so the discount seemed generous. (anchor)", "answers": ["The high initial price acted as an anchor, making the discount seem generous."], "options": [], "model": "The high initial price acted as an anchor, making the discount seem generous." },
+        { "n": 3, "prompt": "People are afraid of losing, so they don't switch providers. (fear)", "answers": ["Fear of loss prevents people from switching providers."], "options": [], "model": "Fear of loss prevents people from switching providers." },
+        { "n": 4, "prompt": "When people are tired, they decide worse. (fatigue)", "answers": ["Fatigue impairs decision-making."], "options": [], "model": "Fatigue impairs decision-making." },
+        { "n": 5, "prompt": "Customers complained a lot, so the company changed its policy. (complaints)", "answers": ["Numerous complaints from customers led to a change in policy."], "options": [], "model": "Numerous complaints from customers led to a change in policy." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Match each situation with the bias or effect.",
+      "kind": "match",
+      "items": [
+        { "n": 1, "prompt": "You keep watching a terrible film because you paid for the ticket.", "answers": ["the sunk cost fallacy"], "options": ["anchoring", "loss aversion", "the sunk cost fallacy", "the decoy effect", "the power of defaults"], "model": "" },
+        { "n": 2, "prompt": "A $2,000 TV next to a $5,000 one suddenly looks reasonable.", "answers": ["anchoring"], "options": ["anchoring", "loss aversion", "the sunk cost fallacy", "the decoy effect", "the power of defaults"], "model": "" },
+        { "n": 3, "prompt": "Most employees stay with the pension plan their company chooses for them.", "answers": ["the power of defaults"], "options": ["anchoring", "loss aversion", "the sunk cost fallacy", "the decoy effect", "the power of defaults"], "model": "" },
+        { "n": 4, "prompt": "Losing $50 feels worse than finding $50 feels good.", "answers": ["loss aversion"], "options": ["anchoring", "loss aversion", "the sunk cost fallacy", "the decoy effect", "the power of defaults"], "model": "" },
+        { "n": 5, "prompt": "A medium popcorn at $6.50 makes the large one at $7 look like a bargain.", "answers": ["the decoy effect"], "options": ["anchoring", "loss aversion", "the sunk cost fallacy", "the decoy effect", "the power of defaults"], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with a word or phrase from the box.",
+      "bank": ["haggle", "down payment", "trade-in", "small print", "halfway", "walk away", "deal-breaker", "add-ons", "auto-renew", "retention"],
+      "kind": "gap",
+      "items": [
+        { "n": 1, "prompt": "In some countries, it's normal to ___ at markets.", "answers": ["haggle"], "options": [], "model": "" },
+        { "n": 2, "prompt": "They want a 20% ___ and the rest in monthly payments.", "answers": ["down payment"], "options": [], "model": "" },
+        { "n": 3, "prompt": "They offered me $3,000 for my old car as a ___ .", "answers": ["trade-in"], "options": [], "model": "" },
+        { "n": 4, "prompt": "Always read the ___ before you sign anything.", "answers": ["small print"], "options": [], "model": "" },
+        { "n": 5, "prompt": "You want $500, I'm offering $300 — shall we meet ___ at $400?", "answers": ["halfway"], "options": [], "model": "" },
+        { "n": 6, "prompt": "If they don't drop the price, be ready to ___ .", "answers": ["walk away"], "options": [], "model": "" },
+        { "n": 7, "prompt": "No warranty? For me, that's a ___ .", "answers": ["deal-breaker"], "options": [], "model": "" },
+        { "n": 8, "prompt": "The salesman tried to sell me ___ like floor mats and paint protection.", "answers": ["add-ons"], "options": [], "model": "" },
+        { "n": 9, "prompt": "Make sure the subscription doesn't ___ automatically.", "answers": ["auto-renew"], "options": [], "model": "" },
+        { "n": 10, "prompt": "When I tried to cancel, they made me a ___ offer: three months at half price.", "answers": ["retention"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–8 words).",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        { "n": 1, "prompt": "People generally overestimate their own abilities. TENDENCY → People ___ their own abilities.", "answers": ["have a tendency to overestimate"], "options": [], "model": "" },
+        { "n": 2, "prompt": "It seems that the new policy has failed. APPEAR → The new policy ___ .", "answers": ["would appear to have failed"], "options": [], "model": "" },
+        { "n": 3, "prompt": "Because prices rose, sales fell sharply. LED → Rising ___ in sales.", "answers": ["prices led to a sharp fall"], "options": [], "model": "" },
+        { "n": 4, "prompt": "We agreed on a price halfway between our two offers. DIFFERENCE → We agreed ___ .", "answers": ["to split the difference"], "options": [], "model": "" },
+        { "n": 5, "prompt": "If there's no warranty, I won't buy the car. DEAL → For me, the lack of a warranty ___ .", "answers": ["would be a deal-breaker"], "options": [], "model": "" },
+        { "n": 6, "prompt": "Many people believe that defaults are the most powerful nudge. WIDELY → It ___ defaults are the most powerful nudge.", "answers": ["is widely believed that"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Choice Architects",
+      "body": "For most of the twentieth century, economists built their models around a convenient fiction: the rational consumer. This imaginary person had clear preferences, weighed up all the relevant information and always chose the option that best served their interests. Real people, as anyone who has ever bought an unnecessary gym membership can testify, are rather different.\n\nThe challenge to the rational model came largely from two Israeli psychologists, Daniel Kahneman and Amos Tversky. In a series of ingenious experiments from the 1970s onwards, they demonstrated that human judgement relies on mental shortcuts which are usually useful but systematically misleading. In one famous study, participants spun a wheel of fortune that had been rigged to stop at either 10 or 65, and were then asked to estimate the percentage of African countries in the United Nations. Those who had seen the higher number gave substantially higher estimates, even though the number was obviously irrelevant. The phenomenon, known as anchoring, helps to explain why a car's sticker price, a \"recommended retail price\" or a salary figure mentioned early in a negotiation can exert such a powerful pull.\n\nKahneman, who was awarded the Nobel Prize in economics in 2002 — Tversky had died in 1996 — later popularised the idea that we have two modes of thinking: a fast, intuitive system that operates effortlessly, and a slow, deliberate one that is capable of careful reasoning but is lazy and easily tired. Most of our decisions, he argued, are made by the first system, with the second merely signing them off.\n\nIf our decisions can be predictably influenced, the question is no longer whether they will be shaped, but by whom and to what end. In their 2008 book Nudge, the economist Richard Thaler and the legal scholar Cass Sunstein argued that governments and organisations inevitably act as \"choice architects\", and that they should design choices in ways that help people while leaving them free to choose otherwise. The most powerful tool, they suggested, is the default. Countries in which citizens are automatically registered as organ donors unless they opt out tend to have dramatically higher rates of consent than countries in which people must actively opt in. When the United Kingdom began automatically enrolling employees in workplace pension schemes from 2012, participation rose sharply, even though anyone could leave by filling in a simple form. Thaler received the Nobel Prize in 2017, partly in recognition of this work.\n\nThe same insights, however, can be put to less benevolent use. The designer Harry Brignull coined the term \"dark patterns\" for interfaces designed to trick users: pre-ticked boxes, countdown timers that reset when you reload the page, and subscriptions that take one click to start but a maze of menus, phone calls and \"Are you sure?\" screens to cancel. Regulators have begun to respond. The European Union's Digital Services Act prohibits online platforms from using deceptive designs of this kind, and in the United States a federal rule requiring cancellation to be as simple as signing up was adopted in 2024, only to be struck down by a court the following year — a sign of how contested the issue remains.\n\nNor is the science of nudging as settled as its early enthusiasts implied. Some celebrated findings have proved difficult to replicate, and a 2022 re-analysis of a large body of nudge studies suggested that, once the tendency of journals to publish only positive results was taken into account, the average effect of many interventions may be considerably smaller than first reported. Critics on both the left and the right have also questioned whether governments should be in the business of steering citizens' behaviour at all, however gently.\n\nWhat remains beyond dispute is the central insight: the context in which a choice is presented is never neutral. For a consumer facing a car salesman, a \"limited-time\" offer or a retention call, the most useful defence may be the simplest one. Slow down, ask what the first number was designed to do, and remember that the most important option on the table is frequently the one nobody mentions: walking away.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "items": [
+          { "n": 1, "prompt": "What was the \"convenient fiction\" of traditional economics?", "answers": [], "options": [], "model": "The perfectly rational consumer who always chooses what's best for them." },
+          { "n": 2, "prompt": "Describe the wheel-of-fortune experiment and explain what it shows.", "answers": [], "options": [], "model": "An irrelevant number from a rigged wheel influenced people's estimates: anchoring." },
+          { "n": 3, "prompt": "Explain Kahneman's two systems of thinking.", "answers": [], "options": [], "model": "A fast, intuitive, effortless system and a slow, deliberate, lazy one; the fast one makes most decisions." },
+          { "n": 4, "prompt": "What is a \"choice architect\"? Give an example.", "answers": [], "options": [], "model": "Anyone who designs how choices are presented — e.g. a government choosing the default for organ donation." },
+          { "n": 5, "prompt": "Why are defaults so powerful? Use the examples in the text.", "answers": [], "options": [], "model": "People tend to stick with the default: organ donation consent and UK pension enrolment rose dramatically." },
+          { "n": 6, "prompt": "What are \"dark patterns\"? Give two examples.", "answers": [], "options": [], "model": "Designs that trick users: pre-ticked boxes, fake countdowns, subscriptions that are hard to cancel." },
+          { "n": 7, "prompt": "Why might nudges be less effective than first thought?", "answers": [], "options": [], "model": "Some findings didn't replicate, and publication bias exaggerated the average effect." },
+          { "n": 8, "prompt": "What practical advice does the writer give?", "answers": [], "options": [], "model": "Slow down, question the anchor, and remember you can walk away." },
+          { "n": 9, "prompt": "Find three examples of hedging in paragraphs 6 and 7.", "answers": [], "options": [], "model": "\"suggested\", \"may be considerably smaller\", \"may be the simplest\", \"frequently\"" }
+        ],
+        "grading": "teacher"
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Dan Ariely · Are we in control of our own decisions? (TED)",
+      "body": "A behavioural economist uses optical illusions, organ donation forms and a magazine subscription to show how easily our decisions are influenced. About 17 min.\n\n**Before you watch**\n- Do you think you make most of your decisions rationally?\n- Have you ever chosen something just because it was the \"middle\" option?\n\n**While you watch**\n- Why does he begin with visual illusions?\n- What does the organ donation example show?\n- Note the three subscription options of The Economist — and what happened when one was removed.\n\n**Explain it in your own words**\n1. Explain the decoy effect using the Economist example, as if to a friend.\n2. Explain the organ donation example and what it says about \"our\" decisions.\n3. How could you use (or resist) these ideas in a real negotiation?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · Margin Call (2011) · \"Speak as you might to a young child\"",
+      "body": "One night in 2008, a junior analyst at a Wall Street bank discovers that the firm's risky assets could destroy it. At 2 a.m., the CEO arrives and asks for an explanation \"in plain English\". Watch the meeting scene (about 5 min) — and the whole film if you can.\n\n**Before you watch**\n- Have you ever pretended to understand something you didn't?\n\n**While you watch**\n- How does the CEO ask to have the problem explained? Why?\n- What does he decide at the end of the scene — and what's the moral problem?\n\n**Explain it in your own words**\n1. Explain the bank's problem in plain English, as the young analyst does.\n2. Which biases or tactics from this unit can you see in the film?\n3. The CEO says there are three ways to succeed in his business. What are they, and which does he choose?"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- Which of the biases in this unit do you recognise in yourself?\n- Should governments \"nudge\" citizens, for example with organ donation defaults? Where's the line?\n- Have you ever been trapped by a subscription? How did you get out?\n- Where is haggling acceptable in Mexico, and where isn't it?\n- Is marketing a form of manipulation?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "At the car dealership",
+      "setting": "Valeria wants to buy a second-hand car in Toronto. She has done her research: similar cars sell for about $19,000. She's at a dealership with Rick, a salesman.",
+      "lines": [
+        { "speaker": "Rick", "text": "So, what do you think? Beautiful car, low mileage, one owner. The sticker price is $23,900." },
+        { "speaker": "Valeria", "text": "It's a lovely car. I'll be honest, though — I've done quite a bit of research, and similar models with this mileage are going for around nineteen thousand." },
+        { "speaker": "Rick", "text": "Well, those cars probably haven't had our 150-point inspection. But let's not focus on the total. What sort of monthly payment were you looking at?" },
+        { "speaker": "Valeria", "text": "I'd rather talk about the total price, if that's OK. Monthly payments can make almost anything look affordable." },
+        { "speaker": "Rick", "text": "Fair enough. Let me talk to my manager… Good news: he can do $22,500." },
+        { "speaker": "Valeria", "text": "I appreciate that, but it's still well above the market. I'd be comfortable at nineteen five, out the door." },
+        { "speaker": "Rick", "text": "Out the door — including tax and fees? That's quite a jump. The best I could possibly do is twenty-one and a half, but that's before the documentation fee and the protection package." },
+        { "speaker": "Valeria", "text": "What exactly is in the protection package?" },
+        { "speaker": "Rick", "text": "Paint protection, fabric protection and wheel locks. Only $1,295." },
+        { "speaker": "Valeria", "text": "I'll pass on that, thanks. And the documentation fee is…?" },
+        { "speaker": "Rick", "text": "$699." },
+        { "speaker": "Valeria", "text": "Let me put it this way: I've got financing pre-approved by my bank, and I'm ready to sign today — at twenty thousand out the door, with no add-ons. Otherwise, I'm happy to keep looking. There's a similar car at another dealer that I'm seeing this afternoon." },
+        { "speaker": "Rick", "text": "Give me five minutes." },
+        { "note": "Five minutes later…" },
+        { "speaker": "Rick", "text": "OK. My manager says twenty thousand five hundred, out the door. That's our absolute floor." },
+        { "speaker": "Valeria", "text": "Shall we split the difference? Twenty thousand two-fifty, and you've got a deal." },
+        { "speaker": "Rick", "text": "You drive a hard bargain. Twenty thousand two-fifty it is." },
+        { "speaker": "Valeria", "text": "Great. Could I see the final figures in writing before I sign?" }
+      ],
+      "notice": "How Valeria resists the anchor (the sticker price) with research, refuses the monthly-payment frame, uses the out-the-door price, declines the add-ons, uses her walk-away option and closes by splitting the difference.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · Negotiating a big purchase",
+      "body": "**Doing your homework**\n- I've done some research, and similar models are going for…\n- What's your best price?\n- Is there any flexibility on the price?\n\n**Resisting tactics**\n- I'd rather talk about the total price.\n- What does that include, exactly?\n- I'll pass on the extras, thanks.\n- I'm not in a rush — I'm happy to think about it.\n\n**Making an offer**\n- I'd be comfortable at…\n- What I can offer is…\n- If you can do…, I'm ready to sign today.\n- Shall we split the difference?\n\n**Walking away**\n- That's more than I'm prepared to pay.\n- I'm afraid that's a deal-breaker.\n- I'll leave it, thanks — here's my number if anything changes.\n\n**Cancelling a subscription**\n- I'd like to cancel my membership, effective today.\n- I appreciate the offer, but I've made up my mind.\n- Where does it say that in my contract?\n- Could you confirm the cancellation in writing?\n\n**Checking the deal**\n- Could I see that in writing before I sign?\n- Are there any other fees I should know about?\n- What's the APR, and what's the total cost of the loan?"
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "The car dealership",
+      "situation": "You want to buy a used car. Your maximum is $15,000, all-inclusive. The car you like has a sticker price of $18,500; similar cars sell for about $15,500.",
+      "you": "A well-prepared buyer.",
+      "goals": [
+        "Negotiate the total, out-the-door price — not the monthly payments.",
+        "Refuse unnecessary extras and question all the fees.",
+        "Get a deal at or below $15,000 — or walk away politely."
+      ],
+      "moves": ["I've done my research", "I'd rather talk about the total", "What does that include?", "I'll pass on that", "If you can do…, I'll sign today", "Otherwise, I'm happy to walk away"],
+      "swap": "Now you're the salesperson. Try one technique from Dan Ariely's talk — a decoy!",
+      "secret": {
+        "them": "Your role: An experienced car salesman: friendly, fast-talking, uses every trick (anchoring, monthly payments, \"my manager\", limited-time offers, add-ons). Use the twists one at a time, without warning.",
+        "twists": [
+          "\"Another couple is coming to see this car in an hour.\"",
+          "Talk about monthly payments: \"For just $299 a month…\" (over 84 months).",
+          "At the very end, add a \"documentation fee\" and a \"market adjustment fee\"."
+        ],
+        "check": [
+          "Keep the conversation on the total price.",
+          "Spot the tactics and name them politely (That sounds like a lot of pressure).",
+          "Make the walk-away option credible."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "Cancelling the gym",
+      "situation": "You want to cancel your gym membership ($59 a month). The website says you can only cancel by phone.",
+      "you": "A customer who has made up her mind.",
+      "goals": [
+        "Cancel today, with no extra charges.",
+        "Refuse all retention offers politely but firmly.",
+        "Get written confirmation and a reference number."
+      ],
+      "moves": ["I'd like to cancel, effective today", "I appreciate the offer, but no thank you", "As I said, I'd like to cancel", "Where does it say that in my contract?", "Could you confirm that by email?", "What's the reference number?"],
+      "swap": "",
+      "secret": {
+        "them": "Your role: A \"customer retention specialist\" trained never to accept a cancellation the first time. Use the twists one at a time, without warning.",
+        "twists": [
+          "Ask \"May I ask why you're cancelling?\" — and use her answer against her (\"If it's the price, we can offer…\").",
+          "Offer, one after another: three months at half price, a free session with a personal trainer, \"freezing\" the membership.",
+          "Mention a \"30-day notice period\" and a $50 cancellation fee."
+        ],
+        "check": [
+          "Use the \"broken record\" technique: repeat her request calmly.",
+          "Ask where the notice period and the fee appear in the contract.",
+          "Get confirmation in writing."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Dark pattern hunt",
+      "body": "Look for dark patterns on real websites and apps you use: shopping, airlines, streaming, news.\n\n1. Find at least three examples: pre-ticked boxes, fake urgency, hidden costs, hard-to-cancel subscriptions, guilt-tripping buttons (\"No thanks, I don't like saving money\").\n2. Take screenshots.\n3. Present them to your teacher like a consumer expert: name each pattern, explain how it works and how to resist it.\n\n**Deliverable:** A short \"dark pattern report\" with three examples, presented in three minutes, using hedging."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Discursive essay (300–350 words)",
+      "body": "\"Governments should ban 'dark patterns' and other marketing techniques that exploit our cognitive biases.\" Discuss. Consider both sides, use hedging and nominalisation, and reach a clear conclusion.",
+      "model": "Few people enjoy being manipulated, yet modern commerce relies to a considerable extent on techniques that exploit the predictable quirks of human judgement. Countdown timers, pre-ticked boxes and subscriptions that are effortless to start but exhausting to cancel are now so widespread that some argue governments should prohibit them altogether. While there is a strong case for regulation, a blanket ban on persuasive techniques would be neither practical nor desirable. The argument for intervention rests on an imbalance of power. Companies employ teams of designers and data scientists whose explicit aim is to influence behaviour, often in ways customers are barely aware of. When cancellation requires a phone call during office hours, or a \"free trial\" quietly turns into an annual contract, the customer's apparent consent is arguably not genuine. In such cases, the harm is concrete and measurable, and regulation along the lines of the European Union's restrictions on deceptive design would appear to be entirely justified. However, the line between legitimate persuasion and manipulation is not always easy to draw. Placing healthy food at eye level, sending reminders about medical appointments or making a pension scheme the default option all exploit the same cognitive tendencies, yet few would wish to see them outlawed. A law that attempted to ban every technique that influences choice would be impossible to enforce and might well prevent beneficial nudges. A more sensible approach, therefore, would be to target specific practices whose primary purpose is to deceive or trap consumers: hidden fees, false claims of scarcity and deliberately obstructive cancellation processes. Combined with greater transparency and consumer education, such measures could reduce the most damaging forms of manipulation without stifling legitimate marketing. In conclusion, the question is not whether companies should be allowed to persuade us, but whether they should be allowed to deceive us. The former is an inevitable part of commerce; the latter deserves to be prohibited."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- The money you pay at the start is the down payment; then you make monthly payments / instalments.\n- The conditions nobody reads: the small print / fine print.\n- Negotiating a price is haggling. In the US and Canada, it's normal for cars and houses — not in shops.\n- Out-the-door price = the final price, including taxes and fees. Always ask for it.\n- You cancel a membership and unsubscribe from a newsletter.\n- Economic (related to the economy) ≠ economical (cheap to run): an economical car."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        { "kind": "yt", "title": "", "query": "Dan Ariely are we in control of our own decisions TED", "note": "The talk from Session B, to shadow at home." },
+        { "kind": "yt", "title": "", "query": "car salesman tactics how to negotiate car price", "note": "Former car salesmen reveal the tricks." },
+        { "kind": "yt", "title": "", "query": "Daniel Kahneman thinking fast and slow interview", "note": "Kahneman explains his two systems in his own words." },
+        { "kind": "book", "title": "Daniel Kahneman, Thinking, Fast and Slow (2011)", "note": "The classic book on how we really think." },
+        { "kind": "book", "title": "Richard Thaler & Cass Sunstein, Nudge (2008)", "note": "The book that made \"nudging\" famous." },
+        { "kind": "series", "title": "Mad Men (season 1)", "note": "1960s New York advertising: persuasion, psychology and very elegant (and manipulative) English." }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch Margin Call (the whole film). Explain the night's events in two minutes — and the moral dilemma.",
+        "Shadowing: Dan Ariely's Economist example (1–2 min).",
+        "Complete the Dark pattern hunt and write the essay.",
+        "Anki: 15 cards — especially hedging phrases.",
+        "Real life: review your subscriptions and cancel one you don't use (in English, if you can!)."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she says exactly how sure she is (hedging: tend to, it would appear, arguably) and writes dense professional sentences with nominalisation (decision-making, a rise in prices), without overdoing either.\n\n**Watch before class (for you):** YouTube: “hedging in academic English tend to arguably”. How to sound careful and credible.\n\n**Before Saturday**\n- ☐ Prepare 5 of your own strong opinions for her to hedge: People are irrational with money.\n- ☐ Write a short paragraph in \"verbal style\" for her to nominalise.\n- ☐ Session C: a car ad (price, extras), your car-dealer role with twists, and the gym cancellation call.\n\n### 1 · The language, for you\nHedging means calibrating how sure you are. In professional and academic English it's a sign of precision, not weakness.\n\n**Tools:**\n- verbs: tend to, appear to, seem to, suggest\n- modals: may, might, could\n- adverbs: arguably, apparently, largely, to some extent\n- impersonal phrases: It could be argued that… · It would appear that…\n- limiting phrases: in most cases, under certain conditions\n\nSpanish has them too: \"al parecer\", \"tiende a\", \"cabría pensar que\" = it could be argued that.\n\nDon't over-hedge: It might possibly perhaps be… ✗. Choose one hedge.\n\n**Nominalisation** turns verbs and adjectives into nouns. It's denser and more formal:\n- People decide badly when they're tired. → Fatigue impairs decision-making.\n- Useful connecting verbs: lead to, result in, give rise to, account for.\n\nThe balance: academic Spanish nominalises a lot (\"la toma de decisiones\"), so she may already overdo it. In English: reports and essays can use both styles; in speech, use verbs.\n\n**Compound nouns:** the stress goes on the first word (DOWN payment, SMALL print). It can change the meaning: a green HOUSE (a house that's green) vs. a GREENhouse (un invernadero).\n\n**Why it \"sounds wrong\"**\n- An economic car ✗ → an economical car (economic = related to the economy).\n- Make a discount ✗ → give / offer a discount.\n- The price is very expensive ✗ → The price is very high (or The car is very expensive).\n- It might possibly perhaps be… → choose one hedge.\n\n### 2 · How to teach it (Session A, step by step)\n1. **A strong opinion (3 min).** Say People are irrational with money. Ask her to make it sound like a research paper: People tend to make less rational decisions about money, arguably because…\n2. **Hedging and nominalisation (30 min).** Board:\n   - STRONG: People are irrational with money.\n   - HEDGED: People tend to make less rational decisions about money, arguably because…\n   - VERBAL: When companies changed the default, more people enrolled.\n   - NOMINAL: A change in the default led to a significant increase in enrolment.\n\n**Concept-check questions**\n- It would appear that…: is the speaker 100 % sure? → No, it's a careful claim\n- Arguably…: is it a fact? → It's a reasonable opinion you could defend\n- Fatigue impairs decision-making: what's the version with verbs? → When people are tired, they decide badly\n- It might possibly perhaps be…: good style? → No: too many hedges\n\n3. **Ex. 1–2.** She rewrites 3 of her own opinions with the right degree of certainty.\n4. **Compound noun stress (10 min).** DOWN payment, SMALL print, CREDIT score.\n\n### 3 · Sessions B and C: what matters\n- **Behavioural economics (Session B):** she explains a cognitive bias with hedging and an example from her own life.\n- **The car dealership (Session C):** negotiation tactics (anchoring, \"I need to speak to my manager\"). Your twists are on your card.\n- **Cancelling the gym:** expect \"retention offers\"; she must stay firm and polite.\n\n### 4 · If she asks…\n- **Isn't hedging weak?** No. In English, careful claims sound more intelligent and credible than absolute ones.\n- **When should I nominalise?** In reports, essays and formal emails. In conversation, verbs are clearer.\n- **Economic or economical?** Economic = related to the economy. Economical = saves money.\n- **What's a \"default\"?** The option chosen automatically if you do nothing (\"la opción predeterminada\").",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Kahneman's bat-and-ball problem: A bat and a ball cost $1.10. The bat costs $1 more than the ball. How much is the ball? (Answer: 5 cents.) Why do almost all of us get it wrong?" },
+          { "min": 20, "activity": "Vocabulary", "notes": "Cognitive biases. Ex. 3." },
+          { "min": 30, "activity": "Hedging & nominalisation", "notes": "Explanation + Ex. 1 and 2. She rewrites 3 of her own opinions with the right degree of certainty." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 10, "activity": "Pronunciation", "notes": "Stress in compound nouns (DOWN payment, SMALL print)." },
+          { "min": 25, "activity": "Use of English", "notes": "Ex. 4 and 5." },
+          { "min": 15, "activity": "Wrap-up", "notes": "She explains a bias with hedging and an example from her own life." }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up 4/3/2", "notes": "The best (or worst) purchase decision I've ever made: 4, 3 and 2 minutes." },
+          { "min": 35, "activity": "Reading", "notes": "Choice Architects: gist, questions and examples of \"defaults\" in Mexico." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 30, "activity": "Watch & Explain · TED", "notes": "Dan Ariely (17 min) + an explanation of the decoy effect." },
+          { "min": 20, "activity": "Watch & Explain · film", "notes": "The Margin Call scene + \"explain it in plain English\"." },
+          { "min": 15, "activity": "Discussion", "notes": "Discussion questions." }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up", "notes": "Spot the tactic: you say salesperson lines; she names the tactic." },
+          { "min": 15, "activity": "Model dialogue", "notes": "Read it aloud, notice, and analyse each of Rick's tactics and each of Valeria's answers." },
+          { "min": 15, "activity": "Useful language", "notes": "Quick negotiation situations." },
+          { "min": 10, "activity": "Break", "notes": "" },
+          { "min": 35, "activity": "Role-plays", "notes": "The car dealership + Cancelling the gym (by phone)." },
+          { "min": 20, "activity": "Real-world task", "notes": "Dark pattern hunt: her report." },
+          { "min": 15, "activity": "Feedback", "notes": "3 things that worked + 3 upgrades. Plan the essay." }
+        ]
+      }
+    ],
+    "notes": "**Hedging: the hallmark of academic C2.** At C2, the difference between sounding intelligent and sounding arrogant is often hedging. Ask her to rewrite her own opinions with exactly the right degree of certainty… but watch out for overdoing it: three maybes in a row sound insecure.\n\n**Errors you will hear**\n- an economic car → an economical car.\n- make a discount → give / offer a discount.\n- The price is very expensive → The price is very high / The car is very expensive.\n- Too much nominalisation when speaking (it sounds robotic).\n\n**Real negotiation.** Encourage her to negotiate something real in English this week: an online shopping chat, the price of an Airbnb, a late check-out at a hotel.\n\n**Online version.** Share a fake car advert on screen with the price, fees and extras; she negotiates while looking at the numbers.\n\n**Watch & Explain: what her explanation should include**\n\n*Dan Ariely · Are we in control of our own decisions? (TED)* — in her own words, not copied phrases:\n- Visual illusions: if we make predictable mistakes in vision, something we do every day and are good at, we probably make even more in areas like financial decisions — \"cognitive illusions\".\n- Organ donation: consent rates are dramatically different between similar European countries (e.g. Germany vs Austria) because of how the form is designed — opt-in or opt-out. The default decides, not people's values.\n- The Economist: web only $59, print only $125, print + web $125. With the \"useless\" print-only option, most people chose print + web; when it was removed, most chose the cheaper web-only option. The decoy made print + web look like a bargain.\n- Similar decoy effects: a holiday in Rome vs Paris becomes easier to choose when a slightly worse version of Rome is added.\n- Conclusion: we are less in control than we think; understanding our limitations lets us design better environments and policies.\n\n*Margin Call (2011) · \"Speak as you might to a young child\"* — in her own words, not copied phrases:\n- Context: a fictional investment bank on the eve of the 2008 crisis. A junior risk analyst, Peter Sullivan, finishes a model started by his boss (who has just been fired) and discovers that, if prices fall slightly, the firm's losses on mortgage-backed assets could exceed the value of the whole company.\n- The CEO, John Tuld (Jeremy Irons), asks Peter to explain it simply — as he might to a young child or a golden retriever — openly admitting he doesn't understand the complex models.\n- Decision: sell all the toxic assets first thing in the morning, before the market realises, knowing it will hurt their clients and the market (\"a fire sale\").\n- Tuld's three ways to succeed: be first, be smarter, or cheat — and he chooses to be first.\n- Moral problem: saving the firm by passing worthless assets on to buyers; plain language vs jargon; responsibility.\n\n**Extra material for this unit**\n- VIDEO: Search on YouTube: \"Dan Ariely are we in control of our own decisions TED\" — the talk from Session B, to shadow at home.\n- VIDEO: Search on YouTube: \"car salesman tactics how to negotiate car price\" — former car salesmen reveal the tricks.\n- VIDEO: Search on YouTube: \"Daniel Kahneman thinking fast and slow interview\" — Kahneman explains his two systems in his own words.\n- READ: Daniel Kahneman, Thinking, Fast and Slow (2011) — the classic book on how we really think.\n- READ: Richard Thaler & Cass Sunstein, Nudge (2008) — the book that made \"nudging\" famous.\n- SERIES: Mad Men (season 1) — 1960s New York advertising: persuasion, psychology and very elegant (and manipulative) English."
+  }
+}

@@ -2,6 +2,7 @@
 import { ClassRoom, RoomError, STATUSES } from './room.js';
 import { findExercise, exercisesOf, stripForStudent } from './content.js';
 import { checkHostKey } from './hostkey.js';
+import { features } from './features.js';
 import { route, createLimiter } from './audio-router.js';
 
 const isStr = (v, max = 200) => typeof v === 'string' && v.length <= max;
@@ -29,7 +30,23 @@ const MESSAGES = {
     && (m.text === undefined || isStr(m.text, 300))
     && (m.attach === undefined || m.attach === null || (isObj(m.attach) && isStr(m.attach.sectionId, 60)))],
   voiceBroadcast: ['host', (m) => isBool(m.on)],
-  activity: ['host', (m) => isObj(m.activity) && ['section', 'exercise', 'exam', 'blank'].includes(m.activity.kind)],
+  activity: ['host', (m) => isObj(m.activity) && ['section', 'exercise', 'exam', 'blank', 'pronunciation'].includes(m.activity.kind)
+    && (m.activity.sentences === undefined || (Array.isArray(m.activity.sentences) && m.activity.sentences.length <= 30 && m.activity.sentences.every((x) => isStr(x, 300))))],
+  captions: ['host', (m) => isBool(m.on)],
+  caption: ['all', (m) => isStr(m.text, 2000) && isBool(m.final)],
+  headphones: ['host', (m) => isBool(m.on)],
+  chat: ['all', (m) => isStr(m.text, 2000) && (m.to === undefined || m.to === null || isStr(m.to, 20))],
+  chatToggle: ['host', (m) => isBool(m.on)],
+  chatDelete: ['host', (m) => Number.isInteger(m.id)],
+  media: ['host', (m) => ['play', 'pause', 'seek', 'stop', 'share'].includes(m.op) && ['audio', 'video'].includes(m.kind)
+    && (m.at === undefined || (isNum(m.at) && m.at >= 0 && m.at <= 86_400))
+    && (m.url === undefined || isStr(m.url, 600)) && (m.title === undefined || isStr(m.title, 200))
+    && (m.ref === undefined || isStr(m.ref)) && (m.sectionId === undefined || isStr(m.sectionId, 60))
+    && (m.part === undefined || (Number.isInteger(m.part) && m.part >= 0 && m.part < 20))],
+  pron: ['student', (m) => isStr(m.activityId) && isStr(m.itemId, 20)
+    && Array.isArray(m.alternatives) && m.alternatives.length <= 10 && m.alternatives.every((x) => isStr(x, 500))],
+  tunnel: ['host', (m) => isBool(m.on)],
+  export: ['host', () => true],
   reveal: ['host', (m) => isStr(m.activityId) && ['answers', 'script'].includes(m.what)],
   override: ['host', (m) => isStr(m.studentId) && isStr(m.activityId) && isStr(m.sectionId) && isN(m.n) && STATUSES.includes(m.status)],
   score: ['host', (m) => isStr(m.studentId) && isStr(m.activityId) && Number.isInteger(m.part) && isNum(m.points) && m.points >= 0 && m.points <= 1000],
@@ -53,7 +70,12 @@ export class Hub {
   }
 
   attach(socket, ip) {
-    const client = { role: null, id: null, ip, limit: createLimiter(), told: 0 };
+    const client = {
+      role: null, id: null, ip, told: 0,
+      limit: createLimiter(),
+      captionLimit: createLimiter({ rate: 10, burst: 20 }),
+      chatLimit: createLimiter({ rate: 0.5, burst: 10 }),
+    };
     this.clients.set(socket, client);
     socket.isAlive = true;
     socket.on('pong', () => { socket.isAlive = true; });
@@ -113,7 +135,7 @@ export class Hub {
     const [who, valid] = MESSAGES[msg.t];
     if (who !== 'all' && who !== client.role) return;
     if (!valid(msg)) return;
-    const needsRoom = !['createClass', 'open'].includes(msg.t);
+    const needsRoom = !['createClass', 'open', 'tunnel'].includes(msg.t);
     if (needsRoom && !this.room) return;
     this[`on_${msg.t}`](msg, client, socket);
   }
@@ -181,7 +203,12 @@ export class Hub {
       index,
       content: !full ? null : host ? full : this.studentContent(full),
       activity: room?.activity ? this.activityPayload(host) : null,
-      captionsOn: false,
+      ...(room ? room.switches() : { captionsOn: false, headphones: false, chatOn: true }),
+      media: room ? { ...room.media, now: Date.now() } : null,
+      chat: room ? room.chatFor(client.id) : [],
+      transcript: host && room ? room.transcript : undefined,
+      myPronunciation: !host && room ? this.myPronunciation(client.id) : undefined,
+      tunnel: host ? this.tunnelView() : undefined,
       openMic: room?.openMic ?? false,
       ...(room ? this.breakoutView(client) : { breakouts: null }),
       urls: host && room ? this.urlsFor(room.code) : [],
@@ -201,7 +228,7 @@ export class Hub {
     const participants = this.room.publicParticipants();
     this.each(() => true, (socket, c) => {
       const room = c.role === 'host' ? this.room.info() : { ref: this.studentRef(), locked: this.room.locked, openMic: this.room.openMic };
-      this.send(socket, 'state', { room, participants, openMic: this.room.openMic, ...this.breakoutView(c) });
+      this.send(socket, 'state', { room, participants, openMic: this.room.openMic, ...this.room.switches(), ...this.breakoutView(c) });
     });
   }
 
@@ -216,7 +243,13 @@ export class Hub {
     if (mine?.activity) {
       const full = this.content.get(mine.activity.ref);
       const section = full?.sections?.find((s) => s.id === mine.activity.sectionId);
-      if (section) breakoutActivity = { kind: mine.activity.kind, level: full.level, section: stripForStudent(section) };
+      if (section) {
+        const { kind, ref, sectionId } = mine.activity;
+        breakoutActivity = { kind, level: full.level, section: stripForStudent(section) };
+        if (kind === 'pronunciation') {
+          Object.assign(breakoutActivity, { id: `room:${ref}#${sectionId}`, items: this.pronunciationActivity(mine.activity)?.items || [] });
+        }
+      }
     }
     return { breakouts, breakoutActivity };
   }
@@ -240,6 +273,7 @@ export class Hub {
     if (!this.content.get(msg.ref)) return;
     this.room.ref = msg.ref;
     this.room.activity = null;
+    this.room.media = { audio: null, video: null };
     this.resync();
   }
 
@@ -251,6 +285,8 @@ export class Hub {
   on_end() {
     this.storage.scheduleSave(this.room);
     this.storage.flush();
+    this.storage.exportCsv(this.room);
+    this.tunnel?.stop();
     this.room.end();
     this.room = null;
     this.each(() => true, (socket, c) => {
@@ -306,7 +342,7 @@ export class Hub {
         if (msg.attach) {
           const full = this.content.get(room.ref);
           const section = full?.sections?.find((s) => s.id === msg.attach.sectionId);
-          const kind = { roleplay: 'roleplay', dialogue: 'pronunciation', vocab: 'pronunciation' }[section?.type];
+          const kind = { roleplay: 'roleplay', dialogue: 'pronunciation', vocab: 'pronunciation', pron: 'pronunciation' }[section?.type];
           if (!kind) return false;
           activity = { kind, ref: room.ref, sectionId: section.id, title: section.title || section.type };
         }
@@ -355,6 +391,7 @@ export class Hub {
     const full = this.content.get(a.ref);
     const payload = { ...a };
     if (a.kind === 'blank' || !full) return payload;
+    if (a.kind === 'pronunciation') return { ...payload, level: full.level };
     const body = a.kind === 'exam' ? full : full.sections.find((s) => s.id === a.sectionId);
     payload.level = full.level;
     payload[a.kind === 'exam' ? 'exam' : 'section'] = host ? body : stripForStudent(body, a.revealed);
@@ -372,7 +409,12 @@ export class Hub {
     let title = '';
     let exercises = [];
     let parts = null;
-    if (kind !== 'blank') {
+    let practice = null;
+    if (kind === 'pronunciation') {
+      practice = this.pronunciationActivity({ ref, sectionId, sentences: msg.activity.sentences });
+      if (!practice) return this.send(socket, 'toast', { message: 'There is nothing to practise there.' });
+      title = practice.title;
+    } else if (kind !== 'blank') {
       const full = isStr(ref) ? this.content.get(ref) : null;
       if (!full || (kind === 'exam') !== (full.type === 'exam')) return;
       if (kind === 'exam') {
@@ -392,6 +434,11 @@ export class Hub {
       kind, ref, sectionId, title,
       timerMinutes: isNum(timerMinutes) && timerMinutes > 0 && timerMinutes <= 600 ? timerMinutes : 0,
     });
+    if (practice) {
+      activity.items = practice.items;
+      this.room.pronunciationSheet({ activityId: activity.id, ref, title, items: practice.items });
+      this.toHosts('results', { sheet: this.room.results[activity.id] });
+    }
     if (exercises.length) {
       this.room.sheet({ activityId: activity.id, ref, kind, title, exercises, parts });
       this.toHosts('results', { sheet: this.room.results[activity.id] });
@@ -421,6 +468,7 @@ export class Hub {
   myResults(studentId) {
     const out = [];
     for (const sheet of Object.values(this.room.results)) {
+      if (sheet.kind === 'pronunciation') continue;
       for (const sectionId of Object.keys(sheet.students[studentId] || {})) {
         const view = this.studentResult(studentId, sheet.activityId, sectionId);
         if (view) out.push({ ...view, title: sheet.title });
@@ -497,3 +545,5 @@ export class Hub {
     if (this.room.setScore(msg)) this.publishSheet(msg.activityId);
   }
 }
+
+Object.assign(Hub.prototype, features);

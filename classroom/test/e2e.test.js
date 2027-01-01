@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, readdirSync, readFileSync, writeFileSync, cpSync, rmSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 
@@ -11,9 +11,9 @@ let chromium = null;
 try { ({ chromium } = createRequire(import.meta.url)('playwright')); } catch { /* not installed */ }
 const root = path.join(import.meta.dirname, '..');
 
-function startServer(dataDir) {
+function startServer(dataDir, content = path.join(root, 'test', 'fixtures', 'content')) {
   const child = spawn(process.execPath, [path.join(root, 'server', 'index.js')], {
-    env: { ...process.env, PORT: '0', HTTPS_PORT: '0', NO_OPEN: '1', DATA_DIR: dataDir, CONTENT_DIR: path.join(root, 'test', 'fixtures', 'content') },
+    env: { ...process.env, PORT: '0', HTTPS_PORT: '0', NO_OPEN: '1', DATA_DIR: dataDir, CONTENT_DIR: content },
   });
   let out = '';
   return new Promise((resolve, reject) => {
@@ -33,9 +33,9 @@ function startServer(dataDir) {
 }
 
 /** A server, a browser, a started class and a way to add students. */
-async function classroom(t) {
+async function classroom(t, { content, init } = {}) {
   const dataDir = mkdtempSync(path.join(os.tmpdir(), 'se-data-'));
-  const server = await startServer(dataDir);
+  const server = await startServer(dataDir, content);
   const browser = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] });
   t.after(async () => {
     await browser.close();
@@ -47,6 +47,7 @@ async function classroom(t) {
     const context = await browser.newContext({ ignoreHTTPSErrors: true, viewport, permissions: ['microphone'] });
     const page = await context.newPage();
     await context.addInitScript(() => { window.__SE_TEST__ = true; });
+    if (init) await context.addInitScript(init);
     page.setDefaultTimeout(10_000);
     page.on('pageerror', (e) => errors.push(e.message));
     page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
@@ -268,3 +269,123 @@ test('voice reaches only the people who should hear it', { timeout: 120_000, ski
   assert.deepEqual(errors, []);
 });
 
+
+/** Stand-in for the browser's speech recogniser: tests decide what was "heard". */
+function fakeRecognition() {
+  window.SpeechRecognition = class {
+    start() {
+      window.__rec = this;
+      if (!this.continuous) {
+        setTimeout(() => {
+          const result = Object.assign(window.__heard.map((transcript) => ({ transcript })), { isFinal: true });
+          this.onresult?.({ resultIndex: 0, results: [result] });
+          this.onend?.();
+        }, 50);
+      }
+    }
+
+    stop() { setTimeout(() => this.onend?.(), 10); }
+
+    abort() { this.stop(); }
+  };
+  window.__say = (text, isFinal) => {
+    const result = Object.assign([{ transcript: text }], { isFinal });
+    window.__rec.onresult({ resultIndex: 0, results: [result] });
+  };
+}
+
+test('captions, chat, pronunciation, shared audio and video, CSV', { timeout: 120_000, skip: !chromium && 'playwright is not installed' }, async (t) => {
+  const content = mkdtempSync(path.join(os.tmpdir(), 'se-m3-'));
+  cpSync(path.join(root, 'test', 'fixtures', 'content'), content, { recursive: true });
+  mkdirSync(path.join(content, 'audio', 'a1-01'), { recursive: true });
+  writeFileSync(path.join(content, 'audio', 'a1-01', 'dialogue-1.mp3'), silentMp3(6));
+  writeFileSync(path.join(content, 'audio', 'a1-01', 'dialogue-1.cues.json'), JSON.stringify([{ line: 0, start: 0, end: 2 }, { line: 1, start: 2, end: 6 }]));
+  const { host, join, errors } = await classroom(t, { content, init: fakeRecognition });
+  t.after(() => rmSync(content, { recursive: true, force: true }));
+  await host.context().route(/youtube/, (r) => r.fulfill({ body: '<p>video</p>', contentType: 'text/html' }));
+  const ana = await join('Ana');
+  await ana.context().route(/youtube/, (r) => r.fulfill({ body: '<p>video</p>', contentType: 'text/html' }));
+
+  // Captions: the teacher's words reach the student; the transcript keeps final lines.
+  await host.getByRole('button', { name: /Live captions: OFF/ }).click();
+  await host.getByRole('button', { name: /Live captions: ON/ }).waitFor();
+  await host.locator('button.talk').click();
+  await host.waitForFunction(() => window.__rec?.continuous);
+  await host.evaluate(() => window.__say('good morn', false));
+  await ana.locator('.captions .interim').getByText('good morn').waitFor();
+  await host.evaluate(() => window.__say('Good morning everyone', true));
+  await ana.locator('.captions p:not(.interim)').getByText('Good morning everyone').waitFor();
+  await host.locator('button.talk').click();
+  await host.getByRole('tab', { name: 'Captions' }).click();
+  await host.locator('.transcript').getByText('Good morning everyone').waitFor();
+  const [transcript] = await Promise.all([host.waitForEvent('download'), host.getByRole('button', { name: /Download transcript/ }).click()]);
+  assert.match(readFileSync(await transcript.path(), 'utf8'), /Teacher: Good morning everyone/);
+
+  // Chat: class message, private message, delete, switched off.
+  await ana.getByRole('tab', { name: 'Chat' }).click();
+  await ana.getByLabel('Message').fill('Hello class');
+  await ana.getByRole('button', { name: 'Send' }).click();
+  await ana.getByLabel('Send to').selectOption({ label: 'Teacher only' });
+  await ana.getByLabel('Message').fill('I have a question');
+  await ana.getByRole('button', { name: 'Send' }).click();
+  await host.getByRole('tab', { name: /Chat/ }).click();
+  await host.locator('.messages').getByText('I have a question').waitFor();
+  await host.getByRole('button', { name: 'Delete message from Ana' }).first().click();
+  await ana.locator('.messages').getByText('Hello class').waitFor({ state: 'detached' });
+  await host.getByRole('button', { name: 'Students can chat: ON' }).click();
+  await ana.getByText('Your teacher has turned the chat off.').waitFor();
+
+  // Audio for everyone, with the current line highlighted on the student's screen.
+  await host.locator('.lesson-card[data-section="dialogue-1"]').getByRole('button', { name: 'Push to students' }).click();
+  await ana.getByRole('tab', { name: 'Now' }).click();
+  await ana.locator('.chat .bubble[data-start="2"]').waitFor();
+  await host.locator('.lesson-card[data-section="dialogue-1"]').getByRole('button', { name: 'Play audio for everyone' }).click();
+  await ana.getByText('Your teacher is playing: Hello').waitFor();
+  await ana.locator('.chat .bubble.now[data-start="0"]').waitFor();
+  await host.locator('.sharedaudio').getByRole('button', { name: 'Pause' }).click();
+  await host.locator('.sharedaudio').getByRole('button', { name: 'Play' }).waitFor();
+  await host.locator('.sharedaudio').getByRole('button', { name: 'Stop' }).click();
+  await ana.locator('.sharedaudio').waitFor({ state: 'hidden' });
+  // Self-study: tapping a line plays from it.
+  await ana.locator('.chat .bubble[data-start="2"]').click();
+  await ana.locator('.chat .bubble.now[data-start="2"]').waitFor();
+
+  // Pronunciation from the dialogue: score on the phone, result in the teacher's grid.
+  await host.locator('.lesson-card[data-section="dialogue-1"]').getByRole('button', { name: 'Pronunciation practice' }).click();
+  await ana.evaluate(() => { window.__heard = ['hi']; });
+  await ana.locator('li[data-item="p1"]').getByRole('button', { name: /Speak/ }).click();
+  await ana.locator('li[data-item="p1"]').getByText('100 / 100').waitFor();
+  await host.getByRole('tab', { name: 'Live results' }).click();
+  await host.locator('#results tr[data-student="Ana"] .cell.correct').getByText('100').waitFor();
+  const [csv] = await Promise.all([host.waitForEvent('download'), host.getByRole('button', { name: /Download CSV/ }).click()]);
+  assert.match(readFileSync(await csv.path(), 'utf8'), /Ana,Pronunciation · Hello,Hi!,hi,last 100,100/);
+
+  // Own sentences also work as a breakout-room card.
+  await host.getByRole('tab', { name: 'Breakout rooms' }).click();
+  await host.locator('.chip[data-name="Ana"]').getByRole('button', { name: '1-to-1' }).click();
+  await host.getByLabel('Activity for Room 1').selectOption({ label: 'Pronunciation: Hello' });
+  await ana.getByText(/You're in Room 1/).waitFor();
+  await ana.evaluate(() => { window.__heard = ['yellow']; });
+  await ana.locator('li[data-item="p2"]').getByRole('button', { name: /Speak/ }).click();
+  await ana.locator('li[data-item="p2"] .word-wrong').waitFor();
+  await host.getByRole('button', { name: 'Close rooms' }).click();
+
+  // A shared YouTube video.
+  await host.getByLabel('Paste a video or web link').fill('https://youtu.be/dQw4w9WgXcQ');
+  await host.locator('#extratools').getByRole('button', { name: 'Share', exact: true }).click();
+  await ana.locator('.sharedvideo iframe[src*="youtube-nocookie.com/embed/dQw4w9WgXcQ"]').waitFor();
+  await host.getByLabel('Play from (mm:ss)').fill('1:05');
+  await host.getByRole('button', { name: 'Play from', exact: true }).click();
+  await ana.locator('.sharedvideo iframe[src*="start=65"]').waitFor();
+  await host.getByRole('button', { name: 'Stop sharing' }).click();
+  await ana.locator('.sharedvideo').waitFor({ state: 'hidden' });
+
+  assert.deepEqual(errors, []);
+});
+
+/** Silent MPEG-1 layer III frames (32 kHz, 32 kbit/s, mono): 36 ms each. */
+function silentMp3(seconds) {
+  const frame = Buffer.alloc(144);
+  frame.set([0xff, 0xfb, 0x18, 0xc4]);
+  return Buffer.concat(Array(Math.ceil(seconds / 0.036)).fill(frame));
+}

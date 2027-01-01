@@ -1,0 +1,1198 @@
+{
+  "id": "c2-09",
+  "course": "advanced",
+  "level": "C2",
+  "number": 9,
+  "title": "Creative Minds",
+  "subtitle": "Art & creativity · Real life: hiring and managing a professional",
+  "language": "Advanced comparison & modification (not so much X as Y · every bit as · nowhere near as · all the more) · whatever, however, whoever, wherever",
+  "vocabulary": "Art & creativity · renovations & hiring professionals",
+  "realLife": "Getting quotes · briefing a designer or contractor · delays, extra costs and a botched job",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Compare and modify with precision (not so much X as Y · every bit as good · nowhere near as).",
+    "Use whatever, however, whoever and wherever for emphasis and concession.",
+    "Describe and interpret art and design with sophistication — without \"beautiful\" and \"nice\"!",
+    "Brief a professional, compare quotes and agree on the scope of work.",
+    "Handle delays, extra costs and poor work firmly and fairly."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": [
+        "vocab-1",
+        "vocab-2",
+        "grammar-1",
+        "grammar-2",
+        "pron-1",
+        "ex-1",
+        "ex-2",
+        "ex-3",
+        "ex-4",
+        "ex-5"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": [
+        "reading-1",
+        "explain-1",
+        "explain-2",
+        "speaking-1"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": [
+        "dialogue-1",
+        "text-1",
+        "roleplay-1",
+        "roleplay-2",
+        "text-2",
+        "writing-1",
+        "tips-1",
+        "media-1",
+        "homework-1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Art & creativity",
+      "items": [
+        {
+          "term": "a masterpiece",
+          "gloss": "an outstanding work",
+          "example": ""
+        },
+        {
+          "term": "a work of art",
+          "gloss": "any artistic creation",
+          "example": ""
+        },
+        {
+          "term": "an installation",
+          "gloss": "art that fills a whole space",
+          "example": ""
+        },
+        {
+          "term": "abstract / figurative",
+          "gloss": "not showing real things / showing recognisable things",
+          "example": ""
+        },
+        {
+          "term": "a self-portrait",
+          "gloss": "a portrait of the artist",
+          "example": ""
+        },
+        {
+          "term": "a mural",
+          "gloss": "a painting on a wall",
+          "example": ""
+        },
+        {
+          "term": "striking",
+          "gloss": "eye-catching",
+          "example": ""
+        },
+        {
+          "term": "evocative",
+          "gloss": "bringing memories or feelings",
+          "example": ""
+        },
+        {
+          "term": "understated",
+          "gloss": "subtle",
+          "example": ""
+        },
+        {
+          "term": "derivative",
+          "gloss": "unoriginal",
+          "example": ""
+        },
+        {
+          "term": "acclaimed / panned (by the critics)",
+          "gloss": "praised / strongly criticised",
+          "example": ""
+        },
+        {
+          "term": "inspiration",
+          "gloss": "what gives you ideas",
+          "example": ""
+        },
+        {
+          "term": "a muse",
+          "gloss": "a person who inspires an artist",
+          "example": ""
+        },
+        {
+          "term": "creative block",
+          "gloss": "when ideas won't come",
+          "example": ""
+        },
+        {
+          "term": "think outside the box",
+          "gloss": "think in an original way",
+          "example": ""
+        },
+        {
+          "term": "come up with (an idea)",
+          "gloss": "produce (an idea)",
+          "example": ""
+        },
+        {
+          "term": "originality",
+          "gloss": "being new and different",
+          "example": ""
+        },
+        {
+          "term": "imitation",
+          "gloss": "copying",
+          "example": ""
+        },
+        {
+          "term": "a homage",
+          "gloss": "a respectful tribute to another work",
+          "example": ""
+        },
+        {
+          "term": "copyright",
+          "gloss": "the legal right to your creative work",
+          "example": ""
+        },
+        {
+          "term": "intellectual property",
+          "gloss": "creations protected by law",
+          "example": ""
+        },
+        {
+          "term": "plagiarism",
+          "gloss": "presenting someone else's work as your own",
+          "example": ""
+        },
+        {
+          "term": "commission (a work)",
+          "gloss": "ask an artist to create something",
+          "example": ""
+        },
+        {
+          "term": "a patron",
+          "gloss": "a supporter",
+          "example": ""
+        },
+        {
+          "term": "a signature style",
+          "gloss": "a style people recognise instantly",
+          "example": ""
+        },
+        {
+          "term": "in the style of…",
+          "gloss": "imitating someone's style",
+          "example": ""
+        },
+        {
+          "term": "an exhibition",
+          "gloss": "a public display of art",
+          "example": ""
+        },
+        {
+          "term": "a gallery",
+          "gloss": "a place that shows art",
+          "example": ""
+        },
+        {
+          "term": "a curator",
+          "gloss": "the person who chooses what is shown",
+          "example": ""
+        },
+        {
+          "term": "trial and error",
+          "gloss": "learning by trying and failing",
+          "example": ""
+        },
+        {
+          "term": "a happy accident",
+          "gloss": "a mistake that turns out well",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Renovations & hiring professionals",
+      "items": [
+        {
+          "term": "a contractor / builder",
+          "gloss": "the person or firm doing the work",
+          "example": ""
+        },
+        {
+          "term": "a plumber",
+          "gloss": "fixes pipes",
+          "example": ""
+        },
+        {
+          "term": "an electrician",
+          "gloss": "fixes wiring",
+          "example": ""
+        },
+        {
+          "term": "an interior designer",
+          "gloss": "plans how a space looks",
+          "example": ""
+        },
+        {
+          "term": "get / give a quote",
+          "gloss": "a fixed price",
+          "example": ""
+        },
+        {
+          "term": "an estimate",
+          "gloss": "an approximate price",
+          "example": ""
+        },
+        {
+          "term": "a brief",
+          "gloss": "what you want",
+          "example": ""
+        },
+        {
+          "term": "the scope of work",
+          "gloss": "exactly what the job includes",
+          "example": ""
+        },
+        {
+          "term": "a deposit",
+          "gloss": "money paid before the work starts",
+          "example": ""
+        },
+        {
+          "term": "stage payments",
+          "gloss": "paying in parts as the work progresses",
+          "example": ""
+        },
+        {
+          "term": "materials",
+          "gloss": "what the job is made with",
+          "example": ""
+        },
+        {
+          "term": "labour",
+          "gloss": "the cost of the workers' time",
+          "example": ""
+        },
+        {
+          "term": "Is tax included?",
+          "gloss": "checking the real final price",
+          "example": ""
+        },
+        {
+          "term": "a timeline",
+          "gloss": "the plan of dates",
+          "example": ""
+        },
+        {
+          "term": "fall behind schedule",
+          "gloss": "end up later than planned",
+          "example": ""
+        },
+        {
+          "term": "a change order / variation",
+          "gloss": "a written change to the job and its price",
+          "example": ""
+        },
+        {
+          "term": "unforeseen problems",
+          "gloss": "problems nobody expected",
+          "example": ""
+        },
+        {
+          "term": "go over budget",
+          "gloss": "cost more than planned",
+          "example": ""
+        },
+        {
+          "term": "a botched job",
+          "gloss": "badly done work",
+          "example": ""
+        },
+        {
+          "term": "cut corners",
+          "gloss": "do something badly to save time or money",
+          "example": ""
+        },
+        {
+          "term": "a punch list (US) / snagging list (UK)",
+          "gloss": "small things to fix at the end",
+          "example": ""
+        },
+        {
+          "term": "a guarantee / warranty on the work",
+          "gloss": "a promise to fix it for free if something goes wrong",
+          "example": ""
+        },
+        {
+          "term": "references",
+          "gloss": "previous clients who recommend them",
+          "example": ""
+        },
+        {
+          "term": "licensed and insured",
+          "gloss": "officially allowed to work and covered by insurance",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Advanced comparison and modification",
+      "body": "| Structure | Example |\n|---|---|\n| not so much X as Y | It's not so much a painting as an experience. |\n| every bit as… as | Her early work is every bit as powerful as her famous murals. |\n| nowhere near / nothing like as… as | The sequel is nowhere near as good as the original. |\n| by far / far and away + superlative | It's far and away the best exhibition this year. |\n| all the more + adjective (+ because / given that) | Her success is all the more remarkable because she was self-taught. |\n| considerably / marginally / infinitely + comparative | The second quote is marginally cheaper but considerably slower. |\n| twice / three times as… as | It cost twice as much as we expected. |\n| more of a… than a… | He's more of a businessman than an artist. |"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Whatever, however, whoever, wherever",
+      "body": "Whatever they say, it's my house. (= it doesn't matter what)\n\nHowever hard I try, I can't draw hands. (= no matter how) — always however + adjective / adverb.\n\nWhoever painted this wall did a terrible job. (= the person who, unknown)\n\nWherever you go in Mexico City, you'll find murals.\n\nNo matter how much it costs, we want it done properly.\n\n**Surprise or disapproval in questions:** Whatever made you choose purple for the kitchen?!"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "\"-ate\" words: noun/adjective vs verb",
+      "body": "Many words ending in -ate change pronunciation: the noun or adjective ends in /ət/; the verb ends in /eɪt/.\n\nan estimate /ˈestɪmət/ — to estimate /ˈestɪmeɪt/ · a separate room /ˈseprət/ — to separate /ˈsepəreɪt/ · appropriate /əˈprəʊpriət/ (adj) — to appropriate /əˈprəʊprieɪt/ (v) · a graduate /ˈɡrædʒuət/ — to graduate /ˈɡrædʒueɪt/ · approximate (adj /-ət/ — v /-eɪt/).\n\nPractise: Could you give me an estimate? — I'd estimate about five thousand."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Rewrite using the word(s) in brackets.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The second quote is cheaper, but only by a little. (marginally)",
+          "answers": [
+            "The second quote is marginally cheaper."
+          ],
+          "options": [],
+          "model": "The second quote is marginally cheaper."
+        },
+        {
+          "n": 2,
+          "prompt": "It isn't really a painting; it's more of an experience. (not so much… as)",
+          "answers": [
+            "It's not so much a painting as an experience."
+          ],
+          "options": [],
+          "model": "It's not so much a painting as an experience."
+        },
+        {
+          "n": 3,
+          "prompt": "Her early work is just as powerful as her later work. (every bit as)",
+          "answers": [
+            "Her early work is every bit as powerful as her later work."
+          ],
+          "options": [],
+          "model": "Her early work is every bit as powerful as her later work."
+        },
+        {
+          "n": 4,
+          "prompt": "The film is much worse than the book. (nowhere near as)",
+          "answers": [
+            "The film is nowhere near as good as the book."
+          ],
+          "options": [],
+          "model": "The film is nowhere near as good as the book."
+        },
+        {
+          "n": 5,
+          "prompt": "It was the best show of the year by a long way. (far and away)",
+          "answers": [
+            "It was far and away the best show of the year."
+          ],
+          "options": [],
+          "model": "It was far and away the best show of the year."
+        },
+        {
+          "n": 6,
+          "prompt": "Her success is remarkable, especially because she had no training. (all the more)",
+          "answers": [
+            "Her success is all the more remarkable because she had no training."
+          ],
+          "options": [],
+          "model": "Her success is all the more remarkable because she had no training."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Complete with whatever, however, whoever or wherever.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "___ much it costs, we want it done properly.",
+          "answers": [
+            "However"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "___ painted that wall clearly didn't use a spirit level.",
+          "answers": [
+            "Whoever"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "___ you decide, I'll support you.",
+          "answers": [
+            "Whatever"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "___ you look in Mexico City, there's street art.",
+          "answers": [
+            "Wherever"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "___ hard I try, my drawings look like a child's.",
+          "answers": [
+            "However"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "___ made you choose purple for the kitchen?!",
+          "answers": [
+            "Whatever"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with a word from the box.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Critics ___ the exhibition — one called it \"a waste of space\".",
+          "answers": [
+            "panned"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "The ___ of the museum chose every piece personally.",
+          "answers": [
+            "curator"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The colours are so ___ — you can't stop looking.",
+          "answers": [
+            "striking"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "His style is rather ___; it's very similar to Banksy's.",
+          "answers": [
+            "derivative"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "The photo is beautifully ___ of my childhood summers.",
+          "answers": [
+            "evocative"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "The museum decided to ___ a new mural for the entrance.",
+          "answers": [
+            "commission"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "The film is an ___ to the classic westerns.",
+          "answers": [
+            "homage"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "Many writers suffer from creative ___.",
+          "answers": [
+            "block"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 9,
+          "prompt": "That famous effect was a ___ accident — he spilled the paint.",
+          "answers": [
+            "happy"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 10,
+          "prompt": "Many critics consider it her ___.",
+          "answers": [
+            "masterpiece"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto",
+      "bank": [
+        "masterpiece",
+        "derivative",
+        "evocative",
+        "panned",
+        "curator",
+        "commission",
+        "homage",
+        "block",
+        "striking",
+        "happy"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Renovations: match the terms with their meanings.",
+      "kind": "match",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a quote",
+          "answers": [
+            "a fixed price for a job, given in advance"
+          ],
+          "options": [
+            "exactly what the job includes",
+            "a list of small things to fix before the final payment",
+            "do the job badly to save time or money",
+            "a fixed price for a job, given in advance",
+            "a written change to the original job and its price"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "the scope of work",
+          "answers": [
+            "exactly what the job includes"
+          ],
+          "options": [
+            "exactly what the job includes",
+            "a list of small things to fix before the final payment",
+            "do the job badly to save time or money",
+            "a fixed price for a job, given in advance",
+            "a written change to the original job and its price"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "a change order",
+          "answers": [
+            "a written change to the original job and its price"
+          ],
+          "options": [
+            "exactly what the job includes",
+            "a list of small things to fix before the final payment",
+            "do the job badly to save time or money",
+            "a fixed price for a job, given in advance",
+            "a written change to the original job and its price"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "a punch list / snagging list",
+          "answers": [
+            "a list of small things to fix before the final payment"
+          ],
+          "options": [
+            "exactly what the job includes",
+            "a list of small things to fix before the final payment",
+            "do the job badly to save time or money",
+            "a fixed price for a job, given in advance",
+            "a written change to the original job and its price"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "cut corners",
+          "answers": [
+            "do the job badly to save time or money"
+          ],
+          "options": [
+            "exactly what the job includes",
+            "a list of small things to fix before the final payment",
+            "do the job badly to save time or money",
+            "a fixed price for a job, given in advance",
+            "a written change to the original job and its price"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–8 words).",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "It isn't really a museum; it's more like a theme park. SO → It's ___ a theme park.",
+          "answers": [
+            "not so much a museum as"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "The copy is much worse than the original. NOWHERE → The copy ___ the original.",
+          "answers": [
+            "is nowhere near as good as"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "It doesn't matter how much you pay; you can't buy talent. HOWEVER → ___ , you can't buy talent.",
+          "answers": [
+            "However much you pay"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "The renovation cost double what we had planned. TWICE → The renovation ___ we had planned.",
+          "answers": [
+            "cost twice as much as"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "The builders did a careless job to save money. CORNERS → The builders ___ to save money.",
+          "answers": [
+            "cut corners"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Her achievement is even more impressive because she's only nineteen. ALL → Her achievement is ___ she's only nineteen.",
+          "answers": [
+            "all the more impressive because"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Who Owns a Style?",
+      "audio": null,
+      "body": "In August 2022, a game designer named Jason Allen won first prize in the digital art category at the Colorado State Fair with a striking image of robed figures standing in a vast, golden, circular hall. Only after the prize had been awarded did it become widely known that the picture had been created with Midjourney, an artificial intelligence system that generates images from written descriptions. Allen insisted that he had spent many hours refining his prompts and editing the results. Many artists were furious. Whatever one thought of the image, the controversy crystallised a question that has since moved from art fairs to courtrooms: when a machine makes a picture, who — if anyone — is the author?\n\nThe question is not entirely new. When photography emerged in the nineteenth century, many critics refused to accept it as art at all. The French poet Charles Baudelaire dismissed it as the refuge of painters who lacked either the talent or the patience to finish their training. A camera, sceptics argued, merely recorded what was in front of it; the machine, not the person, did the work. In 1884, the United States Supreme Court disagreed. Ruling on a portrait of the writer Oscar Wilde, it held that a photograph could be protected by copyright, because the photographer had made creative choices: the pose, the costume, the lighting, the arrangement of the scene.\n\nToday's courts are applying similar reasoning to artificial intelligence, and so far the answer has been fairly clear. When the computer scientist Stephen Thaler tried to register an image that, he said, had been created entirely by his AI system, the US Copyright Office refused, and in 2025 a federal appeals court confirmed that copyright requires a human author. Allen's application for his prize-winning image was also rejected. The Copyright Office has since explained that works made with the help of AI can be protected, but only to the extent that a human being has determined their expressive elements; typing a prompt, however detailed, is generally not enough.\n\nFor many artists, however, the more urgent issue is not who owns the output, but what went into the machine. AI image systems are trained on vast collections of existing pictures, many of them copied from the internet without their creators' permission. A group of illustrators sued several AI companies in 2023, arguing that their work had been used to build products that now compete with them — products capable of producing new images \"in the style of\" living artists within seconds. The companies reply that learning from existing work is what every human artist has always done, and that their systems do not store copies of the images they were trained on. The outcome of these and similar cases may well shape the creative industries for decades.\n\nComplicating matters further is the fact that, traditionally, copyright does not protect a style. No one can own Impressionism, the colour blue or the habit of painting melting clocks. A young painter who imitates Frida Kahlo's self-portraits is not breaking the law; she is learning, and may one day develop a voice of her own. The difference, critics argue, is one of scale. A human imitator needs years of practice; a machine can produce thousands of convincing imitations in an afternoon, potentially flooding the market and depriving the original artist of commissions.\n\nThat concern became vividly real in 2025, when a newly released image tool made it trivially easy to transform ordinary photographs into pictures in the gentle, hand-drawn style associated with Japan's Studio Ghibli. Within days, social media was full of them. Many users saw the trend as a harmless homage. Others pointed to a remark made years earlier by the studio's co-founder, Hayao Miyazaki, who, on being shown an experimental AI animation, had called it \"an insult to life itself\".\n\nPerhaps the most interesting question is not legal at all. Art has always been not so much about the object as about the relationship it creates — between the maker and the viewer, between one human mind and another. Whatever the courts decide, audiences will probably continue to care about who made something, and why. A painting made by someone who spent a lifetime learning to see may turn out to be all the more valuable in an age when images cost almost nothing to make.",
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "grading": "teacher",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Why did Jason Allen's prize cause controversy?",
+            "answers": [],
+            "options": [],
+            "model": "The winning image had been made with AI, and many artists felt that was unfair."
+          },
+          {
+            "n": 2,
+            "prompt": "How is the debate about photography in the 19th century similar to today's debate?",
+            "answers": [],
+            "options": [],
+            "model": "Critics said the machine did the work; the court decided human creative choices made it art (and protectable)."
+          },
+          {
+            "n": 3,
+            "prompt": "What have the US courts and the Copyright Office decided about AI images?",
+            "answers": [],
+            "options": [],
+            "model": "Copyright requires a human author; AI-assisted work can be protected only for the human contribution — a prompt alone isn't enough."
+          },
+          {
+            "n": 4,
+            "prompt": "What is the artists' main complaint about how AI is trained?",
+            "answers": [],
+            "options": [],
+            "model": "Their work was used without permission to build tools that compete with them."
+          },
+          {
+            "n": 5,
+            "prompt": "How do the AI companies respond?",
+            "answers": [],
+            "options": [],
+            "model": "Learning from existing work is what all artists do, and the systems don't store copies."
+          },
+          {
+            "n": 6,
+            "prompt": "Why is \"style\" such a complicated issue?",
+            "answers": [],
+            "options": [],
+            "model": "Style isn't protected by copyright, but AI can imitate it on an enormous scale."
+          },
+          {
+            "n": 7,
+            "prompt": "What happened in 2025, and why did it divide opinion?",
+            "answers": [],
+            "options": [],
+            "model": "A tool made Studio Ghibli-style images easy to create; some saw homage, others disrespect for the artist."
+          },
+          {
+            "n": 8,
+            "prompt": "Explain the writer's final point in your own words.",
+            "answers": [],
+            "options": [],
+            "model": "Art is about the human relationship it creates, so human-made art may become even more valued."
+          }
+        ]
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Elizabeth Gilbert · Your elusive creative genius (TED)",
+      "body": "After the huge success of her book Eat, Pray, Love, the writer Elizabeth Gilbert reflects on the fear and pressure that come with creative work — and proposes a different way of thinking about \"genius\". About 19 min.\n\n**Before you watch**\n- Do you think creativity is a talent or a skill?\n- Why are so many artists associated with suffering?\n\n**While you watch**\n- What question do people keep asking her after her success?\n- How did the ancient Greeks and Romans think about genius? What changed in the Renaissance?\n- What happened to the poet Ruth Stone and the musician Tom Waits?\n\n**Explain it in your own words**\n1. Explain the difference between \"being\" a genius and \"having\" a genius, and why it matters.\n2. Retell one of her stories in your own words.\n3. Could her idea help you with something you find difficult — like learning English?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · The Devil Wears Prada (2006) · the \"cerulean\" monologue",
+      "body": "Andy, a young journalist who thinks fashion is silly, works as an assistant to Miranda Priestly, the powerful editor of a fashion magazine. In this famous scene, Andy laughs at a discussion about two belts — and Miranda explains where Andy's \"lumpy blue sweater\" really came from. About 2 min.\n\n**Before you watch**\n- Do you care about fashion? Is fashion an art?\n\n**While you watch**\n- Why does Andy laugh, and how does Miranda react?\n- Follow the \"journey\" of the colour: where did it start, and how did it reach Andy?\n\n**Explain it in your own words**\n1. Explain Miranda's argument step by step, in your own words.\n2. Is Miranda right? Does creativity \"trickle down\" in the same way in music, film or design?\n3. Connect the scene with the reading: who \"owns\" a colour or a style?"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- What's the most impressive work of art you've seen in person? Describe it — without using \"beautiful\" or \"nice\".\n- Can AI be creative? Would you buy a painting made by AI?\n- Is street art art or vandalism?\n- Should artists be paid when their work is used to train AI?\n- Is creativity a talent you're born with or a skill you can learn?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "The bathroom renovation",
+      "setting": "Valeria and Daniel have bought a small house in Toronto. Valeria meets Mike, a contractor, to discuss renovating the bathroom. Two weeks after the work starts, Mike calls with a problem.",
+      "lines": [
+        {
+          "speaker": "Mike",
+          "text": "So, based on what you've told me, I'd estimate about eighteen thousand for the whole bathroom — tiles, a new shower, the vanity, the toilet and labour."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's helpful. Could you put it in writing, with a breakdown of materials and labour? We're getting two other quotes, so we'd like to compare like with like."
+        },
+        {
+          "speaker": "Mike",
+          "text": "Sure. I'll send you a detailed quote by Friday."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. And what sort of timeline are we looking at?"
+        },
+        {
+          "speaker": "Mike",
+          "text": "Roughly three weeks from the start date, depending on the tiles you choose."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "How do you usually structure the payments?"
+        },
+        {
+          "speaker": "Mike",
+          "text": "A twenty per cent deposit, then stage payments: after demolition, after the plumbing, and the final payment when everything's finished."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That sounds reasonable. Just so we're clear: the final payment would be after we've gone through a punch list together?"
+        },
+        {
+          "speaker": "Mike",
+          "text": "Absolutely. I don't get paid until you're happy."
+        },
+        {
+          "note": "Two weeks later, on the phone…"
+        },
+        {
+          "speaker": "Mike",
+          "text": "Valeria, hi, it's Mike. Bad news, I'm afraid. When we took up the old tiles, we found water damage under the floor. The subfloor needs replacing."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Oh no. How serious is it?"
+        },
+        {
+          "speaker": "Mike",
+          "text": "Not a disaster, but it has to be done before we can tile. It's an extra two thousand four hundred, and it'll add three or four days."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I see. Whatever needs doing, we want it done properly. But could you send me photos of the damage and a written change order, with the cost broken down, before you start?"
+        },
+        {
+          "speaker": "Mike",
+          "text": "Of course."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "And could you check whether the leak is still active? I'd hate to replace the floor and have the same problem next year."
+        },
+        {
+          "speaker": "Mike",
+          "text": "Good point. I'll get my plumber to test the pipes tomorrow — no charge."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thanks, Mike. Send me everything in writing, and we'll approve it today."
+        }
+      ],
+      "notice": "How Valeria asks for a written breakdown to compare quotes, clarifies the payment stages and the punch list, and — when the problem appears — asks for evidence (photos), a written change order and a check of the root cause before approving: firm but cooperative.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · Hiring professionals",
+      "body": "**Getting quotes**\n- Could you give me a quote for…?\n- Could you break it down into materials and labour?\n- Is tax included?\n- How long is the quote valid for?\n\n**Timeline & payments**\n- What's a realistic timeline?\n- How do you structure the payments?\n- What happens if the work falls behind schedule?\n- Are you licensed and insured? Could you give me some references?\n\n**Quality issues**\n- I'm afraid this isn't what we agreed.\n- The tiles aren't level / the paint is patchy.\n- I'd like this fixed before the final payment.\n- Let's go through the punch list together.\n\n**The brief**\n- What we're looking for is…\n- Our budget is around…, and it's not very flexible.\n- We'd like something modern but warm — not so much minimalist as simple.\n- Here are some photos of things we like.\n\n**Problems & changes**\n- Could you send me photos of the problem?\n- I'd need a written change order before you go ahead.\n- Why wasn't this included in the original quote?\n- Is there a cheaper alternative?\n\n**Wrapping up**\n- Thank you — it looks fantastic.\n- Could you send me the warranty details?\n- We'll definitely recommend you."
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Briefing the designer",
+      "situation": "You've hired an interior designer to transform your living room. Budget: $8,000. You know what you like… more or less.",
+      "you": "The client.",
+      "goals": [
+        "Give a clear brief: style, colours, function, budget, deadline.",
+        "React to the designer's proposals with precise language (not so much… as…, nowhere near…).",
+        "Agree on the next steps and costs — in writing."
+      ],
+      "moves": [
+        "What we're looking for is…",
+        "It's not so much… as…",
+        "I love it, but it's nowhere near our budget",
+        "Whatever we choose, it has to…",
+        "What exactly does your fee include?",
+        "Could you put that in writing?"
+      ],
+      "swap": "Now you're the designer. Your teacher is a client who can't make a single decision.",
+      "secret": {
+        "them": "Your role: A very creative, enthusiastic designer with expensive taste, who uses design jargon (mood board, accent wall, statement piece, palette, texture).",
+        "twists": [
+          "Present a proposal that costs twice the budget: \"But it's a statement piece!\"",
+          "Suggest painting the whole room black \"for drama\".",
+          "Mention that the fee doesn't include \"procurement\" (buying the furniture), which costs 15% extra."
+        ],
+        "check": [
+          "Give feedback diplomatically but clearly.",
+          "Keep the project within budget, and question extra fees.",
+          "Use comparison structures naturally."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "The botched job",
+      "situation": "A painter has just finished painting your flat. You paid a 50% deposit; the rest is due today. The result is disappointing: drips on the floor, patchy walls and the wrong colour in the bedroom.",
+      "you": "The client.",
+      "goals": [
+        "Point out the problems clearly and calmly, room by room.",
+        "Get them fixed before you pay the rest.",
+        "Agree on a date — and confirm it in writing."
+      ],
+      "moves": [
+        "I'm afraid this isn't what we agreed",
+        "Let's go through it room by room",
+        "You're right about…, but…",
+        "I'll pay the balance once…",
+        "Whatever happens, I'd like it in writing",
+        "Could we agree on a date?"
+      ],
+      "swap": "",
+      "secret": {
+        "them": "Your role: A painter in a hurry who says the job is \"perfect\" and wants to be paid today.",
+        "twists": [
+          "\"That's the colour you chose — look, it's in your message!\" (He's partly right.)",
+          "\"If you don't pay today, I'm not coming back.\"",
+          "Offer a 10% discount instead of fixing the problems."
+        ],
+        "check": [
+          "Stay calm and factual; separate what's his fault from what isn't.",
+          "Use the final payment as (polite) leverage.",
+          "Get a firm agreement and a date."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Mini-exhibition",
+      "body": "Choose three works of art you love — paintings, murals, photographs, buildings, a piece of design — at least one by a Mexican artist.\n\n1. Research each one in English (museum websites are excellent: MoMA, Tate, the Met, Google Arts & Culture).\n2. Prepare a \"museum guide\" talk: one minute per work — what it is, how it was made and what it means to you.\n3. Give the tour to your teacher, who plays a curious (and slightly difficult) visitor.\n\n**Deliverable:** A 3–4 minute guided tour using advanced comparison and descriptive vocabulary."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A review (280–320 words)",
+      "body": "Write a review of an exhibition, a film or a building for a magazine. Describe it, evaluate its strengths and weaknesses, compare it with something similar and give a clear verdict. Ban \"beautiful\", \"nice\" and \"interesting\"!",
+      "model": "Frida Kahlo: The Mirror and the Mask — Harbourfront Gallery, Toronto. ★★★★☆\n\nFrida Kahlo is so famous that it is easy to forget she was a painter at all. Her face appears on tote bags, fridge magnets and phone cases, often reduced to a pair of eyebrows and a crown of flowers. This compact, intelligent exhibition sets out to rescue the artist from her own brand, and largely succeeds. The show is organised not so much chronologically as thematically, around the idea of the mirror. The first room explains how, after a near-fatal bus accident in 1925, the young Kahlo began to paint while confined to her bed, using a mirror fixed above her. The self-portraits that follow are every bit as unsettling as their reputation suggests: the steady gaze, the thorns, the monkeys, the strange, airless backgrounds. What makes them all the more powerful here is the decision to hang them alongside her medical corsets and letters, which reveal how much physical pain lay behind the composure. The weakest section is the last, which attempts to trace Kahlo's influence on contemporary artists and on fashion. Some of the works are thought-provoking, but the room feels nowhere near as focused as the rest, and the inclusion of a designer dress seems to reinforce the very commercialisation the exhibition criticises elsewhere. Whatever its flaws, this is a show that rewards slow looking. The captions are clear without being simplistic, the audio guide is excellent, and the small size is a blessing: you leave wanting more rather than feeling exhausted. Verdict: far and away the most thoughtful exhibition in the city this season. Go on a weekday morning, ignore the gift shop, and spend at least ten minutes with each self-portrait."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- The price a builder gives you is a quote (or an estimate, which can change); the money you have available is your budget.\n- The trades: builder, plumber, painter (and decorator), electrician.\n- Bad work: a botched job / shoddy work.\n- A public show of art: an exhibition (UK) / exhibit, show (US).\n- Painting = the artwork; paint = the material.\n- You get or give a quote — never make a quote."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Elizabeth Gilbert your elusive creative genius TED",
+          "note": "The talk from Session B, to shadow at home."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Ken Robinson do schools kill creativity TED",
+          "note": "One of the most-watched TED talks ever: funny, warm and still relevant."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Frida Kahlo documentary",
+          "note": "Documentaries in English about Frida Kahlo's life and work."
+        },
+        {
+          "kind": "movie",
+          "title": "Frida (2002)",
+          "note": "Salma Hayek as Frida Kahlo: art, pain, politics — and Diego Rivera."
+        },
+        {
+          "kind": "series",
+          "title": "Abstract: The Art of Design (season 1)",
+          "note": "Each episode follows a great designer: illustration, architecture, typography, shoes…"
+        },
+        {
+          "kind": "book",
+          "title": "Austin Kleon, Steal Like an Artist (2012)",
+          "note": "A short, fun book about creativity and influence."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch The Devil Wears Prada or Frida. Prepare a 2-minute explanation.",
+        "Shadowing: Miranda's \"cerulean\" monologue — a fantastic C2 workout!",
+        "Complete the Mini-exhibition and write the review.",
+        "Anki: 15 cards.",
+        "Visit a museum or gallery (in person or online) and describe one work in English."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she compares with nuance (not so much X as Y, every bit as, nowhere near as, all the more…), uses whatever / however / whoever for \"no matter what / how / who\", and deals with quotes, briefs and complaints with professionals.\n\n**Watch before class (for you):** YouTube: “advanced comparatives not so much as every bit as nowhere near”. Nuanced comparison, with examples.\n\n**Before Saturday**\n- ☐ Choose two films, two cities and two artists you both know, for comparison.\n- ☐ Session C: a brief for a designer (for example, a logo for a café), two \"quotes\" to compare, and the \"botched job\" twist.\n- ☐ Practise the -ate pairs yourself: an ESTimate /ət/ vs. to ESTimate /eɪt/.\n\n### 1 · The language, for you\n**Comparison with nuance:**\n- not so much X as Y = \"más que X, es Y\": It's not so much a painting as an experience.\n- every bit as… as = just as… as, emphatic.\n- nowhere near / nothing like as… as = much less.\n- far and away + superlative.\n- all the more + adjective (+ because): the reason makes it even more so.\n- marginally / considerably / infinitely + comparative.\n- more of a… than a…: He's more of a businessman than an artist.\n\n**Whatever, however, whoever, wherever** = \"no matter what / how / who / where\":\n- \"lo que sea que digan\" = whatever they say\n- \"por más que lo intento\" = however hard I try (always however + adjective / adverb)\n- \"quienquiera que\" = whoever\n- \"dondequiera que\" = wherever\n\nIn questions they show surprise: Whatever made you choose purple?!\n\n**Pronunciation of -ate words:** noun / adjective → /ət/: an estimate, a separate room · verb → /eɪt/: to estimate, to separate\n\n**Why it \"sounds wrong\"**\n- The quote is very expensive ✗ → The quote is very high.\n- Make a quote ✗ → get / give a quote.\n- Exposition (of art) ✗ → exhibition.\n- However I try, I can't… ✗ → However hard I try…\n- It's not so much a painting than an experience ✗ → as an experience.\n\n### 2 · How to teach it (Session A, step by step)\n1. **Two films (3 min).** The sequel is nowhere near as good as the original. It's not so much a comedy as a drama. She compares two films she has seen.\n2. **Advanced comparison (25 min).** Board: 🇲🇽 Más que una pintura, es una experiencia → It's not so much a painting as an experience. · every bit as good as (= just as good, emphatic) · nowhere near as good as (= much worse) · all the more remarkable because she was self-taught · 🇲🇽 por más que lo intento → however hard I try\n\n**Concept-check questions**\n- Not so much a painting as an experience: is it mainly a painting? → No, mainly an experience\n- Every bit as powerful as…: is it less powerful? → No, just as powerful\n- Nowhere near as good: a little worse or much worse? → Much worse\n- ¿However I try? → No: however hard I try\n\n3. **Ex. 1.** She compares two cities and two artists.\n4. **Whatever / however (15 min).** Ex. 2. Then the -ate pronunciation pairs.\n\n### 3 · Sessions B and C: what matters\nArt (Session B): describing art requires precise and nuanced adjectives. Ask for upgrades: nice → striking, understated, haunting…\n\nBriefing the designer (Session C): clear instructions and expectations. The botched job: a complaint to a professional, with polite firmness and concrete solutions.\n\n### 4 · If she asks…\n- **Every bit as or just as?** The same meaning; every bit as is more emphatic.\n- **Is this however the same as however = \"sin embargo\"?** No. However hard I try (no matter how) vs. However, it's expensive (with a comma = sin embargo).\n- **Can I say Whatever. on its own?** Yes, but careful: on its own it can sound rude or dismissive (\"me da igual\").\n- **What's the difference between an estimate and a quote?** An estimate is approximate; a quote is a fixed price offer.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Your favourite work of art — beautiful, nice and interesting are banned."
+          },
+          {
+            "min": 20,
+            "activity": "Vocabulary",
+            "notes": "Art and creativity. Ex. 3."
+          },
+          {
+            "min": 25,
+            "activity": "Advanced comparison",
+            "notes": "Table + Ex. 1. She compares two films, two cities and two artists."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 15,
+            "activity": "Whatever / however",
+            "notes": "Ex. 2."
+          },
+          {
+            "min": 15,
+            "activity": "Pronunciation",
+            "notes": "Words ending in -ate (an estimate / to estimate)."
+          },
+          {
+            "min": 25,
+            "activity": "Use of English",
+            "notes": "Ex. 4 (renovations) and Ex. 5."
+          }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up 4/3/2",
+            "notes": "Something I created that I'm proud of: 4, 3 and 2 minutes."
+          },
+          {
+            "min": 35,
+            "activity": "Reading",
+            "notes": "Who Owns a Style?: gist, questions and a debate about AI in art."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Watch & Explain · TED",
+            "notes": "Elizabeth Gilbert (in class up to minute 12) + an explanation."
+          },
+          {
+            "min": 20,
+            "activity": "Watch & Explain · film",
+            "notes": "The \"cerulean\" monologue from The Devil Wears Prada."
+          },
+          {
+            "min": 15,
+            "activity": "Discussion",
+            "notes": "Discussion questions."
+          }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Renovation vocabulary."
+          },
+          {
+            "min": 15,
+            "activity": "Model dialogue",
+            "notes": "Read it aloud (two scenes), notice and how Valeria asks for everything in writing."
+          },
+          {
+            "min": 15,
+            "activity": "Useful language",
+            "notes": "Quick situations with builders."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 35,
+            "activity": "Role-plays",
+            "notes": "Briefing the designer + The botched job."
+          },
+          {
+            "min": 20,
+            "activity": "Real-world task",
+            "notes": "Mini-exhibition: her guided tour."
+          },
+          {
+            "min": 15,
+            "activity": "Feedback",
+            "notes": "3 things that worked + 3 upgrades. Plan the review."
+          }
+        ]
+      }
+    ],
+    "notes": "**Describing art: beyond \"beautiful\".** At C2 she should avoid beautiful, nice, interesting when describing art. Ban them for the whole class — a fun challenge that makes her reach for striking, evocative, understated, unsettling, thought-provoking…\n\n**Errors you will hear**\n- The quote is very expensive → The quote is very high.\n- Make a quote → get / give a quote.\n- Exposition → exhibition.\n- However I try → However hard I try.\n- not so much X than Y → not so much X as Y.\n\n**Idea.** Visit a real museum and do the guided tour in English. In Mexico City, several museums offer audio guides in English.\n\n**Online version.** Use virtual museum tours (Google Arts & Culture) for the Mini-exhibition.\n\n**Watch & Explain: what her explanation should include**\n\n*Elizabeth Gilbert · Your elusive creative genius (TED)* — in her own words, not copied phrases:\n- After the success of Eat, Pray, Love, people kept asking her whether she was afraid she would never write anything as successful again — showing the fear and pressure around creativity.\n- She questions the common idea that creative people must suffer (anguish, depression, early death) and asks whether it's healthy to accept it.\n- In ancient Greece and Rome, people didn't believe a person was a genius; they believed a person had a genius (or daemon) — a divine spirit that helped them. This protected artists from arrogance when things went well and from too much anxiety when they didn't. The Renaissance put the individual at the centre, and the artist became \"a genius\" — too much pressure for one human being.\n- Stories: the poet Ruth Stone felt poems coming towards her across the landscape and had to run to \"catch\" them with a pencil; the musician Tom Waits, hearing a melody while driving on a motorway, spoke to the inspiration and asked it to come back later.\n- Message: keep showing up and doing your part of the job; if the \"magic\" comes, wonderful — and if it doesn't, keep working anyway.\n\n*The Devil Wears Prada (2006) · the \"cerulean\" monologue* — in her own words, not copied phrases:\n- Andy Sachs (Anne Hathaway) wants to be a serious journalist and works as an assistant to Miranda Priestly (Meryl Streep), editor of the fashion magazine Runway.\n- During a meeting, the team compares two almost identical blue belts; Andy giggles and says she's still learning about \"this stuff\".\n- Miranda explains that Andy's sweater isn't just \"blue\" but cerulean — a colour that appeared in top designers' collections, was copied by other designers, spread to department stores and eventually reached a discount shop, where Andy bought it.\n- Her point: Andy thinks she's above the fashion industry, but she's wearing a choice made for her by the people in that room — creativity spreads from elite designers to the mass market, and even contempt for fashion is shaped by it.\n\n**Extra material for this unit**\n- VIDEO: search on YouTube “Elizabeth Gilbert your elusive creative genius TED” — the talk from Session B, to shadow at home.\n- VIDEO: search on YouTube “Ken Robinson do schools kill creativity TED” — one of the most-watched TED talks ever: funny, warm and still relevant.\n- VIDEO: search on YouTube “Frida Kahlo documentary” — documentaries in English about Frida Kahlo's life and work.\n- FILM: Frida (2002) — Salma Hayek as Frida Kahlo: art, pain, politics — and Diego Rivera.\n- SERIES: Abstract: The Art of Design (season 1) — each episode follows a great designer: illustration, architecture, typography, shoes…\n- READ: Austin Kleon, Steal Like an Artist (2012) — a short, fun book about creativity and influence."
+  }
+}

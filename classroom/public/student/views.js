@@ -4,6 +4,7 @@ import { md } from '../shared/markdown.js';
 import { renderExercise, MARKS } from '../shared/exercise.js';
 import { renderSection, renderSectionBody, sectionTitle, SECTION_LABELS } from '../shared/sections.js';
 import { renderPractice } from '../shared/practice.js';
+import { renderPronunciation } from '../shared/pron-view.js';
 import { tally } from '../shared/grading.js';
 import { state, key, answersFor } from './state.js';
 
@@ -87,8 +88,10 @@ function examView(activity) {
 }
 
 export function nowView() {
-  if (state.breakoutActivity) return renderPractice(state.breakoutActivity);
+  const pronunciation = { results: state.pron, recognizer: state.recognizer, send: state.send };
+  if (state.breakoutActivity) return renderPractice(state.breakoutActivity, pronunciation);
   const a = state.activity;
+  if (a?.kind === 'pronunciation') return renderPronunciation({ ...pronunciation, activityId: a.id, title: a.title, items: a.items || [] });
   if (!a || (!a.section && !a.exam && a.kind !== 'blank')) {
     return h('div', { class: 'waiting' }, h('p', { class: 'big', 'aria-hidden': 'true' }, '☕'),
       h('h2', {}, 'Waiting for your teacher…'), h('p', { class: 'muted' }, 'You can look around in the Library meanwhile.'));
@@ -143,8 +146,16 @@ const openSections = new Set();
 
 export function resultsView() {
   const rows = [...state.results.values()];
-  if (!rows.length) return [h('h1', {}, 'My results'), h('p', { class: 'muted' }, 'Your scores from this class will appear here.')];
-  return [h('h1', {}, 'My results'), rows.map((r) => {
+  const spoken = new Map();
+  for (const [k, r] of state.pron) {
+    const id = k.split('|')[0];
+    spoken.set(id, [...(spoken.get(id) || []), r.best]);
+  }
+  const speaking = [...spoken].map(([id, best]) => h('div', { class: 'card' },
+    h('strong', {}, state.pronTitles.get(id) || 'Pronunciation practice'),
+    h('p', { class: 'muted' }, `${best.length} sentences practised · average best score ${Math.round(best.reduce((a, b) => a + b, 0) / best.length)}`)));
+  if (!rows.length && !speaking.length) return [h('h1', {}, 'My results'), h('p', { class: 'muted' }, 'Your scores from this class will appear here.')];
+  return [h('h1', {}, 'My results'), speaking, rows.map((r) => {
     const t = tally(Object.values(r.items));
     return h('div', { class: 'card' },
       h('strong', {}, r.title || 'Exercise'),

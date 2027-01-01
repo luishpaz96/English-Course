@@ -4,6 +4,11 @@ import { Connection } from '../shared/ws-client.js';
 import { state, applyResult, resetSession } from './state.js';
 import { nowView, libraryView, resultsView, autoSubmit } from './views.js';
 import { AudioEngine } from '../shared/audio-engine.js';
+import { createCaptions } from '../shared/captions.js';
+import { createChat } from '../shared/chat.js';
+import { createSharedMedia } from '../shared/shared-media.js';
+import { anyPlaying } from '../shared/player.js';
+import { Recognizer, recognitionSupported, setSpeechCourse, NOTICE } from '../shared/speech.js';
 import { speaking, repaintSpeaking } from '../shared/speaking.js';
 import { volumeSlider } from '../shared/volume.js';
 
@@ -25,9 +30,39 @@ const audio = new AudioEngine({
   send: (frame) => connection.sendAudio(frame),
   onSpeaking: speaking,
   onChange: () => renderChrome(),
+  isPlaying: anyPlaying,
 });
+
+const captions = createCaptions();
+const recognizer = new Recognizer({
+  onCaption: (text, final) => connection.send('caption', { text: text.slice(0, 600), final }),
+  onNotice: (message) => toast(message),
+});
+state.recognizer = recognizer;
+const shared = createSharedMedia({ isHost: false, send: () => {} });
+const chat = createChat({
+  send: (t, payload) => state.send(t, payload),
+  isHost: false,
+  me: () => state.you?.id,
+  people: () => state.participants,
+  rooms: () => state.breakouts?.rooms || [],
+  visible: () => state.tab === 'chat',
+  onUnread: (n) => {
+    const button = shell?.tabs.chat;
+    if (button) fill(button, 'Chat', n ? h('span', { class: 'badge' }, String(n)) : null);
+  },
+});
+let warned = false;
+
+/** Caption my own voice while the teacher has captions on and I may speak. */
+function syncCaptions(may) {
+  const wanted = state.captionsOn && may && !state.selfMuted;
+  if (wanted && !recognitionSupported() && !warned) { warned = true; toast(NOTICE); }
+  recognizer.setActive(wanted);
+  if (!state.captionsOn) captions.clear();
+}
 // Any tap lets the browser start (or resume) sound.
-document.addEventListener('pointerdown', () => { if (shell) audio.unlock(); }, true);
+document.addEventListener('pointerdown', () => { if (shell) { audio.unlock(); shared.unlock(); } }, true);
 state.send = (t, payload) => {
   if (!connection.send(t, payload)) toast('You are offline. Reconnecting…');
 };
@@ -62,8 +97,12 @@ function showJoin(error = '') {
     h('label', {}, 'Class code', code),
     h('p', { class: 'error', role: 'alert' }, error),
     h('button', { class: 'btn primary', type: 'submit' }, 'Join the class')),
-    h('p', { class: 'muted' }, 'Tip: use headphones during the class to avoid echo.')));
+    h('p', { class: 'muted' }, 'Tip: use headphones during the class to avoid echo.'),
+    limitedBrowser() ? h('p', { class: 'card', role: 'note' }, 'For voice and captions, use Chrome, Edge or Safari.') : null));
 }
+
+const limitedBrowser = () => /Firefox|FxiOS|OPR\/|Opera|SamsungBrowser/.test(navigator.userAgent)
+  || !/Chrome|CriOS|Safari|Edg/.test(navigator.userAgent);
 
 function buildShell() {
   const els = {
@@ -88,9 +127,10 @@ function buildShell() {
   fill(root,
     h('header', { class: 'top' },
       h('div', { class: 'title' }, els.dot, els.title, els.name),
-      h('nav', { class: 'tabs', role: 'tablist' }, tab('now', 'Now'), tab('library', 'Library'), tab('results', 'Results'))),
+      h('nav', { class: 'tabs', role: 'tablist' }, tab('now', 'Now'), tab('library', 'Library'), tab('results', 'Results'), tab('chat', 'Chat'))),
+    els.media = h('div', { class: 'media-slot' }, shared.videoBox),
     els.main,
-    h('footer', { class: 'bottom' }, els.room, els.floor, els.micError, els.speakers,
+    h('footer', { class: 'bottom' }, captions.el, shared.audioBar, els.room, els.floor, els.micError, els.speakers,
       h('div', { class: 'row' }, els.hand, els.mute, els.enable),
       h('div', { class: 'row small' }, els.mic, volumeSlider(audio))));
   return els;
@@ -124,6 +164,8 @@ function renderChrome() {
     : may ? (live ? 'Microphone on' : 'Microphone off') : p?.handRaised ? 'Hand raised' : 'Listening';
   renderRoom(p);
   renderSpeakers(p);
+  syncCaptions(may);
+  chat.update(state.chatOn);
 }
 
 const maySpeak = (p) => Boolean(p && !p.muted && (p.hasFloor || p.space !== 'main' || state.openMic));
@@ -167,7 +209,13 @@ function renderSpeakers(p) {
 function renderMain() {
   if (!shell) return;
   for (const [id, button] of Object.entries(shell.tabs)) button.setAttribute('aria-selected', String(state.tab === id));
+  shell.media.hidden = state.tab !== 'now';
   setLevel((state.tab === 'now' && state.activity?.level) || (state.tab === 'library' && state.lesson?.level) || state.content?.level);
+  if (state.tab === 'chat') {
+    // Keep the same element, so a half-written message survives.
+    if (shell.main.firstChild !== chat.el) fill(shell.main, chat.el);
+    return chat.seen();
+  }
   const view = { now: nowView, library: libraryView, results: resultsView }[state.tab];
   fill(shell.main, view());
 }
@@ -177,7 +225,17 @@ function leave(message) {
   sessionStorage.removeItem('se.code');
   resetSession();
   audio.release();
+  recognizer.setActive(false);
+  shared.update(null);
+  captions.clear();
+  chat.reset([]);
   showJoin(message);
+}
+
+function applySwitches(msg) {
+  state.captionsOn = msg.captionsOn;
+  state.chatOn = msg.chatOn;
+  audio.guard = !msg.headphones;
 }
 
 function receive(t, msg) {
@@ -192,10 +250,21 @@ function receive(t, msg) {
     state.breakouts = msg.breakouts;
     state.breakoutActivity = msg.breakoutActivity;
     state.micReported = false;
+    applySwitches(msg);
+    setSpeechCourse(msg.content?.course);
+    state.pron.clear();
+    for (const sheet of msg.myPronunciation || []) {
+      for (const [itemId, result] of Object.entries(sheet.items)) {
+        state.pron.set(`${sheet.activityId}|${itemId}`, result);
+        state.pronTitles.set(sheet.activityId, sheet.title);
+      }
+    }
     state.results.clear();
     (msg.myResults || []).forEach(applyResult);
     if (state.lesson && allUnits(state.index).every((u) => u.ref !== state.lesson.ref)) state.lesson = null;
     shell ??= buildShell();
+    shared.update(msg.media);
+    chat.reset(msg.chat || []);
     syncMic();
     renderChrome();
     renderMain();
@@ -206,6 +275,7 @@ function receive(t, msg) {
     state.openMic = msg.openMic;
     state.breakouts = msg.breakouts;
     state.breakoutActivity = msg.breakoutActivity;
+    applySwitches(msg);
     if (msg.breakouts) state.clockSkew = msg.breakouts.now - Date.now();
     state.micReported = Boolean(me()?.micOn); // the server may have switched it off while moving us
     syncMic();
@@ -232,6 +302,17 @@ function receive(t, msg) {
   } else if (t === 'lesson') {
     state.lesson = msg.content;
     if (state.tab === 'library') renderMain();
+  } else if (t === 'caption') {
+    captions.add(msg);
+  } else if (t === 'chat') {
+    chat.add(msg.message);
+  } else if (t === 'chatDelete') {
+    chat.remove(msg.id);
+  } else if (t === 'media') {
+    shared.update(msg);
+  } else if (t === 'pronResult') {
+    state.pron.set(`${msg.activityId}|${msg.itemId}`, msg.result);
+    if (state.activity?.id === msg.activityId) state.pronTitles.set(msg.activityId, state.activity.title);
   } else if (t === 'toast') {
     toast(msg.message);
   } else if (t === 'kicked') {

@@ -107,6 +107,9 @@ def check_file(p):
         err(f, f'invalid JSON: {e}')
         return
     scan_text(f, 'root', data)
+    if not isinstance(data, dict):
+        err(f, 'top level must be an object')
+        return
     if 'parts' in data:                       # exam
         for k in ('id', 'level', 'title'):
             if not data.get(k):
@@ -136,7 +139,7 @@ def main():
     files = []
     for t in targets:
         files += sorted(t.rglob('*.json')) if t.is_dir() else [t]
-    files = [x for x in files if x.name != 'index.json' and '_sample' not in x.parts]
+    files = [x for x in files if x.name != 'index.json' and '_sample' not in x.parts and 'audio' not in x.parts]
     for p in files:
         check_file(p.resolve())
     for e in errors:

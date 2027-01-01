@@ -2,6 +2,8 @@
 import { h } from './dom.js';
 import { md } from './markdown.js';
 import { renderExercise } from './exercise.js';
+import { createPlayer, audioSrc } from './player.js';
+import { canSay, say } from './speech.js';
 
 export const SECTION_LABELS = {
   vocab: 'Vocabulary', grammar: 'Grammar', pron: 'Pronunciation', tips: 'Common mistakes', speaking: 'Speaking',
@@ -14,8 +16,7 @@ export const sectionTitle = (s) => s.title
   ? s.title
   : s.type === 'exercise' ? `Exercise ${s.number ?? ''}`.trim() : SECTION_LABELS[s.type] || s.type;
 
-const audioPlayer = (src) => (src && !/^[a-z]+:|^\/\//i.test(src)
-  ? h('audio', { controls: true, preload: 'none', src: `/${src.replace(/^\/+/, '')}` }) : null);
+const audioPlayer = (src) => (audioSrc(src) ? createPlayer(src).el : null);
 
 const list = (items, tag = 'ul') => h(tag, {}, (items || []).map((x) => h('li', {}, md(x, { inline: true }))));
 
@@ -26,7 +27,9 @@ function vocab(s) {
   return h('table', { class: 'vocab' },
     h('thead', {}, h('tr', {}, h('th', {}, 'Word or phrase'), h('th', {}, 'Meaning'), examples ? h('th', {}, 'Example') : null)),
     h('tbody', {}, s.items.map((i) => h('tr', {},
-      h('th', { scope: 'row' }, md(i.term, { inline: true })),
+      h('th', { scope: 'row' },
+        canSay() ? h('button', { type: 'button', class: 'say', 'aria-label': `Listen: ${i.term}`, onclick: () => say(i.term) }, '🔊') : null,
+        md(i.term, { inline: true })),
       h('td', {}, md(i.gloss, { inline: true })),
       examples ? h('td', {}, md(i.example, { inline: true })) : null))));
 }
@@ -38,13 +41,23 @@ const speakerSides = (lines) => {
 
 function dialogue(s) {
   const side = speakerSides(s.lines || []);
+  const player = audioSrc(s.audio) ? createPlayer(s.audio) : null;
+  const line = (l, i) => {
+    if (l.note) return h('li', { class: 'note' }, l.note);
+    const cue = player && s.cues?.find((c) => c.line === i);
+    // With a recording, tapping a line plays from there.
+    const attrs = cue ? {
+      dataset: { start: cue.start, end: cue.end }, tabindex: 0, role: 'button', title: 'Play from this line',
+      onclick: () => player.playFrom(cue.start),
+      onkeydown: (e) => { if (e.key === 'Enter') player.playFrom(cue.start); },
+    } : {};
+    return h('li', { class: `bubble side${side(l.speaker)}`, ...attrs }, h('span', { class: 'who' }, l.speaker), md(l.text, { inline: true }));
+  };
   return [
     s.setting ? h('p', { class: 'setting' }, md(s.setting, { inline: true })) : null,
-    audioPlayer(s.audio),
-    h('ol', { class: 'chat' }, (s.lines || []).map((line) => (line.note
-      ? h('li', { class: 'note' }, line.note)
-      : h('li', { class: `bubble side${side(line.speaker)}` },
-        h('span', { class: 'who' }, line.speaker), md(line.text, { inline: true }))))),
+    h('div', { dataset: player ? { audio: audioSrc(s.audio) } : {} },
+      player?.el,
+      h('ol', { class: 'chat' }, (s.lines || []).map(line))),
     s.notice ? h('aside', { class: 'notice' }, h('strong', {}, 'Notice'), md(s.notice)) : null,
   ];
 }

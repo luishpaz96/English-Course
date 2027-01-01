@@ -1,0 +1,1059 @@
+{
+  "id": "c2-02",
+  "course": "advanced",
+  "level": "C2",
+  "number": 2,
+  "title": "Doing the Right Thing",
+  "subtitle": "Ethics & moral dilemmas · Real life: emergencies and witness statements",
+  "language": "The subjunctive & formal hypotheticals (It is vital that he be…, Were it not for…, lest, come what may)",
+  "vocabulary": "Ethics & morality · emergencies & the police",
+  "realLife": "Calling emergency services · helping at an accident · giving a witness statement",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Use the subjunctive and formal hypothetical structures with precision.",
+    "Discuss moral dilemmas with nuance, using the language of ethics.",
+    "Call emergency services and give the essential information clearly and calmly.",
+    "Take charge in an emergency and give a precise, chronological witness statement.",
+    "Explain a famous lecture on justice and a comedy episode about the trolley problem."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": [
+        "vocab-1",
+        "vocab-2",
+        "grammar-1",
+        "pron-1",
+        "ex-1",
+        "ex-2",
+        "ex-3",
+        "ex-4",
+        "ex-5"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": [
+        "reading-1",
+        "explain-1",
+        "explain-2",
+        "speaking-1"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": [
+        "dialogue-1",
+        "text-1",
+        "roleplay-1",
+        "roleplay-2",
+        "text-2",
+        "writing-1",
+        "tips-1",
+        "media-1",
+        "homework-1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Ethics & morality",
+      "items": [
+        {
+          "term": "a moral dilemma",
+          "gloss": "a choice between two (often bad) options",
+          "example": ""
+        },
+        {
+          "term": "the greater good",
+          "gloss": "what benefits the most people",
+          "example": ""
+        },
+        {
+          "term": "utilitarian",
+          "gloss": "judging actions by their results",
+          "example": ""
+        },
+        {
+          "term": "a grey area",
+          "gloss": "not clearly right or wrong",
+          "example": ""
+        },
+        {
+          "term": "turn a blind eye (to)",
+          "gloss": "pretend not to see something wrong",
+          "example": ""
+        },
+        {
+          "term": "blow the whistle (on) · a whistle-blower",
+          "gloss": "report wrongdoing inside an organisation",
+          "example": ""
+        },
+        {
+          "term": "a clear / guilty conscience",
+          "gloss": "feeling you did nothing wrong / feeling bad about what you did",
+          "example": ""
+        },
+        {
+          "term": "take the moral high ground",
+          "gloss": "claim to be morally superior",
+          "example": ""
+        },
+        {
+          "term": "cross a line",
+          "gloss": "do something unacceptable",
+          "example": ""
+        },
+        {
+          "term": "the end justifies the means",
+          "gloss": "a good result makes any method acceptable",
+          "example": ""
+        },
+        {
+          "term": "a bystander · the bystander effect",
+          "gloss": "someone who watches but isn't involved",
+          "example": ""
+        },
+        {
+          "term": "a Good Samaritan",
+          "gloss": "someone who helps a stranger in trouble",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Emergencies & the police",
+      "items": [
+        {
+          "term": "call 911 (US, Canada, Mexico) / 999 (UK) / 112 (EU)",
+          "gloss": "phone the emergency services",
+          "example": ""
+        },
+        {
+          "term": "What's your emergency? · Which service do you need?",
+          "gloss": "what the operator asks first",
+          "example": ""
+        },
+        {
+          "term": "the fire brigade (UK) / fire department (US) · paramedics",
+          "gloss": "firefighters · ambulance staff",
+          "example": ""
+        },
+        {
+          "term": "conscious / unconscious · breathing / not breathing",
+          "gloss": "awake and aware / not awake · the first two things they will ask",
+          "example": ""
+        },
+        {
+          "term": "bleeding heavily · in shock · a head injury",
+          "gloss": "losing a lot of blood · pale, cold and confused after a trauma · damage to the head",
+          "example": ""
+        },
+        {
+          "term": "apply pressure (to the wound) · the recovery position",
+          "gloss": "press on it to stop the bleeding · lying on one side so the airway stays clear",
+          "example": ""
+        },
+        {
+          "term": "CPR · a defibrillator (AED)",
+          "gloss": "chest compressions (and rescue breaths) · a machine that gives the heart an electric shock",
+          "example": ""
+        },
+        {
+          "term": "a hit-and-run · flee the scene",
+          "gloss": "a driver hits someone and drives away",
+          "example": ""
+        },
+        {
+          "term": "the licence plate (UK: number plate)",
+          "gloss": "the registration number on a car",
+          "example": ""
+        },
+        {
+          "term": "a witness · a witness statement",
+          "gloss": "someone who saw what happened · their official account",
+          "example": ""
+        },
+        {
+          "term": "a suspect · a description",
+          "gloss": "the person the police think did it · what they looked like",
+          "example": ""
+        },
+        {
+          "term": "file a police report · a case number",
+          "gloss": "officially report a crime · the code for your case",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "The subjunctive and formal hypotheticals",
+      "body": "**1. The mandative subjunctive** — after verbs and adjectives of necessity, demand or recommendation, use the base form for every person (no -s, no was/were):\n\n| Trigger | Example |\n|---|---|\n| insist, demand, recommend, suggest, request, propose, ask | The paramedic insisted that he stay still. · They demanded that the driver be arrested. |\n| essential, vital, crucial, imperative, important | It is vital that the victim not be moved. (negative: not + base form) |\n| British alternative with *should* | It is vital that the victim should not be moved. |\n\n**2. Fixed expressions:** Be that as it may · Come what may · So be it · Far be it from me to… · If need be · Suffice it to say…\n\n**3. Formal hypotheticals:**\n- Were it not for the witness, the driver would never have been caught. (= If it weren't for…)\n- Had it not been for her quick thinking, he would have died.\n- Were this to happen again, … (= If this happened again…)\n- *lest* (= so that… not / for fear that): She kept talking to him lest he lose consciousness.\n\n*Note:* the English subjunctive is almost invisible — you only notice it with he / she / it (that he go, not goes) and with be (that she be). It's typical of formal and legal English, and very common in American English."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Clarity under pressure",
+      "body": "In an emergency, short sentences, stressed key words and pauses save time — and lives. Read aloud:\n\nThere's been an ACCIDENT | on the corner of ELM Street | and FIFTH Avenue. | ONE person is injured. | He's CONSCIOUS | but bleeding HEAVILY | from the HEAD.\n\nSpell street names and plates with the NATO alphabet, and say numbers digit by digit: five-two-one, Charlie Kilo Lima."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the subjunctive form of the verb in brackets.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The doctor insisted that he ___ (stay) in bed.",
+          "answers": [
+            "stay"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "It is essential that every witness ___ (be) interviewed.",
+          "answers": [
+            "be"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The police recommended that she ___ (not / drive) home alone.",
+          "answers": [
+            "not drive"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "They demanded that the company ___ (pay) compensation.",
+          "answers": [
+            "pay"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "It's vital that the victim ___ (not / move).",
+          "answers": [
+            "not be moved"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I suggest that he ___ (call) a lawyer.",
+          "answers": [
+            "call"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Rewrite using the formal structure in brackets.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If it weren't for the cameras, we'd never know the truth. (Were it not)",
+          "answers": [
+            "Were it not for the cameras, we'd never know the truth."
+          ],
+          "options": [],
+          "model": "Were it not for the cameras, we'd never know the truth."
+        },
+        {
+          "n": 2,
+          "prompt": "If she hadn't acted quickly, he would have died. (Had it not been for)",
+          "answers": [
+            "Had it not been for her quick action, he would have died."
+          ],
+          "options": [],
+          "model": "Had it not been for her quick action, he would have died."
+        },
+        {
+          "n": 3,
+          "prompt": "I don't want to criticise, but… (Far be it)",
+          "answers": [
+            "Far be it from me to criticise",
+            "Far be it from me to criticise, but",
+            "Far be it from me to criticize",
+            "Far be it from me to criticize, but"
+          ],
+          "options": [],
+          "model": "Far be it from me to criticise, but…"
+        },
+        {
+          "n": 4,
+          "prompt": "Whatever happens, I'll support you. (Come what may)",
+          "answers": [
+            "Come what may, I'll support you."
+          ],
+          "options": [],
+          "model": "Come what may, I'll support you."
+        },
+        {
+          "n": 5,
+          "prompt": "He wrote everything down because he was afraid he might forget. (lest)",
+          "answers": [
+            "He wrote everything down lest he forget."
+          ],
+          "options": [],
+          "model": "He wrote everything down lest he forget."
+        },
+        {
+          "n": 6,
+          "prompt": "If necessary, we'll go to court. (If need be)",
+          "answers": [
+            "If need be, we'll go to court."
+          ],
+          "options": [],
+          "model": "If need be, we'll go to court."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with a word from the box.",
+      "bank": [
+        "blind",
+        "whistle",
+        "conscience",
+        "grey",
+        "greater",
+        "high ground",
+        "line",
+        "means",
+        "dilemma",
+        "Samaritan"
+      ],
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "She decided to turn a ___ eye to her colleague's mistakes.",
+          "answers": [
+            "blind"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "An employee eventually blew the ___ on the fraud.",
+          "answers": [
+            "whistle"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I've done nothing wrong — my ___ is clear.",
+          "answers": [
+            "conscience"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Lying to protect a friend is a ___ area.",
+          "answers": [
+            "grey"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "They argued that the sacrifice was for the ___ good.",
+          "answers": [
+            "greater"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Don't take the moral ___ with me — you've done worse.",
+          "answers": [
+            "high ground"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "Reading her private messages really crossed a ___ .",
+          "answers": [
+            "line"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "Does the end justify the ___ ?",
+          "answers": [
+            "means"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 9,
+          "prompt": "Should I tell her the truth? It's a real moral ___ .",
+          "answers": [
+            "dilemma"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 10,
+          "prompt": "A Good ___ stopped to help the injured cyclist.",
+          "answers": [
+            "Samaritan"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Emergency language. Complete with a word from the box.",
+      "bank": [
+        "conscious",
+        "breathing",
+        "pressure",
+        "recovery",
+        "plate",
+        "fled",
+        "witness",
+        "statement"
+      ],
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Is he ___ ? — Yes, he's awake and talking.",
+          "answers": [
+            "conscious"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Check if she's ___ : look, listen and feel.",
+          "answers": [
+            "breathing"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Apply ___ to the wound with a clean cloth.",
+          "answers": [
+            "pressure"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Put him in the ___ position and stay with him.",
+          "answers": [
+            "recovery"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Did you see the licence ___ ?",
+          "answers": [
+            "plate"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "The driver ___ the scene before the police arrived.",
+          "answers": [
+            "fled"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "Were you a ___ to the accident?",
+          "answers": [
+            "witness"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "You'll need to come to the station to give a ___ .",
+          "answers": [
+            "statement"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–8 words).",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "They insisted that he should leave immediately. LEAVE → They insisted ___ immediately.",
+          "answers": [
+            "that he leave"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "If the witness hadn't come forward, the case would have collapsed. BEEN → Had it ___ , the case would have collapsed.",
+          "answers": [
+            "not been for the witness"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I don't want to tell you what to do, but you should call a lawyer. FAR → ___ you what to do, but you should call a lawyer.",
+          "answers": [
+            "Far be it from me to tell"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Whatever happens, I'm going to tell the truth. COME → I'm going to tell the truth, ___ .",
+          "answers": [
+            "come what may"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "She pretended not to notice the fraud. BLIND → She ___ the fraud.",
+          "answers": [
+            "turned a blind eye to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "It's absolutely essential for everyone to remain calm. IMPERATIVE → It ___ calm.",
+          "answers": [
+            "is imperative that everyone remain"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The Myth of the Indifferent Crowd",
+      "body": "In March 1964, a young woman named Kitty Genovese was murdered outside her apartment building in Queens, New York. Two weeks later, The New York Times published a story that would shape how generations thought about human nature: thirty-eight \"respectable, law-abiding citizens\", it reported, had watched the attack from their windows and done nothing. The image of the indifferent crowd entered textbooks, sermons and films. It was cited as proof that modern city life had made us cold — that, surrounded by strangers, we simply look away.\n\nThe story inspired two young psychologists, John Darley and Bibb Latané, to investigate. In one of their best-known experiments, students took part in what they believed was a discussion over an intercom, during which another participant appeared to suffer a seizure. When students believed they were the only person who could hear, most rushed to help. When they believed several others were listening, they were markedly slower to act, and many never did. Darley and Latané called the mechanism \"diffusion of responsibility\": the more people present, the easier it is to assume that someone else will intervene. The \"bystander effect\" became one of the most famous ideas in social psychology.\n\nThere was, however, a problem with the story that had started it all. Later investigations by journalists and researchers found that the original account had been seriously distorted. Many of the so-called witnesses had heard only fragments of the attack, and some believed they were hearing a drunken argument. At least one neighbour called the police, and another, Sophia Farrar, ran out to hold Genovese in her arms as she was dying. Decades later, the newspaper itself acknowledged that its original report had exaggerated both the number of witnesses and what they had seen.\n\nNone of this disproves Darley and Latané's laboratory findings, which have been replicated many times: individuals really are less likely to help when they are part of a group. But it raises a different, arguably more important question. If you are the victim, what matters is not whether each individual is slightly less likely to act, but whether anyone acts at all. In 2019, a team led by Richard Philpot published the largest study of real-life conflicts ever conducted, analysing 219 incidents captured by CCTV cameras in Amsterdam, Lancaster and Cape Town. In nine out of ten cases, at least one bystander — and usually several — intervened: calming the aggressor, separating the people involved or comforting the victim. What is more, the more people were present, the more likely it was that someone would help. Far from being indifferent, crowds turned out to be a source of protection.\n\nWhy, then, does the myth persist? Perhaps because it flatters us. Each of us can imagine that we would have been the one to act, while the anonymous others stood frozen at their windows. Perhaps, too, because a story about moral failure is more memorable than one about ordinary decency. And yet the stakes are real. If people come to believe that nobody ever helps, they may conclude that helping is pointless or dangerous — and the belief could become self-fulfilling.\n\nOur moral intuitions are also shaped by culture. When researchers at MIT created the \"Moral Machine\", an online game in which players decided whom a self-driving car should save in unavoidable accidents, they collected around forty million decisions from people in 233 countries and territories. Some preferences were almost universal: sparing humans over animals, and more lives rather than fewer. Others varied considerably between regions — for instance, how strongly people preferred to save the young rather than the old.\n\nWhat, then, should an ordinary person take from all this? Perhaps that \"doing the right thing\" in an emergency is rarely a matter of heroism. It is usually something small and specific: calling for help, asking \"Are you OK?\", or pointing at one particular person in the crowd and saying, \"You — call an ambulance.\" Diffusion of responsibility thrives on vagueness. Lest we forget, the cure is often as simple as deciding that, this time, the \"someone else\" is you.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What did the original 1964 report claim?",
+            "answers": [],
+            "options": [],
+            "model": "That 38 respectable citizens watched the attack from their windows and did nothing."
+          },
+          {
+            "n": 2,
+            "prompt": "Describe Darley and Latané's experiment.",
+            "answers": [],
+            "options": [],
+            "model": "Students in an intercom discussion heard someone having a seizure; alone, most helped quickly; with others \"listening\", they were slower or didn't help."
+          },
+          {
+            "n": 3,
+            "prompt": "What is \"diffusion of responsibility\"?",
+            "answers": [],
+            "options": [],
+            "model": "The more people there are, the more each person assumes someone else will act."
+          },
+          {
+            "n": 4,
+            "prompt": "What was wrong with the original story?",
+            "answers": [],
+            "options": [],
+            "model": "It exaggerated the number of witnesses and what they saw; some neighbours did help or call the police."
+          },
+          {
+            "n": 5,
+            "prompt": "Why does the Philpot study answer \"a different, arguably more important question\"?",
+            "answers": [],
+            "options": [],
+            "model": "Victims care whether anyone helps; in 9 out of 10 real conflicts, someone did — and more bystanders meant more help."
+          },
+          {
+            "n": 6,
+            "prompt": "What two reasons does the writer suggest for why the myth persists?",
+            "answers": [],
+            "options": [],
+            "model": "It flatters us; stories of moral failure are more memorable."
+          },
+          {
+            "n": 7,
+            "prompt": "What did the Moral Machine reveal?",
+            "answers": [],
+            "options": [],
+            "model": "Some near-universal moral preferences and some cultural differences between regions."
+          },
+          {
+            "n": 8,
+            "prompt": "Explain the practical advice in the last paragraph.",
+            "answers": [],
+            "options": [],
+            "model": "Be specific: call for help, ask directly, give a specific person a task — take responsibility yourself."
+          },
+          {
+            "n": 9,
+            "prompt": "Find an example of the subjunctive in the last paragraph.",
+            "answers": [],
+            "options": [],
+            "model": "\"Lest we forget\""
+          }
+        ],
+        "grading": "teacher"
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Michael Sandel · Justice, Episode 1: \"The Moral Side of Murder\" (Harvard)",
+      "body": "The first lecture of Harvard's famous course on justice, filmed in front of more than a thousand students. Professor Sandel starts with a runaway tram (a \"trolley\")… Watch the first 25 minutes; the whole lecture is about 55 min.\n\n**Before you watch**\n- Would you kill one person to save five? Does it matter how?\n\n**While you watch**\n- What are the two versions of the trolley case? How do the students vote in each?\n- What other cases does he present (the doctor, the transplant surgeon)?\n- (Whole lecture) What real 19th-century case does he introduce at the end?\n\n**Explain it in your own words**\n1. Explain the difference between consequentialist and categorical moral reasoning, using the trolley cases.\n2. Why do people answer differently in the two versions of the trolley problem?\n3. What's your answer — and how would you defend it against a student who disagrees?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · The Good Place · Season 2, Episode 5: \"The Trolley Problem\"",
+      "body": "In this comedy about the afterlife, a philosophy professor, Chidi, tries to teach ethics. His \"student\", Michael, decides to make the trolley problem real… again and again. Watch the trolley scenes (about 4 min) or the whole 22-minute episode.\n\n**Before you watch**\n- Can comedy teach philosophy? Think of an example.\n\n**While you watch**\n- What does Michael do to \"help\" Chidi understand the problem?\n- How does Chidi react each time?\n\n**Explain it in your own words**\n1. Explain the joke — and the philosophical point behind it.\n2. Compare the episode with Sandel's lecture: what does the comedy show that the lecture can't?\n3. Use the subjunctive to give Michael some advice (I'd suggest that he…, It's essential that he…)."
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- Have you ever witnessed an emergency? What did you do — and what did other people do?\n- If you saw a stranger being harassed in the street, what exactly would you do?\n- Is it ever right to lie? To break the law?\n- Should self-driving cars be programmed to protect passengers or pedestrians first?\n- Many countries have \"Good Samaritan\" laws that protect people who help. Should failing to help be a crime?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "\"911, what's your emergency?\"",
+      "setting": "Valeria is walking home in Toronto when a car hits a cyclist and drives away. She calls 911.",
+      "lines": [
+        {
+          "speaker": "Operator",
+          "text": "911, what's your emergency?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "There's been an accident — a car has just hit a cyclist, and the driver didn't stop."
+        },
+        {
+          "speaker": "Operator",
+          "text": "Do you need police, fire or ambulance?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Ambulance and police, please."
+        },
+        {
+          "speaker": "Operator",
+          "text": "What's the exact location?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Queen Street West, at the corner of Bathurst. Outside a pharmacy."
+        },
+        {
+          "speaker": "Operator",
+          "text": "Queen and Bathurst. Is the cyclist conscious?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, he's conscious, but he's in a lot of pain. His leg looks broken, and there's blood on his forehead."
+        },
+        {
+          "speaker": "Operator",
+          "text": "Is he breathing normally?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes — he's talking."
+        },
+        {
+          "speaker": "Operator",
+          "text": "Good. Help is on the way. Don't move him unless he's in danger. Have you got anything you can use to apply gentle pressure to the head wound?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I've got a scarf… OK, I'm pressing it on the cut now."
+        },
+        {
+          "speaker": "Operator",
+          "text": "That's perfect. Did you see the vehicle?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes — a dark grey SUV, I think a Toyota. The plate started with C-K-L, Charlie Kilo Lima, but I didn't get the rest. It turned onto Bathurst, heading north."
+        },
+        {
+          "speaker": "Operator",
+          "text": "That's very helpful. How many people are injured?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Just the cyclist. There are a few people here now; someone's holding his bike."
+        },
+        {
+          "speaker": "Operator",
+          "text": "OK. Stay with him, keep him warm and keep him talking. Make sure he stays still until the paramedics arrive."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Will do. I can hear the sirens."
+        },
+        {
+          "speaker": "Operator",
+          "text": "Great. Stay on the line until they reach you. Can I take your name and number, in case the police need a statement?"
+        }
+      ],
+      "notice": "The order of information the operator needs (what → where → condition → details), the precise location (street + cross street + landmark), Valeria's short, clear sentences, and how she spells the plate with the NATO alphabet.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · Emergencies and statements",
+      "body": "**Calling for help**\n- I need an ambulance / the police / the fire brigade.\n- There's been an accident at…\n- Someone's collapsed and isn't breathing.\n- There's a fire in…\n\n**Location**\n- I'm on… Street, at the corner of…\n- Outside / opposite / next to…\n- I'm not sure of the exact address, but I can see…\n\n**Condition**\n- He's conscious / unconscious.\n- She's breathing / she isn't breathing normally.\n- He's bleeding heavily from…\n- She says she can't feel her legs.\n\n**Following instructions**\n- What should I do until they arrive?\n- I'm applying pressure now.\n- Should I move him?\n- OK, I'll stay on the line.\n\n**Taking charge**\n- You — in the red jacket — call an ambulance!\n- Is anyone here a doctor or a nurse?\n- Could someone find a defibrillator?\n- Could everyone step back and give him some space?\n\n**Giving a statement**\n- At around 7:40, I was walking along…\n- I heard a loud bang and turned round.\n- I'm absolutely certain that… / I can't be sure, but…\n- I didn't see the driver's face clearly."
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "\"He's not responding\"",
+      "situation": "You're in a shopping centre. An elderly man suddenly collapses near the escalators and doesn't respond.",
+      "you": "A customer who sees it happen.",
+      "goals": [
+        "Call 911 and give the essential information in the right order.",
+        "Follow the operator's instructions (check his breathing, start CPR if necessary).",
+        "Take charge of the crowd: get specific people to do specific things."
+      ],
+      "moves": [
+        "I need an ambulance",
+        "He's not responding",
+        "I'm at… opposite…",
+        "I'm not sure if he's breathing",
+        "You — please find a defibrillator",
+        "Could everyone step back?"
+      ],
+      "swap": "Now you're the operator. Your teacher is a confused caller who gives the information in the wrong order.",
+      "secret": {
+        "them": "Your role: The 911 operator (calm, fast questions, clear instructions) — and, occasionally, a panicking bystander. Use the twists one at a time, without warning.",
+        "twists": [
+          "She doesn't know the exact address of the shopping centre: she has to describe landmarks.",
+          "\"Is he breathing normally?\" She isn't sure (he's gasping). The operator gives CPR instructions: \"Push hard and fast in the centre of the chest.\"",
+          "A panicking bystander keeps interrupting and wants to give the man some water."
+        ],
+        "check": [
+          "Give the location, the situation and his condition clearly and briefly.",
+          "Follow the instructions and give updates.",
+          "Give tasks to specific people (You — please find a defibrillator)."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "The witness statement",
+      "situation": "The day after the hit-and-run (see the dialogue), you go to the police station to give a statement.",
+      "you": "The witness.",
+      "goals": [
+        "Describe what happened in chronological order, with times and details.",
+        "Distinguish clearly between what you're sure of and what you think.",
+        "Correct the officer when he gets a detail wrong."
+      ],
+      "moves": [
+        "At around…",
+        "I was just… when…",
+        "I'm absolutely certain that…",
+        "I can't be sure, but…",
+        "That's not quite right — it was…",
+        "Could you read that back to me?"
+      ],
+      "swap": "",
+      "secret": {
+        "them": "Your role: A police officer who takes notes, asks for details and then reads the statement back — with mistakes. Use the twists one at a time, without warning.",
+        "twists": [
+          "Ask leading questions: \"So the car was going really fast, right?\" She shouldn't agree unless she's sure.",
+          "Read the statement back with two mistakes (the wrong colour and the wrong direction).",
+          "Ask her to estimate the driver's age and height — she didn't see him clearly."
+        ],
+        "check": [
+          "Use narrative tenses precisely (I was walking… I'd just crossed… I heard…).",
+          "Hedge appropriately (I'm fairly certain… / I can't be sure…).",
+          "Correct the mistakes before signing."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · First aid in English",
+      "body": "Watch an official first-aid video in English — for example, from the British Red Cross, St John Ambulance or the American Red Cross.\n\n1. Choose one situation: choking, a heart attack, heavy bleeding or someone who is unconscious.\n2. Write the steps in your own words (no copying!).\n3. Teach the steps to your teacher. He plays the patient — and makes mistakes on purpose.\n\n**Deliverable:** A 2-minute \"teach-back\" + a card with eight key phrases."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Witness statement (230–270 words)",
+      "body": "Write the statement you would give to the police about the hit-and-run in the dialogue (or another incident you invent). Use a formal, factual style and strict chronological order; give times and details; and distinguish clearly between what you are certain of and what you are not.",
+      "model": "Witness statement — hit-and-run on Queen Street West, 14 March. My name is Valeria Ríos. I live at 22 Grange Avenue, Toronto, and I work as a project coordinator. On Tuesday 14 March, at approximately 7:40 p.m., I was walking east along Queen Street West, on the south side of the street. The weather was dry, and the street was well lit. As I approached the junction with Bathurst Street, I noticed a cyclist riding east in the bike lane. A dark grey SUV, which I believe was a Toyota, was travelling in the same direction. As the cyclist reached the junction, the SUV swerved towards the bike lane and struck his back wheel. The cyclist fell onto the road and hit his head on the kerb. The vehicle did not stop. It turned onto Bathurst Street, heading north. I saw the first three characters of the licence plate, which were C, K and L. I did not see the rest of the plate, and I could not see the driver clearly, as the windows were tinted. I immediately called 911 and stayed with the cyclist until the paramedics arrived at about 7:52 p.m. He was conscious throughout but in considerable pain. I am certain about the colour and type of the vehicle and the first three characters of the plate. I cannot be sure about the make of the car or its speed. I confirm that this statement is true to the best of my knowledge. Signed: Valeria Ríos"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- A car hits / runs over a person; if the driver doesn't stop, it's a hit-and-run.\n- You report a crime to the police and file a police report. Taking someone to court is to sue them. (Denounce means to criticise publicly!)\n- A person who saw it is a witness; what they say or write officially is a statement.\n- The registration on a car: number plate (UK) / licence plate (Canada) / license plate (US).\n- Right and wrong: morals / morality. Morale = the mood or confidence of a group (Team morale is low).\n- The fire brigade (UK) / the fire department (US); one person is a firefighter."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Michael Sandel Justice episode 1 the moral side of murder",
+          "note": "The lecture from Session B — watch the whole thing."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "British Red Cross first aid",
+          "note": "Short, clear first-aid videos in British English."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Moral Machine experiment MIT",
+          "note": "Videos about the self-driving car study in the reading."
+        },
+        {
+          "kind": "series",
+          "title": "The Good Place (seasons 1–2)",
+          "note": "A comedy about the afterlife — and secretly a brilliant introduction to moral philosophy."
+        },
+        {
+          "kind": "movie",
+          "title": "Sully (2016)",
+          "note": "A pilot lands a plane on the Hudson River in seconds — then has to defend his decision. Ethics under pressure."
+        },
+        {
+          "kind": "book",
+          "title": "Michael Sandel, Justice: What's the Right Thing to Do? (2009)",
+          "note": "The book of the Harvard course: clear, fascinating and full of real cases."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch the whole Sandel lecture (55 min) or two episodes of The Good Place.",
+        "Shadowing: the 911 dialogue (you're Valeria).",
+        "Complete First aid in English and write the witness statement.",
+        "Anki: 15 cards.",
+        "Learn the emergency numbers of the countries you might visit (911, 999, 112) and the key phrases."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she uses the mandative subjunctive (It is vital that he be…, The paramedic insisted that he stay) and formal hypotheticals (Were it not for…, Had it not been for…, lest…), and speaks clearly under pressure in an emergency.\n\n**Watch before class (for you):** YouTube: “mandative subjunctive English insist that he be”. The \"invisible\" English subjunctive.\n\n**Before Saturday**\n- ☐ Write 3 \"house rules\" with It is essential that… to model: It is essential that the dishwasher be emptied every night.\n- ☐ Review the emergency vocabulary of the unit.\n- ☐ Session C: your 911 dispatcher role, the witness interview, and a quick drawing of an intersection for the accident.\n\n### 1 · The language, for you\n**The mandative subjunctive.** After verbs and adjectives of necessity or demand (insist, demand, recommend, suggest, essential, vital, crucial), formal English uses the base form for every person:\n- that he stay (not stays)\n- that she be (not is)\n- negative: that he not be moved\n\n**The Spanish bridge:** Spanish also uses the subjunctive here (\"Es vital que no lo muevan\"). The difference: English simply uses the bare base form, with no endings. That's why it's \"invisible\": you only notice it with he / she / it and with be.\n\n**British vs. American:** American English uses it a lot (I suggest that he call). British English often prefers should (that he should stay) or even the normal present.\n\n**Fixed expressions:** Be that as it may · Come what may · So be it · Far be it from me to… · If need be · Suffice it to say.\n\n**Formal hypotheticals:**\n- Were it not for = if it weren't for\n- Had it not been for = if it hadn't been for\n- Were X to happen = if X happened\n- lest = so that… not (formal, almost literary), + base form: lest he lose consciousness\n\n**Why it \"sounds wrong\"**\n- It's essential that he stays → formal: that he stay (or British that he should stay).\n- Lest he forgets ✗ → lest he forget.\n- I denounced the robbery ✗ → I reported the robbery (denounce = criticise publicly).\n- Were it not the witness… ✗ → Were it not for the witness…\n- Long sentences in an emergency call → short sentences with stressed key words.\n\n### 2 · How to teach it (Session A, step by step)\n1. **House rules (3 min).** It is essential that the dishwasher be emptied every night. I insist that the TV not be on during dinner. She notices the strange be.\n2. **Subjunctive and hypotheticals (30 min).** Board:\n   - The paramedic insisted that he stay still. (not stays)\n   - It is vital that the victim not be moved. (not + base form)\n   - Es vital que no lo muevan → base form for every person\n   - UK alternative: …that he should stay still.\n   - Were it not for the witness… = If it weren't for…\n   - Had it not been for her quick thinking… = If it hadn't been for…\n\n**Concept-check questions**\n- They demanded that the driver be arrested: why be and not is? → Base form after demand\n- Had it not been for her, he would have died: did he die? → No, thanks to her\n- She kept talking lest he lose consciousness: why did she keep talking? → So that he wouldn't lose consciousness\n- Is this structure common in casual chat? → No: formal writing, rules and official speech\n\n3. **Ex. 1–2.** She writes 3 house rules of her own with It is essential that…\n4. **Emergencies (15 min).** \"Clarity under pressure\": she reads the emergency call with short sentences, pauses and stressed key words.\n\n### 3 · Sessions B and C: what matters\n- **The dilemmas (Session B):** at C2, she should defend a position with nuance and concede points.\n- **\"He's not responding\" (Session C):** an emergency call. Practise the NATO alphabet for streets and plates.\n- **Then the witness statement:** precision with narrative tenses.\n\n### 4 · If she asks…\n- **Is the subjunctive still used?** Yes: in formal writing, and very commonly in American English (I suggest that he call). In British conversation, people prefer should or the normal present.\n- **Why be and not is?** It's the base form, used for every person in the subjunctive.\n- **Is lest old-fashioned?** Yes, very formal and literary. She should understand it; in speech, so that… not or in case.\n- **What's the emergency number?** 911 in the US, Canada and Mexico; 999 (and 112) in the UK; 112 across the European Union.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "What would you do? Three quick dilemmas (finding a wallet full of cash, a friend cheating in an exam, a mistake in your favour on the bill)."
+          },
+          {
+            "min": 20,
+            "activity": "Vocabulary",
+            "notes": "Ethics. Ex. 3."
+          },
+          {
+            "min": 30,
+            "activity": "Subjunctive & formal hypotheticals",
+            "notes": "Explanation + Ex. 1 and 2. She writes 3 \"house rules\" with It is essential that…"
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 15,
+            "activity": "Emergencies",
+            "notes": "Emergency vocabulary + Ex. 4 + \"clarity under pressure\" pronunciation."
+          },
+          {
+            "min": 20,
+            "activity": "Use of English",
+            "notes": "Ex. 5."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up",
+            "notes": "A mini-debate about a dilemma using three formal structures."
+          }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up 4/3/2",
+            "notes": "A time someone helped me — or didn't: 4, 3 and 2 minutes."
+          },
+          {
+            "min": 30,
+            "activity": "Reading",
+            "notes": "The Myth of the Indifferent Crowd: gist, questions and opinion."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 35,
+            "activity": "Watch & Explain · lecture",
+            "notes": "Sandel (first 25 min) + an explanation of the two kinds of moral reasoning."
+          },
+          {
+            "min": 20,
+            "activity": "Watch & Explain · series",
+            "notes": "Scenes from The Good Place + a comparison with Sandel."
+          },
+          {
+            "min": 15,
+            "activity": "Discussion",
+            "notes": "Discussion questions."
+          }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Location: she describes where she is using landmarks only."
+          },
+          {
+            "min": 15,
+            "activity": "Model dialogue",
+            "notes": "Read it aloud (back to back, like a call), notice and the order of the information."
+          },
+          {
+            "min": 15,
+            "activity": "Useful language",
+            "notes": "Quick emergency situations."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 35,
+            "activity": "Role-plays",
+            "notes": "He's not responding (with a stopwatch) + The witness statement."
+          },
+          {
+            "min": 20,
+            "activity": "Real-world task",
+            "notes": "First aid in English: her \"teach-back\"."
+          },
+          {
+            "min": 15,
+            "activity": "Feedback",
+            "notes": "3 things that worked + 3 upgrades. Plan the written statement."
+          }
+        ]
+      }
+    ],
+    "notes": "**A serious topic.** Emergencies can touch on real experiences. If she has been through something difficult, adapt or change the situation. The role-plays are about language, but the information (emergency numbers, basic first aid) is genuinely useful.\n\n**The subjunctive.** In English you hardly notice it. In conversation, people often use should (British) or the indicative; at C2 she should always recognise it and use it in formal texts.\n\n**Errors you will hear**\n- It's essential that he stays → that he stay (formal) / that he should stay.\n- Lest he forgets → lest he forget.\n- I denounced the robbery → I reported the robbery.\n- The car ran over him and escaped → hit him and drove off / fled the scene.\n\n**Online version.** The 911 call with the cameras off. Use a stopwatch: the operator needs the location within the first 15 seconds.\n\n**Watch & Explain: what her explanation should include**\n\n*Michael Sandel · Justice, Episode 1: \"The Moral Side of Murder\" (Harvard)* — in her own words, not copied phrases:\n- Case 1: a runaway trolley will kill five workers, but you can turn it onto a side track where it will kill one. Most students would turn.\n- Case 2: you're standing on a bridge and could push a heavy man onto the track to stop the trolley and save five. Most students would not push him — even though the numbers are the same.\n- Other cases: an emergency doctor who must choose between saving five moderately injured patients or one severely injured one; a transplant surgeon who could take the organs of one healthy person to save five — almost nobody agrees with the surgeon.\n- Two kinds of moral reasoning: consequentialist (what matters is the result — e.g. Bentham's utilitarianism) and categorical (certain duties and rights matter regardless of consequences — e.g. Kant).\n- Real case: The Queen v. Dudley and Stephens (1884): shipwrecked sailors killed and ate the cabin boy to survive. Were they guilty?\n\n*The Good Place · Season 2, Episode 5: \"The Trolley Problem\"* — in her own words, not copied phrases:\n- Chidi (William Jackson Harper) is a brilliant but extremely indecisive ethics professor; Michael (Ted Danson) is an immortal \"architect\" who is trying to learn about human ethics.\n- Chidi explains the trolley problem in theory; Michael creates a hyper-realistic simulation, putting Chidi at the controls of a real trolley heading towards workers and forcing him to decide in seconds — again and again, with absurd and gory results.\n- The joke: an abstract thought experiment becomes absurdly concrete, and Chidi is paralysed.\n- The point: ethics in theory is very different from ethics in practice — time pressure and emotion change our decisions.\n\n**Extra material for this unit**\n- VIDEO: Search on YouTube: \"Michael Sandel Justice episode 1 the moral side of murder\" — the lecture from Session B, watch the whole thing.\n- VIDEO: Search on YouTube: \"British Red Cross first aid\" — short, clear first-aid videos in British English.\n- VIDEO: Search on YouTube: \"Moral Machine experiment MIT\" — videos about the self-driving car study in the reading.\n- SERIES: The Good Place (seasons 1–2) — a comedy about the afterlife, and secretly a brilliant introduction to moral philosophy.\n- FILM: Sully (2016) — a pilot lands a plane on the Hudson River in seconds, then has to defend his decision. Ethics under pressure.\n- READ: Michael Sandel, Justice: What's the Right Thing to Do? (2009) — the book of the Harvard course: clear, fascinating and full of real cases."
+  }
+}

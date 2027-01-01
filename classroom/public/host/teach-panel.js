@@ -5,6 +5,7 @@ import { secretCard } from '../shared/sections.js';
 import { state } from './state.js';
 import { resultsPanel } from './results.js';
 import { breakoutsPanel } from './breakouts.js';
+import { captionsPanel } from './captions-panel.js';
 
 function notes() {
   const content = state.content;
@@ -28,7 +29,9 @@ function notes() {
 }
 
 let drawnNotes = null;
-const TABS = [['notes', 'Teacher notes'], ['results', 'Live results'], ['breakouts', 'Breakout rooms']];
+const TABS = [['notes', 'Teacher notes'], ['results', 'Live results'], ['breakouts', 'Breakout rooms'], ['captions', 'Captions'], ['chat', 'Chat']];
+let chatView = null;
+export const setChat = (chat) => { chatView = chat; };
 
 export function renderTeachPanel(el, { onlyResults = false } = {}) {
   // The tab bar and one box per tab are built once; only the visible box is redrawn.
@@ -55,7 +58,8 @@ export function renderTeachPanel(el, { onlyResults = false } = {}) {
   } else if (state.tab === 'results') {
     fill(box, resultsPanel(() => renderTeachPanel(el)));
   } else {
-    const panel = breakoutsPanel();
+    const panel = state.tab === 'breakouts' ? breakoutsPanel() : state.tab === 'captions' ? captionsPanel() : chatView.el;
     if (box.firstChild !== panel) fill(box, panel);
+    if (state.tab === 'chat') chatView.seen();
   }
 }

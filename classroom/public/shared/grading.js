@@ -84,10 +84,28 @@ export function similarity(a, b) {
 const LONG_ANSWER = 20;
 const RANK = { correct: 0, close: 1, pending: 2, wrong: 3 };
 
+/** "admitted (that) the" → with and without the words in parentheses. */
+export function optionalForms(s) {
+  let forms = [String(s)];
+  for (let i = 0; i < 4; i++) {
+    if (!forms.some((x) => /\([^()]*\)/.test(x))) break;
+    forms = [...new Set(forms.flatMap((x) => {
+      const m = /\(([^()]*)\)/.exec(x);
+      if (!m) return [x];
+      const head = x.slice(0, m.index);
+      const tail = x.slice(m.index + m[0].length);
+      return [head + m[1] + tail, head + tail];
+    }))];
+  }
+  return forms.map((x) => x.replace(/\s+/g, ' ').replace(/ ([.,!?;:])/g, '$1').trim());
+}
+
+const keyVariants = (expected) => optionalForms(expected).flatMap(variants);
+
 /** Compare what was typed with one accepted answer. */
 export function compareAnswer(given, expected) {
   const g = variants(given);
-  const e = variants(expected);
+  const e = keyVariants(expected);
   if (!normalize(given)) return 'wrong';
   if (g.some((x) => e.includes(x))) return 'correct';
   for (const x of g) {
@@ -140,7 +158,7 @@ export function gradeItem(item, value, { kind = 'gap', grading = 'auto' } = {}) 
     const g = variants(given);
     let top = 0;
     for (const key of keys) {
-      const k = variants(key);
+      const k = keyVariants(key);
       if (g.some((x) => k.includes(x))) return { status: 'correct' };
       for (const x of g) for (const y of k) top = Math.max(top, similarity(x, y));
     }
@@ -193,4 +211,126 @@ export function tally(records) {
     out.total += 1;
   }
   return out;
+}
+
+// ---------- pronunciation (SPEC §9) ----------
+
+const ONES = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',
+  'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+const ORDINALS = { 1: 'first', 2: 'second', 3: 'third', 5: 'fifth', 8: 'eighth', 9: 'ninth', 12: 'twelfth' };
+
+export function numberWords(n) {
+  if (n < 20) return ONES[n];
+  if (n < 100) return TENS[Math.floor(n / 10)] + (n % 10 ? ` ${ONES[n % 10]}` : '');
+  if (n < 1000) return `${ONES[Math.floor(n / 100)]} hundred${n % 100 ? ` and ${numberWords(n % 100)}` : ''}`;
+  if (n >= 1900 && n < 2100 && n % 1000 >= 10) return `${numberWords(Math.floor(n / 100))} ${numberWords(n % 100)}`;
+  if (n < 1_000_000) return `${numberWords(Math.floor(n / 1000))} thousand${n % 1000 ? ` ${numberWords(n % 1000)}` : ''}`;
+  return String(n);
+}
+
+const ordinal = (n) => {
+  if (ORDINALS[n]) return ORDINALS[n];
+  if (n > 20 && n % 10) return `${TENS[Math.floor(n / 10)]} ${ordinal(n % 10)}`;
+  const word = numberWords(n);
+  return word.endsWith('y') ? `${word.slice(0, -1)}ieth` : `${word}th`;
+};
+
+/** Spell out numbers, money and times the way a recogniser may have written them as digits. */
+function spoken(text) {
+  return String(text)
+    .replace(/(\d),(?=\d{3})/g, '$1')
+    .replace(/([$£€])\s?(\d+)/g, (m, c, n) => `${n} ${c === '$' ? 'dollars' : c === '£' ? 'pounds' : 'euros'}`)
+    .replace(/(\d+):(\d\d)/g, (m, h, min) => `${h} ${min === '00' ? "o'clock" : min < 10 ? `oh ${Number(min)}` : min}`)
+    .replace(/(\d+)%/g, '$1 percent')
+    .replace(/\b(\d+)(st|nd|rd|th)\b/gi, (m, n) => ordinal(Number(n)))
+    .replace(/\d+/g, (n) => numberWords(Number(n)));
+}
+
+const tokens = (s) => spoken(s).toLowerCase().replace(/[‘’]/g, "'").split(/[^\p{L}']+/u)
+  .map((w) => w.replace(/^'+|'+$/g, '')).filter(Boolean);
+
+/** Each printed word with the ways it can be heard ("I'm" → [["i","am"]]). */
+function targetWords(target) {
+  return String(target).replace(/[↗↘]/g, '').split(/[\s—–]+|-(?=\p{L})/u)
+    .filter((w) => /[\p{L}\d]/u.test(w))
+    .map((word) => ({ word, forms: [...new Set(variants(word).map((v) => tokens(v).join(' ')))].map((v) => v.split(' ')) }));
+}
+
+function alignScore(words, heard) {
+  const present = new Set(heard);
+  const flat = [];
+  words.forEach((w, index) => {
+    const form = w.forms.reduce((a, b) => (b.filter((t) => present.has(t)).length > a.filter((t) => present.has(t)).length ? b : a));
+    for (const token of form) flat.push({ token, index });
+  });
+  const rows = flat.length + 1;
+  const cols = heard.length + 1;
+  const d = Array.from({ length: rows }, (_, i) => Array.from({ length: cols }, (_, j) => (i === 0 ? j : j === 0 ? i : 0)));
+  for (let i = 1; i < rows; i++) {
+    for (let j = 1; j < cols; j++) {
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (flat[i - 1].token === heard[j - 1] ? 0 : 1));
+    }
+  }
+  const marks = words.map(() => ({ ok: 0, missing: 0, total: 0 }));
+  let extra = 0;
+  let i = flat.length;
+  let j = heard.length;
+  while (i > 0 || j > 0) {
+    const cost = i > 0 && j > 0 ? (flat[i - 1].token === heard[j - 1] ? 0 : 1) : null;
+    if (cost !== null && d[i][j] === d[i - 1][j - 1] + cost) {
+      const m = marks[flat[i - 1].index];
+      m.total += 1;
+      if (!cost) m.ok += 1;
+      i -= 1;
+      j -= 1;
+    } else if (i > 0 && d[i][j] === d[i - 1][j] + 1) {
+      const m = marks[flat[i - 1].index];
+      m.total += 1;
+      m.missing += 1;
+      i -= 1;
+    } else {
+      extra += 1;
+      j -= 1;
+    }
+  }
+  const result = words.map((w, k) => ({
+    word: w.word,
+    status: marks[k].ok === marks[k].total ? 'correct' : marks[k].missing === marks[k].total ? 'missing' : 'wrong',
+  }));
+  const right = result.filter((w) => w.status === 'correct').length;
+  const score = words.length ? Math.round((100 * right) / (words.length + extra * 0.5)) : 0;
+  return { score, words: result };
+}
+
+/** Pick the recogniser's best guess and mark every word of the target sentence. */
+export function scorePronunciation(target, alternatives = []) {
+  const words = targetWords(target);
+  let top = { score: 0, heard: '', words: words.map((w) => ({ word: w.word, status: 'missing' })) };
+  for (const heard of alternatives) {
+    const result = alignScore(words, tokens(variants(heard)[0]));
+    if (!top.heard || result.score > top.score) top = { ...result, heard: String(heard) };
+  }
+  return top;
+}
+
+// ---------- exam totals ----------
+
+/** A part with nothing to auto-grade (writing, speaking) gets its points from the teacher. */
+export const scoredByTeacher = (sheet, part) => sheet.columns.every((c) => c.part !== part || c.manual);
+
+/** { total, max, parts: [points per part] } for one student in an exam sheet. */
+export function examTotals(sheet, studentId) {
+  const parts = (sheet.parts || []).map((part, p) => {
+    if (scoredByTeacher(sheet, p)) return sheet.scores[studentId]?.[p] ?? 0;
+    const own = sheet.columns.filter((c) => c.part === p);
+    const t = tally(own.map((c) => sheet.students[studentId]?.[c.sectionId]?.items[c.n]));
+    return (part.points * (t.correct + t.close / 2)) / own.length;
+  });
+  const round = (x) => Math.round(x * 10) / 10;
+  return {
+    total: round(parts.reduce((a, b) => a + b, 0)),
+    max: (sheet.parts || []).reduce((a, p) => a + p.points, 0),
+    parts: parts.map(round),
+  };
 }

@@ -1,0 +1,1072 @@
+{
+  "id": "c2-07",
+  "course": "advanced",
+  "level": "C2",
+  "number": 7,
+  "title": "The Letter of the Law",
+  "subtitle": "Justice & the law · Real life: the police, fines and getting your deposit back",
+  "language": "Formal and legal register (shall, be to, in the event of, failing which, notwithstanding, prior to) · plain English",
+  "vocabulary": "Law & justice · traffic stops & tenancy disputes",
+  "realLife": "Being pulled over by the police · contesting a fine · a deposit dispute with a landlord",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Understand and use formal legal register — and translate it into plain English.",
+    "Discuss justice, evidence and reasonable doubt with precision.",
+    "Stay calm and polite if you're stopped by the police, and understand what's happening.",
+    "Contest a fine or a charge through the proper channels.",
+    "Get your deposit back: negotiate with a landlord and write a letter before action."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": [
+        "vocab-1",
+        "vocab-2",
+        "grammar-1",
+        "pron-1",
+        "ex-1",
+        "ex-2",
+        "ex-3",
+        "ex-4",
+        "ex-5"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": [
+        "reading-1",
+        "explain-1",
+        "explain-2",
+        "speaking-1"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": [
+        "dialogue-1",
+        "text-1",
+        "roleplay-1",
+        "roleplay-2",
+        "text-2",
+        "writing-1",
+        "tips-1",
+        "media-1",
+        "homework-1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Law & justice",
+      "items": [
+        {
+          "term": "the defendant",
+          "gloss": "the person accused",
+          "example": ""
+        },
+        {
+          "term": "the prosecution",
+          "gloss": "the side that accuses",
+          "example": ""
+        },
+        {
+          "term": "the defence",
+          "gloss": "the side that defends",
+          "example": ""
+        },
+        {
+          "term": "a jury",
+          "gloss": "the citizens who decide a case",
+          "example": ""
+        },
+        {
+          "term": "a verdict",
+          "gloss": "their decision",
+          "example": ""
+        },
+        {
+          "term": "guilty / not guilty",
+          "gloss": "responsible / not proven responsible",
+          "example": ""
+        },
+        {
+          "term": "beyond reasonable doubt",
+          "gloss": "the standard of proof in criminal cases",
+          "example": ""
+        },
+        {
+          "term": "the burden of proof",
+          "gloss": "who has to prove the case",
+          "example": ""
+        },
+        {
+          "term": "evidence",
+          "gloss": "proof (uncountable)",
+          "example": ""
+        },
+        {
+          "term": "testimony",
+          "gloss": "what a witness says in court",
+          "example": ""
+        },
+        {
+          "term": "an eyewitness",
+          "gloss": "someone who saw it happen",
+          "example": ""
+        },
+        {
+          "term": "circumstantial evidence",
+          "gloss": "indirect evidence",
+          "example": ""
+        },
+        {
+          "term": "a wrongful conviction",
+          "gloss": "an innocent person found guilty",
+          "example": ""
+        },
+        {
+          "term": "be exonerated",
+          "gloss": "be officially cleared",
+          "example": ""
+        },
+        {
+          "term": "a miscarriage of justice",
+          "gloss": "a serious failure of the justice system",
+          "example": ""
+        },
+        {
+          "term": "plead guilty / not guilty",
+          "gloss": "say officially in court that you did / didn't do it",
+          "example": ""
+        },
+        {
+          "term": "sue",
+          "gloss": "take someone to court",
+          "example": ""
+        },
+        {
+          "term": "a lawsuit",
+          "gloss": "the court case",
+          "example": ""
+        },
+        {
+          "term": "settle out of court",
+          "gloss": "reach an agreement without a trial",
+          "example": ""
+        },
+        {
+          "term": "small claims court",
+          "gloss": "a court for small amounts, usually without lawyers",
+          "example": ""
+        },
+        {
+          "term": "the letter vs the spirit of the law",
+          "gloss": "what the law literally says vs what it was meant to achieve",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Traffic stops & tenancy disputes",
+      "items": [
+        {
+          "term": "pull someone over",
+          "gloss": "make a driver stop",
+          "example": ""
+        },
+        {
+          "term": "a traffic stop",
+          "gloss": "the police stopping a car",
+          "example": ""
+        },
+        {
+          "term": "licence / license, registration and proof of insurance",
+          "gloss": "the three documents a driver must show",
+          "example": ""
+        },
+        {
+          "term": "a speeding ticket",
+          "gloss": "a penalty for driving too fast",
+          "example": ""
+        },
+        {
+          "term": "a parking fine",
+          "gloss": "a penalty for parking illegally",
+          "example": ""
+        },
+        {
+          "term": "points on your licence",
+          "gloss": "a record of offences that can lead to a ban",
+          "example": ""
+        },
+        {
+          "term": "contest / appeal a fine",
+          "gloss": "challenge it officially",
+          "example": ""
+        },
+        {
+          "term": "a citation (US)",
+          "gloss": "a written notice of an offence",
+          "example": ""
+        },
+        {
+          "term": "Am I being detained? · Am I free to go?",
+          "gloss": "two calm questions to understand your situation",
+          "example": ""
+        },
+        {
+          "term": "consent to a search",
+          "gloss": "agree to let someone search",
+          "example": ""
+        },
+        {
+          "term": "the (security) deposit",
+          "gloss": "money you get back when you leave",
+          "example": ""
+        },
+        {
+          "term": "deductions",
+          "gloss": "amounts taken off it",
+          "example": ""
+        },
+        {
+          "term": "normal wear and tear",
+          "gloss": "damage from ordinary use",
+          "example": ""
+        },
+        {
+          "term": "an inventory / check-in report",
+          "gloss": "a record of the property's condition at the start",
+          "example": ""
+        },
+        {
+          "term": "a deposit protection scheme (UK)",
+          "gloss": "a scheme that keeps deposits safe and solves disputes",
+          "example": ""
+        },
+        {
+          "term": "a letter before action / demand letter",
+          "gloss": "a final letter before going to court",
+          "example": ""
+        },
+        {
+          "term": "withhold",
+          "gloss": "refuse to give",
+          "example": ""
+        },
+        {
+          "term": "reimburse",
+          "gloss": "pay back",
+          "example": ""
+        },
+        {
+          "term": "in full",
+          "gloss": "all of it",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Formal and legal register",
+      "body": "| Feature | Example | Plain English |\n|---|---|---|\n| shall (obligation in contracts) | The tenant shall keep the property in good condition. | must |\n| be to + infinitive | All keys are to be returned on the final day. | must be |\n| in the event of / that | In the event of damage, the landlord shall be notified. | if there is |\n| provided that / on condition that | …provided that the property is left clean. | if / only if |\n| failing which / failing that | Please pay within 14 days, failing which I shall take legal action. | if not |\n| notwithstanding | Notwithstanding clause 3, the tenant may… | despite |\n| hereby · herein · thereof | I hereby give notice that… | (formal markers) |\n| prior to · subsequent to | Prior to vacating the property, … | before · after |\n| passive & impersonal | It is agreed that… · Deductions may be made… | |\n\nWatch out: don't use legal register in normal emails — it sounds pompous! Save it for contracts, formal complaints and letters before action. Modern \"plain English\" legal documents increasingly use must instead of shall."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Polite firmness with authority",
+      "body": "With the police, officials or a difficult landlord: steady pitch, slower pace, clear consonants — and avoid \"uptalk\" (a rising tone at the end of statements, which sounds unsure).\n\nPractise: Officer, may I ask why you stopped me?↘ · I'd like to contest this fine.↘ · I'd prefer to get legal advice before answering that.↘"
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Rewrite in plain English.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The tenant shall not sublet the property.",
+          "answers": [
+            "The tenant must not sublet the property."
+          ],
+          "options": [],
+          "model": "The tenant must not sublet the property."
+        },
+        {
+          "n": 2,
+          "prompt": "In the event of a dispute, the deposit shall be held by the scheme.",
+          "answers": [
+            "If there's a dispute, the scheme will keep the deposit."
+          ],
+          "options": [],
+          "model": "If there's a dispute, the scheme will keep the deposit."
+        },
+        {
+          "n": 3,
+          "prompt": "Keys are to be returned prior to 12 noon on the final day.",
+          "answers": [
+            "You must return the keys before 12 noon on the last day."
+          ],
+          "options": [],
+          "model": "You must return the keys before 12 noon on the last day."
+        },
+        {
+          "n": 4,
+          "prompt": "Please remit the full amount within 14 days, failing which I shall commence proceedings.",
+          "answers": [
+            "Please pay the full amount within 14 days; if you don't, I'll take you to court."
+          ],
+          "options": [],
+          "model": "Please pay the full amount within 14 days; if you don't, I'll take you to court."
+        },
+        {
+          "n": 5,
+          "prompt": "Notwithstanding the above, pets are permitted provided that written consent has been obtained.",
+          "answers": [
+            "Despite what's written above, pets are allowed if you get written permission."
+          ],
+          "options": [],
+          "model": "Despite what's written above, pets are allowed if you get written permission."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Rewrite in formal / legal register.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If the boiler breaks, the landlord must fix it. (In the event that… shall)",
+          "answers": [
+            "In the event that the boiler breaks down, the landlord shall repair it."
+          ],
+          "options": [],
+          "model": "In the event that the boiler breaks down, the landlord shall repair it."
+        },
+        {
+          "n": 2,
+          "prompt": "You must pay the rent before the 1st of every month. (is to be… prior to)",
+          "answers": [
+            "Rent is to be paid prior to the 1st of each month."
+          ],
+          "options": [],
+          "model": "Rent is to be paid prior to the 1st of each month."
+        },
+        {
+          "n": 3,
+          "prompt": "Pay me back within 14 days or I'll go to court. (failing which)",
+          "answers": [
+            "Please reimburse me within 14 days, failing which I shall take legal action."
+          ],
+          "options": [],
+          "model": "Please reimburse me within 14 days, failing which I shall take legal action."
+        },
+        {
+          "n": 4,
+          "prompt": "I'm officially telling you that I'm leaving on 30 June. (hereby give notice)",
+          "answers": [
+            "I hereby give notice that I shall vacate the property on 30 June."
+          ],
+          "options": [],
+          "model": "I hereby give notice that I shall vacate the property on 30 June."
+        },
+        {
+          "n": 5,
+          "prompt": "Before I moved out, I cleaned everything. (Prior to)",
+          "answers": [
+            "Prior to vacating the property, I cleaned it thoroughly."
+          ],
+          "options": [],
+          "model": "Prior to vacating the property, I cleaned it thoroughly."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with a word from the box.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The jury reached a ___ after three days.",
+          "answers": [
+            "verdict"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Guilt must be proved beyond ___ doubt.",
+          "answers": [
+            "reasonable"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "In criminal cases, the ___ of proof is on the prosecution.",
+          "answers": [
+            "burden"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "There was no DNA, only ___ evidence.",
+          "answers": [
+            "circumstantial"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "After twenty years in prison, he was ___ by new DNA evidence.",
+          "answers": [
+            "exonerated"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "The case was a terrible ___ of justice.",
+          "answers": [
+            "miscarriage"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "Did he ___ guilty or not guilty?",
+          "answers": [
+            "plead"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "The company agreed to ___ out of court.",
+          "answers": [
+            "settle"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 9,
+          "prompt": "For small amounts, you can go to ___ court without a lawyer.",
+          "answers": [
+            "small claims"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 10,
+          "prompt": "He followed the letter of the law, but not its ___.",
+          "answers": [
+            "spirit"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto",
+      "bank": [
+        "verdict",
+        "reasonable",
+        "burden",
+        "circumstantial",
+        "exonerated",
+        "miscarriage",
+        "plead",
+        "settle",
+        "small claims",
+        "spirit"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "At a traffic stop: choose the most appropriate response.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The officer asks for your documents.",
+          "answers": [
+            "Here's my licence and registration."
+          ],
+          "options": [
+            "Here's my licence and registration.",
+            "Why? I didn't do anything!"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "You want to know why you were stopped.",
+          "answers": [
+            "Officer, may I ask why you stopped me?"
+          ],
+          "options": [
+            "Officer, may I ask why you stopped me?",
+            "What's your problem?"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "You think the ticket is unfair.",
+          "answers": [
+            "I'll contest it through the proper channels."
+          ],
+          "options": [
+            "I'll contest it through the proper channels.",
+            "I'm not signing that!"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Your licence is in your bag.",
+          "answers": [
+            "Is it OK if I reach for my bag? My licence is in it."
+          ],
+          "options": [
+            "Is it OK if I reach for my bag? My licence is in it.",
+            "[reach for the bag quickly, without saying anything]"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "You're not sure if you can leave.",
+          "answers": [
+            "Am I free to go?"
+          ],
+          "options": [
+            "Am I free to go?",
+            "So… bye!"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–8 words).",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If the tenant causes any damage, he must pay for the repairs. EVENT → ___ damage caused by the tenant, he shall pay for the repairs.",
+          "answers": [
+            "In the event of any"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "You must return the keys before you leave. ARE → The keys ___ prior to departure.",
+          "answers": [
+            "are to be returned"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Pay within 14 days; otherwise, I'll take legal action. FAILING → Please pay within 14 days, ___ legal action.",
+          "answers": [
+            "failing which I shall take"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "The prosecution has to prove that he's guilty. BURDEN → The ___ the prosecution.",
+          "answers": [
+            "burden of proof lies with"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "They reached an agreement without going to court. SETTLED → They ___ court.",
+          "answers": [
+            "settled out of"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "New evidence proved her innocence, and she was released. EXONERATED → She ___ new evidence and released.",
+          "answers": [
+            "was exonerated by"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Memory on Trial",
+      "audio": null,
+      "body": "Few things are as persuasive in a courtroom as a witness who points at the defendant and says, with complete conviction, \"That's the man.\" Juries tend to trust eyewitnesses more than almost any other kind of evidence. Yet decades of research suggest that this trust is often misplaced — not because witnesses lie, but because human memory does not work the way most of us assume.\n\nWe tend to imagine memory as a kind of video recording: an event happens, the brain stores it, and later we press \"play\". Psychologists have long argued that the reality is closer to a reconstruction. Each time we recall an event, we rebuild it from fragments, filling the gaps with expectations, assumptions and information we have encountered since. The result can feel completely vivid and certain, and still be wrong.\n\nSome of the most influential evidence comes from the work of the American psychologist Elizabeth Loftus. In a classic study published in 1974, participants watched a film of a car accident and were then asked how fast the cars had been going when they \"hit\" each other — or, for other participants, when they \"smashed into\" each other. A single verb was enough to change the answers: those who heard \"smashed\" gave higher estimates of speed. A week later, they were also more likely to report having seen broken glass at the scene, even though there had been none. In later studies, Loftus and her colleagues went further, showing that it was possible to lead some adults to \"remember\" entire childhood events that had never happened, such as being lost in a shopping centre.\n\nOutside the laboratory, the consequences can be devastating. In the United States, the Innocence Project, an organisation that works to overturn wrongful convictions, has helped to show through DNA evidence that hundreds of people were convicted of crimes they did not commit. Mistaken eyewitness identification played a role in a large majority of those cases. Many of the witnesses involved were honest, sincere and confident. They were simply wrong.\n\nHow can such errors happen? The conditions under which crimes are witnessed are rarely ideal. Events are often sudden, frightening and brief; the lighting may be poor; the witness's attention may be fixed on a weapon rather than a face. Identifying a stranger of a different ethnic background is known to be particularly unreliable. After the event, memory remains vulnerable: a suggestive question from an officer, a photograph seen in the media, or feedback such as \"Good, you picked our suspect\" can quietly reshape what the witness believes they saw — and inflate their confidence.\n\nThe good news is that these findings have led to practical reforms. Many police forces now use procedures designed to reduce the risk of contamination: line-ups conducted by an officer who does not know which person is the suspect, clear instructions telling witnesses that the culprit may not be present, and a record of how confident the witness was at the very first identification — before any feedback could influence them. Interestingly, research suggests that a witness's initial confidence, recorded under fair conditions, can be a useful indicator of accuracy, whereas confidence expressed months later, in a courtroom, is far less reliable.\n\nNone of this means that witnesses should be ignored; without them, many crimes would never be solved. What it does mean is that memory should be treated like any other form of physical evidence: something that can be contaminated, that must be collected carefully, and whose reliability depends on how it has been handled. It is a lesson that fiction understood long before science confirmed it. In the classic film Twelve Angry Men, one of the decisive moments comes when a juror realises that a key witness, who claims to have seen the crime from across the street, normally wears glasses — and would hardly have been wearing them in bed. Reasonable doubt, it turns out, often begins with a simple question about what someone could really have seen.",
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "grading": "teacher",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Why do juries trust eyewitnesses so much?",
+            "answers": [],
+            "options": [],
+            "model": "Because a confident witness is very persuasive."
+          },
+          {
+            "n": 2,
+            "prompt": "Explain the difference between the \"video recording\" and \"reconstruction\" models of memory.",
+            "answers": [],
+            "options": [],
+            "model": "We imagine memory stores events exactly, but in fact we rebuild memories each time, filling gaps with assumptions and later information."
+          },
+          {
+            "n": 3,
+            "prompt": "Describe Loftus's 1974 experiment and what it showed.",
+            "answers": [],
+            "options": [],
+            "model": "Changing one verb (\"hit\" vs \"smashed\") changed speed estimates and even created false memories of broken glass."
+          },
+          {
+            "n": 4,
+            "prompt": "What has the Innocence Project's work shown?",
+            "answers": [],
+            "options": [],
+            "model": "Many people were wrongly convicted, and eyewitness mistakes played a role in most of those cases."
+          },
+          {
+            "n": 5,
+            "prompt": "List four factors that make eyewitness identification unreliable.",
+            "answers": [],
+            "options": [],
+            "model": "Sudden, frightening events; poor lighting; focus on a weapon; identifying someone of a different ethnic background; suggestive questions; feedback."
+          },
+          {
+            "n": 6,
+            "prompt": "What reforms have many police forces introduced?",
+            "answers": [],
+            "options": [],
+            "model": "Line-ups run by officers who don't know the suspect; telling witnesses the culprit may not be there; recording initial confidence."
+          },
+          {
+            "n": 7,
+            "prompt": "When can a witness's confidence be a useful indicator?",
+            "answers": [],
+            "options": [],
+            "model": "At the first identification, recorded under fair conditions."
+          },
+          {
+            "n": 8,
+            "prompt": "How does the writer connect the research with Twelve Angry Men?",
+            "answers": [],
+            "options": [],
+            "model": "A juror realises the witness couldn't have seen clearly without her glasses — reasonable doubt from a simple question about perception."
+          }
+        ]
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Scott Fraser · Why eyewitnesses get it wrong (TEDx)",
+      "body": "A forensic psychologist tells the story of a young man convicted of murder on the basis of eyewitness testimony — and explains why all memories are, in a sense, reconstructed. About 19 min.\n\n**Before you watch**\n- Do you trust your memory? Have you ever been sure about something that turned out to be false?\n\n**While you watch**\n- What happened in the case he describes? Who were the witnesses?\n- What did Fraser do to test what the witnesses could really have seen?\n- What happened to the convicted man in the end?\n\n**Explain it in your own words**\n1. Explain the case and Fraser's investigation in 2 minutes.\n2. What does he say about the nature of memory? Connect it with the reading.\n3. What should the justice system change, according to him — and do you agree?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · Twelve Angry Men (1957) · the knife",
+      "body": "Twelve jurors must decide whether a young man is guilty of murder. At the start, eleven vote \"guilty\". Only one, Juror 8, has doubts… Watch the scene where he produces a second knife (about 3 min). The whole film takes place in one room — a masterclass in argument.\n\n**Before you watch**\n- Would you like to be on a jury? Why (not)?\n\n**While you watch**\n- Why is the knife so important to the prosecution's case?\n- How do the other jurors react when Juror 8 shows his knife?\n\n**Explain it in your own words**\n1. Explain the scene and Juror 8's argument in your own words.\n2. Does he prove the young man is innocent? What exactly does he prove?\n3. Connect the scene with \"reasonable doubt\" and with the reading."
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- Should Mexico have juries? What are the pros and cons?\n- Is it worse to let a guilty person go free or to convict an innocent one?\n- Have you ever been completely certain about a memory that turned out to be wrong?\n- Should the police be allowed to stop drivers without a specific reason?\n- Mediation, small claims or lawyers: how should neighbours and landlords solve disputes?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Pulled over in California",
+      "setting": "Valeria is driving a rental car in California. She sees flashing lights behind her and pulls over. She turns off the engine, lowers the window and keeps her hands on the steering wheel.",
+      "lines": [
+        {
+          "speaker": "Officer",
+          "text": "Good afternoon, ma'am. Do you know why I pulled you over?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Good afternoon, officer. I'm not sure — could you tell me?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "You didn't come to a complete stop at the stop sign back there."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I see. I thought I'd stopped, but I may have been going a little too fast."
+        },
+        {
+          "speaker": "Officer",
+          "text": "May I see your driver's license, registration and proof of insurance?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Of course. My licence is Mexican, and I also have an international driving permit. The registration and insurance are in the glove box — it's a rental car. Is it OK if I reach for them?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "Go ahead."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Here you are."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Thank you. Please wait here."
+        },
+        {
+          "note": "A few minutes later…"
+        },
+        {
+          "speaker": "Officer",
+          "text": "Ms Ríos, I'm issuing you a citation for failing to stop at a stop sign. Signing it isn't an admission of guilt — you're just promising to respond by the date on the ticket. You can pay the fine or contest it in court."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Understood. Could you tell me how I'd contest it? I'm only visiting."
+        },
+        {
+          "speaker": "Officer",
+          "text": "The instructions are on the back, and you can contact the court online. Some courts let you contest by written declaration."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's helpful, thank you. Am I free to go?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "You are. Drive safely, ma'am."
+        }
+      ],
+      "notice": "How Valeria stays calm, keeps her hands visible, asks before reaching for documents, doesn't argue at the roadside, asks how to contest the ticket and asks Am I free to go? before leaving.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · The police and legal disputes",
+      "body": "**Being stopped**\n- Good afternoon, officer.\n- Could you tell me why you stopped me?\n- Is it OK if I reach for my bag / the glove box?\n- Here's my licence, registration and insurance.\n\n**Staying calm and informed**\n- I understand.\n- I'd prefer to get legal advice before answering that.\n- Am I being detained, or am I free to go?\n- Could you explain how I can contest this?\n\n**Contesting a fine**\n- I'd like to contest this fine / appeal this penalty.\n- I have evidence that…\n- The sign wasn't clearly visible.\n- I'd like to request a review.\n\n**Deposit disputes**\n- I'd like to discuss the deductions from my deposit.\n- That damage was there when I moved in — it's in the inventory.\n- That's normal wear and tear.\n- Could you send me an itemised list of the deductions, with receipts?\n\n**Escalating**\n- If we can't agree, I'll refer it to the deposit protection scheme.\n- I'm prepared to take this to the small claims court.\n- Please treat this as a formal request.\n\n**Closing**\n- I'd like to resolve this amicably.\n- Could you confirm the agreement in writing?\n- Thank you for your time."
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Pulled over",
+      "situation": "You're driving a rental car in Texas at night. A police car signals you to stop. You don't know what you've done wrong.",
+      "you": "The driver — nervous, but calm and polite.",
+      "goals": [
+        "Follow the right procedure: stay in the car, keep your hands visible, ask before reaching for anything.",
+        "Find out why you were stopped and what happens next.",
+        "Find out how to contest the ticket."
+      ],
+      "moves": [
+        "Good evening, officer",
+        "Could you tell me why you stopped me?",
+        "Is it OK if I reach for…",
+        "I understand",
+        "Do I have to consent to that?",
+        "Am I free to go?",
+        "How can I contest this?"
+      ],
+      "swap": "Now you're the officer. Your teacher is a driver who gets angry and argues — calm him down.",
+      "secret": {
+        "them": "Your role: A police officer: polite and formal, but firm.",
+        "twists": [
+          "\"Have you had anything to drink tonight?\" She hasn't. \"Would you mind stepping out of the vehicle?\"",
+          "\"Mind if I take a look in your trunk?\" (She can calmly ask whether she has to consent.)",
+          "The officer says she was doing 45 in a 30 zone; she's sure she wasn't."
+        ],
+        "check": [
+          "Stay calm, polite and brief; don't argue at the roadside.",
+          "Ask clear questions (Am I free to go? · Do I have to consent to that?).",
+          "Ask how to contest the ticket later."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "Getting your deposit back",
+      "situation": "You've just moved out of your flat in London after two years. Your landlord wants to keep £850 of your £1,500 deposit for \"cleaning, a stained carpet and repainting\".",
+      "you": "The former tenant. You left the flat clean, and the stain on the carpet was there when you moved in — it's recorded in the inventory.",
+      "goals": [
+        "Negotiate calmly, using evidence (the inventory, photos, receipts).",
+        "Distinguish damage from normal wear and tear.",
+        "Get most of your deposit back — or explain the next step (the deposit scheme's free dispute service)."
+      ],
+      "moves": [
+        "According to the check-in inventory…",
+        "That's normal wear and tear",
+        "Could you provide receipts?",
+        "I'd like to resolve this amicably",
+        "Otherwise, I'll refer it to the deposit scheme",
+        "Could you confirm that in writing?"
+      ],
+      "swap": "",
+      "secret": {
+        "them": "Your role: A landlord who is friendly at first but tries to justify every deduction.",
+        "twists": [
+          "\"After two years, the walls need repainting — that's damage.\" (Is it? Or wear and tear?)",
+          "\"I don't have a receipt for the cleaning, but it cost £300.\"",
+          "\"Fine — I'll give you back another £200, and that's my final offer.\""
+        ],
+        "check": [
+          "Use evidence and the inventory; calm, formal language.",
+          "Distinguish damage from wear and tear.",
+          "Mention the deposit scheme's dispute service if necessary."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Know your rights abroad",
+      "body": "Choose a country where you might travel or live (the US, the UK, Canada…) and research two practical legal topics on official websites in English (e.g. gov.uk, a state's driving authority, a city government).\n\n1. What should you do if you're stopped by the police while driving?\n2. Tenants' rights: deposits, repairs and notice periods.\n3. Present a \"know your rights\" guide to your teacher, who plays a friend about to move there.\n\n**Deliverable:** A one-page guide in plain English + a 3-minute presentation."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Letter before action (250–300 words)",
+      "body": "Your former landlord is keeping part of your deposit unfairly. Write a formal letter: state the facts, reject each deduction with reasons and evidence, set a deadline and say what you will do if it isn't met. Use formal register — but keep it clear.",
+      "model": "Subject: Return of tenancy deposit — Flat 2, 14 Clarendon Road\n\nDear Mr Hughes,\n\nI am writing regarding the return of my tenancy deposit of £1,500 for the above property, which I vacated on 30 June at the end of my tenancy. On 12 July, you informed me that you intended to withhold £850 for professional cleaning (£300), the replacement of a stained carpet (£400) and repainting (£150). I do not accept these deductions, for the following reasons. Firstly, the property was cleaned thoroughly prior to my departure, as shown by the dated photographs I sent you on 30 June. You have not provided a receipt or invoice for the professional cleaning, despite my request. Secondly, the stain on the living-room carpet is recorded in the check-in inventory signed at the start of the tenancy (page 4, item 12), and therefore cannot be attributed to my occupation. Thirdly, the minor marks on the walls are consistent with normal wear and tear after two years and do not justify a deduction. I therefore request that you return the outstanding £850 to my account within 14 days of the date of this letter, failing which I shall refer the matter to the deposit protection scheme's dispute resolution service and, if necessary, to the small claims court. I would much prefer to resolve this matter amicably, and I remain open to discussing it with you.\n\nYours sincerely,\n\nValeria Ríos"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- A penalty you pay is a fine; for driving or parking, it's a ticket. Breaking a rule is an offence / violation.\n- You sue someone in court and report a crime to the police. Your legal adviser is a lawyer / solicitor (UK) / attorney (US).\n- The court case is the trial. A judgement is the court's decision.\n- Legally, you're either guilty or not guilty (not innocent).\n- In the US, if you're pulled over, stay in the car with your hands visible unless you're told otherwise.\n- The document that lets you drive: driving licence (UK) / driver's license (US)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Scott Fraser why eyewitnesses get it wrong TED",
+          "note": "The talk from Session B, to shadow at home."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Elizabeth Loftus how reliable is your memory TED",
+          "note": "The psychologist from the reading explains false memories."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "what to do if you get pulled over by police",
+          "note": "Practical advice videos for drivers in the US."
+        },
+        {
+          "kind": "movie",
+          "title": "My Cousin Vinny (1992)",
+          "note": "A hilarious courtroom comedy — with some very clever reasoning about evidence."
+        },
+        {
+          "kind": "series",
+          "title": "Better Call Saul (season 1)",
+          "note": "A small-time lawyer's slow moral slide: brilliant writing, rich legal vocabulary."
+        },
+        {
+          "kind": "book",
+          "title": "Bryan Stevenson, Just Mercy (2014)",
+          "note": "A lawyer's fight against wrongful convictions in the US (also a film, 2019)."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch the whole of Twelve Angry Men. Explain how and why three of the jurors change their minds.",
+        "Shadowing: Juror 8's argument about the knife (1 min).",
+        "Complete Know your rights abroad and write the letter before action.",
+        "Anki: 15 cards (legal register + plain English).",
+        "Find five legal phrases in one of your own contracts (rent, phone, gym) and rewrite them in plain English."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she understands and uses legal register (shall, be to, in the event of, failing which, notwithstanding, prior to) — and knows when NOT to use it — and stays politely firm with the authorities.\n\n**Watch before class (for you):** YouTube: “legal English shall in contracts plain English”. What the formal words in contracts really mean.\n\n**Before Saturday**\n- ☐ Find a real contract or lease (yours) so she can \"translate\" a clause into plain English.\n- ☐ Session C: your police-officer role for Pulled over and its twists, and the deposit dispute (letter before action).\n- ☐ Prepare the same message in three registers (contract, formal email, WhatsApp) for the wrap-up.\n\n### 1 · The language, for you\nLegal register has its own features:\n\n| Legal | Plain English |\n|---|---|\n| shall (in contracts) | must (it is not the future!) |\n| be to | must be: All keys are to be returned. |\n| in the event of / that | if there is |\n| provided that | only if |\n| failing which | if not |\n| notwithstanding | despite |\n| prior to / subsequent to | before / after |\n| hereby | (a formal marker: \"por medio de la presente\") |\n\n**Spanish legal language has equivalents she may recognise:**\n- \"deberá\" = shall\n- \"en caso de\" = in the event of\n- \"previo a\" = prior to\n- \"no obstante lo dispuesto en\" = notwithstanding\n\n**When NOT to use it:** in normal emails it sounds pompous. Save it for contracts, formal complaints and letters before action. Modern \"plain English\" contracts avoid it whenever possible.\n\n**With authorities:** use a steady pitch, a slower pace and clear consonants. Avoid \"uptalk\" (a rising tone at the end of statements), which makes you sound unsure.\n\n**Why it \"sounds wrong\"**\n- I put a demand ✗ → I filed a lawsuit / I sued.\n- The judgement starts tomorrow ✗ → The trial starts tomorrow (the judgment is the decision).\n- He was declared culpable ✗ → He was found guilty.\n- Hereby I inform you that I can't come (in a normal email) → Unfortunately, I won't be able to make it.\n- Shall used as the future in American speech → sounds odd; in contracts it means must.\n\n### 2 · How to teach it (Session A, step by step)\n1. **A real clause (5 min).** Read a clause from the lease together. She \"translates\" it into plain English.\n2. **Legal register (30 min).** Board: The tenant shall keep the property clean. → The tenant must… · All keys are to be returned on the final day. → must be returned · In the event of damage… → If there is damage… · Pay within 14 days, failing which I shall take legal action. → if not… · Prior to vacating the property… → Before leaving…\n\n**Concept-check questions**\n- The tenant shall keep the property clean: is it about the future? → No, it's an obligation (= must)\n- Failing which I shall take legal action: what happens if you don't pay? → Legal action\n- Prior to vacating: before or after leaving? → Before\n- Would you write hereby to a colleague? → No, it's too formal\n\n3. **Ex. 1–2.**\n4. **Polite firmness (15 min).** Practise Officer, may I ask why you stopped me? with a falling tone, no uptalk. Then Ex. 4.\n5. **Wrap-up:** the same message in three registers (contract, formal email, WhatsApp).\n\n### 3 · Sessions B and C: what matters\nJustice (Session B): a case or a film. She explains the arguments of both sides before giving her opinion.\n\nPulled over (Session C): calm, polite, firm. Getting your deposit back: a phone call, then a letter before action with legal register.\n\n### 4 · If she asks…\n- **Is shall used in normal English?** Only in Shall I…? / Shall we…? (offers and suggestions), and in very formal British English. In contracts, it means must.\n- **Judgment or judgement?** Both spellings exist. Judgment is standard in legal contexts and in American English.\n- **What's a \"letter before action\"?** A formal letter that gives someone a last chance before you go to court.\n- **What should I do if the police stop me in the US?** Stay calm, keep your hands visible, be polite, ask Officer, may I ask why you stopped me?, and follow instructions.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Have you ever had a problem with the police, a landlord or a fine?"
+          },
+          {
+            "min": 20,
+            "activity": "Vocabulary",
+            "notes": "Law and justice. Ex. 3."
+          },
+          {
+            "min": 30,
+            "activity": "Legal register",
+            "notes": "Table + Ex. 1 and 2. She \"translates\" a clause from a real contract into plain English."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 15,
+            "activity": "Pronunciation",
+            "notes": "Polite firmness (no uptalk) + Ex. 4."
+          },
+          {
+            "min": 20,
+            "activity": "Use of English",
+            "notes": "Ex. 5."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up",
+            "notes": "The same message in three registers: contract, formal email and WhatsApp."
+          }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up 4/3/2",
+            "notes": "A time my memory let me down: 4, 3 and 2 minutes."
+          },
+          {
+            "min": 35,
+            "activity": "Reading",
+            "notes": "Memory on Trial: gist, questions and a memory experiment (show her a picture for 10 seconds, then ask \"leading\" questions)."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Watch & Explain · TED",
+            "notes": "Scott Fraser (in class up to minute 12) + an explanation of the case."
+          },
+          {
+            "min": 20,
+            "activity": "Watch & Explain · film",
+            "notes": "The knife scene from Twelve Angry Men."
+          },
+          {
+            "min": 15,
+            "activity": "Discussion",
+            "notes": "Discussion questions."
+          }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Vocabulary for documents and cars."
+          },
+          {
+            "min": 15,
+            "activity": "Model dialogue",
+            "notes": "Read it aloud, notice and Valeria's \"protocol\"."
+          },
+          {
+            "min": 15,
+            "activity": "Useful language",
+            "notes": "Quick situations with officials and landlords."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 35,
+            "activity": "Role-plays",
+            "notes": "Pulled over + Getting your deposit back."
+          },
+          {
+            "min": 20,
+            "activity": "Real-world task",
+            "notes": "Know your rights abroad: her guide."
+          },
+          {
+            "min": 15,
+            "activity": "Feedback",
+            "notes": "3 things that worked + 3 upgrades. Plan the letter."
+          }
+        ]
+      }
+    ],
+    "notes": "**Neutrality.** Police and justice can be sensitive, political topics. Keep the focus on language, procedures and rights, and avoid generalisations about the police in any country.\n\n**Register.** At C2, the challenge is not knowing formal words but knowing when NOT to use them. Ask her to rewrite the same paragraph in three registers: legal, formal email and text message.\n\n**Errors you will hear**\n- I put a demand → I filed a lawsuit / I sued.\n- The judgement starts tomorrow → The trial starts tomorrow.\n- He was declared culpable → He was found guilty.\n- The police made me a fine → The police gave me a fine / I got a fine.\n\n**Online version.** Share a simple inventory on screen (make it yourself); she quotes \"page 4, item 12\" during the negotiation.\n\n**Watch & Explain: what her explanation should include**\n\n*Scott Fraser · Why eyewitnesses get it wrong (TEDx)* — in her own words, not copied phrases:\n- Fraser describes a shooting in South Central Los Angeles in which a teenager was killed; Francisco Carrillo, also a teenager, was convicted mainly on the basis of identifications by young witnesses who had been at the scene.\n- Fraser reconstructed the scene at night, under the same lighting conditions, and showed that the witnesses could not have seen the shooter's face clearly enough to identify him.\n- Carrillo was finally released after spending about twenty years in prison for a crime he didn't commit.\n- Main message: all memories are reconstructed — they combine what we perceived with what we expected, what we learned later and our need for a coherent story; confidence is not the same as accuracy.\n- The justice system should treat eyewitness evidence with great caution and test it scientifically.\n\n*Twelve Angry Men (1957) · the knife* — in her own words, not copied phrases:\n- In a hot jury room, twelve men must decide whether an 18-year-old from a poor neighbourhood stabbed his father; the verdict must be unanimous, and a guilty verdict means the death penalty.\n- The prosecution argued that the murder weapon was a rare, unusual knife — so it must have been the boy's.\n- Juror 8 (Henry Fonda) produces an identical knife that he bought easily in the boy's neighbourhood, showing that it wasn't unique.\n- He doesn't prove the boy is innocent; he shows that the evidence is less certain than it seemed — he creates reasonable doubt. Little by little, the other jurors change their votes.\n- Themes: prejudice, responsibility, the burden of proof, and the power of one person asking questions.\n\n**Extra material for this unit**\n- VIDEO: search on YouTube “Scott Fraser why eyewitnesses get it wrong TED” — the talk from Session B, to shadow at home.\n- VIDEO: search on YouTube “Elizabeth Loftus how reliable is your memory TED” — the psychologist from the reading explains false memories.\n- VIDEO: search on YouTube “what to do if you get pulled over by police” — practical advice videos for drivers in the US.\n- FILM: My Cousin Vinny (1992) — a hilarious courtroom comedy — with some very clever reasoning about evidence.\n- SERIES: Better Call Saul (season 1) — a small-time lawyer's slow moral slide: brilliant writing, rich legal vocabulary.\n- READ: Bryan Stevenson, Just Mercy (2014) — a lawyer's fight against wrongful convictions in the US (also a film, 2019)."
+  }
+}

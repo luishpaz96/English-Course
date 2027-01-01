@@ -20,17 +20,43 @@
     {
       "id": "A",
       "title": "Learn",
-      "sections": ["vocab-1", "vocab-2", "grammar-1", "grammar-2", "pron-1", "ex-1", "ex-2", "ex-3", "ex-4", "ex-5"]
+      "sections": [
+        "vocab-1",
+        "vocab-2",
+        "grammar-1",
+        "grammar-2",
+        "pron-1",
+        "ex-1",
+        "ex-2",
+        "ex-3",
+        "ex-4",
+        "ex-5"
+      ]
     },
     {
       "id": "B",
       "title": "Understand",
-      "sections": ["reading-1", "explain-1", "explain-2", "speaking-1"]
+      "sections": [
+        "reading-1",
+        "explain-1",
+        "explain-2",
+        "speaking-1"
+      ]
     },
     {
       "id": "C",
       "title": "Use",
-      "sections": ["dialogue-1", "text-1", "roleplay-1", "roleplay-2", "text-2", "writing-1", "tips-1", "media-1", "homework-1"]
+      "sections": [
+        "dialogue-1",
+        "text-1",
+        "roleplay-1",
+        "roleplay-2",
+        "text-2",
+        "writing-1",
+        "tips-1",
+        "media-1",
+        "homework-1"
+      ]
     }
   ],
   "sections": [
@@ -39,18 +65,66 @@
       "type": "vocab",
       "title": "Public speaking & rhetoric",
       "items": [
-        { "term": "deliver a speech / an address", "gloss": "give a formal talk", "example": "" },
-        { "term": "a keynote · a commencement address", "gloss": "the main talk at a conference · a graduation speech", "example": "" },
-        { "term": "captivate / hold an audience", "gloss": "keep people's full attention", "example": "" },
-        { "term": "a soundbite", "gloss": "a short, memorable phrase quoted by the media", "example": "" },
-        { "term": "the rule of three (a tricolon)", "gloss": "three parallel ideas", "example": "" },
-        { "term": "a rhetorical question", "gloss": "a question that expects no answer", "example": "" },
-        { "term": "ad-lib · go off script", "gloss": "improvise", "example": "" },
-        { "term": "a pregnant pause", "gloss": "a pause full of meaning", "example": "" },
-        { "term": "stage fright · butterflies (in your stomach)", "gloss": "nerves before speaking", "example": "" },
-        { "term": "raise a glass / propose a toast (to someone)", "gloss": "invite everyone to drink in someone's honour", "example": "" },
-        { "term": "a heckler · heckle", "gloss": "someone who interrupts a speaker rudely", "example": "" },
-        { "term": "bring the house down", "gloss": "make the audience laugh or applaud wildly", "example": "" }
+        {
+          "term": "deliver a speech / an address",
+          "gloss": "give a formal talk",
+          "example": ""
+        },
+        {
+          "term": "a keynote · a commencement address",
+          "gloss": "the main talk at a conference · a graduation speech",
+          "example": ""
+        },
+        {
+          "term": "captivate / hold an audience",
+          "gloss": "keep people's full attention",
+          "example": ""
+        },
+        {
+          "term": "a soundbite",
+          "gloss": "a short, memorable phrase quoted by the media",
+          "example": ""
+        },
+        {
+          "term": "the rule of three (a tricolon)",
+          "gloss": "three parallel ideas",
+          "example": ""
+        },
+        {
+          "term": "a rhetorical question",
+          "gloss": "a question that expects no answer",
+          "example": ""
+        },
+        {
+          "term": "ad-lib · go off script",
+          "gloss": "improvise",
+          "example": ""
+        },
+        {
+          "term": "a pregnant pause",
+          "gloss": "a pause full of meaning",
+          "example": ""
+        },
+        {
+          "term": "stage fright · butterflies (in your stomach)",
+          "gloss": "nerves before speaking",
+          "example": ""
+        },
+        {
+          "term": "raise a glass / propose a toast (to someone)",
+          "gloss": "invite everyone to drink in someone's honour",
+          "example": ""
+        },
+        {
+          "term": "a heckler · heckle",
+          "gloss": "someone who interrupts a speaker rudely",
+          "example": ""
+        },
+        {
+          "term": "bring the house down",
+          "gloss": "make the audience laugh or applaud wildly",
+          "example": ""
+        }
       ]
     },
     {
@@ -58,18 +132,66 @@
       "type": "vocab",
       "title": "Networking & social occasions",
       "items": [
-        { "term": "mingle · work the room", "gloss": "move around talking to different people", "example": "" },
-        { "term": "So, what brings you here?", "gloss": "a classic opener", "example": "" },
-        { "term": "How do you know the bride / the host?", "gloss": "a classic way to start a conversation at an event", "example": "" },
-        { "term": "What line of work are you in?", "gloss": "a polite way of asking what someone does", "example": "" },
-        { "term": "How did you get into that?", "gloss": "a great follow-up question", "example": "" },
-        { "term": "I've heard so much about you.", "gloss": "a warm thing to say when you finally meet someone", "example": "" },
-        { "term": "Sorry, I'm terrible with names — remind me?", "gloss": "admitting — nicely — that you've forgotten someone's name", "example": "" },
-        { "term": "Let's stay in touch. · Here's my card.", "gloss": "ending a conversation and keeping the contact", "example": "" },
-        { "term": "drop someone a line", "gloss": "send a short message", "example": "" },
-        { "term": "I don't want to monopolise you.", "gloss": "a polite exit", "example": "" },
-        { "term": "I'll let you get back to…", "gloss": "a polite exit", "example": "" },
-        { "term": "name-drop", "gloss": "mention famous people you know to impress", "example": "" }
+        {
+          "term": "mingle · work the room",
+          "gloss": "move around talking to different people",
+          "example": ""
+        },
+        {
+          "term": "So, what brings you here?",
+          "gloss": "a classic opener",
+          "example": ""
+        },
+        {
+          "term": "How do you know the bride / the host?",
+          "gloss": "a classic way to start a conversation at an event",
+          "example": ""
+        },
+        {
+          "term": "What line of work are you in?",
+          "gloss": "a polite way of asking what someone does",
+          "example": ""
+        },
+        {
+          "term": "How did you get into that?",
+          "gloss": "a great follow-up question",
+          "example": ""
+        },
+        {
+          "term": "I've heard so much about you.",
+          "gloss": "a warm thing to say when you finally meet someone",
+          "example": ""
+        },
+        {
+          "term": "Sorry, I'm terrible with names — remind me?",
+          "gloss": "admitting — nicely — that you've forgotten someone's name",
+          "example": ""
+        },
+        {
+          "term": "Let's stay in touch. · Here's my card.",
+          "gloss": "ending a conversation and keeping the contact",
+          "example": ""
+        },
+        {
+          "term": "drop someone a line",
+          "gloss": "send a short message",
+          "example": ""
+        },
+        {
+          "term": "I don't want to monopolise you.",
+          "gloss": "a polite exit",
+          "example": ""
+        },
+        {
+          "term": "I'll let you get back to…",
+          "gloss": "a polite exit",
+          "example": ""
+        },
+        {
+          "term": "name-drop",
+          "gloss": "mention famous people you know to impress",
+          "example": ""
+        }
       ]
     },
     {
@@ -97,11 +219,81 @@
       "title": "Name the rhetorical device.",
       "kind": "match",
       "items": [
-        { "n": 1, "prompt": "\"Some came for the food. Some came for the music. All of us came for you.\"", "answers": ["anaphora"], "options": ["callback", "antithesis", "anaphora", "rhetorical questions", "alliteration + rule of three"], "model": "" },
-        { "n": 2, "prompt": "\"It's not about the years in your life, but the life in your years.\"", "answers": ["antithesis"], "options": ["callback", "antithesis", "anaphora", "rhetorical questions", "alliteration + rule of three"], "model": "" },
-        { "n": 3, "prompt": "\"Who held my hand at the dentist? Who still calls me every Sunday?\"", "answers": ["rhetorical questions"], "options": ["callback", "antithesis", "anaphora", "rhetorical questions", "alliteration + rule of three"], "model": "" },
-        { "n": 4, "prompt": "\"Bold, brilliant and a bit bossy — that's my sister.\"", "answers": ["alliteration + rule of three"], "options": ["callback", "antithesis", "anaphora", "rhetorical questions", "alliteration + rule of three"], "model": "" },
-        { "n": 5, "prompt": "(Start of the speech) \"Tom gets lost everywhere.\" … (End) \"Tom, you've finally found your way — to Ana.\"", "answers": ["callback"], "options": ["callback", "antithesis", "anaphora", "rhetorical questions", "alliteration + rule of three"], "model": "" }
+        {
+          "n": 1,
+          "prompt": "\"Some came for the food. Some came for the music. All of us came for you.\"",
+          "answers": [
+            "anaphora"
+          ],
+          "options": [
+            "callback",
+            "antithesis",
+            "anaphora",
+            "rhetorical questions",
+            "alliteration + rule of three"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "\"It's not about the years in your life, but the life in your years.\"",
+          "answers": [
+            "antithesis"
+          ],
+          "options": [
+            "callback",
+            "antithesis",
+            "anaphora",
+            "rhetorical questions",
+            "alliteration + rule of three"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "\"Who held my hand at the dentist? Who still calls me every Sunday?\"",
+          "answers": [
+            "rhetorical questions"
+          ],
+          "options": [
+            "callback",
+            "antithesis",
+            "anaphora",
+            "rhetorical questions",
+            "alliteration + rule of three"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "\"Bold, brilliant and a bit bossy — that's my sister.\"",
+          "answers": [
+            "alliteration + rule of three"
+          ],
+          "options": [
+            "callback",
+            "antithesis",
+            "anaphora",
+            "rhetorical questions",
+            "alliteration + rule of three"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "(Start of the speech) \"Tom gets lost everywhere.\" … (End) \"Tom, you've finally found your way — to Ana.\"",
+          "answers": [
+            "callback"
+          ],
+          "options": [
+            "callback",
+            "antithesis",
+            "anaphora",
+            "rhetorical questions",
+            "alliteration + rule of three"
+          ],
+          "model": ""
+        }
       ],
       "grading": "auto"
     },
@@ -112,14 +304,79 @@
       "title": "Add emphasis using the word in brackets.",
       "kind": "transform",
       "items": [
-        { "n": 1, "prompt": "I appreciate your help. (do)", "answers": ["I do appreciate your help."], "options": [], "model": "I do appreciate your help." },
-        { "n": 2, "prompt": "There was no doubt. (whatsoever)", "answers": ["There was no doubt whatsoever."], "options": [], "model": "There was no doubt whatsoever." },
-        { "n": 3, "prompt": "That's exactly the problem. (very)", "answers": ["That's the very problem."], "options": [], "model": "That's the very problem." },
-        { "n": 4, "prompt": "It isn't easy. (by no means)", "answers": ["It's by no means easy."], "options": [], "model": "It's by no means easy." },
-        { "n": 5, "prompt": "What happened? (on earth)", "answers": ["What on earth happened?"], "options": [], "model": "What on earth happened?" },
-        { "n": 6, "prompt": "I'm not surprised at all. (least)", "answers": ["I'm not in the least surprised."], "options": [], "model": "I'm not in the least surprised." },
-        { "n": 7, "prompt": "The groom wrote the song. (himself)", "answers": ["The groom wrote the song himself", "The groom himself wrote the song."], "options": [], "model": "The groom himself wrote the song." },
-        { "n": 8, "prompt": "She warned us. (did)", "answers": ["She did warn us."], "options": [], "model": "She did warn us." }
+        {
+          "n": 1,
+          "prompt": "I appreciate your help. (do)",
+          "answers": [
+            "I do appreciate your help."
+          ],
+          "options": [],
+          "model": "I do appreciate your help."
+        },
+        {
+          "n": 2,
+          "prompt": "There was no doubt. (whatsoever)",
+          "answers": [
+            "There was no doubt whatsoever."
+          ],
+          "options": [],
+          "model": "There was no doubt whatsoever."
+        },
+        {
+          "n": 3,
+          "prompt": "That's exactly the problem. (very)",
+          "answers": [
+            "That's the very problem."
+          ],
+          "options": [],
+          "model": "That's the very problem."
+        },
+        {
+          "n": 4,
+          "prompt": "It isn't easy. (by no means)",
+          "answers": [
+            "It's by no means easy."
+          ],
+          "options": [],
+          "model": "It's by no means easy."
+        },
+        {
+          "n": 5,
+          "prompt": "What happened? (on earth)",
+          "answers": [
+            "What on earth happened?"
+          ],
+          "options": [],
+          "model": "What on earth happened?"
+        },
+        {
+          "n": 6,
+          "prompt": "I'm not surprised at all. (least)",
+          "answers": [
+            "I'm not in the least surprised."
+          ],
+          "options": [],
+          "model": "I'm not in the least surprised."
+        },
+        {
+          "n": 7,
+          "prompt": "The groom wrote the song. (himself)",
+          "answers": [
+            "The groom wrote the song himself",
+            "The groom himself wrote the song."
+          ],
+          "options": [],
+          "model": "The groom himself wrote the song."
+        },
+        {
+          "n": 8,
+          "prompt": "She warned us. (did)",
+          "answers": [
+            "She did warn us."
+          ],
+          "options": [],
+          "model": "She did warn us."
+        }
       ],
       "grading": "auto"
     },
@@ -128,19 +385,110 @@
       "type": "exercise",
       "number": 3,
       "title": "Complete the networking phrases.",
-      "bank": ["brings", "line", "names", "monopolise", "card", "heard", "grab", "mingle", "dying", "touch"],
+      "bank": [
+        "brings",
+        "line",
+        "names",
+        "monopolise",
+        "card",
+        "heard",
+        "grab",
+        "mingle",
+        "dying",
+        "touch"
+      ],
       "kind": "gap",
       "items": [
-        { "n": 1, "prompt": "So, what ___ you here tonight?", "answers": ["brings"], "options": [], "model": "" },
-        { "n": 2, "prompt": "What ___ of work are you in?", "answers": ["line"], "options": [], "model": "" },
-        { "n": 3, "prompt": "I'm terrible with ___ — could you remind me?", "answers": ["names"], "options": [], "model": "" },
-        { "n": 4, "prompt": "I don't want to ___ you — I'm sure there are lots of people you want to see.", "answers": ["monopolise"], "options": [], "model": "" },
-        { "n": 5, "prompt": "Here's my ___ — let's stay in touch.", "answers": ["card"], "options": [], "model": "" },
-        { "n": 6, "prompt": "I've ___ so much about you!", "answers": ["heard"], "options": [], "model": "" },
-        { "n": 7, "prompt": "I'm going to ___ another drink — lovely to meet you.", "answers": ["grab"], "options": [], "model": "" },
-        { "n": 8, "prompt": "Let's split up and ___ for a bit.", "answers": ["mingle"], "options": [], "model": "" },
-        { "n": 9, "prompt": "I've been ___ to meet you — I loved your talk.", "answers": ["dying"], "options": [], "model": "" },
-        { "n": 10, "prompt": "Let's keep in ___ — I'll drop you a line.", "answers": ["touch"], "options": [], "model": "" }
+        {
+          "n": 1,
+          "prompt": "So, what ___ you here tonight?",
+          "answers": [
+            "brings"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "What ___ of work are you in?",
+          "answers": [
+            "line"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I'm terrible with ___ — could you remind me?",
+          "answers": [
+            "names"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "I don't want to ___ you — I'm sure there are lots of people you want to see.",
+          "answers": [
+            "monopolise"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Here's my ___ — let's stay in touch.",
+          "answers": [
+            "card"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I've ___ so much about you!",
+          "answers": [
+            "heard"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "I'm going to ___ another drink — lovely to meet you.",
+          "answers": [
+            "grab"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "Let's split up and ___ for a bit.",
+          "answers": [
+            "mingle"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 9,
+          "prompt": "I've been ___ to meet you — I loved your talk.",
+          "answers": [
+            "dying"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 10,
+          "prompt": "Let's keep in ___ — I'll drop you a line.",
+          "answers": [
+            "touch"
+          ],
+          "options": [],
+          "model": ""
+        }
       ],
       "grading": "auto"
     },
@@ -152,14 +500,80 @@
       "kind": "cloze",
       "text": "Surveys regularly suggest that many people fear public speaking more [[1]] almost anything else. The physical symptoms — a racing heart, a dry mouth, shaking hands — are [[2]] more than the body's ancient alarm system, preparing us for a threat that, in this case, does not exist. Experienced speakers [[3]] not necessarily feel less nervous; they have simply learned to use the energy. One technique is to reinterpret anxiety as excitement: [[4]] of telling yourself to calm down, you tell yourself you are excited. Another is preparation, [[5]] by no means means memorising every word. [[6]] matters most is knowing your opening and your ending by heart; the middle can be [[7]] on notes. Finally, remember that the audience is on your side: [[8]] wants you to fail.",
       "items": [
-        { "n": 1, "prompt": "", "answers": ["than"], "options": [], "model": "" },
-        { "n": 2, "prompt": "", "answers": ["nothing", "little"], "options": [], "model": "" },
-        { "n": 3, "prompt": "", "answers": ["do"], "options": [], "model": "" },
-        { "n": 4, "prompt": "", "answers": ["Instead"], "options": [], "model": "" },
-        { "n": 5, "prompt": "", "answers": ["which"], "options": [], "model": "" },
-        { "n": 6, "prompt": "", "answers": ["What"], "options": [], "model": "" },
-        { "n": 7, "prompt": "", "answers": ["based"], "options": [], "model": "" },
-        { "n": 8, "prompt": "", "answers": ["nobody", "no one"], "options": [], "model": "" }
+        {
+          "n": 1,
+          "prompt": "",
+          "answers": [
+            "than"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "",
+          "answers": [
+            "nothing",
+            "little"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "",
+          "answers": [
+            "do"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "",
+          "answers": [
+            "Instead"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "",
+          "answers": [
+            "which"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "",
+          "answers": [
+            "What"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "",
+          "answers": [
+            "based"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "",
+          "answers": [
+            "nobody",
+            "no one"
+          ],
+          "options": [],
+          "model": ""
+        }
       ],
       "grading": "auto"
     },
@@ -171,12 +585,60 @@
       "kind": "gap",
       "text": "",
       "items": [
-        { "n": 1, "prompt": "His reaction didn't surprise me at all. LEAST → His reaction ___ .", "answers": ["didn't surprise me in the least"], "options": [], "model": "His reaction didn't surprise me in the least." },
-        { "n": 2, "prompt": "There's absolutely no doubt that she's the best candidate. WHATSOEVER → There's ___ she's the best candidate.", "answers": ["no doubt whatsoever that"], "options": [], "model": "There's no doubt whatsoever that she's the best candidate." },
-        { "n": 3, "prompt": "The speech was so moving that everyone cried. SUCH → It was ___ that everyone cried.", "answers": ["such a moving speech"], "options": [], "model": "It was such a moving speech that everyone cried." },
-        { "n": 4, "prompt": "It's not at all easy to speak in public. MEANS → Speaking in public ___ easy.", "answers": ["is by no means"], "options": [], "model": "Speaking in public is by no means easy." },
-        { "n": 5, "prompt": "Why did you say that, of all things? EARTH → Why ___ that?", "answers": ["on earth did you say"], "options": [], "model": "Why on earth did you say that?" },
-        { "n": 6, "prompt": "As soon as he started speaking, the microphone stopped working. SOONER → No ___ the microphone stopped working.", "answers": ["sooner had he started speaking than"], "options": [], "model": "No sooner had he started speaking than the microphone stopped working." }
+        {
+          "n": 1,
+          "prompt": "His reaction didn't surprise me at all. LEAST → His reaction ___ .",
+          "answers": [
+            "didn't surprise me in the least"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "There's absolutely no doubt that she's the best candidate. WHATSOEVER → There's ___ she's the best candidate.",
+          "answers": [
+            "no doubt whatsoever that"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The speech was so moving that everyone cried. SUCH → It was ___ that everyone cried.",
+          "answers": [
+            "such a moving speech"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "It's not at all easy to speak in public. MEANS → Speaking in public ___ easy.",
+          "answers": [
+            "is by no means"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Why did you say that, of all things? EARTH → Why ___ that?",
+          "answers": [
+            "on earth did you say"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "As soon as he started speaking, the microphone stopped working. SOONER → No ___ the microphone stopped working.",
+          "answers": [
+            "sooner had he started speaking than"
+          ],
+          "options": [],
+          "model": ""
+        }
       ],
       "grading": "auto"
     },
@@ -193,14 +655,62 @@
         "title": "Read and answer in your own words.",
         "kind": "open",
         "items": [
-          { "n": 1, "prompt": "When and why was the speech given?", "answers": [], "options": [], "model": "In November 1863, during the Civil War, at the dedication of a military cemetery at Gettysburg." },
-          { "n": 2, "prompt": "What does \"four score and seven years ago\" refer to?", "answers": [], "options": [], "model": "87 years before 1863, i.e. 1776 and the Declaration of Independence." },
-          { "n": 3, "prompt": "Find a rule of three in paragraph 3 of the speech and another in the last sentence.", "answers": [], "options": [], "model": "\"we can not dedicate — consecrate — hallow\"; \"of the people, by the people, for the people\"." },
-          { "n": 4, "prompt": "Find an example of antithesis.", "answers": [], "options": [], "model": "\"what we say here\" / \"what they did here\"; \"living and dead\"." },
-          { "n": 5, "prompt": "How does Lincoln move through time in the speech?", "answers": [], "options": [], "model": "From the past (the nation's birth) to the present (the war) to the future (a new birth of freedom)." },
-          { "n": 6, "prompt": "Explain the irony of \"the world will little note, nor long remember…\".", "answers": [], "options": [], "model": "It became one of the most remembered speeches ever." },
-          { "n": 7, "prompt": "In your own words, what does Lincoln ask the audience to do?", "answers": [], "options": [], "model": "To dedicate themselves to the unfinished work — saving the nation and democracy — so that the dead didn't die in vain." },
-          { "n": 8, "prompt": "Why do you think such a short speech has had such a long life?", "answers": [], "options": [], "model": "(Personal answer: structure, rhythm, rhetoric, universal ideas.)" }
+          {
+            "n": 1,
+            "prompt": "When and why was the speech given?",
+            "answers": [],
+            "options": [],
+            "model": "In November 1863, during the Civil War, at the dedication of a military cemetery at Gettysburg."
+          },
+          {
+            "n": 2,
+            "prompt": "What does \"four score and seven years ago\" refer to?",
+            "answers": [],
+            "options": [],
+            "model": "87 years before 1863, i.e. 1776 and the Declaration of Independence."
+          },
+          {
+            "n": 3,
+            "prompt": "Find a rule of three in paragraph 3 of the speech and another in the last sentence.",
+            "answers": [],
+            "options": [],
+            "model": "\"we can not dedicate — consecrate — hallow\"; \"of the people, by the people, for the people\"."
+          },
+          {
+            "n": 4,
+            "prompt": "Find an example of antithesis.",
+            "answers": [],
+            "options": [],
+            "model": "\"what we say here\" / \"what they did here\"; \"living and dead\"."
+          },
+          {
+            "n": 5,
+            "prompt": "How does Lincoln move through time in the speech?",
+            "answers": [],
+            "options": [],
+            "model": "From the past (the nation's birth) to the present (the war) to the future (a new birth of freedom)."
+          },
+          {
+            "n": 6,
+            "prompt": "Explain the irony of \"the world will little note, nor long remember…\".",
+            "answers": [],
+            "options": [],
+            "model": "It became one of the most remembered speeches ever."
+          },
+          {
+            "n": 7,
+            "prompt": "In your own words, what does Lincoln ask the audience to do?",
+            "answers": [],
+            "options": [],
+            "model": "To dedicate themselves to the unfinished work — saving the nation and democracy — so that the dead didn't die in vain."
+          },
+          {
+            "n": 8,
+            "prompt": "Why do you think such a short speech has had such a long life?",
+            "answers": [],
+            "options": [],
+            "model": "(Personal answer: structure, rhythm, rhetoric, universal ideas.)"
+          }
         ],
         "grading": "teacher"
       }
@@ -229,22 +739,70 @@
       "title": "Mind if I join you?",
       "setting": "Valeria is at a reception after a logistics conference in Toronto. She doesn't know anyone. She notices a woman standing alone by the coffee table.",
       "lines": [
-        { "speaker": "Valeria", "text": "Hi — mind if I join you? I don't know a single person here, and you looked like you might be in the same boat." },
-        { "speaker": "Priya", "text": "Ha! Guilty as charged. Please do. I'm Priya." },
-        { "speaker": "Valeria", "text": "Valeria. Lovely to meet you. So, what brings you here — are you speaking, or just here for the free coffee?" },
-        { "speaker": "Priya", "text": "Bit of both, honestly. I was on the panel about last-mile delivery this afternoon." },
-        { "speaker": "Valeria", "text": "Oh, I was there! The point you made about cargo bikes really stuck with me. How did you get into that side of things?" },
-        { "speaker": "Priya", "text": "Completely by accident. I started in urban planning, and one project led to another… What about you?" },
-        { "speaker": "Valeria", "text": "I coordinate projects at Northbridge. I moved here from Mexico last year, so I'm still finding my feet." },
-        { "speaker": "Priya", "text": "Oh, how are you finding Toronto?" },
-        { "speaker": "Valeria", "text": "I love it — although nobody warned me that \"spring\" here is a purely theoretical concept." },
-        { "speaker": "Priya", "text": "It does come eventually. Usually in June." },
-        { "speaker": "Valeria", "text": "Good to know! Listen, I'd love to hear more about your cargo-bike pilot. We're looking at something similar for one of our clients." },
-        { "speaker": "Priya", "text": "Absolutely. Here's my card — drop me a line and we'll grab a coffee." },
-        { "speaker": "Valeria", "text": "I will. Oh — Tom! Come and meet Priya. Tom works on our sustainability team; Priya was on the last-mile panel. You two really should talk." },
-        { "speaker": "Tom", "text": "Great to meet you, Priya." },
-        { "speaker": "Valeria", "text": "I'll leave you to it — I'm going to grab some food before it disappears. Really lovely to meet you, Priya." },
-        { "speaker": "Priya", "text": "You too, Valeria. Speak soon!" }
+        {
+          "speaker": "Valeria",
+          "text": "Hi — mind if I join you? I don't know a single person here, and you looked like you might be in the same boat."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Ha! Guilty as charged. Please do. I'm Priya."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Valeria. Lovely to meet you. So, what brings you here — are you speaking, or just here for the free coffee?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Bit of both, honestly. I was on the panel about last-mile delivery this afternoon."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Oh, I was there! The point you made about cargo bikes really stuck with me. How did you get into that side of things?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Completely by accident. I started in urban planning, and one project led to another… What about you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I coordinate projects at Northbridge. I moved here from Mexico last year, so I'm still finding my feet."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Oh, how are you finding Toronto?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I love it — although nobody warned me that \"spring\" here is a purely theoretical concept."
+        },
+        {
+          "speaker": "Priya",
+          "text": "It does come eventually. Usually in June."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Good to know! Listen, I'd love to hear more about your cargo-bike pilot. We're looking at something similar for one of our clients."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Absolutely. Here's my card — drop me a line and we'll grab a coffee."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I will. Oh — Tom! Come and meet Priya. Tom works on our sustainability team; Priya was on the last-mile panel. You two really should talk."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Great to meet you, Priya."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'll leave you to it — I'm going to grab some food before it disappears. Really lovely to meet you, Priya."
+        },
+        {
+          "speaker": "Priya",
+          "text": "You too, Valeria. Speak soon!"
+        }
       ],
       "notice": "How Valeria opens with honesty and humour, asks open follow-up questions (How did you get into…?), refers to something specific the other person said, introduces two people to each other (a networking superpower!) and exits gracefully.",
       "audio": null,
@@ -267,7 +825,14 @@
         "Ask follow-up questions and find something in common with each person.",
         "Leave each conversation politely after 2–3 minutes."
       ],
-      "moves": ["Mind if I join you?", "What brings you here?", "How did you get into that?", "I don't want to monopolise you", "Lovely to meet you", "I'm not sure I'm the right person to…"],
+      "moves": [
+        "Mind if I join you?",
+        "What brings you here?",
+        "How did you get into that?",
+        "I don't want to monopolise you",
+        "Lovely to meet you",
+        "I'm not sure I'm the right person to…"
+      ],
       "swap": "Now you play the three guests, and your teacher has to work the room.",
       "secret": {
         "them": "Three characters: (1) a shy guest; (2) a non-stop talker who only talks about himself; (3) a name-dropper who wants a professional favour. Use the twists one at a time, without warning.",
@@ -294,7 +859,14 @@
         "Tell one short story, with a callback at the end, and use at least two rhetorical devices.",
         "End by asking everyone to raise their glasses."
       ],
-      "moves": ["Could I have everyone's attention?", "For those who don't know me…", "I've known… since…", "And that's why…", "So please, raise your glasses…", "To…!"],
+      "moves": [
+        "Could I have everyone's attention?",
+        "For those who don't know me…",
+        "I've known… since…",
+        "And that's why…",
+        "So please, raise your glasses…",
+        "To…!"
+      ],
       "swap": "",
       "secret": {
         "them": "Your role: The audience — and the DJ. React naturally (laugh, cheer, heckle). Use the twists one at a time, without warning.",
@@ -334,12 +906,39 @@
       "type": "media",
       "title": "More to watch, read & listen",
       "items": [
-        { "kind": "yt", "title": "", "query": "Steve Jobs Stanford commencement speech 2005", "note": "The speech from Session B, to shadow at home." },
-        { "kind": "yt", "title": "", "query": "Gettysburg Address read aloud", "note": "Actors and historians perform the speech from the reading." },
-        { "kind": "yt", "title": "", "query": "best man speech funny wedding", "note": "Real wedding toasts — the good, the bad and the hilarious." },
-        { "kind": "movie", "title": "Darkest Hour (2017)", "note": "Churchill's first weeks as Prime Minister in 1940: the power of words in a crisis." },
-        { "kind": "series", "title": "The West Wing (season 1)", "note": "Speechwriters, politicians and brilliant, fast dialogue in a fictional White House." },
-        { "kind": "book", "title": "Chris Anderson, TED Talks: The Official TED Guide to Public Speaking (2016)", "note": "How the best TED speakers prepare." }
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Steve Jobs Stanford commencement speech 2005",
+          "note": "The speech from Session B, to shadow at home."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Gettysburg Address read aloud",
+          "note": "Actors and historians perform the speech from the reading."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "best man speech funny wedding",
+          "note": "Real wedding toasts — the good, the bad and the hilarious."
+        },
+        {
+          "kind": "movie",
+          "title": "Darkest Hour (2017)",
+          "note": "Churchill's first weeks as Prime Minister in 1940: the power of words in a crisis."
+        },
+        {
+          "kind": "series",
+          "title": "The West Wing (season 1)",
+          "note": "Speechwriters, politicians and brilliant, fast dialogue in a fictional White House."
+        },
+        {
+          "kind": "book",
+          "title": "Chris Anderson, TED Talks: The Official TED Guide to Public Speaking (2016)",
+          "note": "How the best TED speakers prepare."
+        }
       ]
     },
     {
@@ -360,36 +959,116 @@
       {
         "title": "Session A · Learn (120 min)",
         "rows": [
-          { "min": 10, "activity": "Welcome to C2", "notes": "Talk about the end of C1, her goals for C2 and the role of \"demanding editor\" you'll play from today." },
-          { "min": 20, "activity": "Vocabulary", "notes": "Rhetoric and networking. Ex. 3." },
-          { "min": 25, "activity": "Rhetorical devices", "notes": "Table + Ex. 1. She invents her own example of each device for her best friend." },
-          { "min": 10, "activity": "Break", "notes": "" },
-          { "min": 20, "activity": "Emphatic structures", "notes": "Ex. 2. Game: you say neutral sentences; she makes them emphatic." },
-          { "min": 15, "activity": "Pronunciation", "notes": "Read the end of the Gettysburg Address together, marking pauses and stress. Record it." },
-          { "min": 20, "activity": "Use of English", "notes": "Ex. 4 and 5." }
+          {
+            "min": 10,
+            "activity": "Welcome to C2",
+            "notes": "Talk about the end of C1, her goals for C2 and the role of \"demanding editor\" you'll play from today."
+          },
+          {
+            "min": 20,
+            "activity": "Vocabulary",
+            "notes": "Rhetoric and networking. Ex. 3."
+          },
+          {
+            "min": 25,
+            "activity": "Rhetorical devices",
+            "notes": "Table + Ex. 1. She invents her own example of each device for her best friend."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Emphatic structures",
+            "notes": "Ex. 2. Game: you say neutral sentences; she makes them emphatic."
+          },
+          {
+            "min": 15,
+            "activity": "Pronunciation",
+            "notes": "Read the end of the Gettysburg Address together, marking pauses and stress. Record it."
+          },
+          {
+            "min": 20,
+            "activity": "Use of English",
+            "notes": "Ex. 4 and 5."
+          }
         ]
       },
       {
         "title": "Session B · Understand (120 min)",
         "rows": [
-          { "min": 10, "activity": "Warm-up 4/3/2", "notes": "The best speech I've ever heard: 4, 3 and 2 minutes." },
-          { "min": 30, "activity": "Reading", "notes": "The Gettysburg Address: she reads the speech aloud, then the commentary and the questions." },
-          { "min": 10, "activity": "Break", "notes": "" },
-          { "min": 30, "activity": "Watch & Explain · speech", "notes": "Steve Jobs (15 min) + an explanation of the three stories in 2 minutes." },
-          { "min": 25, "activity": "Watch & Explain · film", "notes": "The final scene of The King's Speech + a comparison with the techniques in the unit." },
-          { "min": 15, "activity": "Discussion", "notes": "Discussion questions." }
+          {
+            "min": 10,
+            "activity": "Warm-up 4/3/2",
+            "notes": "The best speech I've ever heard: 4, 3 and 2 minutes."
+          },
+          {
+            "min": 30,
+            "activity": "Reading",
+            "notes": "The Gettysburg Address: she reads the speech aloud, then the commentary and the questions."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Watch & Explain · speech",
+            "notes": "Steve Jobs (15 min) + an explanation of the three stories in 2 minutes."
+          },
+          {
+            "min": 25,
+            "activity": "Watch & Explain · film",
+            "notes": "The final scene of The King's Speech + a comparison with the techniques in the unit."
+          },
+          {
+            "min": 15,
+            "activity": "Discussion",
+            "notes": "Discussion questions."
+          }
         ]
       },
       {
         "title": "Session C · Use (120 min)",
         "rows": [
-          { "min": 10, "activity": "Warm-up", "notes": "Rapid-fire openers and exits: you give the situation, she gives the phrase." },
-          { "min": 15, "activity": "Model dialogue", "notes": "Read it aloud, notice, and analyse how Valeria introduces two people." },
-          { "min": 15, "activity": "Useful language", "notes": "Quick networking and toast situations." },
-          { "min": 10, "activity": "Break", "notes": "" },
-          { "min": 35, "activity": "Role-plays", "notes": "Working the room (three characters) + The toast (with twists). Video the toast." },
-          { "min": 20, "activity": "Real-world task", "notes": "Speech detective: her analysis of a real speech." },
-          { "min": 15, "activity": "Feedback", "notes": "Watch the video of the toast: pauses, eye contact, rhythm. 3 upgrades. Plan the writing." }
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Rapid-fire openers and exits: you give the situation, she gives the phrase."
+          },
+          {
+            "min": 15,
+            "activity": "Model dialogue",
+            "notes": "Read it aloud, notice, and analyse how Valeria introduces two people."
+          },
+          {
+            "min": 15,
+            "activity": "Useful language",
+            "notes": "Quick networking and toast situations."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 35,
+            "activity": "Role-plays",
+            "notes": "Working the room (three characters) + The toast (with twists). Video the toast."
+          },
+          {
+            "min": 20,
+            "activity": "Real-world task",
+            "notes": "Speech detective: her analysis of a real speech."
+          },
+          {
+            "min": 15,
+            "activity": "Feedback",
+            "notes": "Watch the video of the toast: pauses, eye contact, rhythm. 3 upgrades. Plan the writing."
+          }
         ]
       }
     ],

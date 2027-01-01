@@ -15,6 +15,53 @@ function preview(summary, draw) {
   return details;
 }
 
+const playForAll = (what) => state.send('media', { kind: 'audio', op: 'play', ref: state.content.ref, at: 0, ...what });
+
+const share = (url, title) => state.send('media', { kind: 'video', op: 'share', url, title });
+
+/** A link box; `title` travels with the shared link. */
+function shareForm(title, label = 'Paste a video or web link') {
+  const input = h('input', { type: 'text', inputmode: 'url', placeholder: label, 'aria-label': title ? `Link for ${title}` : label });
+  return h('form', {
+    class: 'shareform',
+    onsubmit: (e) => {
+      e.preventDefault();
+      if (input.value.trim()) share(input.value.trim(), title);
+      input.value = '';
+    },
+  }, input, h('button', { type: 'submit', class: 'btn small' }, 'Share'));
+}
+
+function mediaControls(section) {
+  return h('ul', { class: 'shareitems' }, (section.items || []).map((item) => {
+    const title = item.title || item.query || '';
+    let control = null;
+    if (/^https?:\/\//i.test(item.url || '')) control = button('Share with students', () => share(item.url, title));
+    else if (item.query || item.kind === 'yt') {
+      control = [h('a', {
+        class: 'btn small', target: '_blank', rel: 'noopener noreferrer',
+        href: `https://www.youtube.com/results?search_query=${encodeURIComponent(item.query || item.title)}`,
+      }, 'Search on YouTube'), shareForm(title, 'Paste the video link')];
+    }
+    return control ? h('li', {}, h('strong', {}, title), h('div', { class: 'actions' }, control)) : null;
+  }));
+}
+
+/** Sharing and practice that are not tied to a section of the book. */
+function extraTools() {
+  const sentences = h('textarea', { rows: 3, 'aria-label': 'Your own sentences', placeholder: 'One sentence per line…' });
+  return h('div', { class: 'card', id: 'extratools' },
+    h('p', { class: 'eyebrow' }, 'Your own material'),
+    h('h3', {}, 'Share a link'),
+    shareForm(''),
+    h('h3', {}, 'Pronunciation practice'),
+    sentences,
+    h('div', { class: 'actions' }, button('Send sentences', () => {
+      const list = sentences.value.split('\n').map((x) => x.trim().slice(0, 300)).filter(Boolean).slice(0, 30);
+      if (list.length) push({ kind: 'pronunciation', sentences: list });
+    })));
+}
+
 function sectionCard(s) {
   const exercise = s.type === 'exercise' ? s : s.questions;
   return h('article', { class: 'card lesson-card', dataset: { section: s.id } },
@@ -22,7 +69,10 @@ function sectionCard(s) {
     h('h3', {}, md(sectionTitle(s), { inline: true })),
     h('div', { class: 'actions' },
       button('Push to students', () => push({ kind: 'section', sectionId: s.id })),
-      exercise ? button('Start exercise', () => push({ kind: 'exercise', sectionId: s.id }), 'primary') : null),
+      exercise ? button('Start exercise', () => push({ kind: 'exercise', sectionId: s.id }), 'primary') : null,
+      ['dialogue', 'vocab', 'pron'].includes(s.type) ? button('Pronunciation practice', () => push({ kind: 'pronunciation', sectionId: s.id })) : null,
+      s.audio ? button('Play audio for everyone', () => playForAll({ sectionId: s.id })) : null),
+    s.type === 'media' ? mediaControls(s) : null,
     preview('Preview (with answers)', () => renderSectionBody(s)));
 }
 
@@ -35,8 +85,9 @@ function examCards(exam) {
     h('div', { class: 'card lesson-card', dataset: { section: 'exam' } },
       h('label', {}, 'Timer in minutes (empty = no timer) ', minutes),
       h('div', { class: 'actions' }, button('Start exam for students', () => push({ kind: 'exam', timerMinutes: Number(minutes.value) || 0 }), 'primary'))),
-    exam.parts.map((part) => h('article', { class: 'card' },
+    exam.parts.map((part, i) => h('article', { class: 'card' },
       h('h3', {}, `${part.title}${part.points ? ` · ${part.points} points` : ''}`),
+      part.audio ? h('div', { class: 'actions' }, button('Play audio for everyone', () => playForAll({ part: i }))) : null,
       preview('Preview (with answers)', () => [
         part.script ? h('aside', { class: 'secret' }, h('h4', {}, 'Script (read aloud)'), md(part.script)) : null,
         part.sections.map((s) => renderSectionBody(s)),
@@ -78,6 +129,7 @@ export function renderLessonPanel(el) {
     h('h2', {}, unitLabel(content)),
     content.subtitle ? h('p', { class: 'muted' }, content.subtitle) : null,
     sessionsView(content),
+    extraTools(),
   ]);
   markLive(el);
 }

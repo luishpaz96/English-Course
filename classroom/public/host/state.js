@@ -13,6 +13,8 @@ export const state = {
   breakouts: null,
   session: null,
   talk: false,
+  transcript: [],
+  tunnel: { state: 'off', url: '', message: '' },
   ptt: false,
   broadcasting: false,
   setBroadcast: () => {},

@@ -6,13 +6,14 @@ import path from 'node:path';
 import express from 'express';
 import QRCode from 'qrcode';
 import { WebSocketServer } from 'ws';
-import { loadConfig } from './config.js';
+import { loadConfig, ROOT } from './config.js';
 import { loadCertificate } from './certs.js';
 import { loadHostKey } from './hostkey.js';
 import { lanAddresses } from './net.js';
 import { ContentStore } from './content.js';
 import { Storage } from './storage.js';
 import { Hub } from './ws.js';
+import { Tunnel } from './tunnel.js';
 
 const listen = (server, port) => new Promise((resolve, reject) => {
   server.once('error', reject);
@@ -41,7 +42,7 @@ export async function startServer(config = loadConfig()) {
   const app = express();
   app.disable('x-powered-by');
   app.use((req, res, next) => {
-    res.set({ 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer', 'Cache-Control': 'no-cache' });
+    res.set({ 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Cache-Control': 'no-cache' });
     next();
   });
   app.get('/api/health', (req, res) => res.json({ ok: true }));
@@ -52,6 +53,7 @@ export async function startServer(config = loadConfig()) {
   });
   app.get(['/host', '/host/'], (req, res) => res.sendFile(path.join(config.publicDir, 'host', 'index.html')));
   app.use('/media', express.static(config.mediaDir));
+  app.use('/audio', express.static(path.join(config.contentDir, 'audio'), { index: false }));
   app.use(express.static(config.publicDir));
 
   const httpServer = http.createServer(app);
@@ -77,8 +79,15 @@ export async function startServer(config = loadConfig()) {
   ports.http = await listen(httpServer, config.httpPort);
   ports.https = await listen(httpsServer, config.httpsPort);
 
+  hub.tunnel = new Tunnel({
+    binDir: path.join(ROOT, 'bin'), port: ports.http, onChange: (status) => hub.tunnelChanged(status),
+  });
+  // Never leave the public link running after the classroom closes.
+  process.once('exit', () => hub.tunnel.kill());
+
   const close = async () => {
     clearInterval(heartbeat);
+    hub.tunnel.stop();
     storage.flush();
     for (const ws of wss.clients) ws.terminate();
     await Promise.all([httpServer, httpsServer].map((s) => new Promise((r) => { s.closeAllConnections(); s.close(r); })));
@@ -98,7 +107,7 @@ if (isMain) {
     for (const url of server.urlsFor('CODE')) console.log(`    ${url.replace('/?code=CODE', '/')}`);
     console.log('  Students accept the certificate warning once. Press Ctrl+C to stop.\n');
     if (!config.noOpen) openBrowser(server.hostUrl);
-    for (const signal of ['SIGINT', 'SIGTERM']) process.once(signal, () => server.close().then(() => process.exit(0)));
+    for (const signal of ['SIGINT', 'SIGTERM', 'SIGHUP']) process.once(signal, () => server.close().then(() => process.exit(0)));
   } catch (err) {
     if (err.code !== 'EADDRINUSE') throw err;
     console.error(`Port ${err.port} is already in use. Is the classroom already running? (Override with PORT / HTTPS_PORT.)`);

@@ -6,12 +6,15 @@ import { state, students } from './state.js';
 const button = (label, onclick, cls = '') => h('button', { type: 'button', class: `btn small ${cls}`, onclick }, label);
 
 function joinCard() {
-  const url = state.urls[0];
+  const { tunnel } = state;
+  const urls = tunnel.state === 'online' ? [tunnel.url, ...state.urls] : state.urls;
+  const url = urls[0];
   if (!url) return null;
-  return h('div', { class: 'card' },
-    h('p', { class: 'eyebrow' }, 'Students join here'),
+  return h('div', { class: 'card', id: 'joincard' },
+    h('p', { class: 'eyebrow' }, tunnel.state === 'online' ? 'Online class · join from anywhere' : 'Students join here'),
+    tunnel.message ? h('p', { class: tunnel.state === 'error' ? 'error' : 'muted', role: 'status' }, tunnel.message) : null,
     h('img', { class: 'join-qr', alt: 'QR code with the student link', src: `/api/qr?text=${encodeURIComponent(url)}` }),
-    state.urls.map((u) => h('p', { class: 'url' }, u)),
+    urls.map((u) => h('p', { class: 'url' }, u)),
     button('Copy link', () => navigator.clipboard?.writeText(url)));
 }
 
@@ -26,7 +29,7 @@ export function tickQueue() {
 let join = { key: '', el: null };
 
 export function renderClassPanel(el) {
-  const key = state.urls.join();
+  const key = JSON.stringify([state.urls, state.tunnel]);
   if (join.key !== key || !join.el) join = { key, el: joinCard() };
   const queue = students().filter((p) => p.handRaised).sort((a, b) => a.handTime - b.handTime);
   fill(el,

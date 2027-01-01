@@ -5,6 +5,8 @@ import { createVad, decodeFrame, encodeFrame, levelByte, rms } from './codec.js'
 const TEST = Boolean(window.__SE_TEST__);
 const stats = TEST ? (window.__seAudio = { sent: 0, received: {}, played: 0 }) : null;
 
+export const GUARD_LEVEL = 0.06;
+
 const storedVolume = () => {
   const v = Number(localStorage.getItem('se.volume') ?? 1);
   return v >= 0 && v <= 1.5 ? v : 1;
@@ -20,7 +22,11 @@ export const micProblem = (err) => {
 
 export class AudioEngine {
   /** send(Uint8Array), onSpeaking(shortId | 'self', level), onChange() when status or errors change. */
-  constructor({ send, onSpeaking, onChange }) {
+  constructor({ send, onSpeaking, onChange, isPlaying }) {
+    this.isPlaying = isPlaying || (() => false);
+    // Echo guard: while this device is playing a voice, only louder speech is sent.
+    this.guard = true;
+    this.lastVoice = 0;
     this.send = send;
     this.onSpeaking = onSpeaking || (() => {});
     this.onChange = onChange || (() => {});
@@ -87,6 +93,7 @@ export class AudioEngine {
       stats.peak = Math.max(stats.peak || 0, frame.level);
     }
     this.onSpeaking(frame.source, frame.level);
+    if (frame.level > 30) this.lastVoice = Date.now();
     if (this.player && this.running) this.player.port.postMessage({ source: frame.source, samples: frame.samples }, [frame.samples.buffer]);
   }
 
@@ -140,7 +147,8 @@ export class AudioEngine {
     const value = rms(samples);
     const level = levelByte(value);
     this.onSpeaking('self', level);
-    for (const frame of this.vad(samples, value)) {
+    const playing = this.guard && !TEST && (Date.now() - this.lastVoice < 300 || this.isPlaying());
+    for (const frame of this.vad(samples, value, playing ? GUARD_LEVEL : undefined)) {
       this.send(encodeFrame(frame, levelByte(rms(frame)), this.seq));
       this.seq = (this.seq + 1) & 0xffff;
       if (stats) stats.sent += 1;

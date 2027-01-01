@@ -2,7 +2,7 @@
 import { h, fill } from '../shared/dom.js';
 import { findItem } from './lookup.js';
 import { MARKS } from '../shared/exercise.js';
-import { tally } from '../shared/grading.js';
+import { tally, examTotals, scoredByTeacher } from '../shared/grading.js';
 import { state, students } from './state.js';
 
 const dialog = h('dialog', { 'aria-label': 'Edit result' });
@@ -51,15 +51,12 @@ function editScore(sheet, student, part, info) {
     }, 'Save')));
 }
 
-const round = (x) => Math.round(x * 10) / 10;
-
 function grid(sheet) {
   const exam = sheet.kind === 'exam' ? sheet.parts : null;
   const sections = [...new Set(sheet.columns.map((c) => c.sectionId))];
   const labels = sheet.columns.map((c) => (sections.length > 1 ? `${sections.indexOf(c.sectionId) + 1}.${c.n}` : String(c.n)));
   // Writing and speaking parts have nothing to auto-grade: the teacher types the points.
-  const scoredByTeacher = (p) => sheet.columns.every((c) => c.part !== p || c.manual);
-  const manual = exam ? exam.map((p, i) => ({ ...p, index: i })).filter((p) => scoredByTeacher(p.index)) : [];
+  const manual = exam ? exam.map((p, i) => ({ ...p, index: i })).filter((p) => scoredByTeacher(sheet, p.index)) : [];
   const rows = students().filter((s) => sheet.kind !== 'self' || sheet.students[s.id]);
 
   return h('div', { class: 'scroll' }, h('table', { class: 'grid' },
@@ -86,13 +83,8 @@ function grid(sheet) {
       });
       let total;
       if (exam) {
-        total = exam.reduce((sum, part, p) => {
-          if (scoredByTeacher(p)) return sum + (sheet.scores[student.id]?.[p] ?? 0);
-          const own = records.filter((_, i) => sheet.columns[i].part === p);
-          const t = tally(own);
-          return sum + (part.points * (t.correct + t.close / 2)) / own.length;
-        }, 0);
-        total = `${round(total)} / ${exam.reduce((s, p) => s + p.points, 0)}`;
+        const t = examTotals(sheet, student.id);
+        total = `${t.total} / ${t.max}`;
       } else total = `${tally(records).correct}/${sheet.columns.length}`;
       return h('tr', { dataset: { student: student.name } },
         h('th', { class: 'student', scope: 'row' }, student.name),
@@ -102,6 +94,34 @@ function grid(sheet) {
           onclick: () => editScore(sheet, student, p.index, p),
         }, String(sheet.scores[student.id]?.[p.index] ?? '+')))),
         h('td', {}, total));
+    }))));
+}
+
+const band = (score) => (score >= 80 ? 'correct' : score >= 50 ? 'close' : 'wrong');
+
+/** Pronunciation: student × sentence, showing each best score. */
+function pronGrid(sheet) {
+  return h('div', { class: 'scroll' }, h('table', { class: 'grid' },
+    h('thead', {}, h('tr', {}, h('th', { class: 'student' }, 'Student'),
+      sheet.items.map((item, i) => h('th', { scope: 'col', title: item.text }, String(i + 1))), h('th', {}, 'Average'))),
+    h('tbody', {}, students().map((student) => {
+      const mine = sheet.students[student.id] || {};
+      const done = sheet.items.map((i) => mine[i.itemId]?.best).filter((x) => x !== undefined);
+      return h('tr', { dataset: { student: student.name } },
+        h('th', { class: 'student', scope: 'row' }, student.name),
+        sheet.items.map((item, i) => {
+          const r = mine[item.itemId];
+          return h('td', {}, h('button', {
+            type: 'button', class: `cell ${r ? band(r.best) : ''}`, disabled: !r,
+            'aria-label': `${student.name}, sentence ${i + 1}: ${r ? r.best : 'not tried'}`,
+            onclick: () => openDialog(
+              h('h3', {}, `${student.name} · sentence ${i + 1}`),
+              h('p', {}, item.text),
+              h('p', {}, `Best ${r.best} · last ${r.last} · ${r.attempts} attempts`),
+              h('p', {}, 'Heard: ', h('strong', {}, r.heard || '—'))),
+          }, r ? String(r.best) : '·'));
+        }),
+        h('td', {}, done.length ? String(Math.round(done.reduce((a, b) => a + b, 0) / done.length)) : '—'));
     }))));
 }
 
@@ -126,6 +146,9 @@ export function resultsPanel(rerender) {
         type: 'button', class: 'btn small', disabled: live.revealed.script,
         onclick: () => state.send('reveal', { activityId: live.id, what: 'script' }),
       }, 'Reveal script') : null) : null,
-    grid(sheet),
-    h('p', { class: 'muted' }, '✔ correct · ≈ close · ✘ wrong · … waiting for you. Dashed = not submitted yet. Click a cell to change it.'));
+    sheet.kind === 'pronunciation' ? pronGrid(sheet) : grid(sheet),
+    h('p', { class: 'muted' }, sheet.kind === 'pronunciation'
+      ? 'Best score per sentence (0–100). Click a score to see what was heard.'
+      : '✔ correct · ≈ close · ✘ wrong · … waiting for you. Dashed = not submitted yet. Click a cell to change it.'),
+    h('button', { type: 'button', class: 'btn small', onclick: () => state.send('export', {}) }, '⬇ Download CSV (whole class)'));
 }

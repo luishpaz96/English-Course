@@ -1,0 +1,1065 @@
+{
+  "id": "c2-05",
+  "course": "advanced",
+  "level": "C2",
+  "number": 5,
+  "title": "Only Joking",
+  "subtitle": "Humour, irony & culture · Real life: being a guest in the UK and the US",
+  "language": "Ellipsis & substitution (I hope so · I'm afraid not · So do I · if so) · understatement",
+  "vocabulary": "Humour & irony · etiquette, dinner parties and the pub",
+  "realLife": "Being a dinner guest · at the pub · decoding understatement and polite refusals",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Use ellipsis and substitution to sound natural (I hope so · I'm afraid not · Neither did I · If so…).",
+    "Recognise understatement, irony and sarcasm — and know when NOT to use them.",
+    "Be a perfect guest at a dinner party: arrive, compliment, refuse, leave.",
+    "Survive the pub: rounds, small talk, banter and the polite \"no\".",
+    "Explain a classic comedy sketch and compare British and American humour."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": [
+        "vocab-1",
+        "vocab-2",
+        "grammar-1",
+        "grammar-2",
+        "pron-1",
+        "ex-1",
+        "ex-2",
+        "ex-3",
+        "ex-4",
+        "ex-5"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": [
+        "reading-1",
+        "explain-1",
+        "explain-2",
+        "speaking-1"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": [
+        "dialogue-1",
+        "text-1",
+        "roleplay-1",
+        "roleplay-2",
+        "text-2",
+        "writing-1",
+        "tips-1",
+        "media-1",
+        "homework-1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Humour & irony",
+      "items": [
+        {
+          "term": "a dry / deadpan sense of humour",
+          "gloss": "jokes told with a completely serious face",
+          "example": ""
+        },
+        {
+          "term": "tongue-in-cheek",
+          "gloss": "not meant seriously",
+          "example": ""
+        },
+        {
+          "term": "sarcastic · sarcasm",
+          "gloss": "saying the opposite of what you mean, to mock",
+          "example": ""
+        },
+        {
+          "term": "self-deprecating",
+          "gloss": "making fun of yourself",
+          "example": ""
+        },
+        {
+          "term": "banter",
+          "gloss": "friendly teasing between people",
+          "example": ""
+        },
+        {
+          "term": "take the mickey (out of someone) (UK)",
+          "gloss": "make fun of someone",
+          "example": ""
+        },
+        {
+          "term": "a pun · a play on words",
+          "gloss": "a joke based on a double meaning",
+          "example": ""
+        },
+        {
+          "term": "slapstick",
+          "gloss": "physical comedy",
+          "example": ""
+        },
+        {
+          "term": "cringe · cringeworthy",
+          "gloss": "painfully embarrassing",
+          "example": ""
+        },
+        {
+          "term": "the joke went over my head",
+          "gloss": "I didn't understand it",
+          "example": ""
+        },
+        {
+          "term": "crack a joke · the punchline",
+          "gloss": "tell a joke · the final, funny line",
+          "example": ""
+        },
+        {
+          "term": "keep a straight face",
+          "gloss": "manage not to laugh",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Etiquette: dinner parties & the pub",
+      "items": [
+        {
+          "term": "the host / hostess · RSVP",
+          "gloss": "the person giving the party · reply to an invitation (from French répondez s'il vous plaît)",
+          "example": ""
+        },
+        {
+          "term": "Can I bring anything? · Just a little something.",
+          "gloss": "the polite offer before a dinner · what you say as you hand over a small gift",
+          "example": ""
+        },
+        {
+          "term": "help yourself · seconds",
+          "gloss": "take food freely · a second serving",
+          "example": ""
+        },
+        {
+          "term": "I couldn't eat another thing.",
+          "gloss": "I'm full (politely)",
+          "example": ""
+        },
+        {
+          "term": "You must give me the recipe!",
+          "gloss": "a classic compliment",
+          "example": ""
+        },
+        {
+          "term": "I'd better be making a move. · I should get going.",
+          "gloss": "polite ways of announcing you're leaving",
+          "example": ""
+        },
+        {
+          "term": "a round · It's my round. · Whose round is it?",
+          "gloss": "buying drinks for the whole group, in turns",
+          "example": ""
+        },
+        {
+          "term": "a pint · a half · a soft drink · last orders",
+          "gloss": "about 568 ml of beer (UK) · half a pint · a non-alcoholic drink · the last chance to buy a drink",
+          "example": ""
+        },
+        {
+          "term": "a pub quiz",
+          "gloss": "a trivia competition in a pub",
+          "example": ""
+        },
+        {
+          "term": "outstay your welcome",
+          "gloss": "stay too long",
+          "example": ""
+        },
+        {
+          "term": "No, really, I'm fine.",
+          "gloss": "a polite refusal (that may or may not be final!)",
+          "example": ""
+        },
+        {
+          "term": "a thank-you text / note",
+          "gloss": "a short message after the event to say thank you",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Ellipsis & substitution",
+      "body": "English avoids repetition. Natural speakers drop or replace words:\n\n| Tool | Example |\n|---|---|\n| so / not (after *hope, think, suppose, be afraid, expect, guess*) | Is the pub still open? — I think so. / I'm afraid not. / I hope so! |\n| auxiliaries | She's never been to Wales, but I have. · I'd love to come, but I can't. |\n| So / Neither + auxiliary + subject | I love this place. — So do I. · I didn't get the joke. — Neither did I. |\n| do so (formal) | He promised to apologise, and he did so the next day. |\n| one / ones | Which cake? — The chocolate one. · I prefer the smaller ones. |\n| if so / if not | Are you free on Friday? If so, come for dinner. |\n| dropped words in speech | (Do you) Want a drink? · (Have you) Seen this? · (That) Sounds good! · (I'll) See you later. |"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Understatement — and how to decode it",
+      "body": "British English, in particular, often says less than it means:\n\n| They say | They probably mean |\n|---|---|\n| Not bad. / Not too shabby. | Very good. |\n| It's a bit chilly. | It's freezing. |\n| I'm not entirely convinced. | I don't agree at all. |\n| With the greatest respect… | I'm about to tell you you're wrong. |\n| I'll bear it in mind. | I'll probably forget it. |\n| It was… different. | I didn't like it. |\n| Could be worse. | It's fine — or, depending on the tone, it's actually quite bad. |\n\n*Litotes* = saying something by denying its opposite: not unattractive, not the worst idea, not entirely unexpected.\n\nAmericans tend to be more direct and enthusiastic (awesome, amazing!) — although they understate too (It's not the end of the world). Tone and context decide everything."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "The music of sarcasm",
+      "body": "Sarcasm usually has a recognisable melody: exaggerated stress and length on the key word, often with a flat or falling tone: Oh, GREAT. That's JUST what I needed.\n\nDeadpan humour is harder: completely flat delivery with a straight face — you can only tell from the context.\n\nPractise: say That's perfect sincerely, then sarcastically. Can your teacher hear the difference?"
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Respond using substitution or ellipsis.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Will it rain tomorrow? (I / hope / no)",
+          "answers": [
+            "I hope not."
+          ],
+          "options": [],
+          "model": "I hope not."
+        },
+        {
+          "n": 2,
+          "prompt": "Is the restaurant still open? (I / think / yes)",
+          "answers": [
+            "I think so."
+          ],
+          "options": [],
+          "model": "I think so."
+        },
+        {
+          "n": 3,
+          "prompt": "I don't like warm beer. (Neither…)",
+          "answers": [
+            "Neither do I."
+          ],
+          "options": [],
+          "model": "Neither do I."
+        },
+        {
+          "n": 4,
+          "prompt": "She's been to Scotland… (but / I / not)",
+          "answers": [
+            "but I haven't.",
+            "She's been to Scotland, but I haven't.",
+            "I haven't."
+          ],
+          "options": [],
+          "model": "…but I haven't."
+        },
+        {
+          "n": 5,
+          "prompt": "Are you coming to the pub? If you are, I'll save you a seat. (If so)",
+          "answers": [
+            "If so, I'll save you a seat."
+          ],
+          "options": [],
+          "model": "If so, I'll save you a seat."
+        },
+        {
+          "n": 6,
+          "prompt": "Do you want the blue jacket or the black jacket? (one)",
+          "answers": [
+            "The blue one or the black one?"
+          ],
+          "options": [],
+          "model": "The blue one or the black one?"
+        },
+        {
+          "n": 7,
+          "prompt": "Did they enjoy the party? (I / expect / yes)",
+          "answers": [
+            "I expect so."
+          ],
+          "options": [],
+          "model": "I expect so."
+        },
+        {
+          "n": 8,
+          "prompt": "Is the train going to be late? (I / afraid / yes)",
+          "answers": [
+            "I'm afraid so."
+          ],
+          "options": [],
+          "model": "I'm afraid so."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Decode the understatement. What does the speaker probably mean?",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "(Looking at a luxury hotel suite) \"Well, it's not too shabby.\"",
+          "answers": [
+            "It's excellent.",
+            "It's very luxurious."
+          ],
+          "options": [],
+          "model": "It's excellent / very luxurious."
+        },
+        {
+          "n": 2,
+          "prompt": "(After a terrible presentation) \"Interesting choice of slides.\"",
+          "answers": [
+            "The slides were bad."
+          ],
+          "options": [],
+          "model": "The slides were bad."
+        },
+        {
+          "n": 3,
+          "prompt": "(In a heavy storm) \"Bit of a drizzle out there.\"",
+          "answers": [
+            "It's pouring with rain."
+          ],
+          "options": [],
+          "model": "It's pouring with rain."
+        },
+        {
+          "n": 4,
+          "prompt": "(In a meeting) \"With the greatest respect, I'm not sure that's quite right.\"",
+          "answers": [
+            "I think you're completely wrong."
+          ],
+          "options": [],
+          "model": "I think you're completely wrong."
+        },
+        {
+          "n": 5,
+          "prompt": "(About a bad meal) \"It was… different.\"",
+          "answers": [
+            "It wasn't good.",
+            "I didn't like it."
+          ],
+          "options": [],
+          "model": "It wasn't good / I didn't like it."
+        },
+        {
+          "n": 6,
+          "prompt": "(After winning the lottery) \"Yeah, I'm quite pleased, actually.\"",
+          "answers": [
+            "I'm extremely happy."
+          ],
+          "options": [],
+          "model": "I'm extremely happy."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with a word from the box.",
+      "bank": [
+        "straight",
+        "punchline",
+        "mickey",
+        "tongue",
+        "deadpan",
+        "banter",
+        "cringe",
+        "head",
+        "self-deprecating",
+        "pun"
+      ],
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "It was so funny I couldn't keep a ___ face.",
+          "answers": [
+            "straight"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "He forgot the ___ , so the joke made no sense.",
+          "answers": [
+            "punchline"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Stop taking the ___ out of my accent!",
+          "answers": [
+            "mickey"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Don't worry — it was a ___ -in-cheek comment.",
+          "answers": [
+            "tongue"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Her ___ delivery makes it hard to know when she's joking.",
+          "answers": [
+            "deadpan"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "There's a lot of friendly ___ in our office.",
+          "answers": [
+            "banter"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "His speech was so awkward it made me ___ .",
+          "answers": [
+            "cringe"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "The joke went over my ___ — I didn't get it.",
+          "answers": [
+            "head"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 9,
+          "prompt": "British humour is often ___ : people laugh at themselves.",
+          "answers": [
+            "self-deprecating"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 10,
+          "prompt": "\"I used to be a baker, but I couldn't make enough dough\" is a ___ .",
+          "answers": [
+            "pun"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Etiquette: true or false?",
+      "kind": "truefalse",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "In a British pub, it's normal for each person in a group to buy a \"round\" of drinks for everyone, in turns.",
+          "answers": [
+            "T"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "At an American dinner party, it's rude to bring anything.",
+          "answers": [
+            "F"
+          ],
+          "options": [],
+          "model": "Bringing wine, flowers or dessert is common."
+        },
+        {
+          "n": 3,
+          "prompt": "\"I'd better be making a move\" means you're about to leave.",
+          "answers": [
+            "T"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "If a British acquaintance says \"You must come round sometime\", it's always a firm invitation.",
+          "answers": [
+            "F"
+          ],
+          "options": [],
+          "model": "It's often just polite."
+        },
+        {
+          "n": 5,
+          "prompt": "Americans often say \"Let's get together soon!\" without making a specific plan.",
+          "answers": [
+            "T"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "For a dinner at someone's home in the UK, arriving a few minutes after the stated time is usually fine.",
+          "answers": [
+            "T"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Key word transformations. Use the word in bold (3–8 words).",
+      "kind": "gap",
+      "text": "",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "\"Is she coming?\" \"I don't think she is.\" SO → \"Is she coming?\" \"I ___ .\"",
+          "answers": [
+            "don't think so"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I didn't find it funny, and my brother didn't either. NEITHER → I didn't find it funny, and ___ .",
+          "answers": [
+            "neither did my brother"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Stop making fun of me! MICKEY → Stop ___ me!",
+          "answers": [
+            "taking the mickey out of"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "If you're free, come and join us. SO → Are you free? ___ come and join us.",
+          "answers": [
+            "If so,"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "I managed not to laugh. FACE → I managed to ___ .",
+          "answers": [
+            "keep a straight face"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I'm afraid I really have to leave now. MOVE → I'm afraid I'd ___ .",
+          "answers": [
+            "better be making a move"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Lost in Understatement",
+      "body": "A British friend tells you that her new job is \"not bad, actually\". An American colleague describes a very similar job as \"absolutely amazing\". Which of them is happier? Quite possibly the British one — and if you are learning English, understanding why may be harder than mastering the subjunctive.\n\nThe anthropologist Kate Fox spent years observing her compatriots for her book Watching the English, first published in 2004. One of her central claims is that English social life is governed by unwritten rules, many of which exist to manage embarrassment. Take the weather. Conversations about rain and temperature, Fox argues, are rarely about meteorology at all; they are a form of \"social grooming\", a ritual way of acknowledging another person without the awkwardness of revealing anything personal. The rules are strict: if someone says \"Cold, isn't it?\", you are expected to agree. Contradicting them would be a far more serious breach of etiquette than any factual error. Another of Fox's rules is what she calls \"the Importance of Not Being Earnest\". In English culture, she suggests, the line between seriousness and solemnity is drawn with great care: it is acceptable to be serious, but showing too much emotion or enthusiasm risks appearing pompous. Hence the dominance of irony, understatement and self-deprecation. A catastrophic flood becomes \"a bit of a nuisance\"; a brilliant performance is \"not too shabby\"; someone who has just won an Olympic gold medal might describe the experience as \"quite nice, really\". The joke, for those who understand the code, lies in the gap between what is said and what is meant.\n\nFor outsiders, that gap can be treacherous. Many learners — and many Americans — have taken a British \"You must come round for dinner sometime\" as a firm invitation, only to discover that no date ever materialises. Phrases such as \"I'll bear it in mind\" or \"That's an interesting idea\" may signal polite disagreement, or may simply mean what they say; the difference often depends on tone and context that no textbook can fully capture.\n\nComedy offers a revealing window into these differences. The British sitcom The Office, created by Ricky Gervais and Stephen Merchant in 2001, followed David Brent, a manager at a paper company in the town of Slough, who desperately wanted to be seen as a friend, an entertainer and a philosopher, and was painfully none of those things. The humour was excruciating, built on long, awkward silences and a refusal to offer the audience any comfort. When the American version arrived in 2005, its first episode closely followed the British original. Over time, however, the American writers made their manager, Michael Scott, more sympathetic: still embarrassing, but fundamentally kind and capable of genuine success. The show became more optimistic, its characters were allowed to grow, and it ran for nine seasons — compared with the British version's two short series and a pair of Christmas specials.\n\nIt is tempting to draw grand conclusions from this: that Americans prefer hope and the British prefer failure; that American humour is direct while British humour is ironic. There is some truth in such generalisations, and comedians on both sides of the Atlantic happily exploit them. But they can also mislead. American comedy has a rich tradition of irony and dark humour, and British audiences have embraced plenty of warm-hearted, optimistic shows. Within each country, moreover, regional, generational and class differences are often greater than the differences between the two nations.\n\nWhat, then, should a learner do? Perhaps the most useful strategy is to listen for the gap. When someone seems to say much less than the situation deserves, consider whether they might be joking. When in doubt, a smile and a gentle question — \"Not bad, or actually brilliant?\" — is usually safer than a literal interpretation. And when you are the one speaking, remember that understatement is a skill best practised with people who already know you. Among friends, \"It's a bit chilly\" during a blizzard will get a laugh; in a job interview, describing your proudest achievement as \"not too bad\" may simply cost you the job.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Why might the British friend be happier than the American colleague?",
+            "answers": [],
+            "options": [],
+            "model": "Because British understatement means \"not bad\" can mean \"very good\", while Americans tend to express enthusiasm more openly."
+          },
+          {
+            "n": 2,
+            "prompt": "According to Kate Fox, what is weather talk really about?",
+            "answers": [],
+            "options": [],
+            "model": "Social grooming: acknowledging other people without revealing anything personal."
+          },
+          {
+            "n": 3,
+            "prompt": "Explain \"the Importance of Not Being Earnest\" in your own words.",
+            "answers": [],
+            "options": [],
+            "model": "Being serious is fine, but showing too much emotion seems pompous, so people use irony, understatement and self-deprecation."
+          },
+          {
+            "n": 4,
+            "prompt": "Why can understatement be \"treacherous\" for outsiders?",
+            "answers": [],
+            "options": [],
+            "model": "They may take polite phrases literally (e.g. vague invitations) or miss polite disagreement."
+          },
+          {
+            "n": 5,
+            "prompt": "How did the American Office change the character of the boss?",
+            "answers": [],
+            "options": [],
+            "model": "Michael Scott became kinder and more sympathetic, and the show became more optimistic."
+          },
+          {
+            "n": 6,
+            "prompt": "Why does the writer warn against \"grand conclusions\"?",
+            "answers": [],
+            "options": [],
+            "model": "Both countries have many types of humour, and differences within each country can be bigger."
+          },
+          {
+            "n": 7,
+            "prompt": "What strategies does the writer recommend?",
+            "answers": [],
+            "options": [],
+            "model": "Listen for the gap between words and situation; ask a gentle question; use understatement only with people who know you."
+          },
+          {
+            "n": 8,
+            "prompt": "Find an example of understatement in paragraph 3 and explain it.",
+            "answers": [],
+            "options": [],
+            "model": "\"a bit of a nuisance\" — used to describe a catastrophic flood."
+          }
+        ],
+        "grading": "teacher"
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · Monty Python · The \"Dead Parrot\" sketch (1969)",
+      "body": "A classic of British comedy: a customer tries to return a parrot to the pet shop where he bought it. The problem? The parrot is dead — and the shopkeeper refuses to admit it. About 5 min.\n\n**Before you watch**\n- What's the most absurd customer-service experience you've ever had?\n\n**While you watch**\n- What excuses does the shopkeeper give?\n- How many different ways does the customer find to say that the parrot is dead? Note as many as you can.\n\n**Explain it in your own words**\n1. Explain the sketch — and why it's funny — to someone who has never seen it.\n2. Connect it with the units on returns and complaints: what does the customer do well, and what does he do badly?\n3. Is this humour \"typically British\"? Why (not)?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · The Office: UK (2001) vs US (2005)",
+      "body": "Watch the first five minutes of the first episode of both versions (or a comparison video), and focus on the boss: David Brent (UK) and Michael Scott (US).\n\n**Before you watch**\n- What's the most awkward boss you've ever had or heard about?\n\n**While you watch**\n- What do both bosses do that makes their employees — and us — cringe?\n- Note differences in the office, the jokes, the use of silence and the way people talk.\n\n**Explain it in your own words**\n1. Explain the main differences between the two versions in two minutes.\n2. Which version do you find funnier, and why?\n3. Connect your answer with the reading: what does each version suggest about its culture?"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- What makes you laugh? Is Mexican humour closer to British or to American humour?\n- Can humour be translated? Tell a Mexican joke in English — does it still work?\n- Is sarcasm rude? When is it OK?\n- Have you ever misunderstood someone's irony — or been misunderstood?\n- Are there topics that should never be joked about?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Dinner in London",
+      "setting": "Valeria has been invited to dinner by her British colleague Charlotte and Charlotte's husband, James, in London. The invitation said \"7:30-ish\". She arrives at 7:40.",
+      "lines": [
+        {
+          "speaker": "James",
+          "text": "Valeria! Come in, come in. You found us all right?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Eventually — your street is very well hidden! These are for you."
+        },
+        {
+          "speaker": "Charlotte",
+          "text": "Oh, you shouldn't have! They're gorgeous. Come through. James, could you take Valeria's coat?"
+        },
+        {
+          "speaker": "James",
+          "text": "Can I get you a drink? We've got wine, gin and tonic, or something soft?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "A glass of white would be lovely, thanks."
+        },
+        {
+          "speaker": "Charlotte",
+          "text": "Dinner's nearly ready. I should warn you, I've tried something new, so it might be a bit of a disaster."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'm sure it'll be wonderful. It smells amazing."
+        },
+        {
+          "note": "Later…"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Charlotte, this is absolutely delicious. You must give me the recipe."
+        },
+        {
+          "speaker": "Charlotte",
+          "text": "Oh, it's nothing, really — it's mostly just throwing things into a pot."
+        },
+        {
+          "speaker": "James",
+          "text": "Don't believe her. She's been cooking since lunchtime."
+        },
+        {
+          "speaker": "Charlotte",
+          "text": "Would you like some more?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'd love to, but I couldn't eat another thing. Honestly, it was perfect."
+        },
+        {
+          "speaker": "James",
+          "text": "So, how are you finding London? Bit of a change from Mexico, I imagine — weather-wise, at least."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Well, it's not exactly tropical. I think I've seen the sun twice since I arrived."
+        },
+        {
+          "speaker": "James",
+          "text": "Twice? You've been lucky."
+        },
+        {
+          "note": "At 11 p.m.…"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Right, I'd better be making a move — I've got an early start tomorrow. Thank you so much for having me. It's been a really lovely evening."
+        },
+        {
+          "speaker": "Charlotte",
+          "text": "Thank you for coming! Are you sure you don't want a lift to the station?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No, really, I'm fine — it's only a ten-minute walk. Next time, it's my turn: I'll make you proper Mexican food."
+        },
+        {
+          "speaker": "James",
+          "text": "Now that's an offer we can't refuse. Get home safely!"
+        },
+        {
+          "note": "The next morning, Valeria sends a text: \"Thanks again for a wonderful evening — the risotto was a triumph! V x\""
+        }
+      ],
+      "notice": "How Valeria arrives a few minutes after the stated time (normal for dinner at someone's home in the UK), brings a gift, compliments the food (and how Charlotte plays it down), refuses more food politely, joins in the weather banter, leaves with a classic formula and follows up with a thank-you text.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · Being a guest",
+      "body": "**Before & arriving**\n- Can I bring anything?\n- Sorry I'm a bit late — I got lost!\n- Just a little something for you.\n- What a lovely place!\n\n**At the table**\n- This looks amazing. / It smells delicious.\n- Could you pass the salt, please?\n- This is absolutely delicious — you must give me the recipe.\n- I'd love to, but I couldn't eat another thing.\n\n**Small talk & banter**\n- Bit chilly today, isn't it?\n- How do you two know each other?\n- Not bad, not bad at all. (= very good!)\n- I'm only joking!\n\n**At the pub**\n- What are you having? It's my round.\n- A pint of…, please. / Just a half for me, thanks.\n- I'm fine for now, thanks.\n- Last orders already?\n\n**Leaving**\n- I'd better be making a move.\n- I should get going — I've got an early start.\n- Thank you so much for having me.\n- Next time, it's my turn.\n\n**Afterwards**\n- Thanks again for a wonderful evening!\n- It was so lovely to see you both.\n- Let's do it again soon."
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "The dinner party",
+      "situation": "You're invited to dinner at the home of an English couple you don't know very well. (Your teacher plays both hosts — and another guest.)",
+      "you": "The guest.",
+      "goals": [
+        "Arrive, greet the hosts, give your gift and make small talk.",
+        "Deal with the food diplomatically (you're vegetarian — and you forgot to tell them!).",
+        "Leave at the right moment, with the right formula."
+      ],
+      "moves": [
+        "Just a little something",
+        "This looks amazing",
+        "I'm so sorry — I should have mentioned…",
+        "You're joking, right?",
+        "Ha — nice try!",
+        "I'd better be making a move"
+      ],
+      "swap": "",
+      "secret": {
+        "them": "Your role: Polite, ironic British hosts + an over-enthusiastic American guest. Use the twists one at a time, without warning.",
+        "twists": [
+          "The main course is roast beef. She must handle it diplomatically.",
+          "The host makes a deadpan joke: \"Of course, tonight we're having insects.\" Is it a joke?",
+          "The American guest asks very direct personal questions: \"So, how much do you earn?\"",
+          "The hosts say \"Oh, stay for another drink!\" — but do they mean it?"
+        ],
+        "check": [
+          "Use understatement and polite refusals naturally.",
+          "Recognise irony — or check it (You're joking, right?).",
+          "Deflect personal questions with humour."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "At the pub",
+      "situation": "Your English colleagues take you to the pub after work. Pub etiquette is a minefield!",
+      "you": "The newcomer.",
+      "goals": [
+        "Understand the round system and take part in it.",
+        "Make small talk and join in the banter.",
+        "Leave politely before you've had too much."
+      ],
+      "moves": [
+        "What are you having?",
+        "It's my round",
+        "Same again?",
+        "Oh, very funny!",
+        "I'm fine for now, thanks",
+        "I'd better head off — see you tomorrow!"
+      ],
+      "swap": "",
+      "secret": {
+        "them": "Your role: Two colleagues (both played by your teacher): a sarcastic Londoner and a friendly Scot (try the accent!). Use the twists one at a time, without warning.",
+        "twists": [
+          "Everyone else has bought a round; now it's her turn — and she doesn't know what everyone drinks.",
+          "The sarcastic colleague takes the mickey out of her accent. She must respond with good-humoured banter.",
+          "They insist: \"One more!\" — but she wants to go home."
+        ],
+        "check": [
+          "Offer to buy a round and take everyone's order.",
+          "Respond to teasing with humour, not offence.",
+          "Refuse firmly but warmly."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Comedy club",
+      "body": "Find a short clip of a stand-up comedian in English (British or American) that you find funny.\n\n1. Watch it several times. Write down two jokes you understood and one you didn't.\n2. Explain the jokes to your teacher: why are they funny? What cultural knowledge do you need?\n3. Tell the best joke yourself — with good timing!\n\n**Deliverable:** Your explanation + the joke, told with timing."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A humorous article (280–320 words)",
+      "body": "Write an article for an English-learning magazine: \"How to survive a British dinner party\" (or \"an American barbecue\", or \"a Mexican family party\", for foreign readers). Use understatement and irony — but make sure the humour is affectionate, not insulting.",
+      "model": "How to Survive a British Dinner Party. So, you've been invited to dinner by an English couple. Congratulations — and good luck. Here's everything you need to know. First, the invitation. If it says \"seven-thirty for eight\", arriving at seven-thirty is acceptable; arriving at seven twenty-nine is not. Bring a bottle of wine or some flowers, and when your hosts say \"Oh, you shouldn't have!\", do not take them back. Next, the conversation. Begin with the weather. It doesn't matter what the weather is actually doing; what matters is that you agree. If your host says it's \"a bit nippy\", it is a bit nippy, even if you can see penguins in the garden. Then comes the food. Your hostess will warn you that it's \"probably a disaster\". It isn't. It took her six hours. Your job is to praise it lavishly — \"absolutely delicious\", \"you must give me the recipe\" — while she insists that it's \"nothing, really\". This ritual may be repeated several times; do not break it. At some point, someone will be ironic. You will not know when. The safest strategy is a knowing smile, which works equally well for jokes, sarcasm and the occasional genuine statement. When you're offered seconds, you may accept once. When you're offered thirds, say you \"couldn't possibly\". You could, of course, and everyone knows it, but that's not the point. Finally, the exit. Never say \"I'm leaving.\" Say \"I'd better be making a move\", and then continue talking for another forty minutes. This is perfectly normal. Leaving within five minutes of announcing your departure would be considered almost rude. The next morning, send a text: \"Thanks so much for a lovely evening!\" If they reply \"We must do it again sometime\", do not, under any circumstances, ask when."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- If someone doesn't get your joke: *I'm only joking!* / *Just kidding!*\n- Sarcasm in writing (emails, texts) is risky: without the tone of voice, it often sounds rude.\n- In the UK, *pudding* can mean any dessert, and in the north of England *tea* can mean the evening meal!\n- *Cheers!* in the UK = thanks / goodbye / and the toast.\n- *Quite*: in the UK, *quite good* often means \"fairly good\"; in the US, it can mean \"very good\". Listen to the tone.\n- *Sympathetic* means \"understanding\" — a false friend of *simpático*. For that, use *nice, friendly, likeable, easy-going*."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Monty Python dead parrot sketch",
+          "note": "The sketch from Session B."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "The Office UK vs US comparison",
+          "note": "Comparison videos of the two versions."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Kate Fox watching the English",
+          "note": "The anthropologist from the reading on the hidden rules of English behaviour."
+        },
+        {
+          "kind": "series",
+          "title": "Derry Girls (season 1)",
+          "note": "Teenage girls in 1990s Northern Ireland: very strong accents and very, very funny."
+        },
+        {
+          "kind": "series",
+          "title": "Parks and Recreation (season 2)",
+          "note": "A warm, optimistic American workplace comedy — the \"anti-Office\"."
+        },
+        {
+          "kind": "movie",
+          "title": "Four Weddings and a Funeral (1994)",
+          "note": "The classic British romantic comedy: weddings, toasts, awkwardness and understatement."
+        },
+        {
+          "kind": "book",
+          "title": "Kate Fox, Watching the English (2004)",
+          "note": "The book from the reading: funny, clever and very useful for visitors."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch the first episode of both versions of The Office. Write a 150-word comparison.",
+        "Shadowing: one minute of British deadpan humour (from The Office UK or a panel show).",
+        "Complete Comedy club and write the humorous article.",
+        "Anki: 15 cards — understatement phrases and what they really mean.",
+        "Real life: watch a stand-up comedy show or an improv show in English (online counts)."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she sounds natural by dropping and replacing words (I hope so, I'm afraid not, So do I, the blue one, if so), decodes British understatement and recognises sarcasm.\n\n**Watch before class (for you):** YouTube: “British understatement what they say vs what they mean”. A light, useful explanation.\n\n**Before Saturday**\n- ☐ Prepare 12 statements for the short-answer ping-pong: I love this place. · I haven't seen it. · I'd never do that.\n- ☐ Prepare 10 sentences for the \"sincere or sarcastic?\" game.\n- ☐ Session C: your \"dinner party host\" role (full of understatement) and the pub (buying rounds).\n\n### 1 · The language, for you\nEnglish avoids repetition. Natural speakers drop words or replace them:\n- so / not after think, hope, be afraid, guess: I think so. I'm afraid not.\n- auxiliaries: She's never been to Wales, but I have.\n- So / Neither + auxiliary + subject: So do I. Neither did I.\n- one / ones: The chocolate one.\n- if so / if not.\n- dropped words in speech: (Do you) Want a drink? (That) Sounds good!\n\n**Spanish traps:**\n- \"Creo que sí / que no\" = I think so / I don't think so. Never I think yes.\n- \"Yo también\" after a negative sentence is Me neither / Neither do I, not Me too.\n\n**Understatement** (above all in British English) says less than it means:\n\n| They say | They probably mean |\n|---|---|\n| Not bad. | Very good! |\n| It's a bit chilly. | It's freezing. |\n| I'm not entirely convinced. | I don't agree at all. |\n| With the greatest respect… | You're wrong. |\n| It was… different. | I didn't like it. |\n\nSarcasm usually has a recognisable melody: exaggerated stress and a flat or falling tone (Oh, GREAT.).\n\n**Why it \"sounds wrong\"**\n- I think yes ✗ → I think so.\n- I don't like it. — Me too ✗ → Me neither or Neither do I.\n- He's very sympathetic (to mean \"simpático\") ✗ → nice / friendly. Sympathetic = comprensivo, compasivo.\n- Do you like it? — Yes, I like it → natural: Yes, I do.\n- Taking Not bad! as lukewarm, when it's real praise.\n\n### 2 · How to teach it (Session A, step by step)\n1. **Short-answer ping-pong (5 min).** You say a statement; she answers with So do I / Neither have I / I hope not…, as fast as she can.\n2. **Ellipsis and substitution (25 min).** Board:\n   - Creo que sí / que no → I think so / I don't think so\n   - Yo también (+) → So do I / Me too\n   - Yo tampoco (–) → Neither do I / Me neither\n   - Is it open? → I hope so. / I'm afraid not.\n   - Which one? → The blue one. · Free on Friday? If so, come over!\n\n**Concept-check questions**\n- Is it going to rain? — I hope not: does she want rain? → No\n- I haven't seen it. — Neither have I: have I seen it? → No\n- The food was… different (a British guest): did they like it? → Probably not\n- Not bad at all!: is it a criticism? → No, it's praise\n\n3. **Ex. 1.** Then understatement (20 min): decode the table together, and Ex. 2.\n4. **\"Sincere or sarcastic?\" game.** You say sentences; she guesses. Then she tries.\n\n### 3 · Sessions B and C: what matters\n- **Humour (Session B):** explaining a joke is hard even in your own language. If she can explain why something is funny, that's real C2.\n- **The dinner party (Session C):** as the host, use lots of understatement; she must decode it and respond appropriately. At the pub: rounds and etiquette.\n\n### 4 · If she asks…\n- **Is Me neither informal?** Yes, but it's very common. Neither do I is neutral.\n- **I'm afraid not: is someone afraid?** No. It's a polite way to give bad news (\"me temo que no\").\n- **Do Americans use understatement?** Less than the British, but yes: It's not the end of the world.\n- **How do I know if it's sarcasm?** The melody, the context and the face. When in doubt, ask with a smile: Are you being sarcastic?",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "She tells a joke in Spanish, then tries to tell it in English. Does it work?"
+          },
+          {
+            "min": 20,
+            "activity": "Vocabulary",
+            "notes": "Humour and irony. Ex. 3."
+          },
+          {
+            "min": 25,
+            "activity": "Ellipsis & substitution",
+            "notes": "Table + Ex. 1. Short-answer ping-pong: So do I / Neither have I / I hope not."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Understatement",
+            "notes": "Table + Ex. 2 + how sarcasm sounds."
+          },
+          {
+            "min": 20,
+            "activity": "Use of English",
+            "notes": "Ex. 4 (etiquette) and Ex. 5."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up",
+            "notes": "Game: sincere or sarcastic? You say sentences and she guesses."
+          }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up 4/3/2",
+            "notes": "A cultural misunderstanding I've experienced: 4, 3 and 2 minutes."
+          },
+          {
+            "min": 35,
+            "activity": "Reading",
+            "notes": "Lost in Understatement: gist, questions and her own examples."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Watch & Explain · sketch",
+            "notes": "Dead Parrot + an explanation of the humour."
+          },
+          {
+            "min": 25,
+            "activity": "Watch & Explain · series",
+            "notes": "The Office UK vs US: compare the first few minutes."
+          },
+          {
+            "min": 15,
+            "activity": "Discussion",
+            "notes": "Discussion questions."
+          }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Etiquette quiz: what would you do if…?"
+          },
+          {
+            "min": 15,
+            "activity": "Model dialogue",
+            "notes": "Read it aloud, notice, and look at the \"rituals\" (compliment → modesty)."
+          },
+          {
+            "min": 15,
+            "activity": "Useful language",
+            "notes": "Quick dinner-party and pub situations."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 35,
+            "activity": "Role-plays",
+            "notes": "The dinner party (with twists) + At the pub (try a Scottish accent!)."
+          },
+          {
+            "min": 20,
+            "activity": "Real-world task",
+            "notes": "Comedy club: her explanation and her joke."
+          },
+          {
+            "min": 15,
+            "activity": "Feedback",
+            "notes": "3 things that worked + 3 upgrades. Plan the article."
+          }
+        ]
+      }
+    ],
+    "notes": "**Humour is the last thing you learn.** Understanding jokes in another language is one of the hardest things there is — and a sign of real mastery. It's fine if some jokes don't land: explaining why something is funny is excellent C2 practice.\n\n**Stereotypes, with care.** The unit plays with stereotypes about the English and Americans; remind her (and yourself) that they're generalisations: useful for understanding, never the whole truth. The same goes for jokes about Mexico.\n\n**Errors you will hear**\n- I think yes / I think not → I think so / I don't think so.\n- I don't like it. — Me too → Me neither / Neither do I.\n- He's very sympathetic (meaning simpático) → He's very nice / friendly.\n- Taking understatement literally.\n\n**Online version.** Watch the sketches by sharing your screen with sound. Pause and ask: What's the joke here?\n\n**Watch & Explain: what her explanation should include**\n\n*Monty Python · The \"Dead Parrot\" sketch (1969)* — in her own words, not copied phrases:\n- A customer (John Cleese) returns a parrot (a \"Norwegian Blue\") to the pet shop and complains that it's dead; the shopkeeper (Michael Palin) refuses to accept it.\n- The shopkeeper invents absurd excuses: the parrot is just resting, stunned, or missing its homeland (\"pining for the fjords\").\n- The customer's frustration grows, and he produces a long, increasingly elaborate list of euphemisms for \"dead\".\n- The humour comes from absurdity, the shopkeeper's shameless denial, and the contrast between a trivial situation and the customer's extremely formal, articulate language — the opposite of understatement.\n- Link to real life: a complaint where the other side refuses to admit the obvious — the customer stays (almost) polite and keeps escalating.\n\n*The Office: UK (2001) vs US (2005)* — in her own words, not copied phrases:\n- Both are \"mockumentaries\": a camera crew films an ordinary regional paper company (Wernham Hogg in Slough, England; Dunder Mifflin in Scranton, Pennsylvania).\n- The boss (David Brent / Michael Scott) desperately wants to be liked and to be funny; his jokes and \"wisdom\" are embarrassing; the humour comes from awkward silences and looks to the camera.\n- The UK version is darker, more realistic and more uncomfortable, with little hope; the US version (especially after its first season) becomes warmer and more optimistic, with more lovable characters and a romance (Jim and Pam).\n- Language: British understatement, sarcasm and dry delivery vs more open, enthusiastic American speech — though both rely on awkwardness.\n\n**Extra material for this unit**\n- VIDEO: Search on YouTube: \"Monty Python dead parrot sketch\" — the sketch from Session B.\n- VIDEO: Search on YouTube: \"The Office UK vs US comparison\" — comparison videos of the two versions.\n- VIDEO: Search on YouTube: \"Kate Fox watching the English\" — the anthropologist from the reading on the hidden rules of English behaviour.\n- SERIES: Derry Girls (season 1) — teenage girls in 1990s Northern Ireland: very strong accents and very, very funny.\n- SERIES: Parks and Recreation (season 2) — a warm, optimistic American workplace comedy, the \"anti-Office\".\n- FILM: Four Weddings and a Funeral (1994) — the classic British romantic comedy: weddings, toasts, awkwardness and understatement.\n- READ: Kate Fox, Watching the English (2004) — the book from the reading: funny, clever and very useful for visitors."
+  }
+}

@@ -52,7 +52,7 @@ const attachOptions = () => (state.content?.sections || []).flatMap((s) => {
   const title = s.title || s.type;
   if (s.type === 'roleplay') return [[s.id, `Role-play: ${title}`]];
   if (s.type === 'dialogue') return [[s.id, `Pronunciation: ${title}`]];
-  if (s.type === 'vocab') return [[s.id, `Pronunciation: ${title}`]];
+  if (s.type === 'vocab' || s.type === 'pron') return [[s.id, `Pronunciation: ${title}`]];
   return [];
 });
 

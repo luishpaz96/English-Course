@@ -1,0 +1,1137 @@
+{
+  "id": "c2-10",
+  "course": "advanced",
+  "level": "C2",
+  "number": 10,
+  "title": "The Long Game",
+  "subtitle": "Mastery & meaning · Real life: negotiating a job offer",
+  "language": "Register & style (formal · neutral · informal) · a review of the C2 toolkit (inversion, clefts, the subjunctive, hedging, mixed conditionals)",
+  "vocabulary": "Mastery & purpose · job offers & salary negotiation",
+  "realLife": "Receiving a job offer · negotiating salary and benefits · asking for a raise",
+  "duration": "3 Saturdays × 120 min",
+  "goals": [
+    "Switch register with control: the same message for a CEO, a colleague and a friend.",
+    "Use the whole C2 toolkit fluently: inversion, clefts, the subjunctive, hedging, mixed conditionals.",
+    "Talk about mastery, purpose and lifelong learning.",
+    "Negotiate a job offer: salary, benefits and conditions.",
+    "Give a 15-minute final presentation in English about something you care about."
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Learn",
+      "sections": [
+        "vocab-1",
+        "vocab-2",
+        "grammar-1",
+        "grammar-2",
+        "pron-1",
+        "ex-1",
+        "ex-2",
+        "ex-3",
+        "ex-4",
+        "ex-5"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Understand",
+      "sections": [
+        "reading-1",
+        "explain-1",
+        "explain-2",
+        "speaking-1"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Use",
+      "sections": [
+        "dialogue-1",
+        "text-1",
+        "roleplay-1",
+        "roleplay-2",
+        "text-2",
+        "writing-1",
+        "tips-1",
+        "media-1",
+        "homework-1"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Mastery & purpose",
+      "items": [
+        {
+          "term": "master a skill",
+          "gloss": "become excellent at something",
+          "example": ""
+        },
+        {
+          "term": "mastery",
+          "gloss": "complete command of it",
+          "example": ""
+        },
+        {
+          "term": "deliberate practice",
+          "gloss": "focused practice on weaknesses, with feedback",
+          "example": ""
+        },
+        {
+          "term": "hit a plateau",
+          "gloss": "stop improving",
+          "example": ""
+        },
+        {
+          "term": "a growth mindset",
+          "gloss": "the belief that abilities can be developed",
+          "example": ""
+        },
+        {
+          "term": "grit",
+          "gloss": "passion plus long-term determination",
+          "example": ""
+        },
+        {
+          "term": "perseverance",
+          "gloss": "continuing despite difficulties",
+          "example": ""
+        },
+        {
+          "term": "resilience",
+          "gloss": "recovering after setbacks",
+          "example": ""
+        },
+        {
+          "term": "in the zone · flow",
+          "gloss": "completely absorbed in an activity",
+          "example": ""
+        },
+        {
+          "term": "a sense of purpose",
+          "gloss": "knowing why you do what you do",
+          "example": ""
+        },
+        {
+          "term": "meaningful work",
+          "gloss": "work that matters to you",
+          "example": ""
+        },
+        {
+          "term": "a mentor",
+          "gloss": "an experienced guide",
+          "example": ""
+        },
+        {
+          "term": "a mentee",
+          "gloss": "the person being guided",
+          "example": ""
+        },
+        {
+          "term": "a role model",
+          "gloss": "someone you want to be like",
+          "example": ""
+        },
+        {
+          "term": "lifelong learning",
+          "gloss": "learning all your life",
+          "example": ""
+        },
+        {
+          "term": "upskill / reskill",
+          "gloss": "improve your skills / learn new ones for a different job",
+          "example": ""
+        },
+        {
+          "term": "step out of your comfort zone",
+          "gloss": "do something that feels difficult or unfamiliar",
+          "example": ""
+        },
+        {
+          "term": "second nature",
+          "gloss": "something you do automatically",
+          "example": ""
+        },
+        {
+          "term": "come full circle",
+          "gloss": "return to where you started after a long journey",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Job offers & salary negotiation",
+      "items": [
+        {
+          "term": "a job offer",
+          "gloss": "when a company offers you a job",
+          "example": ""
+        },
+        {
+          "term": "an offer letter",
+          "gloss": "the written version",
+          "example": ""
+        },
+        {
+          "term": "accept / decline an offer",
+          "gloss": "say yes / no",
+          "example": ""
+        },
+        {
+          "term": "base salary",
+          "gloss": "your fixed pay",
+          "example": ""
+        },
+        {
+          "term": "a bonus",
+          "gloss": "extra money for results",
+          "example": ""
+        },
+        {
+          "term": "equity / stock options",
+          "gloss": "a share in the company",
+          "example": ""
+        },
+        {
+          "term": "a signing bonus",
+          "gloss": "money for accepting the job",
+          "example": ""
+        },
+        {
+          "term": "a relocation package",
+          "gloss": "help with the costs of moving",
+          "example": ""
+        },
+        {
+          "term": "benefits: health cover, pension, paid time off",
+          "gloss": "what you get on top of your salary",
+          "example": ""
+        },
+        {
+          "term": "flexible / remote working",
+          "gloss": "choosing your hours / working from home",
+          "example": ""
+        },
+        {
+          "term": "a counteroffer",
+          "gloss": "your reply with different terms",
+          "example": ""
+        },
+        {
+          "term": "the salary band / range",
+          "gloss": "the minimum and maximum pay for the role",
+          "example": ""
+        },
+        {
+          "term": "your market value",
+          "gloss": "what you're worth",
+          "example": ""
+        },
+        {
+          "term": "benchmark",
+          "gloss": "compare with similar roles",
+          "example": ""
+        },
+        {
+          "term": "leverage",
+          "gloss": "negotiating power",
+          "example": ""
+        },
+        {
+          "term": "your BATNA",
+          "gloss": "your best alternative if there's no deal",
+          "example": ""
+        },
+        {
+          "term": "non-negotiable",
+          "gloss": "it can't change",
+          "example": ""
+        },
+        {
+          "term": "There's some flexibility.",
+          "gloss": "it can change a little",
+          "example": ""
+        },
+        {
+          "term": "a start date",
+          "gloss": "your first day",
+          "example": ""
+        },
+        {
+          "term": "a notice period",
+          "gloss": "the time you must keep working after resigning",
+          "example": ""
+        },
+        {
+          "term": "a probation period",
+          "gloss": "the trial months at the start",
+          "example": ""
+        },
+        {
+          "term": "a pay rise (UK) / raise (US)",
+          "gloss": "more money for the same job",
+          "example": ""
+        },
+        {
+          "term": "a promotion",
+          "gloss": "a higher position",
+          "example": ""
+        },
+        {
+          "term": "get it in writing",
+          "gloss": "ask for written confirmation",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Register & style",
+      "body": "The same message in three registers:\n\n| Formal (letters, official) | Neutral (work emails) | Informal (messages to friends) |\n|---|---|---|\n| I would be grateful if you could reconsider the proposed salary. | Would there be any flexibility on the salary? | Any chance they'll pay more? |\n| I regret to inform you that I am unable to attend. | Unfortunately, I won't be able to make it. | Sorry, can't make it! |\n| Please do not hesitate to contact me should you require further information. | Let me know if you need anything else. | Shout if you need anything! |\n| Prior to accepting the offer, I would like to clarify… | Before I accept, could I check…? | Before I say yes — what about…? |\n\n**Features:** formal → Latin-origin words (obtain, require, commence), passives, nominalisation, no contractions · neutral → phrasal verbs (find out, set up), contractions · informal → ellipsis, slang, emojis.\n\n**Watch out:** many Spanish speakers sound too formal in work emails (I would like to inform you that…). Most English workplace writing is neutral. Mastery is choosing the right register — not the most sophisticated one."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Your C2 toolkit",
+      "body": "You now control the structures that make English sound sophisticated. Use them on purpose — but don't overdo it!\n\n- **Inversion:** Never have I… · Only when… did I… · Had I known… · Should you need…\n- **Clefts:** What I need is… · It was… that… · All I want is…\n- **The subjunctive:** It is essential that she be… · I insist that he stay.\n- **Hedging:** tend to · would appear to · it could be argued that…\n- **Mixed conditionals:** If I had…, I would be…\n- **Emphasis:** I do appreciate… · the very… · whatsoever · by no means\n- **Concession:** Much as I… · albeit · notwithstanding · Tired as I was…\n- **Probability:** in all likelihood · it's bound to · there's a slim chance"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Heteronyms: same spelling, different stress",
+      "body": "Many two-syllable words are stressed on the first syllable as nouns and on the second as verbs:\nREcord / reCORD · PREsent / preSENT · OBject / obJECT · CONtract / conTRACT · INcrease / inCREASE · PROgress / proGRESS · CONduct / conDUCT.\n\nOthers change their sounds completely: refuse (/ˈrefjuːs/ rubbish — /rɪˈfjuːz/ say no) · minute (/ˈmɪnɪt/ 60 seconds — /maɪˈnjuːt/ tiny).\n\nPractise: They offered an INcrease, but I asked them to inCREASE it further."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Rewrite in the register indicated.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "(Informal → formal) Can't make Monday, sorry!",
+          "answers": [
+            "I regret that I will be unable to attend on Monday."
+          ],
+          "options": [],
+          "model": "I regret that I will be unable to attend on Monday."
+        },
+        {
+          "n": 2,
+          "prompt": "(Formal → neutral) I would be grateful if you could provide further details regarding the bonus scheme.",
+          "answers": [
+            "Could you tell me a bit more about the bonus scheme?"
+          ],
+          "options": [],
+          "model": "Could you tell me a bit more about the bonus scheme?"
+        },
+        {
+          "n": 3,
+          "prompt": "(Neutral → informal) Unfortunately, I won't be able to join you for dinner.",
+          "answers": [
+            "Sorry, can't make dinner!"
+          ],
+          "options": [],
+          "model": "Sorry, can't make dinner!"
+        },
+        {
+          "n": 4,
+          "prompt": "(Informal → neutral) They want me to start ASAP — like, next week!",
+          "answers": [
+            "They'd like me to start as soon as possible — next week, in fact."
+          ],
+          "options": [],
+          "model": "They'd like me to start as soon as possible — next week, in fact."
+        },
+        {
+          "n": 5,
+          "prompt": "(Neutral → formal) Before I accept, could I check the start date?",
+          "answers": [
+            "Prior to accepting the offer, I would like to confirm the start date."
+          ],
+          "options": [],
+          "model": "Prior to accepting the offer, I would like to confirm the start date."
+        },
+        {
+          "n": 6,
+          "prompt": "(Formal → informal) Please do not hesitate to contact me should you require any assistance.",
+          "answers": [
+            "Shout if you need anything!"
+          ],
+          "options": [],
+          "model": "Shout if you need anything!"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Spot the register mismatch and fix it.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "(Email to your boss) Hey dude, gonna be late, traffic's insane lol.",
+          "answers": [
+            "Hi Mark, I'm afraid I'll be a bit late — the traffic is terrible."
+          ],
+          "options": [],
+          "model": "Hi Mark, I'm afraid I'll be a bit late — the traffic is terrible."
+        },
+        {
+          "n": 2,
+          "prompt": "(Message to your best friend) I hereby confirm my attendance at your birthday celebration.",
+          "answers": [
+            "Count me in for your birthday!"
+          ],
+          "options": [],
+          "model": "Count me in for your birthday!"
+        },
+        {
+          "n": 3,
+          "prompt": "(Negotiation with HR) Give me more money or I'm out.",
+          "answers": [
+            "I was hoping there might be some flexibility on the salary."
+          ],
+          "options": [],
+          "model": "I was hoping there might be some flexibility on the salary."
+        },
+        {
+          "n": 4,
+          "prompt": "(Thank-you note to your English teacher) Your services were satisfactory.",
+          "answers": [
+            "Thank you so much for everything — I couldn't have done it without you."
+          ],
+          "options": [],
+          "model": "Thank you so much for everything — I couldn't have done it without you."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with a word from the box.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "After two years, my English hit a ___ ; I just wasn't improving.",
+          "answers": [
+            "plateau"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "___ practice means working on your weaknesses, with feedback.",
+          "answers": [
+            "Deliberate"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "When I play the piano, I'm completely in the ___ .",
+          "answers": [
+            "zone"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "My first boss was a wonderful ___ — she taught me everything.",
+          "answers": [
+            "mentor"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Speaking at the conference took me right out of my ___ zone.",
+          "answers": [
+            "comfort"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "With a ___ mindset, mistakes are part of learning.",
+          "answers": [
+            "growth"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "Many workers will need to ___ as AI changes their jobs.",
+          "answers": [
+            "reskill"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "After years of practice, speaking English has become ___ nature.",
+          "answers": [
+            "second"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 9,
+          "prompt": "She left banking to find work with a stronger sense of ___ .",
+          "answers": [
+            "purpose"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 10,
+          "prompt": "She now teaches at the school where she studied — her career has come ___ .",
+          "answers": [
+            "full circle"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto",
+      "bank": [
+        "plateau",
+        "Deliberate",
+        "zone",
+        "mentor",
+        "comfort",
+        "growth",
+        "reskill",
+        "second",
+        "purpose",
+        "full circle"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with a word from the box.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "They've made me an ___ , but the salary is lower than I expected.",
+          "answers": [
+            "offer"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "What's the salary ___ for this position?",
+          "answers": [
+            "range"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I'm going to make a ___ of $78,000.",
+          "answers": [
+            "counteroffer"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "They offered a ___ bonus of $5,000 to compensate.",
+          "answers": [
+            "signing"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Since I'm moving from Mexico, I asked for a ___ package.",
+          "answers": [
+            "relocation"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Having another offer gives you ___ in the negotiation.",
+          "answers": [
+            "leverage"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "Is there any ___ on the start date?",
+          "answers": [
+            "flexibility"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "Two days of remote work a week is ___ for me.",
+          "answers": [
+            "non-negotiable"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 9,
+          "prompt": "Make sure you get the final offer in ___ .",
+          "answers": [
+            "writing"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 10,
+          "prompt": "Could we push the ___ date back by two weeks?",
+          "answers": [
+            "start"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto",
+      "bank": [
+        "offer",
+        "range",
+        "counteroffer",
+        "signing",
+        "relocation",
+        "leverage",
+        "flexibility",
+        "non-negotiable",
+        "writing",
+        "start"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "C2 review: key word transformations. Use the word in bold (3–8 words).",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I only realised how much I'd learned when I left. DID → Only when ___ how much I'd learned.",
+          "answers": [
+            "I left did I realise"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "What I'd like is more flexibility, not more money. IT'S → ___ , not more money, that I'd like.",
+          "answers": [
+            "It's more flexibility"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She must sign the contract before Friday — that's essential. ESSENTIAL → It's ___ the contract before Friday.",
+          "answers": [
+            "essential that she sign"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "If I hadn't learned English, I wouldn't have this job now. HAD → ___ English, I wouldn't have this job now.",
+          "answers": [
+            "Had I not learned"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "It seems that the company has changed its policy. APPEAR → The company ___ its policy.",
+          "answers": [
+            "would appear to have changed"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "She's an excellent negotiator, and an equally excellent manager. EVERY → She's ___ a manager as she is a negotiator.",
+          "answers": [
+            "every bit as good"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The Long Game",
+      "audio": null,
+      "body": "In 1993, the psychologist Anders Ericsson and his colleagues published a study that would eventually change how millions of people think about talent. They examined violin students at a prestigious music academy in Berlin, dividing them into groups according to how their teachers rated them. When the researchers asked the students how much they had practised since childhood, a striking pattern emerged: by the age of twenty, the best violinists had accumulated, on average, far more hours of solitary practice than those judged merely good, who in turn had practised more than those training to become music teachers.\n\nWhat mattered, Ericsson argued, was not just the quantity of practice but its quality. He called it \"deliberate practice\": focused, effortful work on specific weaknesses, ideally guided by a teacher and accompanied by immediate feedback. Playing pieces you already know is pleasant; isolating the two bars you keep getting wrong and repeating them slowly until they are right is not. It is the second kind of practice, he insisted, that produces expertise.\n\nThe idea reached a mass audience in 2008, when the journalist Malcolm Gladwell popularised what became known as \"the 10,000-hour rule\": the notion that roughly ten thousand hours of practice are required to achieve world-class mastery in any field. The phrase was memorable, persuasive and, according to Ericsson himself, a misreading of his work. Ten thousand hours was an average for one group of violinists at a particular age, not a magic threshold; the number varied widely between individuals and fields; and the \"rule\" said nothing about what kind of practice those hours should involve.\n\nLater research has complicated the picture further. A large analysis published in 2014 concluded that deliberate practice, while important, accounted for a smaller share of the differences between performers than enthusiasts had claimed, and that its influence varied considerably between domains — larger in games such as chess and in music, smaller in sports and smaller still in the professions. The age at which people start, working memory, personality and sheer opportunity all appear to play a part. Practice, in other words, is necessary but not sufficient.\n\nFor language learners, these debates are more than academic. Cambridge English estimates that reaching the highest level of its scale, C2, typically requires somewhere between 1,000 and 1,200 hours of guided learning in total — and that figure does not include the countless hours of reading, listening and conversation that make classroom learning stick. Many learners know the frustration of the \"intermediate plateau\": the point at which they can communicate comfortably and, precisely because of that, stop improving. Everyday conversation no longer forces them to stretch. Breaking through requires exactly the kind of practice Ericsson described: noticing the errors that have become fossilised, working on the sounds that still betray you, deliberately using words and structures you would normally avoid, and seeking out feedback rather than avoiding it.\n\nThere is, however, another lesson in the research — one that is easy to overlook. The violinists who reached the highest levels did not practise because someone told them to, or because they were chasing a number. Most of them had, at some point, fallen in love with the instrument. Long-term mastery tends to depend less on willpower than on meaning: on finding reasons to keep going that matter more than the discomfort of improving. For a language learner, those reasons might be a career, a friendship, a book they long to read in the original, or a person they love.\n\nPerhaps that is why many people who reach a high level in a second language describe the experience less as crossing a finish line than as arriving at a new starting point. At some stage, the language stops being a subject and becomes a place you live — somewhere to work, argue, joke, read and fall in love. There is always another idiom to discover, another accent to understand, another register to master. The long game, it turns out, has no final whistle. And for those who have played it this far, that may be the best news of all.",
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer in your own words.",
+        "kind": "open",
+        "grading": "teacher",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What did the 1993 study find about the violin students?",
+            "answers": [],
+            "options": [],
+            "model": "The best violinists had practised alone far more hours than the good ones, who had practised more than future music teachers."
+          },
+          {
+            "n": 2,
+            "prompt": "Explain \"deliberate practice\" with an example from learning English.",
+            "answers": [],
+            "options": [],
+            "model": "Focused work on specific weaknesses with feedback — e.g. repeating a difficult sound or structure until it's right."
+          },
+          {
+            "n": 3,
+            "prompt": "Why did Ericsson think the \"10,000-hour rule\" was a misreading?",
+            "answers": [],
+            "options": [],
+            "model": "It was an average for one group at one age, not a threshold; it varied a lot; and it ignored the quality of practice."
+          },
+          {
+            "n": 4,
+            "prompt": "What did the 2014 analysis conclude?",
+            "answers": [],
+            "options": [],
+            "model": "Practice matters, but it explains less than claimed and varies by field; other factors also play a part."
+          },
+          {
+            "n": 5,
+            "prompt": "What is the \"intermediate plateau\", and why does it happen?",
+            "answers": [],
+            "options": [],
+            "model": "Learners stop improving because comfortable communication no longer forces them to stretch."
+          },
+          {
+            "n": 6,
+            "prompt": "According to the writer, what do long-term masters have besides practice?",
+            "answers": [],
+            "options": [],
+            "model": "Meaning: a love for the activity and reasons to keep going."
+          },
+          {
+            "n": 7,
+            "prompt": "What does \"the long game has no final whistle\" mean?",
+            "answers": [],
+            "options": [],
+            "model": "Mastery never really ends: there's always more to learn."
+          },
+          {
+            "n": 8,
+            "prompt": "How does this text relate to your own journey with English?",
+            "answers": [],
+            "options": [],
+            "model": "(Personal answer.)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "explain-1",
+      "type": "explain",
+      "title": "Watch & Explain · David Foster Wallace · \"This Is Water\" (2005)",
+      "body": "A graduation speech by the American writer David Foster Wallace about what a \"real education\" means: not knowledge, but learning to choose how we think and what we pay attention to. Listen to the full audio (about 22 min) — demanding, and perfect for C2.\n\n**Before you watch**\n- What is the most useful thing education has taught you — not a fact, but a way of thinking?\n\n**While you watch**\n- What's the story about the fish at the beginning? What does it mean?\n- What everyday situation does he use as his main example?\n- What does he say about our \"default setting\"?\n\n**Explain it in your own words**\n1. Explain the central idea of the speech in 2 minutes, using the fish story and his main example.\n2. Do you agree that the real value of education is learning to choose what to think about?\n3. How could his idea apply to learning a language — or to a relationship?"
+    },
+    {
+      "id": "explain-2",
+      "type": "explain",
+      "title": "Watch & Explain · Dead Poets Society (1989) · \"Carpe diem\"",
+      "body": "In 1959, at a strict boys' boarding school, an unconventional English teacher, John Keating, inspires his students to think for themselves. Watch his first lesson (\"carpe diem\", about 3 min) and, if you can, the final scene.\n\n**Before you watch**\n- Who is the teacher who has influenced you most? Why?\n\n**While you watch**\n- Where does Keating take the students, and what does he ask them to look at?\n- What does carpe diem mean, and why does he whisper?\n\n**Explain it in your own words**\n1. Explain Keating's message to someone who has never seen the film.\n2. Is his teaching method inspiring, irresponsible, or both? Use evidence from the film.\n3. Compare Keating's advice with \"This Is Water\": do they say the same thing?"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Discussion",
+      "body": "- What have you mastered in your life? How did you get there?\n- What does reaching C2 mean to you? What's next for your English?\n- Is it better to be excellent at one thing or good at many things?\n- How much should money matter when you choose a job?\n- If you could give one piece of advice to someone starting English from zero, what would it be?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "The offer",
+      "setting": "Six months after her first interview in Toronto, Valeria has been offered a Senior Project Manager role at another company, Lumen Logistics. Sarah, from HR, calls her with the offer.",
+      "lines": [
+        {
+          "speaker": "Sarah",
+          "text": "Hi Valeria, it's Sarah from Lumen. I'm delighted to say that the team would love you to join us as Senior Project Manager."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's wonderful news — thank you, Sarah. I really enjoyed meeting everyone."
+        },
+        {
+          "speaker": "Sarah",
+          "text": "We're offering a base salary of eighty-two thousand, plus the standard benefits package and three weeks' paid vacation."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you. I'm genuinely excited about the role, and I'd love to make this work. I did want to discuss the salary, though. Based on my research and the scope of the position — managing a team of eight and a budget of several million — I was expecting something closer to ninety-two."
+        },
+        {
+          "speaker": "Sarah",
+          "text": "I understand. The band for this role goes up to eighty-eight, I'm afraid. That's quite firm."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I appreciate you being open about that. Would eighty-eight be possible, then?"
+        },
+        {
+          "speaker": "Sarah",
+          "text": "I'd have to check, but I think I could get approval for eighty-six."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK. If we can meet at eighty-six, I wonder whether there's any flexibility elsewhere — a signing bonus to bridge the gap, for example, or an extra week of vacation?"
+        },
+        {
+          "speaker": "Sarah",
+          "text": "A signing bonus might be possible — perhaps five thousand. Vacation is set by company policy, but we could offer two remote days a week."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That would make a real difference. And does the company support professional development? I'd like to do a project management certification this year."
+        },
+        {
+          "speaker": "Sarah",
+          "text": "We have a training budget of two thousand a year per employee, so that's covered."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Excellent. So, just to summarise: eighty-six base, a five-thousand signing bonus, two remote days a week and the training budget. Could you send me the revised offer in writing?"
+        },
+        {
+          "speaker": "Sarah",
+          "text": "Of course. When do you think you'll be able to give us an answer?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "If I receive it today, I'll get back to you by Thursday at the latest."
+        },
+        {
+          "speaker": "Sarah",
+          "text": "Perfect. We're really looking forward to having you on board."
+        }
+      ],
+      "notice": "How Valeria shows enthusiasm first, anchors her counteroffer with evidence (the scope of the role, research), accepts the limit gracefully, negotiates other elements (signing bonus, remote work, training), summarises and asks for everything in writing, with a clear deadline.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "text-1",
+      "type": "text",
+      "title": "Useful language · Negotiating a job offer",
+      "body": "**Receiving the offer**\n- Thank you — I'm really excited about this.\n- Could you walk me through the whole package?\n- When would you need an answer?\n\n**Making your case**\n- Based on my research and experience, …\n- Given the scope of the role, …\n- I was expecting something closer to…\n- I'd love to make this work.\n\n**Negotiating**\n- Is there any flexibility on…?\n- If the salary is fixed, could we look at…?\n- Would you be able to…?\n- What would it take to get to…?\n\n**Beyond the salary**\n- a signing bonus / a relocation package\n- extra holiday / flexible working\n- a training budget / a better job title\n- a salary review after six months\n\n**Closing**\n- So, just to summarise: …\n- Could you send me the revised offer in writing?\n- I'll get back to you by…\n- I'm delighted to accept.\n\n**Declining gracefully**\n- After careful consideration, I've decided to…\n- It was a very difficult decision.\n- I hope our paths cross again."
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "The dream job",
+      "situation": "You've been offered your dream job at an international company (in Mexico City or abroad). The salary is 15% lower than you expected.",
+      "you": "The candidate. You really want the job — but not at any price.",
+      "goals": [
+        "Show enthusiasm and make a reasoned counteroffer.",
+        "If the salary is fixed, negotiate at least two other elements.",
+        "Summarise the final offer and get it in writing."
+      ],
+      "moves": [
+        "I'd love to make this work",
+        "Based on my research…",
+        "Is there any flexibility on…?",
+        "If the salary is fixed, could we…?",
+        "I'd prefer to focus on the value of this role",
+        "Could you send that in writing?"
+      ],
+      "swap": "Now you're the HR manager. Your teacher negotiates like a professional — try to keep him within budget.",
+      "secret": {
+        "them": "Your role: A friendly HR manager — with limits — who uses classic negotiation tactics.",
+        "twists": [
+          "\"This is our standard offer for everyone at this level.\"",
+          "After her counteroffer, say nothing for ten seconds. (Will she fill the silence by lowering her number?)",
+          "\"We need an answer by tomorrow morning.\"",
+          "\"What's your current salary?\" (She can politely deflect.)"
+        ],
+        "check": [
+          "Anchor with evidence, not emotion.",
+          "Handle silence and pressure calmly.",
+          "Get everything in writing — and negotiate the deadline."
+        ]
+      }
+    },
+    {
+      "id": "roleplay-2",
+      "type": "roleplay",
+      "title": "Asking for a raise",
+      "situation": "You've been at your company for two years. Your workload has doubled, but your salary hasn't changed. You've asked your manager for a meeting.",
+      "you": "The employee.",
+      "goals": [
+        "Present your case for a raise with evidence (achievements, responsibilities, market data).",
+        "Stay professional if the answer is \"no\".",
+        "Agree on concrete next steps: a review date, objectives, alternatives."
+      ],
+      "moves": [
+        "I'd like to discuss my compensation",
+        "Over the past year, I've…",
+        "As a result…",
+        "I understand the budget constraints, but…",
+        "What would I need to achieve to…?",
+        "Could we agree on a review date?"
+      ],
+      "swap": "",
+      "secret": {
+        "them": "Your role: A manager who values her work but says there's no budget this year.",
+        "twists": [
+          "\"Everyone's working hard at the moment — I can't make exceptions.\"",
+          "\"Are you thinking of leaving?\"",
+          "Offer a new job title — but no extra money."
+        ],
+        "check": [
+          "Use a clear structure: what I've done → the impact → my request.",
+          "Answer \"Are you thinking of leaving?\" diplomatically.",
+          "Leave with a concrete plan (a date, criteria) — in writing."
+        ]
+      }
+    },
+    {
+      "id": "text-2",
+      "type": "text",
+      "title": "Real-world task · Final project",
+      "body": "This is the final project of the course: a 15-minute presentation in English about something you care about deeply — a topic from your work, a passion, a cause or your own story.\n\n1. Structure it: a strong opening (a story, a question or a surprising fact), three main parts and a memorable ending.\n2. Use at least one rhetorical device, one inversion, one cleft sentence — and hedging where appropriate.\n3. Include one visual (a slide, an object or a photo) — but no slides full of text.\n4. After the talk: 10 minutes of questions from your audience — your teacher and, ideally, friends, family or colleagues.\n\n**Deliverable:** The 15-minute presentation + Q&A, recorded on video. Watch it again in a year!"
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Reflective essay (350–400 words)",
+      "body": "\"My journey in English: what I've learned about the language — and about myself.\" Write a reflective essay about your learning journey. Use a range of C2 structures naturally, and end with a piece of advice for someone starting from zero.",
+      "model": "When I started learning English seriously, I thought the destination was a level: B2, C1, perhaps one day C2. I imagined it as a summit, with a flag and a view. What I did not expect was that, the closer I got, the less the summit would matter. The early stages were all about survival. I remember the triumph of ordering a coffee without rehearsing it first, and the embarrassment of answering \"Yes\" when someone asked whether I minded them sitting next to me. Mistakes like that taught me more than any grammar book, not least because they were so memorable. The middle years were harder. My English was good enough to work, to travel and to make friends, and precisely for that reason I stopped improving. Only when I began to listen to recordings of myself did I realise how many habits had become fossilised: the same twenty adjectives, the same safe structures, the same Spanish rhythm. Breaking out of that plateau required something I had previously avoided — deliberate, uncomfortable practice, and a teacher willing to tell me the truth. What surprised me most, however, was not linguistic at all. Learning to speak English well meant learning to listen differently: to irony, to understatement, to what people leave unsaid. It made me more patient with people who struggle to express themselves, in any language, and more aware of how much communication depends on generosity rather than accuracy. It also gave me, quite unexpectedly, a second voice — calmer, more direct and, at times, braver than my first. I would not claim to have mastered English; I am by no means sure that anyone ever masters a language completely. There are still idioms that confuse me and accents that defeat me, and I suspect there always will be. But I no longer see this as a failure. A language is not a mountain to conquer but a country to live in, and I have become, if not a native, at least a long-term resident. If I could give one piece of advice to the person who started this journey years ago, it would be this: stop counting the hours and start collecting the moments. The levels will follow. The moments are what you will remember."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes & advice",
+      "body": "- What you get on top of your salary are your benefits. A year-end bonus required by law (like the Mexican aguinaldo) doesn't exist in many countries!\n- More money: a pay rise (UK) / raise (US). A better position: a promotion.\n- A salary is paid per month or year; a wage is usually per hour or week.\n- In the US and Canada, salaries are usually discussed per year; in Mexico, often per month. Always check!\n- Never accept an offer on the phone immediately: thank them, and ask for it in writing.\n- In English-speaking countries, negotiating an offer is seen as professional — not greedy."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "title": "More to watch, read & listen",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "David Foster Wallace This is Water full speech",
+          "note": "The speech from Session B, to listen to again."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "J.K. Rowling Harvard commencement speech 2008",
+          "note": "\"The fringe benefits of failure, and the importance of imagination.\""
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "how to negotiate salary job offer",
+          "note": "Practical advice on negotiating an offer."
+        },
+        {
+          "kind": "movie",
+          "title": "Whiplash (2014)",
+          "note": "A young drummer and a brutal teacher: the dark side of the pursuit of mastery."
+        },
+        {
+          "kind": "book",
+          "title": "Anders Ericsson & Robert Pool, Peak (2016)",
+          "note": "Deliberate practice explained by the researcher himself."
+        },
+        {
+          "kind": "book",
+          "title": "Daniel Pink, Drive (2009)",
+          "note": "What really motivates us: autonomy, mastery and purpose."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Watch Dead Poets Society (the whole film).",
+        "Shadowing: the last three minutes of \"This Is Water\".",
+        "Prepare your final project.",
+        "Write the reflective essay.",
+        "Anki: a final review — your 20 favourite expressions from the whole course."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she moves effortlessly between formal, neutral and informal registers (choosing neutral for most work emails) and negotiates a job offer or a raise with precision and confidence.\n\n**Watch before class (for you):** YouTube: “formal neutral informal register English emails”. The same message in three styles.\n\n**Before Saturday**\n- ☐ Write 6 short messages to convert into three registers: I can't come to the meeting. Can you send me the file?\n- ☐ Prepare a realistic job offer letter (salary, benefits, start date) and your HR role with twists.\n- ☐ Ask her to think about the topic of her final project.\n- ☐ Plan how you'll celebrate the end of the course 🎓\n\n### 1 · The language, for you\nRegister is about choosing the style that fits the relationship and the channel:\n- **Formal** (official letters): Latin-origin words (obtain, require), passives, nominalisation, no contractions.\n- **Neutral** (most work emails): phrasal verbs (find out, set up), contractions, friendly but clear.\n- **Informal** (messages to friends): ellipsis, slang, emojis.\n\n**THE common error for Spanish speakers:** sounding too formal. Formal Spanish business writing is elaborate (\"Por medio de la presente le informo que…\"), so she may write I would like to inform you that… to a colleague. Most English workplace writing is neutral.\n\n**Example: one message, three registers.**\n- Formal: I regret to inform you that I will be unable to attend.\n- Neutral: Unfortunately, I won't be able to make it.\n- Informal: Sorry, can't make it!\n\n**Heteronyms (same spelling, different stress):** INcrease (noun) / inCREASE (verb). They offered an INcrease, but I asked them to inCREASE it further.\n\n**Review of the C2 toolkit:** this unit is a good moment to revise the whole toolkit. In the negotiation, she should combine:\n- hedging (Would there be any flexibility…?)\n- emphasis\n- clefts (What I'd really value is…)\n- conditionals (If the salary were…, I'd be happy to…)\n\n**Why it \"sounds wrong\"**\n- I would like to inform you that… in a normal work email → Just to let you know… or I wanted to let you know…\n- Mixing pay rise (UK) and raise (US) in the same text → choose one variety.\n- I'm agree with the offer ✗ → I agree or I'm happy with the offer.\n- an in-CREASE (noun) ✗ → an IN-crease.\n- Any chance you'll pay more? in a first email to HR → too informal.\n\n### 2 · How to teach it (Session A, step by step)\n1. **One message, three registers (5 min).** Write I can't come to the meeting in the three styles together.\n2. **Register and style (30 min).** Board: FORMAL: I regret to inform you that I will be unable to attend. · NEUTRAL: Unfortunately, I won't be able to make it. · INFORMAL: Sorry, can't make it! · Work emails → usually NEUTRAL (not formal!) · Negotiating: Would there be any flexibility on the salary? · What I'd really value is…\n\n**Concept-check questions**\n- Which register for an email to a new client? → Neutral (polite and clear)\n- And for a formal complaint letter? → Formal\n- Is Please do not hesitate to contact me right for a colleague? → Too formal; Let me know if you need anything\n- an IN-crease / to in-CREASE: which is the verb? → in-CREASE\n\n3. **The register game + Ex. 1–2.** You give a message; she changes its register.\n4. **Heteronyms (10 min) and Ex. 4–5 (the C2 review).**\n5. **Wrap-up:** she explains the topic of her final project in 2 minutes.\n\n### 3 · Sessions B and C: what matters\nMastery (Session B): a reflective topic. Talk about the whole journey from A1, and what's next for her English.\n\nThe dream job and Asking for a raise (Session C): thank them, show enthusiasm, then negotiate with evidence (STAR examples, numbers) and hedging. Record it: it's the final role-play of the course.\n\n### 4 · If she asks…\n- **Is formal always more polite?** No. Too formal can sound cold or distant. Neutral is the polite default at work.\n- **British or American English?** Either, but be consistent within one text (spelling and vocabulary).\n- **How do I negotiate politely?** Thank them, show enthusiasm, then ask: Would there be any flexibility on the salary? Support it with evidence.\n- **What comes after C2?** Using English for real goals (work, travel, books, a new hobby) and keeping a weekly habit. Mastery is maintained, not finished.",
+    "plans": [
+      {
+        "title": "Session A · Learn (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Then and now: she compares her English at A1 with her English today (find an old recording if you have one!)."
+          },
+          {
+            "min": 20,
+            "activity": "Vocabulary",
+            "notes": "Mastery and purpose. Ex. 3."
+          },
+          {
+            "min": 30,
+            "activity": "Register & style",
+            "notes": "Table + Ex. 1 and 2. Game: the same message in three registers (you give the message, she changes it)."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 10,
+            "activity": "Pronunciation",
+            "notes": "Heteronyms (an IN-crease / to in-CREASE)."
+          },
+          {
+            "min": 25,
+            "activity": "Use of English",
+            "notes": "Ex. 4 (negotiation) + Ex. 5 (C2 review) + the Your C2 toolkit box."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up",
+            "notes": "She chooses the topic of her final project and explains it in 2 minutes."
+          }
+        ]
+      },
+      {
+        "title": "Session B · Understand (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up 4/3/2",
+            "notes": "The moment I felt my English had \"arrived\": 4, 3 and 2 minutes."
+          },
+          {
+            "min": 35,
+            "activity": "Reading",
+            "notes": "The Long Game: gist, questions and her own experience of the \"plateau\"."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Watch & Explain · speech",
+            "notes": "\"This Is Water\" (the first 12 minutes in class, the rest at home) + an explanation."
+          },
+          {
+            "min": 20,
+            "activity": "Watch & Explain · film",
+            "notes": "The carpe diem scene from Dead Poets Society."
+          },
+          {
+            "min": 15,
+            "activity": "Discussion",
+            "notes": "Discussion questions."
+          }
+        ]
+      },
+      {
+        "title": "Session C · Use (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up",
+            "notes": "Negotiation phrases: rapid fire."
+          },
+          {
+            "min": 15,
+            "activity": "Model dialogue",
+            "notes": "Read it aloud, notice and analyse each of Valeria's moves."
+          },
+          {
+            "min": 15,
+            "activity": "Useful language",
+            "notes": "Quick negotiation situations."
+          },
+          {
+            "min": 10,
+            "activity": "Break",
+            "notes": ""
+          },
+          {
+            "min": 35,
+            "activity": "Role-plays",
+            "notes": "The dream job (use silence!) + Asking for a raise."
+          },
+          {
+            "min": 20,
+            "activity": "Real-world task",
+            "notes": "Rehearsal for the final project: structure and opening."
+          },
+          {
+            "min": 15,
+            "activity": "Feedback",
+            "notes": "3 things that worked + 3 upgrades. Plan the reflective essay."
+          }
+        ]
+      }
+    ],
+    "notes": "**The final project.** Schedule the final presentation for the \"C2 general review\" Saturday or a special date. Invite English-speaking friends, family or colleagues: a real audience makes it unforgettable. Record it.\n\n**After C2.** English doesn't end at C2. Suggest a \"maintenance plan\": one weekly activity in English (a book club, Toastmasters, series without subtitles, a language exchange) and a yearly \"check-up\" (a practice test or a long conversation with you).\n\n**Errors you will hear**\n- Too formal in emails (I would like to inform you that…).\n- Mixing pay rise and raise in the same text: she should choose British or American.\n- I'm agree with the offer → I'm happy with the offer / I accept the offer.\n\n**Celebration.** This is the end of a very long journey (all the way from A1!). Plan a real celebration: a trip, a dinner where she orders everything in English, a play in English…\n\n**Watch & Explain: what her explanation should include**\n\n*David Foster Wallace · \"This Is Water\" (2005)* — in her own words, not copied phrases:\n- Opening parable: an older fish greets two young fish, asking how the water is; later, one young fish asks the other what water is. The most obvious and important realities are often the hardest to see and talk about.\n- The real value of an education is not \"learning how to think\" in general, but learning to exercise some control over how and what we think — choosing what to pay attention to and how to construct meaning from experience.\n- Our natural \"default setting\" is to experience ourselves as the centre of the universe and see everything through the lens of the self.\n- Main example: the boring, frustrating routines of adult life — after a long day at work, a crowded supermarket, long queues, traffic. By default we feel irritated and see other people as obstacles; but we can choose to imagine other possibilities about them (they may be having much harder days than us).\n- Conclusion: real freedom involves attention, awareness, discipline and caring about other people in small, unglamorous ways every day — constantly reminding ourselves, \"This is water.\"\n\n*Dead Poets Society (1989) · \"Carpe diem\"* — in her own words, not copied phrases:\n- 1959, Welton Academy, a very traditional boarding school; John Keating (Robin Williams), a former student, is the new English teacher.\n- In his first lesson, he takes the boys to look at old photographs of former students: they were once young and full of hope, and are now dead. Whispering as if the photos were speaking, he tells them carpe diem — \"seize the day\": make your lives extraordinary.\n- He reads lines from a 17th-century poem by Robert Herrick (\"Gather ye rosebuds while ye may\") to illustrate the idea.\n- In the final scene, after Keating is forced to leave the school, several students stand on their desks and say \"O Captain! My Captain!\" (from a poem by Walt Whitman) as a sign of loyalty and respect.\n- Themes: individuality vs conformity, the power — and the risks — of passionate teaching.\n\n**Extra material for this unit**\n- VIDEO: search on YouTube “David Foster Wallace This is Water full speech” — the speech from Session B, to listen to again.\n- VIDEO: search on YouTube “J.K. Rowling Harvard commencement speech 2008” — \"The fringe benefits of failure, and the importance of imagination.\"\n- VIDEO: search on YouTube “how to negotiate salary job offer” — practical advice on negotiating an offer.\n- FILM: Whiplash (2014) — a young drummer and a brutal teacher: the dark side of the pursuit of mastery.\n- READ: Anders Ericsson & Robert Pool, Peak (2016) — deliberate practice explained by the researcher himself.\n- READ: Daniel Pink, Drive (2009) — what really motivates us: autonomy, mastery and purpose."
+  }
+}

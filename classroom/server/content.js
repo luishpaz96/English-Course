@@ -1,5 +1,5 @@
 // Loads course content (docs/CONTENT_SCHEMA.md) and strips host-only fields for students.
-import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { readdirSync, readFileSync, statSync, writeFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { loadConfig } from './config.js';
@@ -70,12 +70,27 @@ export class ContentStore {
     if (!entry) return null;
     if (entry.exam) {
       const exam = this.read(entry.exam);
-      return exam ? normalizeExam(ref, exam) : null;
+      return exam ? this.attachAudio(normalizeExam(ref, exam)) : null;
     }
     const unit = entry.unit ? this.read(entry.unit) : null;
     const reallife = entry.reallife ? this.read(entry.reallife) : null;
     if (!unit && !reallife) return null;
-    return normalizeUnit(ref, mergeUnit(unit, reallife), { sample: entry.sample });
+    return this.attachAudio(normalizeUnit(ref, mergeUnit(unit, reallife), { sample: entry.sample }));
+  }
+
+  /** Point sections (and exam scripts) at the generated recordings in content/audio, if they exist. */
+  attachAudio(content) {
+    const attach = (target, name) => {
+      if (target.audio) return;
+      const base = path.join(this.dir, 'audio', content.id, name);
+      if (!/^[\w-]+$/.test(content.id) || !/^[\w-]+$/.test(name) || !existsSync(`${base}.mp3`)) return;
+      target.audio = `/audio/${content.id}/${name}.mp3`;
+      const cues = this.read(`${base}.cues.json`);
+      if (cues) target.cues = cues;
+    };
+    if (content.type === 'exam') content.parts.forEach((part, i) => { if (part.script) attach(part, `part-${i + 1}`); });
+    else for (const s of content.sections) if (['dialogue', 'listening', 'reading'].includes(s.type)) attach(s, s.id);
+    return content;
   }
 
   index() {
@@ -216,6 +231,8 @@ export function stripForStudent(value, { answers = false, script = false } = {})
     if (Array.isArray(node)) return node.map(walk);
     if (!node || typeof node !== 'object') return node;
     const out = {};
+    // In a test the teacher alone plays the listening recording.
+    if (node.type === 'exam' && node.parts) node = { ...node, parts: node.parts.map(({ audio, cues, ...part }) => part) };
     for (const [key, child] of Object.entries(node)) {
       if (key === 'teacher' || key === 'secret' || key === 'keysText') continue;
       if (!answers && (key === 'answers' || key === 'model')) continue;

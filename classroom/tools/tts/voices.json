@@ -1,0 +1,109 @@
+{
+  "voices": {
+    "Valeria": "af_heart"
+  },
+  "pools": {
+    "a": {
+      "female": [
+        "af_bella",
+        "af_nicole",
+        "af_sarah"
+      ],
+      "male": [
+        "am_michael",
+        "am_fenrir",
+        "am_puck"
+      ]
+    },
+    "b": {
+      "female": [
+        "bf_emma",
+        "bf_isabella",
+        "bf_alice"
+      ],
+      "male": [
+        "bm_george",
+        "bm_fable",
+        "bm_lewis"
+      ]
+    }
+  },
+  "narrator": {
+    "a": "af_sarah",
+    "b": "bf_emma"
+  },
+  "female": [
+    "amy",
+    "anna",
+    "carol",
+    "claire",
+    "emma",
+    "jen",
+    "jess",
+    "jessica",
+    "julia",
+    "kate",
+    "laura",
+    "linda",
+    "lisa",
+    "lucy",
+    "maria",
+    "megan",
+    "mia",
+    "nadia",
+    "nina",
+    "olivia",
+    "priya",
+    "rachel",
+    "rosa",
+    "sara",
+    "sarah",
+    "sofia",
+    "susan",
+    "woman",
+    "waitress",
+    "mum",
+    "mom",
+    "mother",
+    "lady",
+    "mrs",
+    "ms",
+    "miss"
+  ],
+  "male": [
+    "alex",
+    "andre",
+    "ben",
+    "bob",
+    "carlos",
+    "dan",
+    "daniel",
+    "dave",
+    "david",
+    "derek",
+    "diego",
+    "gary",
+    "james",
+    "john",
+    "jordan",
+    "kevin",
+    "leo",
+    "luis",
+    "marcus",
+    "mark",
+    "max",
+    "mike",
+    "nick",
+    "omar",
+    "paul",
+    "peter",
+    "sam",
+    "steve",
+    "tom",
+    "man",
+    "waiter",
+    "dad",
+    "father",
+    "mr"
+  ]
+}

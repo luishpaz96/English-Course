@@ -1,5 +1,5 @@
 // The class session state machine (SPEC §3, §5, §7). Pure: no sockets, no files.
-import { gradeItem } from './grading.js';
+import { gradeItem, scorePronunciation } from './grading.js';
 
 export const STATUSES = ['correct', 'close', 'wrong', 'pending'];
 
@@ -30,6 +30,13 @@ export class ClassRoom {
     this.activityCounter = 0;
     this.breakouts = { rooms: [], open: false, endsAt: null };
     this.roomCounter = 0;
+    this.captionsOn = false;
+    this.transcript = [];
+    this.headphones = false;
+    this.chatOn = true;
+    this.chat = [];
+    this.chatCounter = 0;
+    this.media = { audio: null, video: null };
   }
 
   // ---------- people ----------
@@ -255,7 +262,104 @@ export class ClassRoom {
   }
 
   info() {
-    return { code: this.code, ref: this.ref, locked: this.locked, openMic: this.openMic };
+    return { code: this.code, ref: this.ref, locked: this.locked, openMic: this.openMic, ...this.switches() };
+  }
+
+  switches() {
+    return { captionsOn: this.captionsOn, headphones: this.headphones, chatOn: this.chatOn };
+  }
+
+  // ---------- captions and chat ----------
+
+  /**
+   * Relay a caption: who receives it, and the transcript entry if it is final.
+   * Same space as the speaker, plus always the teacher.
+   */
+  caption(id, text, final) {
+    const p = this.participants.get(id);
+    const clean = String(text ?? '').replace(/\s+/g, ' ').trim().slice(0, 600);
+    if (!this.captionsOn || !p || !clean) return null;
+    // The teacher's last words often arrive just after the Talk button is released.
+    if (p.role !== 'host' && !this.maySpeak(id)) return null;
+    const everywhere = p.role === 'host' && p.broadcasting;
+    const to = [...this.participants.values()]
+      .filter((x) => x.online && (everywhere || x.role === 'host' || x.space === p.space))
+      .map((x) => x.id);
+    const caption = { from: id, name: p.name, text: clean, final: Boolean(final), space: p.space };
+    let entry = null;
+    if (final) {
+      entry = { time: this.now(), name: p.name, text: clean, space: p.space };
+      this.transcript.push(entry);
+      if (this.transcript.length > 5000) this.transcript.shift();
+    }
+    return { caption, to, entry };
+  }
+
+  /** May this participant read this message? */
+  canRead(id, message) {
+    const p = this.participants.get(id);
+    if (!p) return false;
+    if (p.role === 'host' || message.from === id) return true;
+    if (message.scope === 'private') return message.toId === id;
+    return message.scope === 'class' || message.scope === p.space;
+  }
+
+  /**
+   * Students write to the class (or their breakout room) or privately to the teacher.
+   * The teacher writes to the class, to a room, or privately to one student.
+   */
+  postChat(id, { text, to = null }) {
+    const p = this.participants.get(id);
+    const clean = String(text ?? '').replace(/[^\P{C}\n]/gu, '').trim().slice(0, 500);
+    if (!p || !clean) return null;
+    let scope = p.space === 'main' ? 'class' : p.space;
+    let toId = null;
+    if (p.role === 'host') {
+      if (to === 'class') scope = 'class';
+      else if (to && this.student(to)) [scope, toId] = ['private', to];
+      else if (to) return null;
+    } else {
+      if (!this.chatOn) return null;
+      if (to === 'host') [scope, toId] = ['private', 'host'];
+    }
+    const message = { id: ++this.chatCounter, from: id, name: p.name, text: clean, scope, toId, time: this.now() };
+    this.chat.push(message);
+    if (this.chat.length > 300) this.chat.shift();
+    return message;
+  }
+
+  deleteChat(messageId) {
+    const before = this.chat.length;
+    this.chat = this.chat.filter((m) => m.id !== messageId);
+    return this.chat.length !== before;
+  }
+
+  chatFor(id) { return this.chat.filter((m) => this.canRead(id, m)); }
+
+  // ---------- pronunciation ----------
+
+  pronunciationSheet({ activityId, ref, title, items }) {
+    return (this.results[activityId] ??= {
+      activityId, ref, kind: 'pronunciation', title, items, columns: [], students: {}, scores: {},
+    });
+  }
+
+  /** The server scores what was heard itself: it never takes a score from the client. */
+  pronounce({ studentId, activityId, itemId, alternatives }) {
+    const sheet = this.results[activityId];
+    const item = sheet?.items?.find((i) => i.itemId === itemId);
+    if (!item || !this.student(studentId)) return null;
+    const result = scorePronunciation(item.text, alternatives);
+    const mine = (sheet.students[studentId] ??= {});
+    const previous = mine[itemId];
+    mine[itemId] = {
+      last: result.score,
+      best: Math.max(result.score, previous?.best ?? 0),
+      attempts: (previous?.attempts ?? 0) + 1,
+      heard: result.heard,
+      words: result.words,
+    };
+    return mine[itemId];
   }
 
   // ---------- activities and results ----------
