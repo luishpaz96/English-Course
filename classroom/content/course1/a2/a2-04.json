@@ -1,0 +1,765 @@
+{
+  "id": "a2-04",
+  "course": "course1",
+  "level": "A2",
+  "number": 4,
+  "title": "What are you going to do?",
+  "subtitle": "Planes, intenciones e invitaciones",
+  "language": "be going to (planes y predicciones) · presente continuo para citas · gonna / wanna",
+  "vocabulary": "Planes y metas · expresiones de futuro · invitar, aceptar y rechazar",
+  "realLife": "Are you free on Saturday? · A phone invitation",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Hablar de tus planes e intenciones.",
+    "Hacer predicciones basadas en lo que ves.",
+    "Hablar de citas y compromisos ya organizados.",
+    "Invitar, aceptar y rechazar invitaciones."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Planes y metas · Plans and goals",
+      "items": [
+        {
+          "term": "get married",
+          "gloss": "casarse",
+          "example": ""
+        },
+        {
+          "term": "get in shape",
+          "gloss": "ponerse en forma",
+          "example": ""
+        },
+        {
+          "term": "have a baby",
+          "gloss": "tener un bebé",
+          "example": ""
+        },
+        {
+          "term": "lose weight",
+          "gloss": "bajar de peso",
+          "example": ""
+        },
+        {
+          "term": "move (to a new city)",
+          "gloss": "mudarse",
+          "example": ""
+        },
+        {
+          "term": "throw a party",
+          "gloss": "hacer una fiesta",
+          "example": ""
+        },
+        {
+          "term": "change jobs",
+          "gloss": "cambiar de trabajo",
+          "example": ""
+        },
+        {
+          "term": "book a table / a hotel",
+          "gloss": "reservar mesa / hotel",
+          "example": ""
+        },
+        {
+          "term": "start a course",
+          "gloss": "empezar un curso",
+          "example": ""
+        },
+        {
+          "term": "celebrate",
+          "gloss": "celebrar",
+          "example": ""
+        },
+        {
+          "term": "save money",
+          "gloss": "ahorrar dinero",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Expresiones de futuro · Future time expressions",
+      "items": [
+        {
+          "term": "tonight",
+          "gloss": "esta noche",
+          "example": ""
+        },
+        {
+          "term": "tomorrow",
+          "gloss": "mañana",
+          "example": ""
+        },
+        {
+          "term": "the day after tomorrow",
+          "gloss": "pasado mañana",
+          "example": ""
+        },
+        {
+          "term": "this weekend",
+          "gloss": "este fin de semana",
+          "example": ""
+        },
+        {
+          "term": "next week / month / year",
+          "gloss": "la próxima semana / el próximo mes / año",
+          "example": ""
+        },
+        {
+          "term": "in two weeks",
+          "gloss": "en dos semanas",
+          "example": ""
+        },
+        {
+          "term": "soon",
+          "gloss": "pronto",
+          "example": ""
+        },
+        {
+          "term": "someday",
+          "gloss": "algún día",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "Invitaciones · Invitations",
+      "items": [
+        {
+          "term": "Are you free on Saturday?",
+          "gloss": "¿Estás libre el sábado?",
+          "example": ""
+        },
+        {
+          "term": "Would you like to…?",
+          "gloss": "¿Te gustaría…?",
+          "example": ""
+        },
+        {
+          "term": "Do you want to…?",
+          "gloss": "¿Quieres…?",
+          "example": ""
+        },
+        {
+          "term": "How about + -ing?",
+          "gloss": "¿Qué tal si…?",
+          "example": ""
+        },
+        {
+          "term": "Let's…",
+          "gloss": "Vamos a… (sugerencia)",
+          "example": ""
+        },
+        {
+          "term": "I'd love to!",
+          "gloss": "¡Me encantaría!",
+          "example": ""
+        },
+        {
+          "term": "Sounds great!",
+          "gloss": "¡Suena genial!",
+          "example": ""
+        },
+        {
+          "term": "Sorry, I can't. I'm busy.",
+          "gloss": "Perdón, no puedo. Estoy ocupado/a.",
+          "example": ""
+        },
+        {
+          "term": "Maybe another time.",
+          "gloss": "Quizá otro día.",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "BE GOING TO",
+      "body": "| | Ejemplo |\n|---|---|\n| + | I'm going to travel. She's going to study medicine. |\n| – | I'm not going to buy it. They aren't going to come. |\n| ? | Are you going to call him? — Yes, I am. / No, I'm not. · What are you going to do? |\n\n**Usos:**\n- Planes e intenciones (ya lo decidiste): I'm going to start the gym on Monday.\n- Predicciones con evidencia (lo estás viendo): Look at those clouds! It's going to rain.\n- Con el verbo go normalmente se simplifica: I'm going to the beach (en vez de going to go to the beach)."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Presente continuo para citas y planes con fecha",
+      "body": "Cuando algo ya está organizado (hora, lugar, personas, en la agenda), lo normal es el presente continuo:\n\n- I'm meeting Ana at 6. We're flying to Cancún on Friday.\n- What are you doing this weekend? (la pregunta más común para invitar)\n\n| going to (idea, intención) | presente continuo (cita organizada) |\n|---|---|\n| I'm going to visit my parents soon. | I'm visiting my parents on Sunday at 2. |"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "GONNA y WANNA",
+      "body": "Al hablar rápido, going to suena \"gana\" y want to suena \"uána\". Lo vas a escuchar en todas las series y canciones. Úsalo al hablar si quieres, pero escribe going to y want to."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with going to. · Completa con going to.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I ___ (start) a new course next month.",
+          "answers": [
+            "'m going to start",
+            "am going to start"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "My sister ___ (have) a baby in June!",
+          "answers": [
+            "'s going to have",
+            "is going to have"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "We ___ (not / travel) this summer.",
+          "answers": [
+            "aren't going to travel"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "___ you ___ (invite) your boss?",
+          "answers": [
+            "Are | going to invite"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "They ___ (move) to Monterrey.",
+          "answers": [
+            "'re going to move",
+            "are going to move"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "He ___ (not / buy) a new car.",
+          "answers": [
+            "isn't going to buy"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Match the situation with the prediction. · Une.",
+      "kind": "match",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The sky is black.",
+          "answers": [
+            "It's going to rain."
+          ],
+          "options": [
+            "He's going to feel sick.",
+            "It's going to fall!",
+            "It's going to rain.",
+            "We're going to be late with the report.",
+            "She's going to miss it."
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "She's running to the bus stop, but the bus is leaving.",
+          "answers": [
+            "She's going to miss it."
+          ],
+          "options": [
+            "He's going to feel sick.",
+            "It's going to fall!",
+            "It's going to rain.",
+            "We're going to be late with the report.",
+            "She's going to miss it."
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "He's eating his fifth taco.",
+          "answers": [
+            "He's going to feel sick."
+          ],
+          "options": [
+            "He's going to feel sick.",
+            "It's going to fall!",
+            "It's going to rain.",
+            "We're going to be late with the report.",
+            "She's going to miss it."
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "The glass is on the edge of the table.",
+          "answers": [
+            "It's going to fall!"
+          ],
+          "options": [
+            "He's going to feel sick.",
+            "It's going to fall!",
+            "It's going to rain.",
+            "We're going to be late with the report.",
+            "She's going to miss it."
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "It's 11:55 and the report is due at 12.",
+          "answers": [
+            "We're going to be late with the report."
+          ],
+          "options": [
+            "He's going to feel sick.",
+            "It's going to fall!",
+            "It's going to rain.",
+            "We're going to be late with the report.",
+            "She's going to miss it."
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Write the questions. · Escribe las preguntas.",
+      "kind": "order",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "what / you / do / this weekend?",
+          "answers": [
+            "What are you going to do this weekend?",
+            "What are you doing this weekend?"
+          ],
+          "options": [],
+          "model": "What are you going to do this weekend?"
+        },
+        {
+          "n": 2,
+          "prompt": "where / they / stay?",
+          "answers": [
+            "Where are they going to stay?"
+          ],
+          "options": [],
+          "model": "Where are they going to stay?"
+        },
+        {
+          "n": 3,
+          "prompt": "she / accept / the job?",
+          "answers": [
+            "Is she going to accept the job?"
+          ],
+          "options": [],
+          "model": "Is she going to accept the job?"
+        },
+        {
+          "n": 4,
+          "prompt": "when / you / tell / your parents?",
+          "answers": [
+            "When are you going to tell your parents?"
+          ],
+          "options": [],
+          "model": "When are you going to tell your parents?"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Look at Vale's diary and write sentences. · Escribe con presente continuo.",
+      "kind": "transform",
+      "text": "Mon: dentist 10 a.m. · Wed: dinner with Ana · Fri: fly to Cancún · Sat: English class!",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Monday",
+          "answers": [
+            "She's going to the dentist at 10 a.m. on Monday."
+          ],
+          "options": [],
+          "model": "She's going to the dentist at 10 a.m. on Monday."
+        },
+        {
+          "n": 2,
+          "prompt": "Wednesday",
+          "answers": [
+            "She's having dinner with Ana on Wednesday."
+          ],
+          "options": [],
+          "model": "She's having dinner with Ana on Wednesday."
+        },
+        {
+          "n": 3,
+          "prompt": "Friday",
+          "answers": [
+            "She's flying to Cancún on Friday."
+          ],
+          "options": [],
+          "model": "She's flying to Cancún on Friday."
+        },
+        {
+          "n": 4,
+          "prompt": "Saturday",
+          "answers": [
+            "She's having English class on Saturday."
+          ],
+          "options": [],
+          "model": "She's having English class on Saturday."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete the conversation. · Completa.",
+      "kind": "gap",
+      "bank": [
+        "free",
+        "Would you like",
+        "I'd love to",
+        "How about",
+        "Sounds great",
+        "can't"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "A: Are you ___ on Saturday night?",
+          "answers": [
+            "free"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "B: Hmm, I think so. Why? — A: ___ to go to a concert?",
+          "answers": [
+            "Would you like"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "B: ___! Who's playing?",
+          "answers": [
+            "I'd love to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "A: A jazz band. ___ having dinner before the concert?",
+          "answers": [
+            "How about"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "B: ___!",
+          "answers": [
+            "Sounds great"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "B: But I ___ on Sunday — I'm visiting my grandma.",
+          "answers": [
+            "can't"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "New Year's resolutions",
+      "body": "Ana, 29: This year I'm going to get in shape. I'm going to go to the gym three times a week and I'm not going to eat junk food… except on Saturdays!\n\nCarlos, 34: I'm going to save money because my girlfriend and I are going to get married in October. We're looking at places for the party next weekend.\n\nLupita, 52: I'm going to learn English! I want to talk to my grandchildren in Texas. I'm starting a course next Saturday and I'm a little nervous.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What is Ana going to do to get in shape?",
+            "answers": [
+              "She's going to go to the gym three times a week and she isn't going to eat junk food.",
+              "She's going to go to the gym three times a week."
+            ],
+            "options": [],
+            "model": "She's going to go to the gym three times a week (and she isn't going to eat junk food)."
+          },
+          {
+            "n": 2,
+            "prompt": "Why is Carlos going to save money?",
+            "answers": [
+              "Because he and his girlfriend are going to get married in October."
+            ],
+            "options": [],
+            "model": "Because he and his girlfriend are going to get married in October."
+          },
+          {
+            "n": 3,
+            "prompt": "What are Carlos and his girlfriend doing next weekend?",
+            "answers": [
+              "They're looking at places for the party."
+            ],
+            "options": [],
+            "model": "They're looking at places for the party."
+          },
+          {
+            "n": 4,
+            "prompt": "Why does Lupita want to learn English?",
+            "answers": [
+              "To talk to her grandchildren in Texas."
+            ],
+            "options": [],
+            "model": "To talk to her grandchildren in Texas."
+          },
+          {
+            "n": 5,
+            "prompt": "When is she starting her course?",
+            "answers": [
+              "Next Saturday."
+            ],
+            "options": [],
+            "model": "Next Saturday."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Plans and invitations",
+      "body": "- What are you going to do this weekend? Next summer? When you finish this course?\n- Juego Find a time to meet: cada uno llena una agenda falsa de la semana; sin mostrarla, busquen un día libre para verse (Are you free on Tuesday evening? — No, I'm having dinner with…).\n- Invita a tu profesor a 3 planes; él acepta o rechaza con una excusa.\n- Mira fotos y predice: What's going to happen next?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Are you free on Saturday?",
+      "setting": "Valeria llama por teléfono a su amiga Megan, que vive en Austin, para invitarla a salir.",
+      "lines": [
+        {
+          "speaker": "Megan",
+          "text": "Hello?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi, Megan! It's Valeria. Are you free on Saturday?"
+        },
+        {
+          "speaker": "Megan",
+          "text": "Hmm, I'm working in the morning. Why?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'm going to see a concert in the park in the afternoon. Would you like to come?"
+        },
+        {
+          "speaker": "Megan",
+          "text": "I'd love to! What time does it start?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "At five. How about meeting at the café next to the park at 4:30?"
+        },
+        {
+          "speaker": "Megan",
+          "text": "Perfect. I'm having lunch with my sister, but I can come after that."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great! See you on Saturday!"
+        }
+      ],
+      "notice": "**Are you free on…?** · **I'm working / I'm having lunch…** (citas ya organizadas) · **I'm going to…** (un plan) · **Would you like to come?** · **How about …-ing?** · **I'd love to!**",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "A phone invitation",
+      "situation": "Quieres invitar a alguien a hacer algo este fin de semana (cine, una comida, un concierto). Llamas por teléfono.",
+      "you": "Una persona entusiasta que no se rinde fácilmente.",
+      "goals": [
+        "Pregunta si tu amigo está libre y explica tu plan.",
+        "Si no puede, propón otro día u otra hora.",
+        "Confirmen el lugar y la hora."
+      ],
+      "moves": [
+        "Are you free on…?",
+        "I'm going to…",
+        "Would you like to come?",
+        "How about…?",
+        "What about Sunday?",
+        "See you on…!"
+      ],
+      "swap": "Ahora tú recibes la invitación, y tienes la agenda llena.",
+      "secret": {
+        "them": "Amigo/a con agenda: el sábado *I'm working until 3* e *I'm having dinner with my parents at 8*; el domingo, libre en la tarde.",
+        "twists": [
+          "Acepta, pero a mitad de la llamada di que acabas de acordarte de algo: *Oh no, I'm taking my cat to the vet at that time!* Ella debe proponer otro horario."
+        ],
+        "check": [
+          "Usa el presente continuo para las citas (*I'm meeting…*).",
+          "Usa *going to* para su plan.",
+          "Propone alternativas con *How about…? / What about…?*"
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "An invitation (60–80 palabras)",
+      "body": "Escribe un mensaje invitando a alguien a un plan especial: qué, cuándo, dónde, qué van a hacer.\n\n¡Mándaselo a tu profesor de verdad!",
+      "model": "Hi Daniel! Are you free next Saturday after class? I'd like to invite you to a new Italian restaurant downtown. I'm going to book a table for 8 p.m. After dinner, how about going for a walk in the park? The weather is going to be perfect. I'm sure it's going to be a great night. Let me know! Vale"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- Planes = going to, no presente simple: Tomorrow I'm going to visit my mom (no Tomorrow I visit).\n- \"Voy a ir a la playa\" = I'm going to the beach.\n- gonna sólo al hablar; al escribir, going to.\n- How about + -ing: How about going to the movies?\n- on Saturday (no in Saturday). at night. next week (sin the)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "be going to future plans English lesson",
+          "note": "Planes y predicciones con going to."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "how to invite someone accept refuse in English",
+          "note": "Frases naturales para invitar y decir que no sin quedar mal."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Easy English New Year's resolutions street interview",
+          "note": "Personas reales contando sus propósitos."
+        },
+        {
+          "kind": "song",
+          "title": "I'm Gonna Be (500 Miles) — The Proclaimers",
+          "note": "Una promesa de amor llena de I'm gonna… ¡Imposible no cantarla!"
+        },
+        {
+          "kind": "movie",
+          "title": "Back to the Future (1985)",
+          "note": "Viajes en el tiempo: planes, futuro y pasado. Con subtítulos."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe tu invitación y mándasela a tu profesor.",
+        "Escribe tu agenda de la próxima semana en inglés.",
+        "Escribe 5 propósitos o metas para este año con going to.",
+        "A partir de esta unidad: series con subtítulos en inglés."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella habla de sus planes con going to, de sus citas con presente continuo (I'm meeting Ana at 6), y hace, acepta y rechaza invitaciones.\n\n**Mira antes de la clase (para ti):** YouTube: “be going to vs present continuous for future ESL”. La diferencia entre plan y cita, explicada.\n\n**Antes del sábado**\n- Piensa 3 planes reales tuyos (fin de semana, vacaciones, una meta).\n- Busca 4 fotos para predicciones con evidencia: nubes negras, alguien a punto de caerse, un vaso a punto de tirarse…\n- Abre la agenda de tu celular: tus citas de la semana son el ejemplo perfecto del presente continuo.\n- Piensa una invitación real para el final de la clase (para que ella te invite y tú aceptes).\n\n**1 · La gramática, para ti**\nBe going to = \"voy a…\". Es casi idéntico al español, ¡por fin una fácil! Se usa para:\n- Planes e intenciones ya decididos: I'm going to start the gym.\n- Predicciones con evidencia (lo estás viendo): Look at those clouds! It's going to rain.\n\nCon el verbo go se simplifica: I'm going to the beach (en vez de going to go to).\n\nPresente continuo para citas: si ya está organizado (hora, lugar, otra persona, en la agenda), lo más natural es el continuo: I'm meeting Ana at 6. We're flying to Cancún on Friday. La pregunta más común para invitar: What are you doing this weekend?\n\nLa trampa del español: decimos \"mañana visito a mi mamá\" con el presente. En inglés, el presente simple no sirve para planes personales (Tomorrow I visit my mom ✗). Hay que usar I'm visiting o I'm going to visit.\n\n**Invitaciones**\n- Para invitar: Would you like to…? Do you want to…? Are you free on…? How about…? Let's…!\n- Para aceptar: I'd love to!\n- Para rechazar con amabilidad: Sorry, I can't. I'm working that day. La excusa suele ir en presente continuo.\n\n**Por qué \"suena raro\"**\n- I going to ✗ → I'm going to: falta am.\n- Tomorrow I visit my mom ✗ → I'm visiting o I'm going to visit.\n- Are you free in Saturday? ✗ → on Saturday.\n- I'm agree ✗ → I agree: agree es verbo, no adjetivo.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Going to\", 25 min)**\n1. **Tus planes (2 min).** This weekend I'm going to clean the car. Next year I'm going to learn to cook Thai food. Pregúntale los suyos.\n2. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - I'm going to travel. · She's going to study.\n   - I'm not going to buy it.\n   - Are you going to call him? → Yes, I am. / No, I'm not.\n   - 👀 Look! It's going to rain. (lo estoy viendo)\n   - 📅 I'm meeting Ana at 6. (cita en la agenda)\n\n3. **Predicciones con fotos (5 min).** Muestra cada foto y pregunta What's going to happen? Ella predice: He's going to fall!\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - I'm going to buy a car: ¿ya lo decidí? → Sí\n   - ¿Ya lo compré? → No, es un plan\n   - Look at the clouds! It's going to rain: ¿por qué lo sé? → Porque veo las nubes\n   - ¿Tomorrow I visit my mom? → No: I'm visiting / I'm going to visit\n\n4. **Ej. 1–3.** En el bloque siguiente, abran sus agendas reales para el juego Find a time to meet.\n\n**3 · Pronunciación**\nGoing to suena \"gana\" y want to suena \"uána\" al hablar rápido. Ella los va a escuchar en todas las series: que los reconozca. Puede decirlos, pero al escribir siempre going to / want to.\n\n**4 · Si te pregunta…**\n- **— ¿Going to o will?** Lo verán a fondo en la Unidad 5. Por ahora: si ya lo decidiste antes, going to.\n- **— ¿I'm going to go to the beach está mal?** No, pero suena repetitivo. Lo normal es I'm going to the beach.\n- **— ¿I'm meeting Ana o I'm going to meet Ana?** Casi lo mismo. I'm meeting suena a cita ya acordada (hora y lugar); going to meet, a intención.\n- **— ¿Puedo decir gonna?** Al hablar, sí; lo dice todo el mundo. Al escribir, going to.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What are you doing after class? Are you free tomorrow?"
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa su comparación de lugares."
+          },
+          {
+            "min": 25,
+            "activity": "Going to (0:20–0:45)",
+            "notes": "Planes reales (fin de semana, vacaciones, metas). Predicciones con fotos. Ej. 1–3."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Presente continuo para citas (0:55–1:15)",
+            "notes": "Agendas: Ej. 4. Juego Find a time to meet."
+          },
+          {
+            "min": 30,
+            "activity": "Real life + lectura (1:15–1:45)",
+            "notes": "Diálogo Are you free on Saturday? (5 min). Role-play de invitaciones por teléfono con la tarjeta, con tu giro (Ej. 5 + role-play, 12 min). Lectura New Year's resolutions + Ej. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Que te invite a un plan real en inglés… ¡y acepta! Tarea."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- I going to → I'm going to.\n- Tomorrow I visit my mom → I'm visiting / I'm going to visit.\n- Are you free in Saturday? → on Saturday.\n- I'm agree! → I agree!\n\n**Find a time to meet**\nCada uno dibuja una agenda de lunes a domingo con 3 franjas (mañana, tarde, noche) y llena 12 compromisos inventados. Sin mostrarla, se hacen preguntas hasta encontrar una franja libre en común. Excelente para el presente continuo.\n\n**Versión en línea**\nLa agenda puede ser una tabla en un documento compartido (cada uno tapa la suya).",
+    "keysText": "Ejercicio 1: 1. 'm going to start / am going to start · 2. 's going to have / is going to have · 3. aren't going to travel · 4. Are / going to invite · 5. 're going to move / are going to move · 6. isn't going to buy\nEjercicio 2: 1c · 2e · 3a · 4b · 5d\nEjercicio 3: 1. What are you going to do this weekend? / What are you doing this weekend? · 2. Where are they going to stay? · 3. Is she going to accept the job? · 4. When are you going to tell your parents?\nEjercicio 4: 1. She's going to the dentist at 10 a.m. on Monday. · 2. She's having dinner with Ana on Wednesday. · 3. She's flying to Cancún on Friday. · 4. She's having English class on Saturday.\nEjercicio 5: 1 free · 2 Would you like · 3 I'd love to · 4 How about · 5 Sounds great · 6 can't\nEjercicio 6: 1. She's going to go to the gym three times a week (and she isn't going to eat junk food). · 2. Because he and his girlfriend are going to get married in October. · 3. They're looking at places for the party. · 4. To talk to her grandchildren in Texas. · 5. Next Saturday."
+  }
+}

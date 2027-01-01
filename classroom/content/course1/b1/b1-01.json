@@ -1,0 +1,856 @@
+{
+  "id": "b1-01",
+  "course": "course1",
+  "level": "B1",
+  "number": 1,
+  "title": "Getting to know you",
+  "subtitle": "Tense review, questions and first impressions",
+  "language": "Tense review · subject and object questions · state verbs",
+  "vocabulary": "Personality · Meeting people",
+  "realLife": "Hi, I'm new here · Your first morning",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Use the tenses you already know with confidence.",
+    "Ask correct questions, including subject questions (Who called you?).",
+    "Know which verbs are almost never used in the continuous form.",
+    "Describe personality and first impressions with nuance."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Personality",
+      "items": [
+        {
+          "term": "open-minded",
+          "gloss": "de mente abierta",
+          "example": ""
+        },
+        {
+          "term": "down-to-earth",
+          "gloss": "sencillo/a, con los pies en la tierra",
+          "example": ""
+        },
+        {
+          "term": "self-confident / insecure",
+          "gloss": "seguro/a de sí mismo/a / inseguro/a",
+          "example": ""
+        },
+        {
+          "term": "ambitious",
+          "gloss": "ambicioso/a",
+          "example": ""
+        },
+        {
+          "term": "bossy",
+          "gloss": "mandón/a",
+          "example": ""
+        },
+        {
+          "term": "thoughtful",
+          "gloss": "atento/a, considerado/a",
+          "example": ""
+        },
+        {
+          "term": "talkative",
+          "gloss": "platicador/a",
+          "example": ""
+        },
+        {
+          "term": "cheerful",
+          "gloss": "alegre",
+          "example": ""
+        },
+        {
+          "term": "grumpy",
+          "gloss": "gruñón/a",
+          "example": ""
+        },
+        {
+          "term": "reserved",
+          "gloss": "reservado/a",
+          "example": ""
+        },
+        {
+          "term": "loyal",
+          "gloss": "leal",
+          "example": ""
+        },
+        {
+          "term": "spontaneous",
+          "gloss": "espontáneo/a",
+          "example": ""
+        },
+        {
+          "term": "picky",
+          "gloss": "quisquilloso/a, especial (para comer)",
+          "example": ""
+        },
+        {
+          "term": "a good listener",
+          "gloss": "alguien que sabe escuchar",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Meeting people",
+      "items": [
+        {
+          "term": "get to know someone",
+          "gloss": "conocer a alguien (poco a poco)",
+          "example": ""
+        },
+        {
+          "term": "make a good / bad first impression",
+          "gloss": "causar buena / mala impresión",
+          "example": ""
+        },
+        {
+          "term": "have a lot in common",
+          "gloss": "tener mucho en común",
+          "example": ""
+        },
+        {
+          "term": "get along (with)",
+          "gloss": "llevarse bien (con)",
+          "example": ""
+        },
+        {
+          "term": "hit it off",
+          "gloss": "caerse bien de inmediato",
+          "example": ""
+        },
+        {
+          "term": "break the ice",
+          "gloss": "romper el hielo",
+          "example": ""
+        },
+        {
+          "term": "small talk",
+          "gloss": "plática casual",
+          "example": ""
+        },
+        {
+          "term": "acquaintance",
+          "gloss": "conocido/a",
+          "example": ""
+        },
+        {
+          "term": "coworker / colleague",
+          "gloss": "compañero/a de trabajo",
+          "example": ""
+        },
+        {
+          "term": "close friend",
+          "gloss": "amigo/a cercano/a",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Quick tense review",
+      "body": "| Tense | Main use | Example |\n|---|---|---|\n| Present simple | habits, facts | I work in a hospital. |\n| Present continuous | now, temporary | I'm reading a great book. |\n| Past simple | finished action (with when) | We met in 2021. |\n| Past continuous | action in progress in the past | I was living in Puebla then. |\n| Present perfect | experiences, up to now | I've been to Canada twice. |\n| going to / will | plans / predictions, decisions | I'm going to travel. I think it'll rain. |"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Subject and object questions",
+      "body": "- **Object question** (the answer is the object) → use an auxiliary: Laura called Pedro. → Who did Laura call?\n- **Subject question** (the answer is the subject) → no auxiliary: Laura called Pedro. → Who called Pedro?\n- More examples: What happened? · Who lives here? · How many people came? · Which team won?\n- Preposition at the end (very natural in English): Who are you talking to? What are you thinking about? Where are you from?"
+    },
+    {
+      "id": "grammar-3",
+      "type": "grammar",
+      "title": "State verbs (almost never in -ing)",
+      "body": "- Likes: like, love, hate, prefer, want, need\n- Mind: know, understand, believe, remember, mean\n- Possession: own, belong, have (= possess)\n\n| State meaning | Action meaning |\n|---|---|\n| I think it's a good idea. (= my opinion) | I'm thinking about moving. (= considering it) |\n| I have two sisters. (= possession) | I'm having lunch. (= eating) |\n| I see what you mean. (= understand) | She's seeing someone. (= dating) |\n| This soup tastes great. (= its flavour) | He's tasting the soup. (= trying it) |"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Question intonation",
+      "body": "- Yes/no questions: your voice goes up at the end: Are you married?↗\n- Wh- questions: your voice goes down at the end: Where do you live?↘\n- If your voice goes up in a wh- question, you sound surprised — or as if you didn't hear properly."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Choose the correct tense.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I ___ in a bank, but this month I ___ from home.",
+          "answers": [
+            "work … am working"
+          ],
+          "options": [
+            "work … am working",
+            "am working … work",
+            "work … work",
+            "am working … am working"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "We ___ in 2021 at a friend's party.",
+          "answers": [
+            "met"
+          ],
+          "options": [
+            "met",
+            "have met"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She ___ to Europe.",
+          "answers": [
+            "has never been"
+          ],
+          "options": [
+            "has never been",
+            "never was"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "When I called him, he ___ dinner.",
+          "answers": [
+            "was having"
+          ],
+          "options": [
+            "had",
+            "was having"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Look at the sky! It ___ rain.",
+          "answers": [
+            "is going to"
+          ],
+          "options": [
+            "will",
+            "is going to"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I ___ her since we were kids.",
+          "answers": [
+            "have known"
+          ],
+          "options": [
+            "know",
+            "have known"
+          ],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "A: There's no coffee. — B: Don't worry, I ___ some.",
+          "answers": [
+            "will"
+          ],
+          "options": [
+            "will",
+            "am going to"
+          ],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "My parents ___ in the same house for 30 years.",
+          "answers": [
+            "have lived"
+          ],
+          "options": [
+            "live",
+            "have lived"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Write a question about the part in bold.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "**Laura** called Pedro.",
+          "answers": [
+            "Who called Pedro?"
+          ],
+          "options": [],
+          "model": "Who called Pedro?"
+        },
+        {
+          "n": 2,
+          "prompt": "Laura called **Pedro**.",
+          "answers": [
+            "Who did Laura call?"
+          ],
+          "options": [],
+          "model": "Who did Laura call?"
+        },
+        {
+          "n": 3,
+          "prompt": "**The storm** destroyed the bridge.",
+          "answers": [
+            "What destroyed the bridge?"
+          ],
+          "options": [],
+          "model": "What destroyed the bridge?"
+        },
+        {
+          "n": 4,
+          "prompt": "My brother broke **the window**.",
+          "answers": [
+            "What did your brother break?"
+          ],
+          "options": [],
+          "model": "What did your brother break?"
+        },
+        {
+          "n": 5,
+          "prompt": "**Twenty** people came to the party.",
+          "answers": [
+            "How many people came to the party?"
+          ],
+          "options": [],
+          "model": "How many people came to the party?"
+        },
+        {
+          "n": 6,
+          "prompt": "**Mexico** won the game.",
+          "answers": [
+            "Which team won the game?",
+            "Who won the game?"
+          ],
+          "options": [],
+          "model": "Which team won the game?"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Write questions with the preposition at the end.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "you / talk / to?",
+          "answers": [
+            "Who are you talking to?"
+          ],
+          "options": [],
+          "model": "Who are you talking to?"
+        },
+        {
+          "n": 2,
+          "prompt": "you / think / about?",
+          "answers": [
+            "What are you thinking about?"
+          ],
+          "options": [],
+          "model": "What are you thinking about?"
+        },
+        {
+          "n": 3,
+          "prompt": "this book / be / about?",
+          "answers": [
+            "What is this book about?"
+          ],
+          "options": [],
+          "model": "What is this book about?"
+        },
+        {
+          "n": 4,
+          "prompt": "she / be / afraid of?",
+          "answers": [
+            "What is she afraid of?"
+          ],
+          "options": [],
+          "model": "What is she afraid of?"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Correct the mistakes. Two sentences are correct.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I'm knowing the answer.",
+          "answers": [
+            "I know the answer."
+          ],
+          "options": [],
+          "model": "I know the answer."
+        },
+        {
+          "n": 2,
+          "prompt": "She's having a shower right now.",
+          "answers": [
+            "She's having a shower right now."
+          ],
+          "options": [],
+          "model": "She's having a shower right now."
+        },
+        {
+          "n": 3,
+          "prompt": "Do you understand me? I'm meaning the other one.",
+          "answers": [
+            "Do you understand me? I mean the other one.",
+            "I mean the other one."
+          ],
+          "options": [],
+          "model": "Do you understand me? I mean the other one."
+        },
+        {
+          "n": 4,
+          "prompt": "I'm thinking about changing jobs.",
+          "answers": [
+            "I'm thinking about changing jobs."
+          ],
+          "options": [],
+          "model": "I'm thinking about changing jobs."
+        },
+        {
+          "n": 5,
+          "prompt": "This bag is belonging to my sister.",
+          "answers": [
+            "This bag belongs to my sister."
+          ],
+          "options": [],
+          "model": "This bag belongs to my sister."
+        },
+        {
+          "n": 6,
+          "prompt": "He's wanting a new phone.",
+          "answers": [
+            "He wants a new phone."
+          ],
+          "options": [],
+          "model": "He wants a new phone."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Match the adjectives with the definitions.",
+      "kind": "match",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "down-to-earth",
+          "answers": [
+            "simple, practical, not arrogant"
+          ],
+          "options": [
+            "always telling other people what to do",
+            "often in a bad mood",
+            "doesn't like many kinds of food",
+            "simple, practical, not arrogant",
+            "thinks about what other people need"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "bossy",
+          "answers": [
+            "always telling other people what to do"
+          ],
+          "options": [
+            "always telling other people what to do",
+            "often in a bad mood",
+            "doesn't like many kinds of food",
+            "simple, practical, not arrogant",
+            "thinks about what other people need"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "thoughtful",
+          "answers": [
+            "thinks about what other people need"
+          ],
+          "options": [
+            "always telling other people what to do",
+            "often in a bad mood",
+            "doesn't like many kinds of food",
+            "simple, practical, not arrogant",
+            "thinks about what other people need"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "grumpy",
+          "answers": [
+            "often in a bad mood"
+          ],
+          "options": [
+            "always telling other people what to do",
+            "often in a bad mood",
+            "doesn't like many kinds of food",
+            "simple, practical, not arrogant",
+            "thinks about what other people need"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "picky",
+          "answers": [
+            "doesn't like many kinds of food"
+          ],
+          "options": [
+            "always telling other people what to do",
+            "often in a bad mood",
+            "doesn't like many kinds of food",
+            "simple, practical, not arrogant",
+            "thinks about what other people need"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The science of first impressions",
+      "body": "How long does it take to decide if you like someone? Less time than you think. A famous study at Princeton University found that people make judgments about a stranger's face in about a tenth of a second — faster than a blink. In that short moment, we decide if a person looks trustworthy, friendly or competent.\n\nSo, what can you do to make a good first impression? Experts agree on a few simple things. First, smile: a real smile makes you look warm and open. Second, make eye contact, but don't stare. Third, use the other person's name: people love hearing their own name. And finally, listen more than you talk. Good listeners are usually seen as more likeable than people who only talk about themselves.\n\nBut here's the good news: first impressions are not always right, and they can change. Many people say they didn't like their best friend — or even their partner — when they first met. \"I thought he was arrogant,\" says Mariana, 34, about her husband. \"It turned out he was just shy!\" So, smile and be yourself… but give other people a second chance too.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "How fast do people judge a stranger's face, according to the study?",
+            "answers": [
+              "In about a tenth of a second."
+            ],
+            "options": [],
+            "model": "In about a tenth of a second."
+          },
+          {
+            "n": 2,
+            "prompt": "What three things do we decide in that moment?",
+            "answers": [
+              "If a person looks trustworthy, friendly or competent."
+            ],
+            "options": [],
+            "model": "If a person looks trustworthy, friendly or competent."
+          },
+          {
+            "n": 3,
+            "prompt": "Why is it a good idea to use the other person's name?",
+            "answers": [
+              "Because people love hearing their own name."
+            ],
+            "options": [],
+            "model": "Because people love hearing their own name."
+          },
+          {
+            "n": 4,
+            "prompt": "Who is usually seen as more likeable?",
+            "answers": [
+              "Good listeners."
+            ],
+            "options": [],
+            "model": "Good listeners."
+          },
+          {
+            "n": 5,
+            "prompt": "What did Mariana think of her husband at first? Was she right?",
+            "answers": [
+              "She thought he was arrogant, but he was just shy. No, she wasn't right."
+            ],
+            "options": [],
+            "model": "She thought he was arrogant, but he was just shy. No, she wasn't right."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Get to know your teacher (Session B)",
+      "body": "- Write 10 questions about things you don't know about your teacher (at least 3 subject questions: Who taught you to…? What made you…?). Then ask them!\n- Do you trust first impressions? What was your first impression of your partner?\n- Deeper questions: What's the best thing that happened to you this year? What do you value most in a friend? What's something you've always wanted to do but haven't done yet?\n- Small talk challenge: 3 minutes of casual chat (the weather, the weekend, work) with no long silences."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Hi, I'm new here",
+      "setting": "Valeria's first morning at a marketing agency in Toronto. In the office kitchen, she meets a colleague, Sam.",
+      "lines": [
+        {
+          "speaker": "Sam",
+          "text": "Morning! You must be the new designer. I'm Sam — I sit right behind you."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi, Sam! Yes, I'm Valeria. Today's my first day."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Welcome! How's it going so far?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Good, thanks — a bit overwhelming, to be honest. Can I ask you a couple of quick questions?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Sure, go ahead. Who did you meet this morning?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Mark, the office manager. He showed me around. But who looks after the laptops? Mine won't connect to the printer."
+        },
+        {
+          "speaker": "Sam",
+          "text": "That's Priya in IT. She sits by the window."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. And Mark said there's a team meeting on Mondays. What happens at it?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Not much! We just go over the plans for the week. It's quite relaxed."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "And where do people usually have lunch?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Most of us go to the café downstairs. Come with us at one, if you like."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'd love to. Thanks, Sam — that's really helpful."
+        }
+      ],
+      "notice": "**Who looks after…? What happens…?** are subject questions: no *do / does / did*. **Who did you meet?** is an object question, with *did*. *To be honest* and *That's really helpful* sound friendly and natural.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Your first morning",
+      "situation": "It's your first day in a new job at an office in Toronto. In the kitchen, you meet a colleague you don't know yet.",
+      "you": "The new employee. You want to make a good first impression and find out how things work.",
+      "goals": [
+        "Introduce yourself and find out what your colleague does.",
+        "Find out who can help you with your computer and who organises the team meetings.",
+        "Find out where people have lunch — and get invited!"
+      ],
+      "moves": [
+        "Sorry, what was your name again?",
+        "Who's in charge of…?",
+        "Who do I talk to about…?",
+        "What does your job involve?",
+        "That's really helpful."
+      ],
+      "swap": "You're the colleague who has worked there for years. Your teacher is the newcomer.",
+      "secret": {
+        "them": "Sam, a friendly but very busy colleague who has worked there for six years.",
+        "twists": [
+          "Call her by the wrong name (\"So, Vanessa, …\"). She should correct you politely: *Actually, it's Valeria.*",
+          "Halfway through, your phone rings and you have to go. She should arrange to continue later (*Could we catch up at lunch?*)."
+        ],
+        "check": [
+          "Introduces herself and keeps the small talk going.",
+          "Uses at least two correct subject questions (*Who looks after…?*) and one object question with the preposition at the end (*Who do I talk to?*).",
+          "Corrects the name politely and arranges a follow-up."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "An introduction email (120–150 words)",
+      "body": "You're going to work for a month in an office in Toronto. Write an email to your new colleagues introducing yourself: who you are, your job, your personality, your hobbies and what you hope to get out of the experience.",
+      "model": "Subject: Hello from Guadalajara!\n\nHi everyone, my name is Valeria and I'm a nurse from Guadalajara, Mexico. Next month I'm joining your team for four weeks, and I'm really excited about it. I've been working in a children's hospital for five years. My colleagues say I'm cheerful and a good listener, although I can be a little shy at first! In my free time I love dancing, cooking Mexican food and watching series. I've never been to Canada, so I'm looking forward to getting to know the city — and to trying poutine. If you have any tips about Toronto, please tell me! See you soon, Valeria"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- Subject questions have no auxiliary: Who called you? ✓ — Who did call you? ✗\n- Preposition at the end: Who are you talking to? (natural; To whom…? is very formal).\n- meet = see someone for the first time · know = already be familiar with: I met him in 2020. I've known him since 2020.\n- actually = in fact / really — not \"currently\" (that's Spanish actualmente).\n- I'm thinking about it (= considering it) ≠ I think so (= my opinion is yes)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "6 Minute English first impressions BBC",
+          "note": "A short BBC Learning English episode with key vocabulary. Listen twice."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "subject and object questions English grammar",
+          "note": "When to use an auxiliary in questions."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "stative verbs English grammar",
+          "note": "Verbs that aren't used in the continuous — and the exceptions."
+        },
+        {
+          "kind": "series",
+          "title": "Friends (from S1, ep. 1)",
+          "note": "Start the series from the beginning with English subtitles: one episode a week throughout B1."
+        },
+        {
+          "kind": "movie",
+          "title": "Notting Hill (1999)",
+          "note": "A London bookseller meets a film star: first impressions, small talk and a British accent."
+        },
+        {
+          "kind": "web",
+          "title": "BBC Learning English",
+          "url": null,
+          "note": "Home of 6 Minute English and free courses for every level."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the introduction email (final version after correction).",
+        "Start Friends S1 with English subtitles: note down 5 new expressions per episode.",
+        "Listen to an episode of 6 Minute English every week.",
+        "Prepare your 10 questions for your teacher (Session A → Session B)."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she chooses the right tense to talk about her life, asks subject and object questions correctly (Who called you? vs Who did you call?) and stops putting state verbs in -ing.\n\n**Watch before class (for you)**\nYouTube: \"subject and object questions how to teach ESL\" — A clear way to present the \"no auxiliary\" questions.\n\n**Before Saturday**\n- ☐ Draw your life timeline with 6 moments (born, school, first job, when you met her, now, a plan). You'll model it before she draws hers.\n- ☐ Write 6 simple sentences (person + action + object) for the question game: Laura called Pedro. My mom made tamales.\n- ☐ Decide how you'll present the \"new rules\" of B1: 2 Saturdays per unit, delayed correction, a book in English.\n- ☐ Have the 6 Minute English episode on first impressions ready for Session B.\n\n**1 · The grammar, for you**\nFrom B1 on, teach in English. Use Spanish only to unblock a difficult point (5 minutes max). Your explanations can be simple: short sentences, lots of examples, the board.\n\n**Tense review:** the \"question behind each tense.\" At B1 she knows the tenses; the problem is choosing. Give her these questions:\n\n| Tense | Ask yourself… |\n|---|---|\n| present simple | Is it a habit or a fact? |\n| present continuous | Is it happening now, or temporary? |\n| past simple | Is it finished, with a time? |\n| past continuous | Was it in progress at that moment? |\n| present perfect | Is it about my life up to now, with no time given? |\n| will / going to | Is it a prediction or a decision now (will), or a plan (going to)? |\n\n**Subject vs object questions.** Here's the trick:\n- If who / what is the doer (the subject), the question keeps normal order and has no do / does / did: Who called Pedro?\n- If who / what is the person or thing that receives the action (the object), you need the auxiliary: Who did Laura call?\n\nA great bridge from Spanish: \"¿Quién llamó a Pedro?\" vs. \"¿A quién llamó Laura?\" When Spanish needs that \"a\", English needs did.\n\n**Preposition at the end:** Who are you talking to? What are you thinking about? To whom are you talking? is grammatically possible, but it sounds like a legal document.\n\n**State verbs** describe states, not actions, so they don't usually go in -ing: like, love, want, need, know, understand, believe, belong, own. Some verbs have two meanings:\n- state meaning → simple: I think it's good (opinion).\n- action meaning → continuous: I'm thinking about moving (considering).\n\n**Why it \"sounds wrong\"**\n- Who did call you? ✗ → Who called you?: who is the subject, so no auxiliary.\n- I'm knowing / I'm wanting ✗ → I know / I want: state verbs.\n- I know him since 2020 ✗ → I've known him since 2020: it started in the past and continues.\n- To who are you talking? → sounds stiff and wrong; say Who are you talking to?\n\n**2 · How to teach it (Session A, \"Questions\" block, 25 min)**\n1. **One sentence, two questions.** Write Laura called Pedro. Underline Laura (the doer) and Pedro (the receiver).\n2. **Ask her:** \"If I don't know who made the call, what's my question?\" → Who called Pedro? \"If I don't know who Laura called?\" → Who did Laura call?\n\n   **ON THE BOARD**\n   - Laura called Pedro.\n   - Who called Pedro? → Laura. (who = the subject → no did)\n   - Who did Laura call? → Pedro. (who = the object → did)\n   - \"¿A quién…?\" → there's an object → use did.\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | Who called Pedro?: do we know who made the call? | No, that's the question |\n   | Who did Laura call?: who made the call? | Laura |\n   | What happened?: does it need did? | No, what is the subject |\n   | Who did call you?: correct? | No: Who called you? |\n\n3. **Game (8 min).** You say a sentence (My mom made tamales); she makes both questions (Who made tamales? What did your mom make?). Then she says the sentences and you ask.\n4. **Ex. 2–3.**\n5. **Tense review (first block).** Model your own life timeline with 6 tenses first; then she draws hers and tells it.\n\n**3 · Session B: what matters**\nDelayed correction starts now. During fluency activities, note her errors silently and use them for Error on the board. At B1, interrupting kills fluency.\nReal life \"Your first morning\": push her to ask questions back. Small talk is a tennis match, not an interview.\n\n**4 · If she asks…**\n- **Why \"Who called you?\" without did?** Because who is the person who did the action. When the question word is the doer, English keeps the normal order: who + verb.\n- **Can I say whom?** It exists, but it's very formal (To whom it may concern). In speech, use who.\n- **Is \"I'm loving it\" wrong?** In ads and casual speech, people use loving for strong, temporary enjoyment (I'm loving this weather!). It's fine informally, but she should learn the rule first.\n- **How do I know if a verb is a state verb?** Ask: can you do it for a while and then stop, like an action? Run, eat, read are actions. Know, belong, own, need are states.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's new? How was your week? Free conversation. Don't correct: note her errors silently."
+          },
+          {
+            "min": 10,
+            "activity": "Welcome to B1 (0:10–0:20)",
+            "notes": "Explain the format (2 Saturdays per unit), the goal of B1, delayed correction — and that the book is now in English. Talk about the A2 final test."
+          },
+          {
+            "min": 25,
+            "activity": "Tense review (0:20–0:45)",
+            "notes": "Ex. 1. She draws a timeline of her life and tells 6 moments using 6 different tenses."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Questions (0:55–1:20)",
+            "notes": "Subject vs object questions and the preposition at the end. Ex. 2–3. Quick game: you say a sentence and she asks both possible questions."
+          },
+          {
+            "min": 25,
+            "activity": "State verbs + vocabulary (1:20–1:45)",
+            "notes": "Ex. 4–5. She describes 3 people you both know with the new vocabulary."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board with the errors from the warm-up. Homework: prepare 10 questions for you."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "The 3-minute small talk challenge."
+          },
+          {
+            "min": 15,
+            "activity": "Speaking (0:10–0:25)",
+            "notes": "She asks you her 10 questions. Answer in detail and ask some back."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:25–0:50)",
+            "notes": "Before reading: How long do you think it takes to judge someone? Reading + Ex. 6."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Listening (1:00–1:20)",
+            "notes": "6 Minute English on first impressions: first listening (gist), second listening (5 details)."
+          },
+          {
+            "min": 25,
+            "activity": "Real life (1:20–1:45)",
+            "notes": "Model dialogue (read it twice, swapping roles; notice the questions) + role-play Your first morning with your twists. Then a second, harder round."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the email together (paragraphs: who I am · my job · my personality · hobbies · sign-off). She finishes it at home."
+          }
+        ]
+      }
+    ],
+    "notes": "**Delayed correction (new at B1)**\nAt B1 the priority is fluency. While she's talking, write down on a sheet: what she said → the correct version. At the end, show her only what she said and let her try to correct it. Explain whatever she can't fix. Move the most frequent errors to her error log.\n\n**From B1, the class is in English**\nThe book is now in English (only the vocabulary lists keep a Spanish translation, as a bridge). Run the class in English too: explain grammar with examples and questions rather than translations, and use Spanish only as a last resort.\n\n**Errors you will hear**\n- Who did call you? → Who called you?\n- I'm knowing / I'm wanting → I know / I want.\n- I know him since 2020 → I've known him since 2020.\n- To who are you talking? → Who are you talking to?\n\n**Correction code for writing**\nUse the code in Cómo corregir errores at the start of this guide (T = tense, WO = word order, WW = wrong word, Sp = spelling…). Mark the error without correcting it; she rewrites.\n\n**Online version**\nFor error on the board, write the errors in the chat or a shared document. For the role-play, you can turn your cameras off and \"meet\" in the office kitchen.",
+    "keysText": "Exercise 1: 1 work / am working · 2 met · 3 has never been · 4 was having · 5 is going to · 6 have known · 7 will · 8 have lived\nExercise 2: 1. Who called Pedro? · 2. Who did Laura call? · 3. What destroyed the bridge? · 4. What did your brother break? · 5. How many people came to the party? · 6. Which team / Who won the game?\nExercise 3: 1. Who are you talking to? · 2. What are you thinking about? · 3. What is this book about? · 4. What is she afraid of?\nExercise 4: 1. I know the answer. · 2. Correct. · 3. I mean the other one. · 4. Correct. · 5. This bag belongs to my sister. · 6. He wants a new phone.\nExercise 5: 1d · 2a · 3e · 4b · 5c\nExercise 6: 1. In about a tenth of a second. · 2. If a person looks trustworthy, friendly or competent. · 3. Because people love hearing their own name. · 4. Good listeners. · 5. She thought he was arrogant, but he was just shy. No, she wasn't right."
+  }
+}

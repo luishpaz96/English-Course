@@ -1,0 +1,835 @@
+{
+  "id": "b1-06",
+  "course": "course1",
+  "level": "B1",
+  "number": 6,
+  "title": "You're not allowed to…",
+  "subtitle": "Rules, permission and obligation (present and past)",
+  "language": "must · have to · need to · don't have to · mustn't · can't · be allowed to · past: had to, could, was allowed to",
+  "vocabulary": "Rules · flexible work · signs",
+  "realLife": "Do I have to return it with a full tank? · Picking up a rental car",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Talk about rules, permission and prohibition precisely.",
+    "Talk about obligations and permission in the past.",
+    "Understand notices and signs in English.",
+    "Compare the rules in different places and times."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Rules",
+      "items": [
+        {
+          "term": "be allowed to",
+          "gloss": "tener permiso para",
+          "example": ""
+        },
+        {
+          "term": "be banned / forbidden",
+          "gloss": "estar prohibido",
+          "example": ""
+        },
+        {
+          "term": "dress code",
+          "gloss": "código de vestimenta",
+          "example": ""
+        },
+        {
+          "term": "fine",
+          "gloss": "multa",
+          "example": ""
+        },
+        {
+          "term": "punishment",
+          "gloss": "castigo",
+          "example": ""
+        },
+        {
+          "term": "curfew",
+          "gloss": "hora límite para llegar a casa",
+          "example": ""
+        },
+        {
+          "term": "permission",
+          "gloss": "permiso",
+          "example": ""
+        },
+        {
+          "term": "strict / relaxed",
+          "gloss": "estricto/a / relajado/a",
+          "example": ""
+        },
+        {
+          "term": "break a rule",
+          "gloss": "romper una regla",
+          "example": ""
+        },
+        {
+          "term": "follow a rule",
+          "gloss": "seguir una regla",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Flexible work",
+      "items": [
+        {
+          "term": "work remotely / from home",
+          "gloss": "trabajar a distancia / desde casa",
+          "example": ""
+        },
+        {
+          "term": "flexible hours",
+          "gloss": "horario flexible",
+          "example": ""
+        },
+        {
+          "term": "commute",
+          "gloss": "trayecto diario al trabajo",
+          "example": ""
+        },
+        {
+          "term": "take a day off",
+          "gloss": "tomarse un día libre",
+          "example": ""
+        },
+        {
+          "term": "sick leave",
+          "gloss": "incapacidad",
+          "example": ""
+        },
+        {
+          "term": "productivity",
+          "gloss": "productividad",
+          "example": ""
+        },
+        {
+          "term": "the four-day week",
+          "gloss": "la semana laboral de cuatro días",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "Signs",
+      "items": [
+        {
+          "term": "No smoking",
+          "gloss": "Prohibido fumar",
+          "example": ""
+        },
+        {
+          "term": "Keep off the grass",
+          "gloss": "No pisar el pasto",
+          "example": ""
+        },
+        {
+          "term": "Staff only",
+          "gloss": "Sólo personal autorizado",
+          "example": ""
+        },
+        {
+          "term": "Out of order",
+          "gloss": "Fuera de servicio",
+          "example": ""
+        },
+        {
+          "term": "Wet floor",
+          "gloss": "Piso mojado",
+          "example": ""
+        },
+        {
+          "term": "Push / Pull",
+          "gloss": "Empuje / Jale",
+          "example": ""
+        },
+        {
+          "term": "No parking",
+          "gloss": "Prohibido estacionarse",
+          "example": ""
+        },
+        {
+          "term": "Emergency exit",
+          "gloss": "Salida de emergencia",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Rules in the present",
+      "body": "| Meaning | Verbs | Example |\n|---|---|---|\n| Obligation | must, have to, need to | You have to wear a uniform. I need to finish this today. |\n| Not necessary | don't have to, don't need to | You don't need to bring anything. |\n| Prohibition | mustn't, can't, aren't allowed to | You aren't allowed to use your phone here. |\n| Permission | can, are allowed to | Employees are allowed to work from home on Fridays. |\n| Advice | should, ought to | You should arrive early. |\n\nA natural question: Are we allowed to park here? · Is smoking allowed?"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Rules in the past",
+      "body": "| Present | Past |\n|---|---|\n| must / have to | had to → I had to be home by 10. |\n| can / be allowed to | could / was allowed to → We were allowed to stay up late on Fridays. |\n| can't / not allowed | couldn't / wasn't allowed to → I wasn't allowed to go to parties. |\n| don't have to | didn't have to / didn't need to → We didn't have to wear a uniform. |\n\nFor a specific achievement in the past, don't use could — use managed to / was able to: I managed to pass the exam (not I could pass)."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "ALLOWED",
+      "body": "allowed is pronounced /əˈlaʊd/ and sounds exactly like aloud (= out loud). I'm not allowed ≈ \"I'm-not-uh-loud\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Choose the correct option.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "At my office, we ___ wear a suit. Jeans are OK.",
+          "answers": [
+            "don't have to"
+          ],
+          "options": [
+            "must",
+            "don't have to"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "You ___ use your phone while you're driving.",
+          "answers": [
+            "mustn't"
+          ],
+          "options": [
+            "mustn't",
+            "don't have to"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Employees ___ take a 30-minute break. It's optional.",
+          "answers": [
+            "are allowed to"
+          ],
+          "options": [
+            "are allowed to",
+            "must"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "You ___ show your passport at the airport.",
+          "answers": [
+            "have to"
+          ],
+          "options": [
+            "have to",
+            "can"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "You ___ print the ticket. It's on your phone.",
+          "answers": [
+            "don't need to"
+          ],
+          "options": [
+            "don't need to",
+            "mustn't"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Visitors ___ enter this area. It's for staff only.",
+          "answers": [
+            "can't"
+          ],
+          "options": [
+            "can't",
+            "don't have to"
+          ],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "You ___ try the tacos here. They're amazing!",
+          "answers": [
+            "should"
+          ],
+          "options": [
+            "should",
+            "must"
+          ],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "___ take photos in the museum?",
+          "answers": [
+            "Are we allowed to"
+          ],
+          "options": [
+            "Are we allowed to",
+            "Must we"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "What does the sign mean? Write a sentence.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "NO SMOKING",
+          "answers": [
+            "You can't smoke here.",
+            "You mustn't smoke here."
+          ],
+          "options": [],
+          "model": "You can't smoke here."
+        },
+        {
+          "n": 2,
+          "prompt": "STAFF ONLY",
+          "answers": [
+            "Only employees are allowed to enter."
+          ],
+          "options": [],
+          "model": "Only employees are allowed to enter."
+        },
+        {
+          "n": 3,
+          "prompt": "KEEP OFF THE GRASS",
+          "answers": [
+            "You aren't allowed to walk on the grass."
+          ],
+          "options": [],
+          "model": "You aren't allowed to walk on the grass."
+        },
+        {
+          "n": 4,
+          "prompt": "OUT OF ORDER",
+          "answers": [
+            "It doesn't work. You can't use it."
+          ],
+          "options": [],
+          "model": "It doesn't work. You can't use it."
+        },
+        {
+          "n": 5,
+          "prompt": "NO PARKING",
+          "answers": [
+            "You aren't allowed to park here."
+          ],
+          "options": [],
+          "model": "You aren't allowed to park here."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with had to, didn't have to, could, couldn't or was / wasn't allowed to.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "When I was a teenager, I ___ be home by 10 p.m. My parents were very strict.",
+          "answers": [
+            "had to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "In my first job, we ___ wear a uniform. We wore normal clothes.",
+          "answers": [
+            "didn't have to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I ___ swim when I was four. My dad taught me.",
+          "answers": [
+            "could"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "My brother ___ go to parties until he was 16.",
+          "answers": [
+            "wasn't allowed to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Yesterday the bank was closed, so I ___ pay my bills.",
+          "answers": [
+            "couldn't"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "At my school, we ___ use phones in class. They were banned.",
+          "answers": [
+            "weren't allowed to"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Rewrite with be allowed to.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "You can't smoke in restaurants in Mexico.",
+          "answers": [
+            "You aren't allowed to smoke in restaurants in Mexico."
+          ],
+          "options": [],
+          "model": "You aren't allowed to smoke in restaurants in Mexico."
+        },
+        {
+          "n": 2,
+          "prompt": "Employees can work from home on Fridays.",
+          "answers": [
+            "Employees are allowed to work from home on Fridays."
+          ],
+          "options": [],
+          "model": "Employees are allowed to work from home on Fridays."
+        },
+        {
+          "n": 3,
+          "prompt": "When I was a child, I couldn't watch TV after 8.",
+          "answers": [
+            "When I was a child, I wasn't allowed to watch TV after 8."
+          ],
+          "options": [],
+          "model": "When I was a child, I wasn't allowed to watch TV after 8."
+        },
+        {
+          "n": 4,
+          "prompt": "Can we take photos here?",
+          "answers": [
+            "Are we allowed to take photos here?"
+          ],
+          "options": [],
+          "model": "Are we allowed to take photos here?"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete with words from the unit.",
+      "kind": "gap",
+      "bank": [
+        "dress code",
+        "commute",
+        "fine",
+        "day off",
+        "curfew",
+        "remotely"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I got a $2,000 ___ for parking in the wrong place.",
+          "answers": [
+            "fine"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "My ___ to work takes an hour and a half every day.",
+          "answers": [
+            "commute"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The company has a strict ___: no jeans, no sneakers.",
+          "answers": [
+            "dress code"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "I work ___ three days a week, so I don't go to the office.",
+          "answers": [
+            "remotely"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Tomorrow is my birthday, so I'm taking a ___.",
+          "answers": [
+            "day off"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "When I was 16, my ___ was 11 p.m.",
+          "answers": [
+            "curfew"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Would you like a four-day week?",
+      "body": "Imagine working only four days a week and getting the same salary. It sounds like a dream, but for thousands of workers it's real. In 2022, about sixty companies in the United Kingdom tried a four-day week for six months. The rules were simple: employees got 100 % of their salary for 80 % of the time, but they had to keep 100 % of their productivity.\n\nHow did it work? Each company made its own rules. In some companies, employees were allowed to choose their day off; in others, everyone had to take Friday off. Meetings had to be shorter, and people weren't allowed to waste time on unnecessary emails. \"At first we were worried,\" said one manager. \"But we didn't need to work longer days. We just had to work smarter.\"\n\nThe results surprised many people. Most companies decided to continue with the four-day week after the trial. Employees said they were less stressed, slept better and had more time for their families. Some companies even said they made more money.\n\nOf course, it isn't possible for every job. Hospitals, schools and restaurants can't simply close one day a week. But the experiment made a lot of people ask a big question: do we really need to work five days a week to be productive?",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What were the three numbers in the rule \"100 – 80 – 100\"?",
+            "answers": [
+              "100 % of the salary, 80 % of the time, 100 % of the productivity."
+            ],
+            "options": [],
+            "model": "100 % of the salary, 80 % of the time, 100 % of the productivity."
+          },
+          {
+            "n": 2,
+            "prompt": "Were employees always allowed to choose their day off?",
+            "answers": [
+              "No. In some companies they could choose; in others everyone had to take Friday off."
+            ],
+            "options": [],
+            "model": "No. In some companies they could choose; in others everyone had to take Friday off."
+          },
+          {
+            "n": 3,
+            "prompt": "What two rules about time were mentioned?",
+            "answers": [
+              "Meetings had to be shorter and people weren't allowed to waste time on unnecessary emails."
+            ],
+            "options": [],
+            "model": "Meetings had to be shorter and people weren't allowed to waste time on unnecessary emails."
+          },
+          {
+            "n": 4,
+            "prompt": "What did most companies decide after the trial?",
+            "answers": [
+              "To continue with the four-day week."
+            ],
+            "options": [],
+            "model": "To continue with the four-day week."
+          },
+          {
+            "n": 5,
+            "prompt": "Why isn't the four-day week possible for every job?",
+            "answers": [
+              "Because places like hospitals, schools and restaurants can't close one day a week."
+            ],
+            "options": [],
+            "model": "Because places like hospitals, schools and restaurants can't close one day a week."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Rules (Session B)",
+      "body": "- When you were a child or a teenager, what did you have to do? What weren't you allowed to do? Were your parents strict?\n- What are the rules at your job? Would you like a four-day week? What would you do with your extra day?\n- Together, write 6 rules for your home as a couple: We have to… We aren't allowed to… We don't need to… (for example: no phones at dinner).\n- Debate: Should phones be banned in schools?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Do I have to return it with a full tank?",
+      "setting": "Valeria is picking up a rental car at Orlando airport.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "text": "Good morning! Do you have a reservation?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, under Ríos. A compact car for five days."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Here it is. Can I see your driver's license and a credit card, please?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Sure, here you are."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Thank you. We'll put a $200 hold on your card — it's released when you return the car."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK. Do I have to return it with a full tank?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Yes, you do. If you don't, we charge for the fuel, and it's more expensive than at a gas station."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Got it. Am I allowed to drive to another state?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Yes, you can drive anywhere in the US, but you aren't allowed to take it out of the country."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's fine. Do I need to add my partner as a driver?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Yes, everyone who drives has to be on the contract. It's $13 a day."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK, let's add him. And where do I return it?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Right here, level 2 of the parking garage. You don't need to come back to the desk — just leave the keys with the attendant."
+        }
+      ],
+      "notice": "**Do I have to…? / Am I allowed to…? / Do I need to…?** are the key questions about rules. **You don't need to come back** = it isn't necessary. **You aren't allowed to** = it's prohibited.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Picking up a rental car",
+      "situation": "You've just landed in Los Angeles and you're picking up the rental car you booked online for a week.",
+      "you": "A careful traveller who wants to know all the rules before signing.",
+      "goals": [
+        "Find out what you have to do (fuel, return time, documents) and what you aren't allowed to do.",
+        "Find out what you don't need to pay for.",
+        "Get the keys without paying for anything you don't need."
+      ],
+      "moves": [
+        "Do I have to…?",
+        "Am I allowed to…?",
+        "Do I need to…?",
+        "Is that included?",
+        "I don't think I need that, thanks."
+      ],
+      "swap": "You're the rental agent. Your teacher is the customer.",
+      "secret": {
+        "them": "A rental agent who is friendly but keeps trying to sell extras.",
+        "twists": [
+          "Insist that she \"really should\" take the extra insurance ($25 a day). She should ask what it covers before she decides.",
+          "Tell her the car must be back by 10 a.m.; after that, there's an extra day's charge."
+        ],
+        "check": [
+          "Uses *have to / need to / be allowed to* correctly in questions and answers.",
+          "Distinguishes *don't need to* (not necessary) from *aren't allowed to* (prohibited).",
+          "Says no to extras politely, or accepts only what she really needs."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "An email about the house rules (120–150 words)",
+      "body": "An exchange student is going to live in your home for a month. Write them an email to welcome them and explain the rules: what they have to do, what they don't need to do, what isn't allowed and what they can do.",
+      "model": "Hi Jake! We're so happy you're coming to stay with us next month. Here are a few house rules. You don't need to bring towels or sheets: we have everything. You're allowed to use the kitchen whenever you want, but you have to wash your dishes after you use them. Please don't worry about cleaning your room; my mom does it on Saturdays. We aren't allowed to have parties because our neighbors are elderly, but you can invite one or two friends for dinner. You have to be home by midnight on weekdays, or send us a message if you're going to be late. And one last rule: you must try my grandma's mole! See you soon, Valeria"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- mustn't (prohibited) ≠ don't have to (not necessary).\n- be allowed to = have permission: I'm not allowed to wear jeans at work.\n- allowed sounds exactly like aloud (= out loud).\n- For a specific achievement in the past: I managed to pass (not I could pass).\n- fine = money you pay as a punishment (as well as \"OK\"): I got a fine."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "modal verbs of obligation and permission English",
+          "note": "Obligation, prohibition and permission in one lesson."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "be allowed to English grammar",
+          "note": "How and when to use be allowed to."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "6 Minute English four day week BBC",
+          "note": "Look for the episode about the shorter working week."
+        },
+        {
+          "kind": "movie",
+          "title": "The Devil Wears Prada (2006)",
+          "note": "An assistant at a fashion magazine with an impossible boss: obligations, rules and a dress code."
+        },
+        {
+          "kind": "series",
+          "title": "Superstore (S1)",
+          "note": "A comedy set in a huge US store: rules for employees, bosses and difficult customers."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the email about the house rules.",
+        "Write 5 rules from your childhood with had to / wasn't allowed to.",
+        "Watch The Devil Wears Prada with English subtitles.",
+        "Review B1 units 1–6: next Saturday is review + the progress test!"
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she talks about rules at work, at home and in the past (must, have to, need to, be allowed to, had to, could) and uses managed to for a specific success in the past.\n\n**Watch before class (for you)**\nYouTube: \"be allowed to have to must how to teach ESL\" — Rules, permission and the past forms.\n\n**Before Saturday**\n- ☐ Ask her (or remember) 5 real rules from her job, and think of 5 rules from your own childhood.\n- ☐ Collect 6 photos of real signs in English: No parking, Staff only, Keep off the grass…\n- ☐ Prepare 2–3 arguments for each side of the \"phones in schools\" debate.\n\n**1 · The grammar, for you**\n\n| Meaning | Verbs |\n|---|---|\n| Obligation | must (strong; written or personal rules), have to (external; the most common), need to (necessity) |\n| Not necessary | don't have to / don't need to |\n| Prohibition | mustn't / can't / aren't allowed to |\n| Permission | can / be allowed to |\n\n**Be allowed to** = \"tener permiso\". It changes with the subject and the tense: I'm allowed, she's allowed, we were allowed.\n\n**The past:**\n- must has no past form → had to.\n- can → could or was allowed to.\n- For one specific success, use managed to / was able to, not could: I managed to pass the exam.\n\n**Why not could?** In the past, could means general ability (I could swim when I was five). Spanish \"pude\" covers both meanings; English splits them. In the negative, couldn't is fine: I couldn't pass the exam.\n\n**Why it \"sounds wrong\"**\n- I must to / We don't must ✗ → I must / We don't have to.\n- I musted ✗ → I had to.\n- I could pass the exam (one specific success) → I managed to pass the exam.\n- Is allowed to smoke here? ✗ → Are we allowed to smoke here? or Is smoking allowed here?\n\n**2 · How to teach it (Session A, \"Rules in the present\" block, 25 min)**\n1. **Her job (3 min).** What do you have to do at work? What aren't you allowed to do? Do you need to wear a uniform?\n2. **Board: the grid, filled with her rules.**\n\n   **ON THE BOARD**\n   - ✅ Obligation: I have to wear a uniform. I need to be on time.\n   - 🙂 Not necessary: I don't have to work on Sundays.\n   - 🚫 Prohibition: We aren't allowed to use our phones.\n   - 👍 Permission: We're allowed to take a break at 11.\n   - ⏪ Past: I had to… · I was / wasn't allowed to… · I managed to…\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | We aren't allowed to use our phones: can we use them? | No, it's a rule |\n   | You don't need to bring anything: can I bring something? | Yes, if I want; it's just not necessary |\n   | I managed to pass: was it difficult? | Yes. Did I pass? → Yes |\n   | ¿I musted? | No: I had to |\n\n3. **Ex. 1 and 4.**\n4. **Next block.** Tell her the rules of your childhood; she tells you hers (I wasn't allowed to…). Then Ex. 3.\n\n**3 · Session B: what matters**\nHouse rules for the two of you: a fun speaking task. Keep it light!\nReal life \"Picking up a rental car\": the agent's rules use the unit's language (You have to return it with a full tank. You're not allowed to…). Listen for whether she asks Am I allowed to…?\nAt the end, remind her: next Saturday is review + the B1 progress test.\n\n**4 · If she asks…**\n- **Must or have to?** Very similar. Have to is more common in speech; must is for written rules or personal feelings (I must call my mom!).\n- **Why is \"I could pass the exam\" wrong?** Could in the past means general ability. For one specific success, use managed to or was able to. In the negative, couldn't is fine.\n- **Allowed or permitted?** Same meaning; permitted is more formal (signs, laws).\n- **Can I say \"I need to not…\"?** No. For \"not necessary,\" I don't need to. For prohibition, mustn't / can't.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's the strangest rule you've ever had at school or at work?"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the email of advice."
+          },
+          {
+            "min": 25,
+            "activity": "Rules in the present (0:20–0:45)",
+            "notes": "The table, with the rules from her real job. Ex. 1 and 4."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Rules in the past (0:55–1:20)",
+            "notes": "Tell her the rules from your childhood; she tells you hers. Ex. 3."
+          },
+          {
+            "min": 25,
+            "activity": "Signs + vocabulary (1:20–1:45)",
+            "notes": "Ex. 2 and 5. Look for photos of real signs in English and explain what they mean."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Would you prefer a four-day week or working from home every day?"
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:10–0:35)",
+            "notes": "Would you like a four-day week? + Ex. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Listening (0:35–0:50)",
+            "notes": "6 Minute English on flexible work, or a scene from Superstore."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Speaking (1:00–1:30)",
+            "notes": "Childhood rules (8 min), house rules for the two of you (12 min), the debate on phones in schools (10 min)."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play Picking up a rental car with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the welcome email; she finishes it at home. Reminder: next Saturday is review + the B1 progress test."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- I must to / We don't must → I must / We don't have to.\n- I musted → I had to.\n- I could pass the exam (a specific achievement) → I managed to pass.\n- Is allowed to smoke here? → Are we allowed to smoke here? / Is smoking allowed here?\n\n**House rules for the two of you** 🏠\nA very fun — and sometimes very revealing — activity. Write the rules on a nice sheet of paper and stick it on the fridge next to your A2 contract. Keep the rules playful, not a fight.\n\n**The B1 progress test**\nNext Saturday: 40 minutes of review (story dice, dilemmas, the accumulated error on the board), 60 minutes for the B1 progress test and 20 minutes to go through it together.",
+    "keysText": "Exercise 1: 1 don't have to · 2 mustn't · 3 are allowed to · 4 have to · 5 don't need to · 6 can't · 7 should · 8 Are we allowed to\nExercise 2: 1. You can't / mustn't smoke here. · 2. Only employees are allowed to enter. · 3. You aren't allowed to walk on the grass. · 4. It doesn't work. You can't use it. · 5. You aren't allowed to park here.\nExercise 3: 1 had to · 2 didn't have to · 3 could · 4 wasn't allowed to · 5 couldn't · 6 weren't allowed to\nExercise 4: 1. You aren't allowed to smoke in restaurants in Mexico. · 2. Employees are allowed to work from home on Fridays. · 3. When I was a child, I wasn't allowed to watch TV after 8. · 4. Are we allowed to take photos here?\nExercise 5: 1 fine · 2 commute · 3 dress code · 4 remotely · 5 day off · 6 curfew\nExercise 6: 1. 100 % of the salary, 80 % of the time, 100 % of the productivity. · 2. No. In some companies they could choose; in others everyone had to take Friday off. · 3. Meetings had to be shorter and people weren't allowed to waste time on unnecessary emails. · 4. To continue with the four-day week. · 5. Because places like hospitals, schools and restaurants can't close one day a week."
+  }
+}

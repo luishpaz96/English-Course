@@ -1,0 +1,804 @@
+{
+  "id": "b1-10",
+  "course": "course1",
+  "level": "B1",
+  "number": 10,
+  "title": "It must be…",
+  "subtitle": "Deductions, mysteries and appearances",
+  "language": "Modals of deduction in the present (must, might, may, could, can't) · look / look like / seem / sound",
+  "vocabulary": "Physical appearance · mysteries and detectives · the senses",
+  "realLife": "That must be it! · Lost and found",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Make logical deductions about the present.",
+    "Express different degrees of certainty.",
+    "Describe how people and things look, sound or seem.",
+    "Solve mysteries and riddles in English."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Appearance",
+      "items": [
+        {
+          "term": "in his / her twenties",
+          "gloss": "de veintitantos",
+          "example": ""
+        },
+        {
+          "term": "a ponytail / bangs",
+          "gloss": "una cola de caballo / fleco",
+          "example": ""
+        },
+        {
+          "term": "middle-aged",
+          "gloss": "de mediana edad",
+          "example": ""
+        },
+        {
+          "term": "freckles / wrinkles",
+          "gloss": "pecas / arrugas",
+          "example": ""
+        },
+        {
+          "term": "elderly",
+          "gloss": "de la tercera edad",
+          "example": ""
+        },
+        {
+          "term": "a tattoo",
+          "gloss": "un tatuaje",
+          "example": ""
+        },
+        {
+          "term": "well-dressed / scruffy",
+          "gloss": "bien vestido / desaliñado",
+          "example": ""
+        },
+        {
+          "term": "pale / tanned",
+          "gloss": "pálido / bronceado",
+          "example": ""
+        },
+        {
+          "term": "bald",
+          "gloss": "calvo, pelón",
+          "example": ""
+        },
+        {
+          "term": "muscular / overweight",
+          "gloss": "musculoso / con sobrepeso",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Mysteries",
+      "items": [
+        {
+          "term": "clue",
+          "gloss": "pista",
+          "example": ""
+        },
+        {
+          "term": "alibi",
+          "gloss": "coartada",
+          "example": ""
+        },
+        {
+          "term": "evidence",
+          "gloss": "pruebas",
+          "example": ""
+        },
+        {
+          "term": "motive",
+          "gloss": "motivo",
+          "example": ""
+        },
+        {
+          "term": "suspect",
+          "gloss": "sospechoso/a",
+          "example": ""
+        },
+        {
+          "term": "guilty / innocent",
+          "gloss": "culpable / inocente",
+          "example": ""
+        },
+        {
+          "term": "solve",
+          "gloss": "resolver",
+          "example": ""
+        },
+        {
+          "term": "disappear",
+          "gloss": "desaparecer",
+          "example": ""
+        },
+        {
+          "term": "fingerprint / footprint",
+          "gloss": "huella digital / huella de pie",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "The senses",
+      "items": [
+        {
+          "term": "look",
+          "gloss": "verse",
+          "example": ""
+        },
+        {
+          "term": "sound",
+          "gloss": "sonar",
+          "example": ""
+        },
+        {
+          "term": "smell",
+          "gloss": "oler",
+          "example": ""
+        },
+        {
+          "term": "taste",
+          "gloss": "saber (sabor)",
+          "example": ""
+        },
+        {
+          "term": "feel",
+          "gloss": "sentirse, sentirse al tacto",
+          "example": ""
+        },
+        {
+          "term": "seem",
+          "gloss": "parecer",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Modals of deduction (present)",
+      "body": "| Certainty | Modal | Example |\n|---|---|---|\n| 95% yes | must | She must be tired: she worked 12 hours. |\n| 50% possible | might / may / could | He might be at the gym. It could be a bird. |\n| 95% no | can't | That can't be Ana: she's in Canada. |\n\n- With actions in progress: He must be sleeping. She might be working late.\n- The opposite of *must* (deduction) is *can't*, not *mustn't*: It can't be true ✓ — It mustn't be true ✗\n- No *to*: She must be ✓ — She must to be ✗"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Look, look like, seem, sound",
+      "body": "| verb + adjective | verb + like + noun |\n|---|---|\n| She looks tired. | He looks like his father. |\n| That sounds great! | It sounds like a good idea. |\n| It smells delicious. | It tastes like chicken. |\n| You seem worried. | It seems like a nice place. |"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Must be and can't be",
+      "body": "*must be* ≈ \"mus-bee\" (the t disappears).\n*can't be* ≈ \"cahn-bee\": you hardly hear the t, but the vowel is long and strong. Listen to the difference between *It can be* (weak) and *It can't be* (strong)."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with must, might or can't.",
+      "kind": "gap",
+      "bank": [
+        "must",
+        "might",
+        "can't"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "She's been working since 6 a.m. She ___ be exhausted.",
+          "answers": [
+            "must"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "That ___ be Pedro. He's on vacation in Spain!",
+          "answers": [
+            "can't"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I'm not sure where Ana is. She ___ be at the gym.",
+          "answers": [
+            "might"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "They've bought a huge house. They ___ be rich.",
+          "answers": [
+            "must"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "He ___ be hungry. He's just had lunch.",
+          "answers": [
+            "can't"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Take an umbrella. It ___ rain later.",
+          "answers": [
+            "might"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "Someone's at the door. It ___ be the pizza! We ordered 30 minutes ago.",
+          "answers": [
+            "must"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "This ___ be your coat — it's too small for you.",
+          "answers": [
+            "can't"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Read the situation and make a deduction.",
+      "kind": "open",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Her eyes are red and she's holding a tissue.",
+          "answers": [],
+          "options": [],
+          "model": "She must be sad / She might have a cold."
+        },
+        {
+          "n": 2,
+          "prompt": "The lights are off and nobody answers the door.",
+          "answers": [],
+          "options": [],
+          "model": "They can't be at home / They must be out."
+        },
+        {
+          "n": 3,
+          "prompt": "He's wearing a suit and carrying a briefcase.",
+          "answers": [],
+          "options": [],
+          "model": "He must be going to work / a meeting."
+        },
+        {
+          "n": 4,
+          "prompt": "The baby is crying and it's 3 hours since he ate.",
+          "answers": [],
+          "options": [],
+          "model": "He must be hungry."
+        }
+      ],
+      "grading": "teacher"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with look, look like, sound or sound like.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "You ___ tired. Did you sleep well?",
+          "answers": [
+            "look"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "A weekend in Tapalpa? That ___ perfect!",
+          "answers": [
+            "sounds"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She ___ her mother — they have the same eyes.",
+          "answers": [
+            "looks like"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "It ___ a great plan. Count me in!",
+          "answers": [
+            "sounds like"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "That cake ___ delicious. Can I have some?",
+          "answers": [
+            "looks"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Your voice ___ different today. Are you sick?",
+          "answers": [
+            "sounds"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Rewrite with a modal of deduction.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I'm sure he's at home.",
+          "answers": [
+            "He must be at home."
+          ],
+          "options": [],
+          "model": "He must be at home."
+        },
+        {
+          "n": 2,
+          "prompt": "Maybe she's in a meeting.",
+          "answers": [
+            "She might be in a meeting.",
+            "She may be in a meeting.",
+            "She could be in a meeting."
+          ],
+          "options": [],
+          "model": "She might be in a meeting."
+        },
+        {
+          "n": 3,
+          "prompt": "I'm sure that isn't true.",
+          "answers": [
+            "That can't be true."
+          ],
+          "options": [],
+          "model": "That can't be true."
+        },
+        {
+          "n": 4,
+          "prompt": "It's possible they're sleeping.",
+          "answers": [
+            "They might be sleeping."
+          ],
+          "options": [],
+          "model": "They might be sleeping."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Match the description with the word.",
+      "kind": "match",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a man with no hair",
+          "answers": [
+            "bald"
+          ],
+          "options": [
+            "freckles",
+            "wrinkles",
+            "bald",
+            "a ponytail",
+            "scruffy"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "small brown spots on the face",
+          "answers": [
+            "freckles"
+          ],
+          "options": [
+            "freckles",
+            "wrinkles",
+            "bald",
+            "a ponytail",
+            "scruffy"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "clothes that are old and dirty",
+          "answers": [
+            "scruffy"
+          ],
+          "options": [
+            "freckles",
+            "wrinkles",
+            "bald",
+            "a ponytail",
+            "scruffy"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "lines on the face of an older person",
+          "answers": [
+            "wrinkles"
+          ],
+          "options": [
+            "freckles",
+            "wrinkles",
+            "bald",
+            "a ponytail",
+            "scruffy"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "hair tied at the back of the head",
+          "answers": [
+            "a ponytail"
+          ],
+          "options": [
+            "freckles",
+            "wrinkles",
+            "bald",
+            "a ponytail",
+            "scruffy"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The mystery of the empty house",
+      "body": "It's 9 a.m. on a Sunday when Detective Ruiz arrives at a small house in Coyoacán. The owner, Mrs. Torres, a retired teacher, has disappeared. Her neighbor called the police because the front door has been open since 7 a.m. and nobody answers.\n\nInside, the house is quiet. On the kitchen table there are two cups of coffee. One of them is still warm and has red lipstick on it. Mrs. Torres never wears lipstick. Next to the cups there's a plate with two conchas — her favorite sweet bread.\n\nIn the bedroom, the closet is open and a small suitcase is missing. Her toothbrush isn't in the bathroom. On the desk, Ruiz finds a calendar. Today's date is circled in red, and someone has written: \"Lupita — 10:00 — bus station\".\n\nIn the living room, Mrs. Torres's old cat is sleeping peacefully on the sofa. \"The cat is calm,\" says Ruiz. \"So the visitor can't be a stranger.\"\n\nRuiz looks at his watch. It's 9:20. He calls the neighbor. \"Does Mrs. Torres have any family?\" \"Yes,\" says the neighbor. \"A sister in Puebla. Her name is Guadalupe, but everybody calls her Lupita.\"\n\nDetective Ruiz smiles and gets into his car. He thinks he knows where Mrs. Torres is, and if he hurries, he might arrive before ten.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer with modals of deduction.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Who do you think the visitor is? Why?",
+            "answers": [
+              "It must be Lupita, her sister: she wears lipstick, her name is on the calendar and the cat is calm."
+            ],
+            "options": [],
+            "model": "It must be Lupita, her sister: she wears lipstick, her name is on the calendar and the cat is calm."
+          },
+          {
+            "n": 2,
+            "prompt": "Why can't the visitor be a stranger?",
+            "answers": [
+              "Because the cat is calm."
+            ],
+            "options": [],
+            "model": "Because the cat is calm."
+          },
+          {
+            "n": 3,
+            "prompt": "Where must Mrs. Torres be going?",
+            "answers": [
+              "To Puebla, to visit her sister (by bus)."
+            ],
+            "options": [],
+            "model": "To Puebla, to visit her sister (by bus)."
+          },
+          {
+            "n": 4,
+            "prompt": "Where is Detective Ruiz probably going?",
+            "answers": [
+              "To the bus station."
+            ],
+            "options": [],
+            "model": "To the bus station."
+          },
+          {
+            "n": 5,
+            "prompt": "Is Mrs. Torres in danger? Why / why not?",
+            "answers": [
+              "Probably not. She took her suitcase and her toothbrush, so she must be traveling with her sister."
+            ],
+            "options": [],
+            "model": "Probably not. She took her suitcase and her toothbrush, so she must be traveling with her sister."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Mysteries (Session B)",
+      "body": "- Photo detectives: your teacher shows you photos of people and places; deduce who they are, what they do and what's happening (She must be a tourist. They might be on their honeymoon.).\n- What's in the bag? (in person): touch, shake and smell a hidden object: It might be… It can't be… It must be…\n- Lateral-thinking puzzles: your teacher describes a strange situation and you ask yes/no questions to solve it.\n- Do you like mystery movies or true-crime series? Which ones?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "That must be it!",
+      "setting": "Valeria left her jacket on the streetcar in Toronto. The next day, she goes to the lost property office.",
+      "lines": [
+        {
+          "speaker": "Clerk",
+          "text": "Hi. How can I help?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I think I left my jacket on the streetcar yesterday — the 501, at around 6 p.m."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "OK. Can you describe it?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "It's a navy rain jacket with a hood. There's a small hole in the left pocket."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Let me check… We have two navy jackets from yesterday. Is it this one?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hmm, no. That can't be mine — mine doesn't have a zip on the sleeve."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "What about this one?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes! That must be it. Look — there's the hole in the pocket. And my keys might still be inside!"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Can you tell me what's in the pockets, just to be sure?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "A red key ring with three keys, and a receipt from a bookstore."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "That's right. I just need to see some ID, and you can sign for it."
+        }
+      ],
+      "notice": "**That can't be mine** (95% no) · **That must be it** (95% yes) · **My keys might still be inside** (50%). Clear details — colour, size, marks, contents — are what prove it's yours.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Lost and found",
+      "situation": "You left your bag on the subway in New York yesterday. You go to the lost property office.",
+      "you": "A worried passenger who needs to prove the bag is yours.",
+      "goals": [
+        "Explain when and where you think you lost it.",
+        "Describe the bag and what's inside it in detail.",
+        "Identify your bag among similar ones — and get it back."
+      ],
+      "moves": [
+        "I think I left it on…",
+        "It's a… with…",
+        "That can't be mine because…",
+        "That must be it!",
+        "It might be…"
+      ],
+      "swap": "You're the clerk. Your teacher has lost something — ask lots of questions.",
+      "secret": {
+        "them": "A careful clerk at the lost property office who needs proof before handing anything over.",
+        "twists": [
+          "Show her two very similar bags; she must explain which one is hers — and why the other one can't be.",
+          "Ask for ID — but she left her passport at the hotel. She should find an alternative (a photo of the passport, another ID, coming back later)."
+        ],
+        "check": [
+          "Uses *must / might / can't* to reason about the items.",
+          "Describes the bag precisely (colour, material, size, marks, contents).",
+          "Solves the ID problem calmly."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A mystery story (130–150 words)",
+      "body": "Write a short mystery story in which someone finds clues and makes deductions. End with: \"…and then I realized who it was.\"",
+      "model": "When I got home on Friday night, something was different. The lights were on, but I was sure I had turned them off. There was music in the kitchen and it smelled of chocolate. \"It can't be a burglar,\" I thought. \"Burglars don't bake.\" On the table there was a cake with candles, and a card with my name. The handwriting looked familiar. It couldn't be my mom — she was in Cancún. It might be my sister, but she didn't have a key. Then I saw a pair of muddy sneakers by the door. They were huge. They must belong to someone tall… someone who always forgets to clean his shoes… and then I realized who it was."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- The opposite of *must* (deduction) is *can't*, not *mustn't*.\n- She looks tired (adjective) / She looks like her mom (noun).\n- That sounds good! — the natural way to agree with a plan.\n- *must* is also used for obligation: the context tells you which meaning it is.\n- *seem* = appear to be: You seem happy today."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "modals of deduction must might can't present",
+          "note": "Deductions in the present, with examples."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "lateral thinking puzzles in English",
+          "note": "Puzzles to solve together."
+        },
+        {
+          "kind": "movie",
+          "title": "Zootopia (2016)",
+          "note": "A rabbit police officer and a fox solve a mystery: clues, suspects and deductions."
+        },
+        {
+          "kind": "movie",
+          "title": "Enola Holmes (2020)",
+          "note": "Sherlock's sister solves her own case: British English and lots of deduction."
+        },
+        {
+          "kind": "series",
+          "title": "Only Murders in the Building (S1)",
+          "note": "Three neighbours investigate a crime while recording a podcast. Comedy and mystery (challenge: English subtitles)."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write your mystery story.",
+        "Watch Zootopia or Enola Holmes and note down 5 deductions the characters make.",
+        "Bring 2 riddles to the next class.",
+        "Friends + this week's 6 Minute English."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she makes deductions about the present (It must be… It can't be… It might be…) and describes impressions with look, sound, seem (+ adjective or + like).\n\n**Watch before class (for you)**\nYouTube: \"modals of deduction must might can't how to teach ESL\" — The certainty scale.\n\n**Before Saturday**\n- ☐ Find 5 photos of celebrities as children for the warm-up.\n- ☐ Prepare 6 mysterious sounds (search YouTube for \"guess the sound\").\n- ☐ Prepare 2 riddles of your own for Session B.\n- ☐ In person: a bag with 5 objects she can touch but not see (What's in the bag?).\n\n**1 · The grammar, for you**\nDeduction modals express how sure the speaker is, based on evidence:\n- must → 95 % yes\n- might / may / could → 50 %\n- can't → 95 % no\n\nThe Spanish bridge is perfect:\n- \"Debe de estar cansada\" = She must be tired.\n- \"No puede ser Ana\" = That can't be Ana.\n- \"A lo mejor está en el gym\" = She might be at the gym.\n\nThe trap: the opposite of deductive *must* is *can't*, not *mustn't*. *Mustn't* means \"it's prohibited.\"\n\nFor actions in progress: modal + be + -ing: He must be sleeping.\n\nNo *to* after modals: She must be, not She must to be.\n\nLook / sound / seem: Spanish \"parece\" covers both patterns, but English splits them:\n- adjective: She looks tired.\n- like + noun: She looks like her mother.\n\nThink of *like* as \"como\": \"se parece a su mamá\" = looks like her mom.\n\n**👂 WHY IT \"SOUNDS WRONG\"**\n- It mustn't be true ✗ → It can't be true: mustn't is a prohibition.\n- She must to be ✗ → She must be.\n- She looks like tired ✗ → She looks tired: with an adjective, no like.\n- It sounds like good ✗ → It sounds good or It sounds like a good idea.\n\n**2 · How to teach it (Session A, \"Modals of deduction\" block, 25 min)**\n1. **Baby photos (from the warm-up).** Who could it be? It must be… It can't be… Model a few deductions before she tries.\n2. **Board: the certainty scale.**\n\n   **ON THE BOARD**\n   - ✅ 95 % She must be tired. (debe de estar)\n   - 🤔 50 % She might / may / could be at the gym. (a lo mejor)\n   - ❌ 95 % That can't be Ana. (no puede ser)\n   - ⚠️ mustn't = prohibited → never for deductions\n   - In progress: He must be sleeping.\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | She must be tired: do I know for sure? | No, but I'm almost sure (evidence) |\n   | He might be at the gym: how sure am I? | 50 % |\n   | \"No puede ser cierto\" | It can't be true |\n   | She looks like ___: tired or her mother? | Her mother (like + noun) |\n\n3. **Situations (5 min).** You describe a situation (Her eyes are red and she's holding a tissue); she deduces (She must be sad / She might have a cold).\n4. **Ex. 1–2 and 4.** Next block: mysterious sounds with It sounds like…\n\n**3 · Session B: what matters**\nThe mystery reading: read it in parts and stop before the ending, so she can deduce what happened. Don't give the answer until she commits to a theory!\nReal life Lost and found: use two real bags or jackets. It can't be mine: mine is bigger.\n\n**4 · If she asks…**\n- **Is *may* the same as *might*?** For deductions, almost the same. May is a little more formal.\n- **Can I say *It couldn't be*?** Yes. It's the same as can't be, a bit softer.\n- **How do I make deductions about the past?** It must have been…: that's B2, Unit 5. Tell her it's coming!\n- **It looks like + a sentence?** In informal speech, yes, and it's very common: It looks like it's going to rain.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Photos of celebrities as children: Who could it be? It must be… It can't be…"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the restaurant review."
+          },
+          {
+            "min": 25,
+            "activity": "Modals of deduction (0:20–0:45)",
+            "notes": "The certainty scale. Ex. 1–2 and 4."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Look / sound / seem (0:55–1:15)",
+            "notes": "Ex. 3. Mysterious sounds from YouTube: It sounds like…"
+          },
+          {
+            "min": 30,
+            "activity": "Appearance + mystery (1:15–1:45)",
+            "notes": "Ex. 5. Guess who: describe a person in a group photo; she deduces who it is."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's in the bag? (in person) or mysterious sounds (online)."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:10–0:35)",
+            "notes": "The mystery of the empty house: read it in parts and let her deduce before the ending. Ex. 6."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:35–0:45)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Speaking (0:45–1:15)",
+            "notes": "Photo detectives (10 min) + riddles (her 2 and 2 of yours, 15 min) + conversation about mysteries (5 min)."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:15–1:30)",
+            "notes": "Dialogue + role-play Lost and found with your twists. Use two real bags or jackets as props!"
+          },
+          {
+            "min": 15,
+            "activity": "Listening (1:30–1:45)",
+            "notes": "A scene from Zootopia or Enola Holmes in which they solve a clue."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the mystery story."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- It mustn't be true → It can't be true.\n- She must to be → She must be.\n- She looks like tired → She looks tired.\n- It sounds like good → It sounds good.\n\n**Classic riddles (with answers)**\n- A man lives on the 10th floor. Every morning he takes the elevator down. In the evening he takes it to the 7th floor and walks up, unless it's raining. Why? → He's short: he can only reach the button for the 7th floor… or the 10th if he has an umbrella.\n- A woman shoots her husband, holds him under water for five minutes and hangs him. Later they go out to dinner. How? → She's a photographer: she takes his picture, develops it and hangs it up to dry.\n- What has keys but can't open locks? → A piano.\n\n**Online version**\nFor What's in the bag?, make noises with objects in front of the microphone and let her guess from the sound.",
+    "keysText": "Exercise 1: 1 must · 2 can't · 3 might · 4 must · 5 can't · 6 might · 7 must · 8 can't\nExercise 2: 1. She must be sad / She might have a cold. · 2. They can't be at home / They must be out. · 3. He must be going to work / a meeting. · 4. He must be hungry.\nExercise 3: 1 look · 2 sounds · 3 looks like · 4 sounds like · 5 looks · 6 sounds\nExercise 4: 1. He must be at home. · 2. She might / may / could be in a meeting. · 3. That can't be true. · 4. They might be sleeping.\nExercise 5: 1c · 2a · 3e · 4b · 5d\nExercise 6: 1. It must be Lupita, her sister: she wears lipstick, her name is on the calendar and the cat is calm. · 2. Because the cat is calm. · 3. To Puebla, to visit her sister (by bus). · 4. To the bus station. · 5. Probably not. She took her suitcase and her toothbrush, so she must be traveling with her sister."
+  }
+}

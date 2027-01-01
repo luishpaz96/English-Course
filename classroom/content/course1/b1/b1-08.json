@@ -1,0 +1,764 @@
+{
+  "id": "b1-08",
+  "course": "course1",
+  "level": "B1",
+  "number": 8,
+  "title": "She told me that…",
+  "subtitle": "Reported speech: telling people what others said",
+  "language": "Reported speech (statements, questions, orders and requests) · say vs tell · backshift and time words",
+  "vocabulary": "Communication verbs · gossip and rumours · social media",
+  "realLife": "Can I take a message? · Taking a message",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Report what someone said.",
+    "Report questions, orders and requests.",
+    "Use say and tell correctly.",
+    "Talk about news, gossip and social media."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Communication verbs",
+      "items": [
+        {
+          "term": "say (said)",
+          "gloss": "decir",
+          "example": ""
+        },
+        {
+          "term": "whisper / shout",
+          "gloss": "susurrar / gritar",
+          "example": ""
+        },
+        {
+          "term": "tell (told)",
+          "gloss": "decir a alguien, contar",
+          "example": ""
+        },
+        {
+          "term": "complain",
+          "gloss": "quejarse",
+          "example": ""
+        },
+        {
+          "term": "ask",
+          "gloss": "preguntar, pedir",
+          "example": ""
+        },
+        {
+          "term": "promise",
+          "gloss": "prometer",
+          "example": ""
+        },
+        {
+          "term": "answer / reply",
+          "gloss": "contestar",
+          "example": ""
+        },
+        {
+          "term": "tell the truth / a lie",
+          "gloss": "decir la verdad / mentir",
+          "example": ""
+        },
+        {
+          "term": "explain",
+          "gloss": "explicar",
+          "example": ""
+        },
+        {
+          "term": "tell a joke / a story",
+          "gloss": "contar un chiste / una historia",
+          "example": ""
+        },
+        {
+          "term": "mention",
+          "gloss": "mencionar",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Gossip and social media",
+      "items": [
+        {
+          "term": "gossip",
+          "gloss": "chisme / chismear",
+          "example": ""
+        },
+        {
+          "term": "share / like / comment",
+          "gloss": "compartir / dar like / comentar",
+          "example": ""
+        },
+        {
+          "term": "rumor",
+          "gloss": "rumor",
+          "example": ""
+        },
+        {
+          "term": "follow / unfollow / block",
+          "gloss": "seguir / dejar de seguir / bloquear",
+          "example": ""
+        },
+        {
+          "term": "spread a rumor",
+          "gloss": "correr un rumor",
+          "example": ""
+        },
+        {
+          "term": "DM (direct message)",
+          "gloss": "mensaje directo",
+          "example": ""
+        },
+        {
+          "term": "go viral",
+          "gloss": "volverse viral",
+          "example": ""
+        },
+        {
+          "term": "post",
+          "gloss": "publicación, publicar",
+          "example": ""
+        },
+        {
+          "term": "fake news",
+          "gloss": "noticias falsas",
+          "example": ""
+        },
+        {
+          "term": "keep in touch",
+          "gloss": "mantenerse en contacto",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Reported speech: statements",
+      "body": "When you report what someone said, the verb usually moves back one tense:\n\n| What they said | What you report |\n|---|---|\n| \"I'm tired.\" | She said (that) she was tired. |\n| \"I work here.\" | He said he worked there. |\n| \"I'm working.\" | She said she was working. |\n| \"I went / I've been to Paris.\" | He said he had gone / had been to Paris. |\n| \"I'll call you.\" | She said she would call me. |\n| \"I can help.\" | He said he could help. |\n\nPronouns and time/place words change too: now → then · today → that day · tomorrow → the next day · yesterday → the day before · here → there · this → that.\n\nIf it's still true, the change is optional: She said she lives in Monterrey. (she still lives there)"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Say vs tell, questions and orders",
+      "body": "- **say** (something): She said (that) she was tired.\n- **tell** + person: She told me (that) she was tired. — never *said me!*\n- **Questions:** no *do* and no inversion. \"Where do you live?\" → He asked me where I lived.\n- **Yes/no questions** → *if / whether*: \"Are you married?\" → She asked if I was married.\n- **Orders and requests:** tell / ask + person + (not) to: \"Close the door.\" → He told me to close the door. · \"Please don't be late.\" → She asked me not to be late."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Said and told",
+      "body": "*said* rhymes with *red* (not \"sayd\"!). *told* rhymes with *old*. In a fast story, *he said* ≈ \"hee-sed\" and *she told me* ≈ \"she-toldme\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Report the statements. Start with She said (that)…",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "\"I'm very tired.\"",
+          "answers": [
+            "She said that she was very tired.",
+            "She said she was very tired."
+          ],
+          "options": [],
+          "model": "She said (that) she was very tired."
+        },
+        {
+          "n": 2,
+          "prompt": "\"I work at a bank.\"",
+          "answers": [
+            "She said that she worked at a bank.",
+            "She said she worked at a bank."
+          ],
+          "options": [],
+          "model": "She said (that) she worked at a bank."
+        },
+        {
+          "n": 3,
+          "prompt": "\"I'm watching a movie.\"",
+          "answers": [
+            "She said that she was watching a movie.",
+            "She said she was watching a movie."
+          ],
+          "options": [],
+          "model": "She said (that) she was watching a movie."
+        },
+        {
+          "n": 4,
+          "prompt": "\"I've lost my keys.\"",
+          "answers": [
+            "She said that she had lost her keys.",
+            "She said she had lost her keys."
+          ],
+          "options": [],
+          "model": "She said (that) she had lost her keys."
+        },
+        {
+          "n": 5,
+          "prompt": "\"I'll call you tomorrow.\"",
+          "answers": [
+            "She said that she would call me the next day.",
+            "She said she would call me the next day."
+          ],
+          "options": [],
+          "model": "She said (that) she would call me the next day."
+        },
+        {
+          "n": 6,
+          "prompt": "\"I can't come to the party.\"",
+          "answers": [
+            "She said that she couldn't come to the party.",
+            "She said she couldn't come to the party."
+          ],
+          "options": [],
+          "model": "She said (that) she couldn't come to the party."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Complete with said or told.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "He ___ me that he was leaving.",
+          "answers": [
+            "told"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "She ___ that the movie was boring.",
+          "answers": [
+            "said"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "They ___ us the news yesterday.",
+          "answers": [
+            "told"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "What did you ___ to her?",
+          "answers": [
+            "say"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "My mom always ___ me the truth.",
+          "answers": [
+            "told"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "He ___ \"good morning\" and left.",
+          "answers": [
+            "said"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Report the questions.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "\"Where do you live?\" he asked me.",
+          "answers": [
+            "He asked me where I lived."
+          ],
+          "options": [],
+          "model": "He asked me where I lived."
+        },
+        {
+          "n": 2,
+          "prompt": "\"Are you married?\" she asked me.",
+          "answers": [
+            "She asked me if I was married."
+          ],
+          "options": [],
+          "model": "She asked me if I was married."
+        },
+        {
+          "n": 3,
+          "prompt": "\"What time does the store open?\" I asked.",
+          "answers": [
+            "I asked what time the store opened."
+          ],
+          "options": [],
+          "model": "I asked what time the store opened."
+        },
+        {
+          "n": 4,
+          "prompt": "\"Have you ever been to Peru?\" they asked us.",
+          "answers": [
+            "They asked us if we had ever been to Peru."
+          ],
+          "options": [],
+          "model": "They asked us if we had ever been to Peru."
+        },
+        {
+          "n": 5,
+          "prompt": "\"Can you help me?\" she asked him.",
+          "answers": [
+            "She asked him if he could help her."
+          ],
+          "options": [],
+          "model": "She asked him if he could help her."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Report the orders and requests.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "\"Close the door.\" (my boss)",
+          "answers": [
+            "My boss told me to close the door."
+          ],
+          "options": [],
+          "model": "My boss told me to close the door."
+        },
+        {
+          "n": 2,
+          "prompt": "\"Please don't be late.\" (my friend)",
+          "answers": [
+            "My friend asked me not to be late."
+          ],
+          "options": [],
+          "model": "My friend asked me not to be late."
+        },
+        {
+          "n": 3,
+          "prompt": "\"Turn off your phones.\" (the teacher)",
+          "answers": [
+            "The teacher told us to turn off our phones."
+          ],
+          "options": [],
+          "model": "The teacher told us to turn off our phones."
+        },
+        {
+          "n": 4,
+          "prompt": "\"Can you call me later?\" (Ana)",
+          "answers": [
+            "Ana asked me to call her later."
+          ],
+          "options": [],
+          "model": "Ana asked me to call her later."
+        },
+        {
+          "n": 5,
+          "prompt": "\"Don't tell anyone.\" (my sister)",
+          "answers": [
+            "My sister told me not to tell anyone."
+          ],
+          "options": [],
+          "model": "My sister told me not to tell anyone."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete the time and place words.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "\"I'll see you tomorrow.\" → He said he would see me ___.",
+          "answers": [
+            "the next day"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "\"I was sick yesterday.\" → She said she had been sick ___.",
+          "answers": [
+            "the day before"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "\"I live here.\" → He said he lived ___.",
+          "answers": [
+            "there"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "\"I'm busy today.\" → She said she was busy ___.",
+          "answers": [
+            "that day"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The rumor",
+      "body": "On Monday morning, Laura saw her boss, Mrs. Ortega, coming out of a jewelry store. Later, at the coffee machine, she told Pablo what she had seen. \"I'm sure she's buying a ring,\" she said. \"Maybe she's getting married!\"\n\nPablo told Ana that Laura had seen the boss buying an engagement ring. Ana asked him who the lucky man was, but he said he didn't know. That afternoon, Ana sent a message to the office group chat. She wrote that Mrs. Ortega was getting married and asked everyone to keep it a secret. Of course, nobody did.\n\nBy Wednesday, the whole office was talking about the wedding. Someone said it would be in Cancún. Someone else said the boss was going to quit and move to Spain with her new husband. The receptionist even told a client that the office would close for a week.\n\nOn Friday, Mrs. Ortega asked everyone to come to the meeting room. People were nervous. \"I've heard some interesting things this week,\" she said with a smile. \"Some of you think I'm getting married. I'm sorry to disappoint you: I went to the jewelry store to buy a gift for my mother's 70th birthday.\" Everybody laughed, and Laura turned red.\n\nThen Mrs. Ortega added: \"And next time you want to know something about me… just ask me.\"",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What did Laura see on Monday?",
+            "answers": [
+              "Her boss coming out of a jewelry store."
+            ],
+            "options": [],
+            "model": "Her boss coming out of a jewelry store."
+          },
+          {
+            "n": 2,
+            "prompt": "What did Laura tell Pablo?",
+            "answers": [
+              "She said she was sure the boss was buying a ring and that maybe she was getting married."
+            ],
+            "options": [],
+            "model": "She said she was sure the boss was buying a ring and that maybe she was getting married."
+          },
+          {
+            "n": 3,
+            "prompt": "What did Ana ask Pablo?",
+            "answers": [
+              "She asked him who the lucky man was."
+            ],
+            "options": [],
+            "model": "She asked him who the lucky man was."
+          },
+          {
+            "n": 4,
+            "prompt": "What did the receptionist tell a client?",
+            "answers": [
+              "She told a client that the office would close for a week."
+            ],
+            "options": [],
+            "model": "She told a client that the office would close for a week."
+          },
+          {
+            "n": 5,
+            "prompt": "Why had Mrs. Ortega gone to the jewelry store?",
+            "answers": [
+              "To buy a gift for her mother's 70th birthday."
+            ],
+            "options": [],
+            "model": "To buy a gift for her mother's 70th birthday."
+          },
+          {
+            "n": 6,
+            "prompt": "What did Mrs. Ortega tell them to do next time?",
+            "answers": [
+              "She told them to ask her."
+            ],
+            "options": [],
+            "model": "She told them to ask her."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Gossip and news (Session B)",
+      "body": "- Interview and report: ask your teacher 6 questions. Then record yourself (audio or video) reporting his answers: He told me that… He said… I asked him if…\n- Telephone game: your teacher whispers a long message in your ear; you report it with He told me that… What changed?\n- Do you believe what you read on social media? Have you ever shared something that turned out to be fake? How can you spot fake news?\n- What's the best piece of advice someone has ever given you? Who told you?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Can I take a message?",
+      "setting": "Valeria answers her colleague Tom's phone at the office. Later, she tells him about the call.",
+      "lines": [
+        {
+          "speaker": "Valeria",
+          "text": "Tom Baker's phone, Valeria speaking."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Oh, hi. Is Tom there? It's Karen Wong from Northside Printing."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'm afraid he's in a meeting. Can I take a message?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Yes, please. Tell him the brochures will be ready on Friday, not Thursday. And could he call me back today?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Sure. Can I take your number?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "It's 416 555 0187."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Let me read that back: 416 555 0187. I'll make sure he gets the message."
+        },
+        {
+          "note": "An hour later…"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Any calls while I was out?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, Karen Wong from Northside Printing called. She said the brochures would be ready on Friday, not Thursday."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Oh no. Did she say why?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No, she didn't. But she asked you to call her back today. I left her number on your desk."
+        }
+      ],
+      "notice": "**She said (that) the brochures would be ready…** — *will* becomes *would*. **She asked you to call her back** — requests use *ask + person + to*. *Can I take a message?* and *Let me read that back* are essential on the phone.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Taking a message",
+      "situation": "You're house-sitting for a friend in Chicago. The phone rings and someone wants to speak to your friend. Later, you call your friend to pass on the message.",
+      "you": "A helpful friend who answers the phone and passes on messages accurately.",
+      "goals": [
+        "Take the message: who called, what they said and what they want.",
+        "Check the spelling of the name and the number.",
+        "Report the message to your friend later, using reported speech."
+      ],
+      "moves": [
+        "I'm afraid he isn't here right now.",
+        "Can I take a message?",
+        "Could you spell that, please?",
+        "Let me read that back.",
+        "He said that…",
+        "He asked you to…"
+      ],
+      "swap": "You're the caller with a complicated message. Your teacher takes it.",
+      "secret": {
+        "them": "First, the caller: a plumber called Mike Ostrowski who needs to change an appointment. Then, the friend (on the phone, later).",
+        "twists": [
+          "As the caller, speak fast and give a long surname and a phone number with an extension. She should ask you to slow down and spell it.",
+          "As the friend, ask follow-up questions: \"Did he say why? What time exactly? Did he ask me to do anything?\""
+        ],
+        "check": [
+          "Takes the message accurately (name, number, reason, request).",
+          "Uses reported speech correctly: *He said (that)…, He asked you to…, He wanted to know if…*",
+          "Checks the details instead of guessing."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A conversation with your landlord (120–150 words)",
+      "body": "Yesterday you talked to the owner of your apartment. Write an email to a friend telling her about the conversation in reported speech: what he said, what you asked him, what he asked you to do and what he promised.",
+      "model": "Hi Paty! You won't believe the conversation I had with my landlord yesterday. He called and said he needed to talk to me about the rent. First he told me that the rent would go up 20 % next month! I asked him why it was so expensive, and he said that all the apartments in the area had become more expensive. Then I told him that the kitchen sink had been broken for two months. He said he didn't know about it. He promised he would send someone to fix it that week. Finally, he asked me not to tell the other neighbors about the new price yet. What do you think I should do? Love, Vale"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- said + (that) · told + person: She told me… ✓ — She said me… ✗\n- Reported questions have no do and no inversion: He asked where I lived ✓ — He asked where did I live ✗\n- Orders: tell / ask someone (not) to… She told me not to worry.\n- tell a lie / a joke / the truth (not say a lie).\n- Say hello to your mom for me! — the natural way to send greetings."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "reported speech English grammar intermediate",
+          "note": "Statements, questions and orders in reported speech."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "say vs tell English grammar",
+          "note": "The difference, once and for all."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "TED-Ed how to choose your news",
+          "note": "How to spot fake news (TED-Ed, with subtitles)."
+        },
+        {
+          "kind": "series",
+          "title": "Emily in Paris (S1)",
+          "note": "A woman from Chicago works in social media in Paris: posts, followers, likes and lots of gossip."
+        },
+        {
+          "kind": "movie",
+          "title": "Mean Girls (2004)",
+          "note": "Rumours, gossip and a book full of secrets at a US high school."
+        },
+        {
+          "kind": "song",
+          "title": "Someone Like You — Adele",
+          "note": "She sings about what she heard about her ex. Practise retelling it in reported speech."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the email about the conversation with your landlord.",
+        "Record the audio reporting your interview with your teacher (if you didn't finish it in class).",
+        "Watch an episode of Emily in Paris and report 5 things the characters said.",
+        "Friends + this week's 6 Minute English."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she reports what other people said (statements, questions, orders and requests), uses say / tell correctly, and changes tenses and time words.\n\n**Watch before class (for you)**\nYouTube: \"reported speech how to teach ESL\" — Simple ways to practise the tense changes.\n\n**Before Saturday**\n- ☐ Write 10 sentences in different tenses that you'll \"say\" to her, so she can report them.\n- ☐ Prepare 8 absurd orders for the game: Touch your nose! Don't laugh! Sing a song!\n- ☐ Have the TED-Ed video on fake news ready.\n- ☐ Prepare 2 long, funny sentences for the telephone game.\n\n**1 · The grammar, for you**\nBackshift. When you report later, the verb usually moves one step back in time, because the words were said in the past:\n- present → past\n- past / present perfect → past perfect\n- will → would\n- can → could\n\nGood news: Spanish does the same: \"Me dijo que estaba cansada.\" The changes will feel natural to her.\n\n**Optional backshift:** if it's still true, you can keep the tense: She said she lives in Monterrey. Changing it is never wrong.\n\nTime and place words change from the reporter's point of view: tomorrow → the next day · here → there · this → that.\n\n**Say or tell?**\n- tell needs a person: She told me that…\n- say doesn't: She said that…\n\n*Said me* ✗ is the classic error.\n\nReported questions use statement word order, with no do / did: \"Where do you live?\" → He asked me where I lived. For yes/no questions, use *if* or *whether*.\n\n**Orders and requests:** tell / ask + person + (not) to + verb: He told me to close the door. She asked me not to be late.\n\n**👂 Why it \"sounds wrong\"**\n- She said me that… ✗ → She told me that… or She said that…\n- He told that… ✗ → He said that… or He told me that…\n- He asked me where did I live ✗ → He asked me where I lived.\n- She told me don't go ✗ → She told me not to go.\n\n**2 · How to teach it (Session A, \"Statements\" block, 25 min)**\n1. **Say 3 things to her:** I'm tired. I work too much. I'll cook tonight. Then ask: \"What did I say?\" Elicit *You said you were tired…*\n2. **Board: two columns.**\n\n   **ON THE BOARD**\n   - \"I'm tired.\" → He said (that) he was tired.\n   - \"I'll cook.\" → He said he would cook.\n   - \"I've been to Paris.\" → He said he had been to Paris.\n   - say + (that)… · tell + PERSON + (that)…\n   - ❓ \"Where do you live?\" → He asked me where I lived.\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | She said she was tired: was she tired when she said it? | Yes |\n   | ¿He told that…? | No: He told me that… (tell needs a person) |\n   | He asked where I lived: is that sentence a question? | No, it's a statement: normal order |\n   | She told me not to go: could I go? | No (she asked me not to) |\n\n3. **Ex. 1–2 and 5.**\n4. **Next block: the orders game.** You give absurd orders (Touch your nose!); she does them and reports them (You told me to touch my nose!).\n\n**3 · Session B: what matters**\nThe telephone game: reporting in a chain is perfect practice.\nReal life Taking a message: sit back to back. She takes the message and then reports it to you (Karen called. She said she…). That's reported speech in real life.\n\n**4 · If she asks…**\n- **Do I always have to change the tense?** No. If it's still true or very recent, you can keep it: She said she likes pizza. Changing it is never wrong.\n- **Say to me or tell me?** Tell me is much more common. Say to me exists (What did he say to you?).\n- **If or whether?** The same in reported questions. Whether is a little more formal.\n- **Why no did in He asked where I lived?** Because it isn't a question anymore. It's a statement about a question, so it uses normal order.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Tell me about a conversation you had this week. What did they say?"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over How it's made."
+          },
+          {
+            "min": 25,
+            "activity": "Statements (0:20–0:45)",
+            "notes": "The table of tense changes. You say sentences and she reports them. Ex. 1–2 and 5."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Questions and orders (0:55–1:20)",
+            "notes": "Ex. 3–4. Game: you give her absurd orders (Touch your nose!) and she reports them (You told me to touch my nose)."
+          },
+          {
+            "min": 25,
+            "activity": "Vocabulary (1:20–1:45)",
+            "notes": "Communication and social media. How do you use social media? Who do you follow?"
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "The telephone game (see Speaking)."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:10–0:35)",
+            "notes": "The rumor + Ex. 6. Have you ever been the victim of a rumour?"
+          },
+          {
+            "min": 15,
+            "activity": "Listening (0:35–0:50)",
+            "notes": "TED-Ed on fake news: 5 tips for spotting it."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Speaking (1:00–1:30)",
+            "notes": "Interview and report (15 min) + discussion about social media and fake news (15 min)."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play Taking a message (back to back, like a real call), with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the landlord email; she finishes it at home."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- She said me that… → She told me that… / She said that…\n- He told that… → He said that… / He told me that…\n- He asked me where did I live → He asked me where I lived.\n- She told me don't go → She told me not to go.\n- Forgetting to change the tense: not a big deal if the information is still true.\n\n**Interview and report**\nMake the recording a video, as if she were a journalist: Today I interviewed Daniel. He told me that… It's something you'll both love watching in a few years.\n\n**Online version**\nThe telephone game works by \"whispering\" very quietly, or by sending a voice message she can only listen to once. The phone message role-play works perfectly with the cameras off.",
+    "keysText": "Exercise 1: 1. She said (that) she was very tired. · 2. She said (that) she worked at a bank. · 3. She said (that) she was watching a movie. · 4. She said (that) she had lost her keys. · 5. She said (that) she would call me the next day. · 6. She said (that) she couldn't come to the party.\nExercise 2: 1 told · 2 said · 3 told · 4 say · 5 told · 6 said\nExercise 3: 1. He asked me where I lived. · 2. She asked me if I was married. · 3. I asked what time the store opened. · 4. They asked us if we had ever been to Peru. · 5. She asked him if he could help her.\nExercise 4: 1. My boss told me to close the door. · 2. My friend asked me not to be late. · 3. The teacher told us to turn off our phones. · 4. Ana asked me to call her later. · 5. My sister told me not to tell anyone.\nExercise 5: 1 the next day · 2 the day before · 3 there · 4 that day\nExercise 6: 1. Her boss coming out of a jewelry store. · 2. She said she was sure the boss was buying a ring and that maybe she was getting married. · 3. She asked him who the lucky man was. · 4. She told a client that the office would close for a week. · 5. To buy a gift for her mother's 70th birthday. · 6. She told them to ask her."
+  }
+}

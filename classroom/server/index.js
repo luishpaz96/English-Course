@@ -10,7 +10,7 @@ import { WebSocketServer } from 'ws';
 import { loadConfig, PACKAGED } from './config.js';
 import { loadCertificate } from './certs.js';
 import { loadHostKey } from './hostkey.js';
-import { lanAddresses } from './net.js';
+import { addressBook } from './net.js';
 import { ContentStore } from './content.js';
 import { Storage } from './storage.js';
 import { Hub } from './ws.js';
@@ -49,13 +49,17 @@ function openBrowser(url) {
 }
 
 export async function startServer(config = loadConfig()) {
-  const ips = lanAddresses();
+  const addresses = addressBook(config.dataDir, config.interfaces);
+  const ips = addresses.ips();
   const hostKey = loadHostKey(config.dataDir);
   const content = new ContentStore(config.contentDir);
   const storage = new Storage(config.dataDir);
   const ports = {};
-  const urlsFor = (code) => (ips.length ? ips : ['localhost']).map((ip) => `https://${ip}:${ports.https}/?code=${code}`);
-  const hub = new Hub({ content, storage, hostKey, urlsFor });
+  const urlsFor = (code) => {
+    const now = addresses.ips(); // the chosen address first
+    return (now.length ? now : ['localhost']).map((ip) => `https://${ip}:${ports.https}/?code=${code}`);
+  };
+  const hub = new Hub({ content, storage, hostKey, urlsFor, addresses, log: config.log });
 
   const app = express();
   app.disable('x-powered-by');
@@ -159,7 +163,9 @@ export async function main() {
     return stop('Files are missing. Extract the whole .zip first (right-click → “Extract all”), then open the app from the extracted folder.');
   }
   try {
-    const server = await startServer(config);
+    // The window stays quiet during a class: the banner, who joins and leaves, and errors.
+    const log = (line) => console.log(`  ${new Date().toTimeString().slice(0, 5)}  ${line}`);
+    const server = await startServer({ ...config, log });
     console.log(banner(server, config));
     if (!config.noOpen) openBrowser(server.hostUrl);
     for (const signal of ['SIGINT', 'SIGTERM', 'SIGHUP']) process.once(signal, () => server.close().then(() => process.exit(0)));

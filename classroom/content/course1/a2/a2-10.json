@@ -1,0 +1,735 @@
+{
+  "id": "a2-10",
+  "course": "course1",
+  "level": "A2",
+  "number": 10,
+  "title": "The person who…",
+  "subtitle": "Describir personas y cosas con más detalle",
+  "language": "Oraciones de relativo (who, which, that, where, whose) · pronombres posesivos (mine, yours…)",
+  "vocabulary": "Personalidad · adjetivos -ed / -ing",
+  "realLife": "I need something that… · At the electronics store",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Describir la personalidad con más precisión.",
+    "Definir personas, cosas y lugares con who, which, that, where.",
+    "Usar mine, yours, his, hers, ours, theirs.",
+    "Distinguir bored / boring, interested / interesting."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Personalidad · Personality",
+      "items": [
+        {
+          "term": "outgoing",
+          "gloss": "sociable, extrovertido/a",
+          "example": ""
+        },
+        {
+          "term": "easygoing",
+          "gloss": "relajado/a, buena onda",
+          "example": ""
+        },
+        {
+          "term": "shy",
+          "gloss": "tímido/a",
+          "example": ""
+        },
+        {
+          "term": "moody",
+          "gloss": "de humor cambiante",
+          "example": ""
+        },
+        {
+          "term": "generous / selfish",
+          "gloss": "generoso/a / egoísta",
+          "example": ""
+        },
+        {
+          "term": "stubborn",
+          "gloss": "terco/a",
+          "example": ""
+        },
+        {
+          "term": "honest",
+          "gloss": "honesto/a",
+          "example": ""
+        },
+        {
+          "term": "organized / messy",
+          "gloss": "organizado/a / desordenado/a",
+          "example": ""
+        },
+        {
+          "term": "hard-working / lazy",
+          "gloss": "trabajador/a / flojo/a",
+          "example": ""
+        },
+        {
+          "term": "jealous",
+          "gloss": "celoso/a",
+          "example": ""
+        },
+        {
+          "term": "patient / impatient",
+          "gloss": "paciente / impaciente",
+          "example": ""
+        },
+        {
+          "term": "sensitive",
+          "gloss": "sensible (¡no sensato!)",
+          "example": ""
+        },
+        {
+          "term": "reliable",
+          "gloss": "confiable",
+          "example": ""
+        },
+        {
+          "term": "mean",
+          "gloss": "mala onda, grosero/a; tacaño/a",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Adjetivos -ED / -ING",
+      "items": [
+        {
+          "term": "bored / boring",
+          "gloss": "aburrido/a (te sientes) / aburrido/a (causa aburrimiento)",
+          "example": ""
+        },
+        {
+          "term": "interested / interesting",
+          "gloss": "interesado/a / interesante",
+          "example": ""
+        },
+        {
+          "term": "tired / tiring",
+          "gloss": "cansado/a / cansado (que cansa)",
+          "example": ""
+        },
+        {
+          "term": "excited / exciting",
+          "gloss": "emocionado/a / emocionante",
+          "example": ""
+        },
+        {
+          "term": "surprised / surprising",
+          "gloss": "sorprendido/a / sorprendente",
+          "example": ""
+        },
+        {
+          "term": "annoyed / annoying",
+          "gloss": "molesto/a / molesto (que molesta)",
+          "example": ""
+        },
+        {
+          "term": "relaxed / relaxing",
+          "gloss": "relajado/a / relajante",
+          "example": ""
+        },
+        {
+          "term": "confused / confusing",
+          "gloss": "confundido/a / confuso",
+          "example": ""
+        },
+        {
+          "term": "embarrassed / embarrassing",
+          "gloss": "apenado/a / vergonzoso",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Oraciones de relativo",
+      "body": "| Pronombre | Para | Ejemplo |\n|---|---|---|\n| who | personas | A nurse is a person who takes care of sick people. |\n| which | cosas y animales | This is the phone which I bought online. |\n| that | personas o cosas (muy común al hablar) | She's the girl that sings in the band. |\n| where | lugares | That's the restaurant where we had our first date. |\n| whose | posesión (cuyo/a) | He's the guy whose car was stolen. |\n\n- Si el pronombre es el objeto, se puede quitar: The phone (that) I bought.\n- No repitas el sujeto: The man who lives next door ✓ — The man who he lives next door ✗"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Pronombres posesivos",
+      "body": "| Adjetivo + sustantivo | Pronombre (solo) |\n|---|---|\n| my phone | mine |\n| your phone | yours |\n| his phone | his |\n| her phone | hers |\n| our house | ours |\n| their house | theirs |\n\n- Is this your phone? — No, it isn't mine. It's hers.\n- Whose is this? — It's Ana's. (¿De quién es?)\n- -ED = cómo te sientes · -ING = lo que causa el sentimiento: I'm bored because the movie is boring."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Adjetivos terminados en -ED",
+      "body": "- bored = \"bord\" · tired = \"táierd\" · relaxed = \"riláksd\".\n- interested = \"íntrestid\" · excited = \"eksáirid\" (llevan \"id\" porque terminan en t)."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with who, which or where.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "A chef is a person ___ cooks in a restaurant.",
+          "answers": [
+            "who"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "A fridge is a machine ___ keeps food cold.",
+          "answers": [
+            "which"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "A library is a place ___ you can borrow books.",
+          "answers": [
+            "where"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "A dentist is a doctor ___ takes care of your teeth.",
+          "answers": [
+            "who"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "This is the café ___ I first met Daniel.",
+          "answers": [
+            "where"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I lost the ring ___ my grandma gave me.",
+          "answers": [
+            "which",
+            "that"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "Do you know the girl ___ lives upstairs?",
+          "answers": [
+            "who"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "That's the hotel ___ we stayed on our honeymoon.",
+          "answers": [
+            "where"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Join the sentences. · Une las frases.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "This is my friend. She lives in Canada.",
+          "answers": [
+            "This is my friend who lives in Canada."
+          ],
+          "options": [],
+          "model": "This is my friend who lives in Canada."
+        },
+        {
+          "n": 2,
+          "prompt": "That's the restaurant. We had our first date there.",
+          "answers": [
+            "That's the restaurant where we had our first date."
+          ],
+          "options": [],
+          "model": "That's the restaurant where we had our first date."
+        },
+        {
+          "n": 3,
+          "prompt": "I have a cat. It sleeps all day.",
+          "answers": [
+            "I have a cat which sleeps all day.",
+            "I have a cat that sleeps all day."
+          ],
+          "options": [],
+          "model": "I have a cat which / that sleeps all day."
+        },
+        {
+          "n": 4,
+          "prompt": "He's the man. His car was stolen.",
+          "answers": [
+            "He's the man whose car was stolen."
+          ],
+          "options": [],
+          "model": "He's the man whose car was stolen."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Choose the correct adjective. · Elige.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The movie was so ___ that I fell asleep.",
+          "answers": [
+            "boring"
+          ],
+          "options": [
+            "bored",
+            "boring"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I'm ___ in learning Italian.",
+          "answers": [
+            "interested"
+          ],
+          "options": [
+            "interested",
+            "interesting"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "After the marathon I was very ___.",
+          "answers": [
+            "tired"
+          ],
+          "options": [
+            "tired",
+            "tiring"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "The trip to Japan was ___!",
+          "answers": [
+            "exciting"
+          ],
+          "options": [
+            "excited",
+            "exciting"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "I was so ___ when I fell in front of everyone.",
+          "answers": [
+            "embarrassed"
+          ],
+          "options": [
+            "embarrassed",
+            "embarrassing"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "His jokes are really ___.",
+          "answers": [
+            "annoying"
+          ],
+          "options": [
+            "annoyed",
+            "annoying"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with a possessive pronoun.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "This isn't my coffee. ___ is the one with milk.",
+          "answers": [
+            "Mine"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Is this your jacket? — No, it's not ___.",
+          "answers": [
+            "mine"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Ana and Luis have a big house, but ___ is bigger. (= nuestra casa)",
+          "answers": [
+            "ours"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "That's not his car. ___ is red.",
+          "answers": [
+            "His"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "These keys are Sofía's. They're ___.",
+          "answers": [
+            "hers"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Our kids are 5 and 7. How old are ___? (= tus hijos)",
+          "answers": [
+            "yours"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Write definitions. · Escribe definiciones con who, which o where.",
+      "kind": "open",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a dentist",
+          "answers": [],
+          "options": [],
+          "model": "A dentist is a person who takes care of your teeth."
+        },
+        {
+          "n": 2,
+          "prompt": "a kitchen",
+          "answers": [],
+          "options": [],
+          "model": "A kitchen is a place where you cook."
+        },
+        {
+          "n": 3,
+          "prompt": "a dictionary",
+          "answers": [],
+          "options": [],
+          "model": "A dictionary is a book which explains the meaning of words."
+        },
+        {
+          "n": 4,
+          "prompt": "a best friend",
+          "answers": [],
+          "options": [],
+          "model": "A best friend is a person who knows you very well and always helps you."
+        }
+      ],
+      "grading": "teacher"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The perfect partner?",
+      "body": "What do people look for in a partner? We asked 500 people in Mexico. Most people want someone who is honest and funny. \"I want a person who makes me laugh every day,\" said Carla, 31. Others want a partner who likes the same things: \"My boyfriend is someone who loves hiking, like me. We spend every weekend in the mountains,\" said Iván, 27. Being hard-working and generous were also popular answers. And the least popular quality? Being jealous. 80 % of people said a jealous partner is the most annoying thing in a relationship. Is there a perfect partner? Maybe not… but there's a perfect partner for you!",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "How many people answered the survey?",
+            "answers": [
+              "500."
+            ],
+            "options": [],
+            "model": "500."
+          },
+          {
+            "n": 2,
+            "prompt": "What do most people want in a partner?",
+            "answers": [
+              "Someone who is honest and funny."
+            ],
+            "options": [],
+            "model": "Someone who is honest and funny."
+          },
+          {
+            "n": 3,
+            "prompt": "What kind of person does Carla want?",
+            "answers": [
+              "A person who makes her laugh every day."
+            ],
+            "options": [],
+            "model": "A person who makes her laugh every day."
+          },
+          {
+            "n": 4,
+            "prompt": "What does Iván's boyfriend love?",
+            "answers": [
+              "Hiking."
+            ],
+            "options": [],
+            "model": "Hiking."
+          },
+          {
+            "n": 5,
+            "prompt": "What's the most annoying thing in a relationship for 80 % of people?",
+            "answers": [
+              "A jealous partner."
+            ],
+            "options": [],
+            "model": "A jealous partner."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · People and things",
+      "body": "- Describe la personalidad de tu mejor amiga, de tu jefe y de tu pareja (¡con cariño!).\n- Juego de definiciones (tipo Taboo): describe una palabra con who, which, where sin decirla; el otro adivina.\n- What's the most boring / exciting / embarrassing thing you've ever done?\n- Whose is this? Mezclen objetos de los dos y pregunten de quién es cada uno."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I need something that…",
+      "setting": "Valeria está en una tienda de electrónica en Houston. Necesita unos audífonos para el gimnasio.",
+      "lines": [
+        {
+          "speaker": "Clerk",
+          "text": "Hi! Are you looking for anything in particular?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes. I need headphones that don't fall out when I run."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "OK. These are the ones that most runners buy. They're waterproof."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Do they have a microphone? I want something that I can use for calls too."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes, they do. And this is the case that charges them."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "How long does the battery last?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "About eight hours."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. Can I return them if they're not comfortable?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Sure, within 30 days, with the receipt."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Perfect, I'll take them."
+        }
+      ],
+      "notice": "**I need something that…** · **the ones that most runners buy** · **the case that charges them** · Si no sabes cómo se llama algo, descríbelo: *a thing that… / something which…*",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "I need something that…",
+      "situation": "Estás en una tienda de electrónica en Toronto, pero no sabes cómo se llaman en inglés las cosas que necesitas: un adaptador de enchufe, una funda para tu celular y un cargador portátil.",
+      "you": "Una clienta que describe lo que necesita sin saber la palabra exacta.",
+      "goals": [
+        "Describe cada cosa con *something that… / a thing which…*",
+        "Pregunta por las características y el precio.",
+        "Elige y paga."
+      ],
+      "moves": [
+        "I need something that…",
+        "It's a thing which…",
+        "I'm looking for the one that…",
+        "Which one is…?",
+        "Is this the one that…?"
+      ],
+      "swap": "Ahora tú eres la vendedora; tu profesor describe las cosas.",
+      "secret": {
+        "them": "Vendedor/a que al principio entiende poco y hace preguntas: *Do you mean…?*",
+        "twists": [
+          "Trae primero la cosa equivocada (un cable en vez de un adaptador). Ella debe explicarlo otra vez con otras palabras: *No, I mean the thing that…*"
+        ],
+        "check": [
+          "Usa bien *who / which / that / where*.",
+          "Reformula cuando no la entienden.",
+          "No repite el sujeto (*a thing that charges…*, no *that it charges…*)."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A person who is important to me (80–100 palabras)",
+      "body": "Describe a una persona importante en tu vida: quién es, cómo es (físico y personalidad), qué hace y por qué es especial. Usa who, which, where y adjetivos de personalidad.",
+      "model": "My grandma Lupe is the person who taught me to cook. She's 80, but she's the most energetic person I know. She's very generous: she always gives food to everybody who visits her house. She's also a little stubborn — she never lets anyone help in the kitchen! Her house, where we spent every Christmas, is full of plants and old photos. She's the person who makes me feel at home. I'm so lucky to have her."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- who para personas, which para cosas, that para ambos.\n- No repitas el sujeto: the man who lives ✓ — the man who he lives ✗\n- I'm bored (me aburro) ≠ I'm boring (¡soy aburrida!).\n- sensitive = sensible · sensible = sensato. ¡Falso amigo!\n- mine, yours… van solos: It's mine ✓ — It's mine phone ✗"
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "relative clauses who which that where English",
+          "note": "Oraciones de relativo paso a paso."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "ed and ing adjectives bored boring",
+          "note": "La diferencia entre -ed e -ing."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "personality adjectives English vocabulary",
+          "note": "Adjetivos de personalidad con ejemplos."
+        },
+        {
+          "kind": "song",
+          "title": "The Man Who Can't Be Moved — The Script",
+          "note": "¡Una oración de relativo en el título! La historia de alguien que espera en el mismo lugar."
+        },
+        {
+          "kind": "movie",
+          "title": "Inside Out 2 (2024)",
+          "note": "Llegan emociones nuevas: perfecta para anxious, embarrassed, bored… Con subtítulos en inglés."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe sobre una persona importante para ti.",
+        "Prepara 10 tarjetas de Taboo con definiciones usando who, which, where.",
+        "Ve una película de la lista con subtítulos en inglés.",
+        "Repaso de vocabulario."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella describe personas, cosas y lugares con más detalle (the woman who…, the place where…), usa mine, yours, hers… y no vuelve a decir I'm boring cuando está aburrida.\n\n**Mira antes de la clase (para ti):** YouTube: “relative clauses who which where how to teach ESL”. Juegos de definiciones (It's a person who…).\n\n**Antes del sábado**\n- Prepara 12 tarjetas para el Taboo de definiciones: 4 personas (a nurse, a pilot…), 4 cosas, 4 lugares.\n- Junta objetos de los dos mezclados para el Whose is this? del warm-up.\n- Piensa en 3 personas que los dos conozcan para describirlas.\n\n**1 · La gramática, para ti**\nLos pronombres relativos unen dos frases. El pronombre reemplaza al sustantivo:\n- I have a friend. She lives in Canada. → I have a friend who lives in Canada.\n\nPor eso no se repite el sujeto: who she lives ✗.\n\nEl español usa \"que\" para todo; el inglés elige:\n- who → personas\n- which → cosas y animales\n- that → personas o cosas (muy común al hablar)\n- where → lugares\n- whose → posesión (cuyo)\n\nSe puede quitar cuando después viene otro sujeto: the phone (that) I bought ✓. Si no hay otro sujeto, no se quita: the man (who) lives here ✗.\n\n**Pronombres posesivos:** mine, yours, his, hers, ours, theirs reemplazan \"posesivo + sustantivo\".\n- Van sin artículo: It's mine. En español decimos \"es el mío\", por eso sale the mine ✗.\n- \"¿De quién es?\" = Whose is this?\n\n**-ED / -ING:**\n- -ed = cómo te sientes: I'm bored, I'm interested.\n- -ing = lo que causa el sentimiento: The movie is boring.\n- I'm boring significa \"soy aburrida\". Otros pares: tired / tiring, excited / exciting, embarrassed / embarrassing.\n- Ojo: embarrassed = apenada, no embarazada.\n- Falso amigo: sensible = sensato; \"sensible\" en español es sensitive.\n\n**Por qué \"suena raro\"**\n- The woman which… ✗ → who.\n- The man who he lives… ✗: who ya ocupa el lugar de he.\n- I'm boring (para decir que está aburrida) ✗ → I'm bored.\n- It's the mine ✗ → It's mine.\n- He's very sensible (para decir sensible) → sensitive.\n\n**2 · Cómo enseñarla, paso a paso (bloques \"-ed / -ing\", 25 min, y \"Relativos\", 25 min)**\n1. **-ed / -ing con un dibujo.** Dibuja una persona bostezando frente a una tele. Flecha de la tele a la persona: The movie is boring → she's bored. \"Lo que causa: -ing. Lo que sientes: -ed.\"\n2. **Relativos: dos frases → una.**\n\n   **EN EL PIZARRÓN**\n   - I have a friend. She lives in Canada. → I have a friend who lives in Canada. (persona)\n   - This is the phone which / that I bought. (cosa)\n   - That's the restaurant where we met. (lugar)\n   - He's the guy whose car was stolen. (de quién)\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - The phone which I bought: ¿which es persona o cosa? → Cosa\n   - The restaurant where we met: ¿por qué where? → Porque es un lugar\n   - The guy whose car was stolen: ¿de quién era el carro? → Del chico\n   - I'm boring o I'm bored después de una película mala? → I'm bored\n\n3. **Taboo de definiciones (8 min).** Ella define sin decir la palabra: It's a person who flies planes. It's a place where you buy medicine. Tú adivinas; luego al revés.\n4. **Ej. 1, 2 y 5.**\n\n**3 · Pronunciación**\n- bored = \"bord\" (sin sílaba extra).\n- interested, excited sí llevan \"id\" al final, porque terminan en t.\n\n**4 · Si te pregunta…**\n- **— ¿That o which?** Al hablar, that sirve para casi todo, personas y cosas. Which es un poco más formal.\n- **— ¿Whose y who's son lo mismo?** Suenan igual, pero whose = de quién / cuyo y who's = who is.\n- **— ¿Por qué no se dice Of who is this?** Porque el inglés tiene una palabra solo para \"de quién\": Whose is this?\n- **— ¿Bored o boring para una persona?** She's bored = está aburrida (ahora). She's boring = es aburrida (siempre). ¡Cuidado con cuál usas!",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Whose is this? con objetos mezclados de los dos."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa su reseña y su presupuesto."
+          },
+          {
+            "min": 25,
+            "activity": "Personalidad + -ed/-ing (0:20–0:45)",
+            "notes": "Describan a 3 personas que ambos conocen. Ej. 3–4."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Relativos (0:55–1:20)",
+            "notes": "Juego de definiciones tipo Taboo. Ej. 1, 2 y 5."
+          },
+          {
+            "min": 25,
+            "activity": "Real life + lectura (1:20–1:45)",
+            "notes": "Diálogo I need something that… y role-play en la tienda de electrónica, con tu giro (12 min). Lectura The perfect partner? + Ej. 6 y What do you look for in a partner?"
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Writing. Tarea."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- the woman which → the woman who.\n- the man who he lives → the man who lives.\n- I'm boring (queriendo decir aburrida) → I'm bored.\n- He's very sensible (queriendo decir sensible) → He's very sensitive.\n\n**Taboo casero**\nEscribe 15 palabras en papelitos (a dentist, an airport, a fridge, a nurse, a library…). Ella saca una y la define sin decirla: It's a place where… Tú adivinas. Luego cambien. Cronometren 1 minuto por turno.\n\n**Versión en línea**\nManda las palabras por mensaje privado una a una o usa una ruleta de palabras en línea.",
+    "keysText": "Ejercicio 1: 1 who · 2 which · 3 where · 4 who · 5 where · 6 which · 7 who · 8 where\nEjercicio 2: 1. This is my friend who lives in Canada. · 2. That's the restaurant where we had our first date. · 3. I have a cat which / that sleeps all day. · 4. He's the man whose car was stolen.\nEjercicio 3: 1 boring · 2 interested · 3 tired · 4 exciting · 5 embarrassed · 6 annoying\nEjercicio 4: 1 Mine · 2 mine · 3 ours · 4 His · 5 hers · 6 yours\nEjercicio 5: 1. A dentist is a person who takes care of your teeth. · 2. A kitchen is a place where you cook. · 3. A dictionary is a book which explains the meaning of words. · 4. A best friend is a person who knows you very well and always helps you.\nEjercicio 6: 1. 500. · 2. Someone who is honest and funny. · 3. A person who makes her laugh every day. · 4. Hiking. · 5. A jealous partner."
+  }
+}

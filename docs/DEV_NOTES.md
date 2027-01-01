@@ -75,3 +75,7 @@ so rerun it after editing content or `voices.json`. The server picks the files u
 ## Recorded audio: how numbers are read
 
 `tools/tts/make_audio.py` rewrites prices, phone and reference numbers, times, room/platform/flight/bus numbers, years and titles into words before synthesis (`speakable()`). If a line is still read wrongly, add `"say": "..."` to that dialogue line: the voice reads it as written, and students still see `text`. Only sections whose spoken text changes are recorded again.
+
+## Network
+
+`server/net.js` ranks LAN addresses; the teacher's pick is stored in `data/settings.json`. The certificate in `data/certs` is remade when the set of addresses changes. Teacher-only WebSocket messages are listed in `MESSAGES` (server/ws.js).

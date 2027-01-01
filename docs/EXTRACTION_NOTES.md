@@ -28,7 +28,9 @@ Drop page footers ("Saturday English · …", page numbers) and running headers.
    - When a key line is cut short with `…`, complete it from the book prompt and include every
      variant (e.g. "He suggested trying…", "He suggested that we try…", "He suggested we try…").
    - Several gaps in one item → join with ` | ` in order.
-3. **Multiple-choice cloze / choice.** Put the option texts without their letter ("A order" → "order")
+3. **Multiple-choice cloze / choice.** A `choice` item has exactly one gap: when a sentence has two
+   choices, either use kind `gap` with the options in brackets after the sentence and answers joined
+   with ` | `, or give combined options ("work … am working"). Put the option texts without their letter ("A order" → "order")
    in `options`; `answers` holds the option text.
 4. **Paragraphs.** Keep paragraph breaks in readings, models and long bodies as `\n\n`.
    Re-join words hyphenated at a line break. Remove layout spacing.
@@ -77,3 +79,32 @@ Sources: `book1__u-<id>.txt` (student page) + `guia__t-<id>.txt` (teacher page).
    for the teacher, "Por qué suena raro", step-by-step teaching, board, check questions…) →
    `teacher.prep` as complete, well-structured markdown; lesson plan → `teacher.plans`; the rest →
    `teacher.notes`. The teacher's media list duplicates the student's: skip it.
+
+## Tests (exam files)
+
+Sources: Course 1 `exams1__e-<level>-p.txt` (progress test, after unit 6) and `-f.txt` (final test) with keys
+in `guia__k-<level>-p/f.txt`; Advanced `advtests__e-c1-p/f.txt`, `advtests__e-c2-p/f.txt` with keys in
+`advguide__k-c1-p/f.txt`, `advguide__k-c2-p/f.txt`. The first page of each book (`exams1__ex-instructions.txt`,
+`advtests__ex-instructions.txt`) gives the timing of each test.
+
+Output: `classroom/content/exams/<level>-progress.json` and `<level>-final.json`, shape as in
+`docs/CONTENT_SCHEMA.md` §4: `id` ("a1-progress"), `course`, `level`, `title` in English ("A1 Progress Test",
+"A1 Final Test"), `covers` ("Units 1–6" / "Units 1–12", Advanced: the units printed), `time` (from the
+instructions page), `instructions` (the test's own intro, as printed), `parts` with `title` and `points` exactly
+as printed (Course 1: Vocabulary 15 · Grammar 25 · Reading 15 · Listening 15 · Writing 15 · Speaking 15;
+Advanced: Use of English 20 · Reading 20 · Listening 15 · Mediation 10 · Writing 20 · Speaking 15), and
+`teacher.notes`.
+
+1. Every exercise is an exercise object inside its part's `sections`, keyed from the key file, same rules as
+   the units (gaps placed from the key, match, truefalse, choice, cloze with `[[n]]`, open with `model`).
+   Give each exercise a `points` value when the paper prints one ("3 puntos c/u" → 3 per item).
+2. Reading texts go in a `reading` section (body) before their questions inside the Reading part.
+3. Listening: the key file's script goes in the part's `script`, one speaker turn per line as
+   `Name: text` (use the names the script reveals, e.g. "Sofía:"; otherwise keep "A:" / "B:"). Leave out
+   stage directions and instructions to the teacher ("Lee el diálogo dos veces…") — put those in
+   `teacher.notes`. Numbers may stay as digits (the audio tool reads them correctly).
+4. Writing and Mediation → `writing` sections: the task (and for Mediation the Spanish source text as a
+   markdown blockquote) in `body`, the key's model answer in `model`. Marking criteria → `teacher.notes`.
+5. Speaking → a `speaking` section with the student's tasks; the examiner's script, questions and marking
+   criteria → `teacher.notes` (markdown, complete).
+6. Run the checker on every file.

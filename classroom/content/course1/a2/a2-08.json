@@ -1,0 +1,770 @@
+{
+  "id": "a2-08",
+  "course": "course1",
+  "level": "A2",
+  "number": 8,
+  "title": "You should see a doctor",
+  "subtitle": "Salud, consejos y obligaciones",
+  "language": "should / shouldn't · must / mustn't · have to / don't have to · had to",
+  "vocabulary": "El cuerpo · síntomas y enfermedades · en el doctor y la farmacia",
+  "realLife": "At the pharmacy",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Decir qué te duele y cómo te sientes.",
+    "Dar y pedir consejos con should.",
+    "Hablar de reglas y obligaciones con must y have to.",
+    "Distinguir mustn't (prohibido) de don't have to (no es necesario)."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "El cuerpo · The body",
+      "items": [
+        {
+          "term": "head / face",
+          "gloss": "cabeza / cara",
+          "example": ""
+        },
+        {
+          "term": "finger / toe",
+          "gloss": "dedo de la mano / del pie",
+          "example": ""
+        },
+        {
+          "term": "eye / ear / nose",
+          "gloss": "ojo / oreja, oído / nariz",
+          "example": ""
+        },
+        {
+          "term": "back / chest",
+          "gloss": "espalda / pecho",
+          "example": ""
+        },
+        {
+          "term": "mouth / tooth (teeth)",
+          "gloss": "boca / diente(s)",
+          "example": ""
+        },
+        {
+          "term": "stomach",
+          "gloss": "estómago",
+          "example": ""
+        },
+        {
+          "term": "throat / neck",
+          "gloss": "garganta / cuello",
+          "example": ""
+        },
+        {
+          "term": "leg / knee / foot (feet)",
+          "gloss": "pierna / rodilla / pie(s)",
+          "example": ""
+        },
+        {
+          "term": "shoulder / arm / hand",
+          "gloss": "hombro / brazo / mano",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Síntomas · Symptoms",
+      "items": [
+        {
+          "term": "I have a headache.",
+          "gloss": "Me duele la cabeza.",
+          "example": ""
+        },
+        {
+          "term": "a fever / a cough",
+          "gloss": "fiebre / tos",
+          "example": ""
+        },
+        {
+          "term": "a stomachache / a toothache / a backache",
+          "gloss": "dolor de estómago / de muelas / de espalda",
+          "example": ""
+        },
+        {
+          "term": "a sore throat",
+          "gloss": "dolor de garganta",
+          "example": ""
+        },
+        {
+          "term": "a cold / the flu",
+          "gloss": "un resfriado / la influenza",
+          "example": ""
+        },
+        {
+          "term": "My … hurts.",
+          "gloss": "Me duele el/la…",
+          "example": ""
+        },
+        {
+          "term": "I feel sick / dizzy / tired.",
+          "gloss": "Me siento mal / mareado/a / cansado/a.",
+          "example": ""
+        },
+        {
+          "term": "I'm allergic to…",
+          "gloss": "Soy alérgico/a a…",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "En el doctor y la farmacia · At the doctor's",
+      "items": [
+        {
+          "term": "make an appointment",
+          "gloss": "hacer una cita",
+          "example": ""
+        },
+        {
+          "term": "take medicine / pills",
+          "gloss": "tomar medicina / pastillas",
+          "example": ""
+        },
+        {
+          "term": "a prescription",
+          "gloss": "una receta médica",
+          "example": ""
+        },
+        {
+          "term": "rest / stay in bed",
+          "gloss": "descansar / quedarse en cama",
+          "example": ""
+        },
+        {
+          "term": "drink plenty of water",
+          "gloss": "tomar mucha agua",
+          "example": ""
+        },
+        {
+          "term": "get better",
+          "gloss": "mejorarse",
+          "example": ""
+        },
+        {
+          "term": "It's not serious.",
+          "gloss": "No es grave.",
+          "example": ""
+        },
+        {
+          "term": "Get well soon!",
+          "gloss": "¡Que te mejores!",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "SHOULD / SHOULDN'T (consejos)",
+      "body": "You should rest. You shouldn't go to work.\n\nShould I call a doctor? — Yes, you should. / No, you shouldn't.\n\n**Para pedir y dar consejos:** What should I do? — I think you should… / Maybe you should… / I don't think you should…\n\n**Sin to:** You should go ✓ — You should to go ✗"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "MUST, HAVE TO, MUSTN'T, DON'T HAVE TO",
+      "body": "| Forma | Significa | Ejemplo |\n|---|---|---|\n| must | obligación fuerte (reglas escritas o algo que tú sientes necesario) | You must wear a seatbelt. I must call my mom! |\n| have to / has to | obligación (reglas externas); lo más común al hablar | I have to work on Saturdays. She has to take pills. |\n| mustn't | prohibido | You mustn't smoke here. |\n| don't have to | no es necesario (pero puedes) | You don't have to come. It's optional. |\n\n- Pasado de las dos: had to → I had to go to the hospital. (nunca musted)\n- Preguntas: Do you have to wear a uniform? Does she have to work tomorrow?"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "SHOULD y HAVE TO",
+      "body": "- should = \"shud\" (la l no suena), igual que could y would.\n- have to = \"jáfta\" y has to = \"jásta\". Así lo dicen los nativos."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Match the problem with the advice. · Une.",
+      "kind": "match",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I have a headache.",
+          "answers": [
+            "You should take an aspirin and rest."
+          ],
+          "options": [
+            "You should see a dentist.",
+            "You should take a break and do some exercise.",
+            "You should take an aspirin and rest.",
+            "You should drink hot tea with honey.",
+            "You shouldn't drink coffee in the afternoon."
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I can't sleep at night.",
+          "answers": [
+            "You shouldn't drink coffee in the afternoon."
+          ],
+          "options": [
+            "You should see a dentist.",
+            "You should take a break and do some exercise.",
+            "You should take an aspirin and rest.",
+            "You should drink hot tea with honey.",
+            "You shouldn't drink coffee in the afternoon."
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I have a toothache.",
+          "answers": [
+            "You should see a dentist."
+          ],
+          "options": [
+            "You should see a dentist.",
+            "You should take a break and do some exercise.",
+            "You should take an aspirin and rest.",
+            "You should drink hot tea with honey.",
+            "You shouldn't drink coffee in the afternoon."
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "I'm always stressed at work.",
+          "answers": [
+            "You should take a break and do some exercise."
+          ],
+          "options": [
+            "You should see a dentist.",
+            "You should take a break and do some exercise.",
+            "You should take an aspirin and rest.",
+            "You should drink hot tea with honey.",
+            "You shouldn't drink coffee in the afternoon."
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "I have a sore throat.",
+          "answers": [
+            "You should drink hot tea with honey."
+          ],
+          "options": [
+            "You should see a dentist.",
+            "You should take a break and do some exercise.",
+            "You should take an aspirin and rest.",
+            "You should drink hot tea with honey.",
+            "You shouldn't drink coffee in the afternoon."
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Complete with should or shouldn't.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "You have a fever. You ___ stay in bed.",
+          "answers": [
+            "should"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "You ___ eat so much sugar. It's bad for your teeth.",
+          "answers": [
+            "shouldn't"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "It's late. We ___ go home.",
+          "answers": [
+            "should"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "He's very tired. He ___ drive.",
+          "answers": [
+            "shouldn't"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "You ___ drink plenty of water when you have the flu.",
+          "answers": [
+            "should"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "You ___ take medicine without a prescription.",
+          "answers": [
+            "shouldn't"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with have to / has to / don't have to / doesn't have to.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Nurses ___ work at night sometimes.",
+          "answers": [
+            "have to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "It's Saturday! I ___ get up early.",
+          "answers": [
+            "don't have to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "My sister ___ wear a uniform at work.",
+          "answers": [
+            "has to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "You ___ pay. The museum is free on Sundays.",
+          "answers": [
+            "don't have to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "He ___ take these pills twice a day.",
+          "answers": [
+            "has to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "She works from home, so she ___ drive to an office.",
+          "answers": [
+            "doesn't have to"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with mustn't or don't have to.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "You ___ use your phone while you're driving. It's dangerous.",
+          "answers": [
+            "mustn't"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "You ___ bring anything to the party. We have everything.",
+          "answers": [
+            "don't have to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Passengers ___ smoke on the plane.",
+          "answers": [
+            "mustn't"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "We ___ hurry. The movie starts at 9.",
+          "answers": [
+            "don't have to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "You ___ tell anyone. It's a secret!",
+          "answers": [
+            "mustn't"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I ___ cook tonight. We're going out for dinner.",
+          "answers": [
+            "don't have to"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Give advice. · Da un consejo con should o shouldn't.",
+      "kind": "open",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "My friend is always tired.",
+          "answers": [],
+          "options": [],
+          "model": "She should sleep more / She shouldn't stay up so late."
+        },
+        {
+          "n": 2,
+          "prompt": "My brother wants to learn English fast.",
+          "answers": [],
+          "options": [],
+          "model": "He should watch series in English every day."
+        },
+        {
+          "n": 3,
+          "prompt": "I spend too much money on clothes.",
+          "answers": [],
+          "options": [],
+          "model": "You should make a budget / You shouldn't go shopping so often."
+        },
+        {
+          "n": 4,
+          "prompt": "My dad has a backache.",
+          "answers": [],
+          "options": [],
+          "model": "He should see a doctor / He shouldn't carry heavy things."
+        }
+      ],
+      "grading": "teacher"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "At the doctor's",
+      "body": "Doctor: Good morning. What's the problem?\n\nPatient: I feel terrible. I have a sore throat and a fever, and I can't sleep because of my cough.\n\nDoctor: How long have you had these symptoms?\n\nPatient: For three days.\n\nDoctor: Let me check… Open your mouth, please. OK, it's not serious. You have the flu. You should stay in bed for two or three days and drink plenty of water. You have to take these pills twice a day, after meals.\n\nPatient: Do I have to stop working?\n\nDoctor: Yes. You shouldn't go to work this week, and you mustn't drink alcohol with this medicine. You don't have to come back, only if you feel worse.\n\nPatient: Thank you, doctor.\n\nDoctor: You're welcome. Get well soon!",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What are the patient's symptoms?",
+            "answers": [
+              "A sore throat, a fever and a cough."
+            ],
+            "options": [],
+            "model": "A sore throat, a fever and a cough."
+          },
+          {
+            "n": 2,
+            "prompt": "How long has the patient had them?",
+            "answers": [
+              "For three days."
+            ],
+            "options": [],
+            "model": "For three days."
+          },
+          {
+            "n": 3,
+            "prompt": "What's the problem?",
+            "answers": [
+              "The flu."
+            ],
+            "options": [],
+            "model": "The flu."
+          },
+          {
+            "n": 4,
+            "prompt": "How often does the patient have to take the pills?",
+            "answers": [
+              "Twice a day, after meals."
+            ],
+            "options": [],
+            "model": "Twice a day, after meals."
+          },
+          {
+            "n": 5,
+            "prompt": "What mustn't the patient do?",
+            "answers": [
+              "Drink alcohol with the medicine."
+            ],
+            "options": [],
+            "model": "Drink alcohol with the medicine."
+          },
+          {
+            "n": 6,
+            "prompt": "Does the patient have to come back?",
+            "answers": [
+              "No, only if they feel worse."
+            ],
+            "options": [],
+            "model": "No, only if they feel worse."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Health and rules",
+      "body": "- Role-play: doctor y paciente. Tu profesor te da una tarjeta con síntomas; tú explicas qué te pasa y él te aconseja. Luego cambien.\n- Consultorio Dear Teacher: escribe 3 problemas (reales o inventados) y tu profesor da consejos. Luego al revés.\n- What do you have to do at work? What don't you have to do? What are the rules in your house?\n- What should people do to be healthy? What shouldn't they do?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "At the pharmacy",
+      "setting": "Valeria está en Seattle y tiene gripa. Va a una farmacia a pedir algo.",
+      "lines": [
+        {
+          "speaker": "Pharmacist",
+          "text": "Hi, how can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi. I have a sore throat and a bad cough."
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "How long have you had it?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Since Monday. And I have a headache too."
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "Do you have a fever?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No, I don't think so."
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "OK. You should take these tablets every six hours, and this syrup for the cough."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Do I have to take them with food?"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "Yes, you do. And you shouldn't drive after the syrup. It can make you sleepy."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Got it. Thank you!"
+        }
+      ],
+      "notice": "**I have a sore throat / a cough / a headache** · **How long have you had it?** · **You should… / You shouldn't…** · **Do I have to…?** · **every six hours** (cada seis horas).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the pharmacy",
+      "situation": "Estás de viaje en Boston y te sientes mal (tú eliges: gripa, dolor de estómago o una alergia). Vas a la farmacia.",
+      "you": "Una turista que se siente mal y quiere entender bien las instrucciones.",
+      "goals": [
+        "Explica tus síntomas y desde cuándo los tienes.",
+        "Pide algo para sentirte mejor.",
+        "Pregunta cómo tomar la medicina y qué no debes hacer."
+      ],
+      "moves": [
+        "I have a…",
+        "I feel…",
+        "Since…",
+        "What should I take?",
+        "How often do I have to take it?",
+        "Can I…?",
+        "Should I see a doctor?"
+      ],
+      "swap": "Ahora tú eres la farmacéutica.",
+      "secret": {
+        "them": "Farmacéutico/a profesional que da instrucciones claras con *should / have to / mustn't*.",
+        "twists": [
+          "Dile que esa medicina necesita receta (*You need a prescription for this.*). Ella debe pedir otra opción sin receta o preguntar dónde hay un doctor."
+        ],
+        "check": [
+          "Describe sus síntomas con *I have a…* (¡no *I'm constipated* para la gripa! 😄).",
+          "Pregunta con *Should I…? / Do I have to…?*",
+          "Repite las instrucciones para confirmar."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Reply to a friend (60–80 palabras)",
+      "body": "Tu amigo escribe: \"I want to get in shape, but I hate the gym and I don't have time. What should I do?\"\n\nContéstale con 4 o 5 consejos.",
+      "model": "Hi Leo! I understand: I hate the gym too! I think you should start with something easy, like walking 30 minutes every day. You don't have to go to a gym: you can follow exercise videos on YouTube at home. You should also drink more water and you shouldn't eat so much fast food. And maybe you should find a friend to exercise with. It's more fun! Good luck!"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- \"Me duele…\" = My … hurts / I have a …ache. Nunca Me hurts.\n- should, must, can: sin to. You should go. (pero have to sí lleva to).\n- mustn't = prohibido · don't have to = no es necesario. ¡Son muy distintos!\n- Pasado: had to (nunca musted).\n- Falsos amigos: constipated = estreñido (resfriado = a cold). Recipe = receta de cocina; receta médica = prescription."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "at the doctor English conversation",
+          "note": "Diálogos reales en el consultorio."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "should must have to English grammar",
+          "note": "Consejos, obligaciones y prohibiciones."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "body parts and health problems vocabulary English",
+          "note": "El cuerpo y los síntomas."
+        },
+        {
+          "kind": "song",
+          "title": "Should I Stay or Should I Go — The Clash",
+          "note": "¡El should en el título! Pregúntate lo mismo que el cantante."
+        },
+        {
+          "kind": "series",
+          "title": "Grey's Anatomy (T1)",
+          "note": "Reto: vocabulario médico real. Úsala con subtítulos en inglés y una escena a la vez."
+        },
+        {
+          "kind": "web",
+          "title": "British Council LearnEnglish",
+          "url": null,
+          "note": "Ejercicios gratis de gramática y listening por nivel."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe la respuesta a tu amigo.",
+        "Escribe las reglas de tu casa o tu trabajo (We have to… We don't have to… We mustn't…).",
+        "Ve un video de una consulta médica y anota 5 frases útiles.",
+        "Repaso de vocabulario."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella describe síntomas, da consejos con should, habla de obligaciones con have to / must y distingue mustn't (prohibido) de don't have to (no es necesario).\n\n**Mira antes de la clase (para ti):** YouTube: “mustn't vs don't have to explained ESL”. La diferencia más confusa de la unidad.\n\n**Antes del sábado**\n- Practica la mímica de 6 síntomas: headache, sore throat, cough, fever, backache, stomachache.\n- Haz 2 tarjetas de role-play doctor-paciente (síntomas y datos del paciente).\n- Piensa 3 reglas reales de su trabajo, del gimnasio o de la casa (para have to / don't have to).\n\n**1 · La gramática, para ti**\nShould y must son modales, como can: sin to y sin -s. You should rest. I must go.\n\nHave to NO es modal: se conjuga como verbo normal:\n- she has to\n- Do you have to…?\n- pasado: had to\n\n**Obligación:**\n- Have to = obligación externa (reglas, trabajo). Es lo más común al hablar.\n- Must = reglas escritas o algo que tú sientes importante: I must call my mom!\n- El pasado de las dos es had to. Musted no existe.\n\n**La confusión:**\n- mustn't = prohibido (\"no debes, está prohibido\").\n- don't have to = no es necesario (\"no tienes que, si no quieres\").\n\nEn español \"no tienes que\" a veces se usa para prohibir. En inglés, don't have to nunca prohíbe.\n\n**Salud:**\n- I have a headache / a cold / a fever.\n- My head hurts: en inglés la parte del cuerpo es el sujeto. \"Me duele la cabeza\" no es Me hurts my head.\n- ¡Cuidado! Constipated = estreñida, no resfriada.\n\n**Por qué \"suena raro\"**\n- You should to rest ✗ → You should rest.\n- I musted ✗ → I had to.\n- You don't have to smoke here (para prohibir) ✗ → You mustn't / can't smoke here.\n- Me hurts my head ✗ → My head hurts o I have a headache.\n- I'm constipated (para decir que está resfriada) ✗ → I have a cold 😅\n\n**2 · Cómo enseñarla, paso a paso (bloques \"Síntomas + should\", 25 min, y \"Must / have to\", 20 min)**\n1. **Mímica de síntomas (5 min).** Tú actúas y ella adivina: You have a headache! Después da un consejo: You should take an aspirin. You shouldn't go to work.\n2. **Pizarrón: consejo y obligación.**\n\n   **EN EL PIZARRÓN**\n   - 💡 Consejo: You should rest. You shouldn't go to work.\n   - 📋 Obligación: I have to work on Saturdays. You must wear a seatbelt.\n   - 🚫 Prohibido: You mustn't smoke here.\n   - 🙂 No es necesario: You don't have to come. It's optional.\n   - ⏪ Pasado: I had to go to the hospital.\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - You mustn't smoke here: ¿puedo fumar? → No, está prohibido\n   - You don't have to come: ¿puedo ir si quiero? → Sí, pero no es necesario\n   - I had to work: ¿cuándo? → En el pasado\n   - ¿She have to? → No: she has to\n\n3. **Reglas reales (5 min).** Ella dice reglas de su trabajo o de la casa: At work, I have to wear a uniform. I don't have to work on Sundays. Tú preguntas: Do you have to…?\n4. **Ej. 3–4,** y después el role-play doctor-paciente.\n\n**3 · Pronunciación**\n- should = \"shud\": la l no suena (igual que en could y would).\n- have to = \"jáfta\" · has to = \"jásta\".\n\n**4 · Si te pregunta…**\n- **— ¿Must o have to?** Casi lo mismo. Have to es lo más común al hablar; must aparece en reglas escritas y en cosas que tú sientes importantes.\n- **— ¿Qué es have got to?** Otra forma de have to, muy de conversación: I've got to go (suena \"gára\").\n- **— ¿Sick o ill?** En EE. UU., sick (I'm sick). En Reino Unido se dice ill, y allá I feel sick = tengo náuseas.\n- **— ¿Y ought to?** Es como should, un poco más formal. No hace falta enseñarlo ahora.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Simon says con partes del cuerpo (Simon says: touch your knee!)."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa su lista de pendientes: What have you done? What haven't you done yet?"
+          },
+          {
+            "min": 25,
+            "activity": "Cuerpo, síntomas y should (0:20–0:45)",
+            "notes": "Mímica de síntomas; ella adivina y da un consejo. Ej. 1–2 y 5."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Must / have to (0:55–1:15)",
+            "notes": "Reglas del trabajo, la casa, el gimnasio. Ej. 3–4. Diferencia entre mustn't y don't have to."
+          },
+          {
+            "min": 30,
+            "activity": "Real life + lectura (1:15–1:45)",
+            "notes": "Diálogo At the pharmacy y role-play en la farmacia, con tu giro (12 min). Role-play doctor y paciente con tarjetas (8 min). Lectura del diálogo + Ej. 6. (El consultorio Dear Teacher va de tarea.)"
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Writing. Tarea."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- You should to rest → You should rest.\n- I must to go → I must go. I musted → I had to.\n- Me hurts my head → My head hurts / I have a headache.\n- I'm constipated (queriendo decir resfriada) → I have a cold. 😅\n\n**Tarjetas de síntomas**\nEscribe 6 tarjetas: headache + fever, backache, sore throat + cough, stomachache after tacos, toothache, can't sleep. Ella toma una y actúa de paciente.\n\n**Versión en línea**\nSimon says funciona perfecto por cámara. Las tarjetas pueden ir por mensaje privado.",
+    "keysText": "Ejercicio 1: 1c · 2e · 3a · 4b · 5d\nEjercicio 2: 1 should · 2 shouldn't · 3 should · 4 shouldn't · 5 should · 6 shouldn't\nEjercicio 3: 1 have to · 2 don't have to · 3 has to · 4 don't have to · 5 has to · 6 doesn't have to\nEjercicio 4: 1 mustn't · 2 don't have to · 3 mustn't · 4 don't have to · 5 mustn't · 6 don't have to\nEjercicio 5: 1. She should sleep more / She shouldn't stay up so late. · 2. He should watch series in English every day. · 3. You should make a budget / You shouldn't go shopping so often. · 4. He should see a doctor / He shouldn't carry heavy things.\nEjercicio 6: 1. A sore throat, a fever and a cough. · 2. For three days. · 3. The flu. · 4. Twice a day, after meals. · 5. Drink alcohol with the medicine. · 6. No, only if they feel worse."
+  }
+}

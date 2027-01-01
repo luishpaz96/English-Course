@@ -14,12 +14,21 @@ The teacher runs it on their own computer; students join from a phone, tablet or
 - **Chat**, shared YouTube videos and links.
 - **Online class**: a temporary public link for students who are not on the same Wi-Fi.
 
+## Screenshots
+
+<table>
+<tr><td align="center" width="50%"><img src="docs/screenshots/1-picker.jpg" alt="Choosing a unit" width="420"><br><sub>Choosing a unit</sub></td><td align="center" width="50%"><img src="docs/screenshots/2-teacher.jpg" alt="Teacher view with class prep" width="420"><br><sub>Teacher view with class prep</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/screenshots/3-exercise.jpg" alt="Graded exercise" width="220"><br><sub>Graded exercise</sub></td><td align="center" width="50%"><img src="docs/screenshots/4-captions-audio.jpg" alt="Shared audio and live captions" width="220"><br><sub>Shared audio and live captions</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/screenshots/5-rooms.jpg" alt="Breakout rooms" width="420"><br><sub>Breakout rooms</sub></td><td align="center" width="50%"><img src="docs/screenshots/6-pronunciation.jpg" alt="Pronunciation practice" width="220"><br><sub>Pronunciation practice</sub></td></tr>
+</table>
+
 ## Windows package (no installation)
 
 1. Download `SaturdayEnglish-Windows.zip` and **extract all** of it.
 2. Double-click `Saturday English.exe`. The app is not signed, so Windows SmartScreen may stop it:
    **More info → Run anyway**.
 3. If Windows asks about the firewall, **allow access on private networks**.
+   Keep the laptop plugged in and turn sleep off during class: if it sleeps, everyone is disconnected.
 4. The teacher page opens in your browser (use Chrome or Edge). Keep the black window open during the class.
 
 Your results are saved in the `data` folder next to the program (or in `%APPDATA%\SaturdayEnglish`).

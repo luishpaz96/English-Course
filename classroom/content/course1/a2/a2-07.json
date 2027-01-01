@@ -1,0 +1,716 @@
+{
+  "id": "a2-07",
+  "course": "course1",
+  "level": "A2",
+  "number": 7,
+  "title": "Have you done it yet?",
+  "subtitle": "Cosas recientes, pendientes y noticias",
+  "language": "Presente perfecto con just / already / yet / still · for / since · How long…?",
+  "vocabulary": "Quehaceres de la casa · do / make · noticias y cambios de vida",
+  "realLife": "Nobody has cleaned our room · A problem at the hotel",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Hablar de lo que acabas de hacer y de lo que todavía no haces.",
+    "Usar just, already, yet y still correctamente.",
+    "Decir desde hace cuánto tiempo (for / since).",
+    "Dar y comentar noticias recientes."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Quehaceres · Household chores",
+      "items": [
+        {
+          "term": "do the dishes",
+          "gloss": "lavar los trastes",
+          "example": ""
+        },
+        {
+          "term": "do the laundry",
+          "gloss": "lavar la ropa",
+          "example": ""
+        },
+        {
+          "term": "clean the bathroom",
+          "gloss": "limpiar el baño",
+          "example": ""
+        },
+        {
+          "term": "vacuum",
+          "gloss": "aspirar",
+          "example": ""
+        },
+        {
+          "term": "make the bed",
+          "gloss": "tender la cama",
+          "example": ""
+        },
+        {
+          "term": "take out the trash",
+          "gloss": "sacar la basura",
+          "example": ""
+        },
+        {
+          "term": "feed the dog",
+          "gloss": "darle de comer al perro",
+          "example": ""
+        },
+        {
+          "term": "water the plants",
+          "gloss": "regar las plantas",
+          "example": ""
+        },
+        {
+          "term": "iron",
+          "gloss": "planchar",
+          "example": ""
+        },
+        {
+          "term": "go grocery shopping",
+          "gloss": "ir al súper",
+          "example": ""
+        },
+        {
+          "term": "pay the bills",
+          "gloss": "pagar las cuentas",
+          "example": ""
+        },
+        {
+          "term": "make dinner",
+          "gloss": "hacer la cena",
+          "example": ""
+        },
+        {
+          "term": "make a mess",
+          "gloss": "hacer un desorden",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Noticias y cambios · News and life changes",
+      "items": [
+        {
+          "term": "get a new job",
+          "gloss": "conseguir un nuevo trabajo",
+          "example": ""
+        },
+        {
+          "term": "get a promotion",
+          "gloss": "conseguir un ascenso",
+          "example": ""
+        },
+        {
+          "term": "get engaged",
+          "gloss": "comprometerse",
+          "example": ""
+        },
+        {
+          "term": "pass / fail an exam",
+          "gloss": "aprobar / reprobar un examen",
+          "example": ""
+        },
+        {
+          "term": "graduate",
+          "gloss": "graduarse",
+          "example": ""
+        },
+        {
+          "term": "buy a house",
+          "gloss": "comprar una casa",
+          "example": ""
+        },
+        {
+          "term": "adopt a pet",
+          "gloss": "adoptar una mascota",
+          "example": ""
+        },
+        {
+          "term": "Guess what!",
+          "gloss": "¡Adivina qué!",
+          "example": ""
+        },
+        {
+          "term": "Congratulations!",
+          "gloss": "¡Felicidades!",
+          "example": ""
+        },
+        {
+          "term": "That's great news!",
+          "gloss": "¡Qué buena noticia!",
+          "example": ""
+        },
+        {
+          "term": "Oh no, I'm sorry to hear that.",
+          "gloss": "Ay, lo siento mucho.",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "JUST, ALREADY, YET, STILL",
+      "body": "| Palabra | Significa | Posición | Ejemplo |\n|---|---|---|---|\n| just | acabar de | entre have y el participio | I've just finished. |\n| already | ya (antes de lo esperado) | entre have y el participio | She's already done the dishes. |\n| yet | ¿ya? / todavía no | al final, en preguntas y negativos | Have you paid yet? · I haven't paid yet. |\n| still | todavía | antes de haven't | I still haven't called her. |\n\n**DO o MAKE con los quehaceres:** do the dishes / the laundry / the housework / homework · make the bed / dinner / a mess / a mistake / a decision."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "FOR, SINCE y HOW LONG",
+      "body": "| for + periodo de tiempo | since + momento de inicio |\n|---|---|\n| for three years, for a long time, for two weeks | since 2021, since Monday, since I was a child |\n\nHow long have you lived here? — I've lived here for five years / since 2021.\n\n**¡Ojo con el español!** \"Vivo aquí desde hace 5 años\" = I've lived here for 5 years (nunca I live here since…).\n\n- Tiempo terminado → pasado simple: I moved here three years ago. · I finished it yesterday.\n- Tiempo no terminado → perfecto: I've worked a lot this week. · Have you eaten today?"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "JUST, ALREADY, YET",
+      "body": "- just = \"yast\" (u corta).\n- already = \"olrédi\" (acento en RE).\n- yet = \"iet\", con una \"i\" suave al inicio, no \"llet\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Write sentences with just. · Acaba de pasar.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I / finish / my homework",
+          "answers": [
+            "I've just finished my homework."
+          ],
+          "options": [],
+          "model": "I've just finished my homework."
+        },
+        {
+          "n": 2,
+          "prompt": "She / get / a new job",
+          "answers": [
+            "She's just gotten a new job.",
+            "She's just got a new job."
+          ],
+          "options": [],
+          "model": "She's just gotten a new job."
+        },
+        {
+          "n": 3,
+          "prompt": "They / arrive / at the airport",
+          "answers": [
+            "They've just arrived at the airport."
+          ],
+          "options": [],
+          "model": "They've just arrived at the airport."
+        },
+        {
+          "n": 4,
+          "prompt": "We / have / lunch",
+          "answers": [
+            "We've just had lunch."
+          ],
+          "options": [],
+          "model": "We've just had lunch."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Complete with already or yet.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Have you done your homework ___?",
+          "answers": [
+            "yet"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I've ___ seen this movie. Let's watch something else.",
+          "answers": [
+            "already"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She hasn't called me ___.",
+          "answers": [
+            "yet"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "It's only 10 a.m. and he's ___ had three coffees!",
+          "answers": [
+            "already"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Has the movie started ___?",
+          "answers": [
+            "yet"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Don't tell me the ending! I haven't finished the book ___.",
+          "answers": [
+            "yet"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Look at Daniel's to-do list and write sentences with already or yet.",
+      "text": "✓ do the laundry · ✗ clean the bathroom · ✓ pay the bills · ✗ buy a gift for Vale · ✓ book the restaurant",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "do the laundry ✓",
+          "answers": [
+            "He's already done the laundry."
+          ],
+          "options": [],
+          "model": "He's already done the laundry."
+        },
+        {
+          "n": 2,
+          "prompt": "clean the bathroom ✗",
+          "answers": [
+            "He hasn't cleaned the bathroom yet."
+          ],
+          "options": [],
+          "model": "He hasn't cleaned the bathroom yet."
+        },
+        {
+          "n": 3,
+          "prompt": "pay the bills ✓",
+          "answers": [
+            "He's already paid the bills."
+          ],
+          "options": [],
+          "model": "He's already paid the bills."
+        },
+        {
+          "n": 4,
+          "prompt": "buy a gift for Vale ✗",
+          "answers": [
+            "He hasn't bought a gift for Vale yet."
+          ],
+          "options": [],
+          "model": "He hasn't bought a gift for Vale yet."
+        },
+        {
+          "n": 5,
+          "prompt": "book the restaurant ✓",
+          "answers": [
+            "He's already booked the restaurant."
+          ],
+          "options": [],
+          "model": "He's already booked the restaurant."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with for or since.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I've known my best friend ___ 15 years.",
+          "answers": [
+            "for"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "We've been together ___ 2021.",
+          "answers": [
+            "since"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She's worked here ___ March.",
+          "answers": [
+            "since"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "They've lived in Puebla ___ a long time.",
+          "answers": [
+            "for"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "I haven't eaten ___ this morning.",
+          "answers": [
+            "since"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "He's studied English ___ six months.",
+          "answers": [
+            "for"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "I've had this phone ___ two years.",
+          "answers": [
+            "for"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "It's rained ___ Monday.",
+          "answers": [
+            "since"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Correct the mistakes. · Corrige.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I live in Guadalajara since 2019.",
+          "answers": [
+            "I've lived in Guadalajara since 2019."
+          ],
+          "options": [],
+          "model": "I've lived in Guadalajara since 2019."
+        },
+        {
+          "n": 2,
+          "prompt": "I have finished it yesterday.",
+          "answers": [
+            "I finished it yesterday."
+          ],
+          "options": [],
+          "model": "I finished it yesterday."
+        },
+        {
+          "n": 3,
+          "prompt": "How long do you know her?",
+          "answers": [
+            "How long have you known her?"
+          ],
+          "options": [],
+          "model": "How long have you known her?"
+        },
+        {
+          "n": 4,
+          "prompt": "She has moved here three years ago.",
+          "answers": [
+            "She moved here three years ago."
+          ],
+          "options": [],
+          "model": "She moved here three years ago."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Big news!",
+      "body": "Hi everyone! I have big news… I've just gotten engaged!!! Diego asked me last night at our favorite restaurant. I said yes, of course! I haven't told my parents yet — they're on a trip in Europe, so please don't post anything on social media! We haven't chosen a date yet, but we've already started looking at places for the party. We've been together for six years, since we were at university. I've never been so happy!\n\nMariana",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What's Mariana's big news?",
+            "answers": [
+              "She's just gotten engaged."
+            ],
+            "options": [],
+            "model": "She's just gotten engaged."
+          },
+          {
+            "n": 2,
+            "prompt": "When did Diego ask her?",
+            "answers": [
+              "Last night, at their favorite restaurant."
+            ],
+            "options": [],
+            "model": "Last night, at their favorite restaurant."
+          },
+          {
+            "n": 3,
+            "prompt": "Has she told her parents? Why / why not?",
+            "answers": [
+              "No, she hasn't. They're on a trip in Europe."
+            ],
+            "options": [],
+            "model": "No, she hasn't. They're on a trip in Europe."
+          },
+          {
+            "n": 4,
+            "prompt": "Have they chosen a date yet?",
+            "answers": [
+              "No, they haven't."
+            ],
+            "options": [],
+            "model": "No, they haven't."
+          },
+          {
+            "n": 5,
+            "prompt": "How long have they been together?",
+            "answers": [
+              "For six years, since university."
+            ],
+            "options": [],
+            "model": "For six years, since university."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · News and chores",
+      "body": "- What have you already done today? What haven't you done yet?\n- How long have you…? (lived in your house, had your phone, known your best friend, worked at your job, been together)\n- Cuéntale a tu profesor 3 noticias reales de tu semana (I've just… / Guess what!). Él reacciona (Congratulations! / Oh no!).\n- Who does the chores in your house? What chores do you hate? What have you done this week?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Nobody has cleaned our room",
+      "setting": "Valeria y su novio están en un hotel de Orlando. Regresan a las 4 de la tarde y su cuarto sigue sucio.",
+      "lines": [
+        {
+          "speaker": "Valeria",
+          "text": "Hi. I'm in room 512. Nobody has cleaned our room yet."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Oh, I'm sorry. Have you called housekeeping?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, I've already called twice, but nobody has come."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "I apologize. They've just started on your floor."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "We've just come back from the park and we're very tired."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "I understand. I'll send someone right now. And can I offer you a free breakfast tomorrow?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's very kind. Thank you."
+        }
+      ],
+      "notice": "**Nobody has cleaned… yet** · **I've already called twice** · **They've just started** · **I apologize** (le pido disculpas) · Quejarse con calma y aceptar una compensación.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "A problem at the hotel",
+      "situation": "Llegaste a tu hotel en Miami hace 2 horas. Ya pediste toallas y una almohada extra, y todavía no llegan. Además, el aire acondicionado no funciona.",
+      "you": "Una huésped cansada, pero educada.",
+      "goals": [
+        "Explica los problemas con *already, yet* y *just*.",
+        "Pide una solución concreta.",
+        "Acepta o negocia la compensación."
+      ],
+      "moves": [
+        "I've already asked for…",
+        "…hasn't arrived yet.",
+        "I've just…",
+        "Could you…?",
+        "I'd like to change rooms.",
+        "That's very kind."
+      ],
+      "swap": "Ahora tú eres la recepcionista, y no hay cuartos libres.",
+      "secret": {
+        "them": "Recepcionista que se disculpa mucho: *I'm so sorry. I'll…*",
+        "twists": [
+          "Dile que el técnico ya fue y que el aire \"ya funciona\". Ella debe explicar que acaba de revisar y que todavía no funciona (*I've just checked and it still doesn't work*)."
+        ],
+        "check": [
+          "Pone *already / yet / just / still* en su lugar.",
+          "Usa el presente perfecto (no el pasado) para lo reciente sin fecha.",
+          "Se queja con firmeza, pero con cortesía."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A message with news (60–80 palabras)",
+      "body": "Escribe un mensaje a un amigo con 2 o 3 noticias recientes (reales o inventadas). Usa just, already, yet, for / since.",
+      "model": "Hi Paty! How are you? I have some news. I've just finished my first English level! I've studied every Saturday since November. Also, I've already started reading my first book in English. I haven't finished it yet, but I understand almost everything! And guess what: Daniel and I have adopted a cat. We've had him for two weeks and he's already destroyed the sofa, ha ha. Call me soon!"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- \"Desde hace\" = for · \"desde\" = since: I've lived here for 5 years / since 2021.\n- \"Vivo aquí desde 2021\" = I've lived here since 2021. Nunca I live here since…\n- yet al final; just y already en medio.\n- ago va con pasado simple: I moved here three years ago.\n- EE. UU.: gotten · R. U.: got. I've just gotten a new job. En EE. UU. también se oye Did you eat yet? al hablar."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "just already yet present perfect English lesson",
+          "note": "Cuándo y dónde usar cada palabra."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "for and since English grammar",
+          "note": "La diferencia entre periodos y momentos."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "household chores vocabulary English",
+          "note": "Quehaceres con imágenes."
+        },
+        {
+          "kind": "series",
+          "title": "Friends — T4, ep. 12 \"The One with the Embryos\"",
+          "note": "El famoso concurso de preguntas entre amigos: ¿qué tanto se conocen? ¡Juéguenlo después ustedes!"
+        },
+        {
+          "kind": "song",
+          "title": "I Still Haven't Found What I'm Looking For — U2",
+          "note": "El título ya es una frase perfecta con still + haven't."
+        },
+        {
+          "kind": "web",
+          "title": "Breaking News English",
+          "url": null,
+          "note": "Noticias reales adaptadas a 7 niveles. Empieza por el nivel 1 o 2."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe tu lista de pendientes de la próxima semana en inglés. El sábado reporta qué ya hiciste y qué todavía no.",
+        "Escribe el mensaje con noticias.",
+        "Lee una noticia de Breaking News English (nivel 1 o 2).",
+        "Repasa tu error log."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella habla de lo que acaba de pasar y de sus pendientes (just, already, yet, still) y de cuánto tiempo lleva haciendo algo (for / since, How long…?).\n\n**Mira antes de la clase (para ti):** YouTube: “for and since present perfect how to teach ESL”. Cómo dibujar for y since en una línea de tiempo.\n\n**Antes del sábado**\n- Revisa antes el examen parcial A2: anota qué salió bien y qué hay que repasar.\n- Escribe en una hoja tu lista real de pendientes de la semana: unos hechos ✓ y otros no ✗.\n- Ten a mano 3 fechas importantes de su relación (cuándo se conocieron, primer viaje…) para la línea de tiempo.\n\n**1 · La gramática, para ti**\nPresente perfecto para lo reciente y lo pendiente:\n- just = acabar de, entre have y el participio: I've just finished.\n- already = ya (antes de lo esperado), en la misma posición: She's already done it.\n- yet = ¿ya? / todavía no, al final, en preguntas y negativos: Have you paid yet? I haven't paid yet.\n- still = todavía (algo sigue sin pasar), antes de haven't: I still haven't called her.\n\nFor / since:\n- for + periodo: for five years, for two weeks.\n- since + punto de inicio: since 2021, since Monday, since I was a child.\n\n**La trampa del español:** \"Vivo aquí desde hace 5 años\" usa el presente. En inglés, algo que empezó en el pasado y sigue hoy va en presente perfecto: I've lived here for 5 years. I live here since… ✗ es de los errores más comunes de los hispanohablantes, incluso en niveles altos.\n\n**Tiempo terminado vs. no terminado:**\n- Terminado (yesterday, three years ago, last week) → pasado simple.\n- No terminado (today, this week, this year) → perfecto: I've worked a lot this week.\n\n**Do o make con los quehaceres:**\n- do the dishes / the laundry / homework\n- make the bed / dinner / a mess / a mistake\n\n**Por qué \"suena raro\"**\n- I live here since 2019 ✗ → I've lived here since 2019.\n- Since three years ✗ → for three years: un periodo va con for.\n- I have finished it yesterday ✗ → I finished it yesterday.\n- I've already ate ✗ → I've already eaten.\n- Do the bed ✗ → make the bed.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Just / already / yet\", 25 min)**\n1. **La lista de pendientes.** Escriban juntos la lista real de los dos (✓ / ✗):\n   - call the bank ✓\n   - pay the rent ✗\n   - buy a gift for Mom ✓…\n   Habla de la tuya: I've already called the bank. I haven't paid the rent yet!\n2. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - I've just finished. (hace un momento)\n   - I've already called the bank. ✓\n   - I haven't paid the rent yet. ✗ · Have you paid yet?\n   - I still haven't bought the gift. 😬\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - I've just finished: ¿hace mucho o hace poco? → Hace muy poco\n   - I haven't paid yet: ¿ya pagué? → No. ¿Pienso pagar? → Sí\n   - Have you called yet?: ¿espero que sí? → Sí\n   - ¿Dónde va yet? → Al final\n\n3. Ella habla de su lista con already y yet. Luego Ej. 1–3.\n4. **For / since** (bloque siguiente). Dibuja la línea de su relación:\n\n   **EN EL PIZARRÓN**\n   - 2021 ✕ We met. (pasado simple: un momento terminado)\n   - 2021 ━━━━━━━━━━━━━━━━━━━━━━▶ NOW\n   - We've been together since 2021 / for 5 years.\n   - \"¿Cuánto tiempo llevan…?\" → How long have you been…?\n\n**3 · Pronunciación**\nJust = \"yast\" (u corta) · already = \"olrédi\" · yet = \"iet\", con una \"i\" suave al principio, no \"llet\".\n\n**4 · Si te pregunta…**\n- **— En series oigo Did you eat yet? ¿Está mal?** En EE. UU., al hablar, se usa mucho el pasado simple con yet, already y just. Es correcto en conversación; en exámenes y al escribir, usa el perfecto.\n- **— ¿How long do you live here??** ✗. Lo correcto es How long have you lived here? Es la traducción de \"¿cuánto tiempo llevas…?\", y uno de los errores más típicos.\n- **— ¿Since también es \"ya que\"?** Sí, a veces: Since you're here, help me. El contexto lo aclara.\n- **— ¿Still y yet son iguales?** Still = algo sigue (I still live here; I still haven't called). Yet va al final de preguntas y negativos.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What have you done today? (cosas reales de su día)."
+          },
+          {
+            "min": 10,
+            "activity": "Resultados del parcial (0:10–0:20)",
+            "notes": "Revisen juntos el examen parcial A2: qué salió bien y qué repasar."
+          },
+          {
+            "min": 25,
+            "activity": "Just / already / yet (0:20–0:45)",
+            "notes": "Hagan juntos la lista real de pendientes de los dos (✓/✗) y hablen de ella. Ej. 1–3."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "For / since + perfecto vs. pasado (0:55–1:15)",
+            "notes": "Línea del tiempo de su relación: We met in 2021. We've been together since 2021 / for 5 years. Ej. 4–5."
+          },
+          {
+            "min": 30,
+            "activity": "Real life + lectura (1:15–1:45)",
+            "notes": "Diálogo Nobody has cleaned our room y role-play en el hotel, con tu giro (12 min). Preguntas How long have you…? (5 min). Lectura Big news! + Ej. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Tarea: lista de pendientes en inglés."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- I live here since 2019 → I've lived here since 2019.\n- I have finished it yesterday → I finished it yesterday.\n- I've already ate → I've already eaten.\n- Did you finish yet? → correcto en inglés americano hablado; enseña la forma con perfecto, pero acepta las dos.\n\n**Juego inspirado en Friends**\nDespués de ver el episodio, hagan su propio concurso: cada uno escribe 10 preguntas sobre el otro (How long have I had my car? What have I never eaten?). ¡Gana quien conozca mejor al otro!\n\n**Versión en línea**\nLa lista de pendientes puede estar en un documento compartido con casillas para marcar en vivo.",
+    "keysText": "Ejercicio 1: 1. I've just finished my homework. · 2. She's just gotten a new job. · 3. They've just arrived at the airport. · 4. We've just had lunch.\nEjercicio 2: 1 yet · 2 already · 3 yet · 4 already · 5 yet · 6 yet\nEjercicio 3: 1. He's already done the laundry. · 2. He hasn't cleaned the bathroom yet. · 3. He's already paid the bills. · 4. He hasn't bought a gift for Vale yet. · 5. He's already booked the restaurant.\nEjercicio 4: 1 for · 2 since · 3 since · 4 for · 5 since · 6 for · 7 for · 8 since\nEjercicio 5: 1. I've lived in Guadalajara since 2019. · 2. I finished it yesterday. · 3. How long have you known her? · 4. She moved here three years ago.\nEjercicio 6: 1. She's just gotten engaged. · 2. Last night, at their favorite restaurant. · 3. No, she hasn't. They're on a trip in Europe. · 4. No, they haven't. · 5. For six years, since university."
+  }
+}

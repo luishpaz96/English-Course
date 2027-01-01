@@ -1,0 +1,840 @@
+{
+  "id": "b1-02",
+  "course": "course1",
+  "level": "B1",
+  "number": 2,
+  "title": "How long have you been…?",
+  "subtitle": "Work, achievements and activities that continue",
+  "language": "Present perfect continuous · present perfect simple vs continuous · state verbs · make / do",
+  "vocabulary": "Work and careers · make and do collocations",
+  "realLife": "I'm afraid I won't be in today · Calling in sick",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Talk about activities that started in the past and are still going on.",
+    "Choose between the present perfect simple and continuous.",
+    "Talk about your job, your career and your achievements.",
+    "Use make and do correctly."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Work and careers",
+      "items": [
+        {
+          "term": "apply for a job",
+          "gloss": "solicitar un trabajo",
+          "example": ""
+        },
+        {
+          "term": "job interview",
+          "gloss": "entrevista de trabajo",
+          "example": ""
+        },
+        {
+          "term": "résumé (AmE) / CV (BrE)",
+          "gloss": "currículum",
+          "example": ""
+        },
+        {
+          "term": "hire / fire",
+          "gloss": "contratar / despedir",
+          "example": ""
+        },
+        {
+          "term": "quit",
+          "gloss": "renunciar",
+          "example": ""
+        },
+        {
+          "term": "get promoted",
+          "gloss": "ser ascendido/a",
+          "example": ""
+        },
+        {
+          "term": "salary / benefits",
+          "gloss": "sueldo / prestaciones",
+          "example": ""
+        },
+        {
+          "term": "full-time / part-time",
+          "gloss": "tiempo completo / medio tiempo",
+          "example": ""
+        },
+        {
+          "term": "work overtime",
+          "gloss": "trabajar horas extra",
+          "example": ""
+        },
+        {
+          "term": "be self-employed",
+          "gloss": "trabajar por tu cuenta",
+          "example": ""
+        },
+        {
+          "term": "run a business",
+          "gloss": "tener / dirigir un negocio",
+          "example": ""
+        },
+        {
+          "term": "be in charge of",
+          "gloss": "estar a cargo de",
+          "example": ""
+        },
+        {
+          "term": "deadline",
+          "gloss": "fecha límite",
+          "example": ""
+        },
+        {
+          "term": "achieve a goal",
+          "gloss": "lograr una meta",
+          "example": ""
+        },
+        {
+          "term": "achievement",
+          "gloss": "logro",
+          "example": ""
+        },
+        {
+          "term": "skills",
+          "gloss": "habilidades",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "MAKE and DO",
+      "items": [
+        {
+          "term": "make a decision / a mistake",
+          "gloss": "tomar una decisión / cometer un error",
+          "example": ""
+        },
+        {
+          "term": "make money / plans",
+          "gloss": "ganar dinero / hacer planes",
+          "example": ""
+        },
+        {
+          "term": "make an effort / progress",
+          "gloss": "esforzarse / avanzar",
+          "example": ""
+        },
+        {
+          "term": "make friends / a phone call",
+          "gloss": "hacer amigos / hacer una llamada",
+          "example": ""
+        },
+        {
+          "term": "do homework / housework",
+          "gloss": "hacer la tarea / el quehacer",
+          "example": ""
+        },
+        {
+          "term": "do a job / business",
+          "gloss": "hacer un trabajo / negocios",
+          "example": ""
+        },
+        {
+          "term": "do exercise / your best",
+          "gloss": "hacer ejercicio / dar lo mejor",
+          "example": ""
+        },
+        {
+          "term": "do someone a favor",
+          "gloss": "hacerle un favor a alguien",
+          "example": ""
+        },
+        {
+          "term": "do research / a course",
+          "gloss": "investigar / tomar un curso",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Present perfect continuous: HAVE / HAS BEEN + -ING",
+      "body": "An activity that started in the past and is still going on (the duration matters): I've been studying English since November. How long have you been working here?\n\nA recent activity with a visible result: \"You look tired.\" — \"I've been running.\" · Why are your hands dirty? — I've been fixing the car.\n\nTo say how long: I've been working here for two years / since 2023."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Simple or continuous?",
+      "body": "| Present perfect simple: result, quantity, finished | Present perfect continuous: duration, activity, not finished |\n|---|---|\n| I've written three emails. | I've been writing emails all morning. |\n| She's read the book. (= she's finished it) | She's been reading the book. (= she hasn't finished yet) |\n| How many cakes have you made? | How long have you been baking? |\n\nState verbs are only used in the simple form: I've known her for 10 years (never I've been knowing)."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Weak BEEN",
+      "body": "In the present perfect continuous, been is very short: /bɪn/. I've been working ≈ \"I've-bin-working\". How long have you been…? ≈ \"how-long-av-ya-bin…?\""
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the present perfect continuous.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I ___ (study) English since November.",
+          "answers": [
+            "'ve been studying",
+            "have been studying"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "She ___ (work) at the hospital for six years.",
+          "answers": [
+            "'s been working",
+            "has been working"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "How long ___ you ___ (wait)?",
+          "answers": [
+            "have | been waiting"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "It ___ (rain) all day.",
+          "answers": [
+            "'s been raining",
+            "has been raining"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "They ___ (not / sleep) well lately.",
+          "answers": [
+            "haven't been sleeping"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "We ___ (look) for an apartment for months.",
+          "answers": [
+            "'ve been looking",
+            "have been looking"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Simple or continuous? Choose.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I ___ three books this month.",
+          "answers": [
+            "have read"
+          ],
+          "options": [
+            "have read",
+            "have been reading"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "She's tired because she ___ all day.",
+          "answers": [
+            "has been working"
+          ],
+          "options": [
+            "has worked",
+            "has been working"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "How many countries ___?",
+          "answers": [
+            "have you visited"
+          ],
+          "options": [
+            "have you visited",
+            "have you been visiting"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "I ___ Pablo since high school.",
+          "answers": [
+            "have known"
+          ],
+          "options": [
+            "have known",
+            "have been knowing"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Your eyes are red! ___?",
+          "answers": [
+            "Have you been crying"
+          ],
+          "options": [
+            "Have you cried",
+            "Have you been crying"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "He ___ his thesis for two years and he still hasn't finished.",
+          "answers": [
+            "has been writing"
+          ],
+          "options": [
+            "has written",
+            "has been writing"
+          ],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "We ___ the bedroom. It looks great now!",
+          "answers": [
+            "have painted"
+          ],
+          "options": [
+            "have painted",
+            "have been painting"
+          ],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "I ___ to call you all morning!",
+          "answers": [
+            "have been trying"
+          ],
+          "options": [
+            "have tried",
+            "have been trying"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Write a question with How long…? and the answer.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "She started working at the hospital in 2019.",
+          "answers": [
+            "How long has she been working at the hospital? Since 2019."
+          ],
+          "options": [],
+          "model": "How long has she been working at the hospital? Since 2019."
+        },
+        {
+          "n": 2,
+          "prompt": "They started dating three years ago.",
+          "answers": [
+            "How long have they been dating? For three years."
+          ],
+          "options": [],
+          "model": "How long have they been dating? For three years."
+        },
+        {
+          "n": 3,
+          "prompt": "I started learning English last November.",
+          "answers": [
+            "How long have you been learning English? Since last November."
+          ],
+          "options": [],
+          "model": "How long have you been learning English? Since last November."
+        },
+        {
+          "n": 4,
+          "prompt": "He started waiting at 6 p.m. It's 8 p.m. now.",
+          "answers": [
+            "How long has he been waiting? For two hours."
+          ],
+          "options": [],
+          "model": "How long has he been waiting? For two hours."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with make or do in the correct form.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I need to ___ a decision about the job offer.",
+          "answers": [
+            "make"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Can you ___ me a favor?",
+          "answers": [
+            "do"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She ___ a lot of money with her business.",
+          "answers": [
+            "makes"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Don't worry. Everybody ___ mistakes.",
+          "answers": [
+            "makes"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "I ___ exercise three times a week.",
+          "answers": [
+            "do"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "We haven't ___ any plans for the weekend.",
+          "answers": [
+            "made"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "He always ___ his best.",
+          "answers": [
+            "does"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "They ___ a lot of progress this year.",
+          "answers": [
+            "made",
+            "have made"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Explain the result. Use the present perfect continuous.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why are you so tired?",
+          "answers": [
+            "Because I've been working all day."
+          ],
+          "options": [],
+          "model": "Because I've been working all day."
+        },
+        {
+          "n": 2,
+          "prompt": "Why is the floor wet?",
+          "answers": [
+            "Because it's been raining.",
+            "Because I've been cleaning it."
+          ],
+          "options": [],
+          "model": "Because it's been raining."
+        },
+        {
+          "n": 3,
+          "prompt": "Why are your hands blue?",
+          "answers": [
+            "Because I've been painting."
+          ],
+          "options": [],
+          "model": "Because I've been painting."
+        },
+        {
+          "n": 4,
+          "prompt": "Why are you so happy?",
+          "answers": [
+            "Because I've been practicing a lot and my English is better!"
+          ],
+          "options": [],
+          "model": "Because I've been practicing a lot and my English is better!"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "From hobby to business",
+      "body": "Mariana has been baking cakes since she was twelve. \"My grandma taught me. We used to bake every Sunday,\" she says. For years, baking was just a hobby: she studied accounting and worked in an office in Guadalajara. Then, in 2020, she lost her job. \"It was a very difficult time. I didn't know what to do, so I started baking to relax.\"\n\nOne day she posted a photo of a chocolate cake on Instagram. A friend asked her to make one for her daughter's birthday, and then another friend asked, and another. \"In two months I had more orders than I could make in my kitchen,\" she remembers.\n\nToday, Mariana has been running her own bakery for three years. She has hired four employees and she has opened a second store. She has been working twelve hours a day, six days a week, but she says she has never been happier. \"I've made a lot of mistakes, and I've lost money a few times. But I've learned something from every mistake.\" Her advice for people who want to start a business? \"Do something you love, start small, and don't be afraid to ask for help.\"",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "How long has Mariana been baking?",
+            "answers": [
+              "Since she was twelve."
+            ],
+            "options": [],
+            "model": "Since she was twelve."
+          },
+          {
+            "n": 2,
+            "prompt": "What did she study?",
+            "answers": [
+              "Accounting."
+            ],
+            "options": [],
+            "model": "Accounting."
+          },
+          {
+            "n": 3,
+            "prompt": "Why did she start baking more in 2020?",
+            "answers": [
+              "Because she lost her job and baking helped her relax."
+            ],
+            "options": [],
+            "model": "Because she lost her job and baking helped her relax."
+          },
+          {
+            "n": 4,
+            "prompt": "How did her business start?",
+            "answers": [
+              "She posted a photo of a cake on Instagram and friends started to order cakes."
+            ],
+            "options": [],
+            "model": "She posted a photo of a cake on Instagram and friends started to order cakes."
+          },
+          {
+            "n": 5,
+            "prompt": "What has she achieved in three years?",
+            "answers": [
+              "She has hired four employees and opened a second store."
+            ],
+            "options": [],
+            "model": "She has hired four employees and opened a second store."
+          },
+          {
+            "n": 6,
+            "prompt": "What is her advice?",
+            "answers": [
+              "Do something you love, start small, and don't be afraid to ask for help."
+            ],
+            "options": [],
+            "model": "Do something you love, start small, and don't be afraid to ask for help."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Job interview (Session B)",
+      "body": "Job interview role-play (you're the candidate):\n- Tell me about yourself. How long have you been working in your current job?\n- What are your strengths and weaknesses? What's your biggest achievement?\n- Why do you want this job? Where do you see yourself in five years? Why should we hire you?\n- Conversation: What have you been doing lately? (series, books, hobbies) What's something you've been trying to do for a long time?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I'm afraid I won't be in today",
+      "setting": "7:45 a.m. Valeria calls her manager, Dan, because she isn't well.",
+      "lines": [
+        {
+          "speaker": "Dan",
+          "text": "Hello, Dan speaking."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi, Dan, it's Valeria. I'm afraid I won't be able to come in today."
+        },
+        {
+          "speaker": "Dan",
+          "text": "Oh no — what's wrong?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I've been feeling sick since last night, and I've had a temperature all morning."
+        },
+        {
+          "speaker": "Dan",
+          "text": "I'm sorry to hear that. Have you been to the doctor?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Not yet. I've made an appointment for eleven."
+        },
+        {
+          "speaker": "Dan",
+          "text": "OK. Is there anything urgent on your desk?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Just the report for the Lopez account. I've been working on it all week — it's almost finished. Ana knows where it is."
+        },
+        {
+          "speaker": "Dan",
+          "text": "Great, I'll ask her to send it. Just let me know how you're feeling tomorrow, will you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Of course. I'll send you a message this afternoon. Thanks for understanding."
+        },
+        {
+          "speaker": "Dan",
+          "text": "No problem. Get well soon!"
+        }
+      ],
+      "notice": "**I've been feeling sick since last night** (an activity that continues) vs **I've made an appointment** (a finished action with a result). *I'm afraid…* softens bad news, and *Thanks for understanding* is the perfect way to finish.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Calling in sick",
+      "situation": "It's Monday morning. You've been feeling terrible since Saturday and you can't go to work. You call your manager.",
+      "you": "An employee who is sick — but responsible.",
+      "goals": [
+        "Explain how you feel and how long you've been ill.",
+        "Say what's urgent and who can cover it.",
+        "Agree on when you'll get back in touch."
+      ],
+      "moves": [
+        "I'm afraid I won't be able to…",
+        "I've been feeling… since…",
+        "I've been working on…",
+        "Could … take care of it?",
+        "Thanks for understanding."
+      ],
+      "swap": "You're the manager on a stressful Monday. Your teacher calls in sick.",
+      "secret": {
+        "them": "Dan, a friendly manager who is under a lot of pressure this week.",
+        "twists": [
+          "Ask her if she could \"just join the 10 o'clock video call for half an hour\". She should say no, politely but firmly.",
+          "Ask her to send a doctor's note if she's off for more than one day."
+        ],
+        "check": [
+          "Uses the present perfect continuous for duration (*I've been feeling…*).",
+          "Says no politely but firmly (*I'm afraid I really can't today*).",
+          "Hands over the urgent work clearly and agrees on the next contact."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A job application email (120–150 words)",
+      "body": "You've found this advert: \"Bilingual receptionist wanted for a boutique hotel in Puerto Vallarta. Friendly, organized, good with people.\" Write an email applying for the job: who you are, your experience, your skills and why you're a good candidate.",
+      "model": "Subject: Application for the receptionist position\n\nDear Hiring Manager,\n\nI am writing to apply for the bilingual receptionist position at your hotel. I am 28 years old and I have been working in customer service for five years. For the last two years I have been in charge of the front desk at a dental clinic, where I make appointments, answer calls and help patients every day. I am organized, friendly and very patient. I have been studying English every week for two years, and I can communicate well with international guests. I love meeting new people and I would be very happy to work in a hotel. I have attached my résumé. I look forward to hearing from you.\n\nSincerely,\nValeria López"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- To say how long: I've been working here for two years (not I'm working here since…).\n- State verbs only in the simple form: I've known her for years ✓ — I've been knowing ✗\n- make money, do homework (not do money or make homework).\n- Your career is your working life. A university course is a degree (US: also a major).\n- résumé (US) = CV (UK). In the US, you don't put a photo or your age on your résumé."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "present perfect continuous English grammar",
+          "note": "How to use it, and how it differs from the present perfect simple."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "job interview in English questions and answers",
+          "note": "Typical questions and how to answer them."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "6 Minute English work BBC",
+          "note": "Listen to an episode about work and careers."
+        },
+        {
+          "kind": "movie",
+          "title": "The Intern (2015)",
+          "note": "A 70-year-old retiree becomes an intern at an online fashion company: work, achievements and interviews. Clear English."
+        },
+        {
+          "kind": "movie",
+          "title": "The Pursuit of Happyness (2006)",
+          "note": "A father fights to get a job; it includes a very famous interview scene."
+        },
+        {
+          "kind": "song",
+          "title": "Counting Stars — OneRepublic",
+          "note": "The chorus is full of I've been + -ing. Find them!"
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the job application email (final version after correction).",
+        "Update your CV in English (1 page).",
+        "Prepare answers to 5 typical interview questions.",
+        "Friends + this week's 6 Minute English."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she talks about activities that started in the past and are still going on (I've been studying English since…), chooses between the simple (result) and the continuous (duration), and uses make / do correctly.\n\n**Watch before class (for you)**\nYouTube: \"present perfect simple vs continuous how to teach ESL\" — Timelines and examples for the two forms.\n\n**Before Saturday**\n- ☐ Think of 4 true things you've been doing lately: I've been learning to cook Thai food. I've been going to the gym…\n- ☐ Prepare 10 quick \"make or do?\" prompts: a mistake, homework, a decision, the dishes, exercise, money, a phone call, your best, a favor, noise.\n- ☐ Find a short job interview video for Session B (search \"job interview example English\").\n- ☐ Write 8 interview questions for the role-play.\n\n**1 · The grammar, for you**\nForm: have / has + been + -ing: I've been studying.\n\n**Use 1: duration up to now.** It started in the past, it's still going on, and how long matters: I've been studying English since November.\nThe Spanish key: \"¿Cuánto tiempo llevas…?\" = How long have you been …-ing? The most common error is How long are you living here?, a direct translation of the Spanish present.\n\n**Use 2: a recent activity with a visible result.** The activity has just stopped, and you can see the evidence: \"You look tired.\" — \"I've been running.\"\n\n**Simple or continuous?**\n- Simple: result, quantity, finished. I've written three emails.\n- Continuous: activity, duration, maybe unfinished. I've been writing emails all morning.\n\nQuick test: a number of things → usually simple; a length of time → often continuous.\nState verbs are only simple: I've known her for 10 years. Never I've been knowing.\n\n**Make / do.** A useful tendency:\n- make = create or produce something: a cake, a mistake, a decision, money, noise.\n- do = activities, tasks, work: homework, the dishes, exercise, a favor, your best.\n\nMany are simply fixed pairs: learn them together.\n\n**Why it \"sounds wrong\"**\n- I'm working here since 2020 ✗ → I've been working here since 2020.\n- How long are you living here? ✗ → How long have you been living here?\n- I've been knowing him ✗ → I've known him.\n- I've been reading three books this month → odd with a number: I've read three books.\n- Make homework / do a mistake ✗ → do homework / make a mistake.\n\n**2 · How to teach it (Session A, \"Present perfect continuous\" block, 25 min)**\n1. **Your life now (3 min).** I've been learning to cook Thai food. I've been going to the gym three times a week. She asks How long have you been…?; you answer with for / since.\n2. **Board with a timeline.**\n\n   **ON THE BOARD**\n   - November ━━━━━━━━━━━━━━━━━━━━━━▶ NOW (and it continues…)\n   - I've been studying English since November / for … months.\n   - How long have you been studying English?\n   - \"¿Cuánto tiempo llevas…?\" = How long have you been …-ing?\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | I've been studying since November: did I start in the past? | Yes |\n   | Am I still studying? | Yes |\n   | I've written three emails: are those emails finished? | Yes |\n   | I've been writing emails all morning: have I finished all my emails? | Not necessarily |\n\n3. **Visible result (3 min).** Mime: wipe your forehead, breathe hard. Ask \"Why am I tired?\" and elicit You've been running! Then she mimes; you guess (You've been cooking! You've been crying!).\n4. **Ex. 1 and 3.** Next block: the simple vs. continuous table and Ex. 2 and 5.\n\n**3 · Session B: what matters**\nJob interview role-play: do it, give feedback, then repeat it. Repeating a task is one of the most effective things you can do: the second round is always more fluent.\nReal life \"Calling in sick\": sit back to back. On the phone you can't see faces, so she must ask for repetition and spell things.\n\n**4 · If she asks…**\n- **\"I've lived here for 5 years\" or \"I've been living here for 5 years\"?** Both are correct and almost the same. The continuous sounds a little more \"in progress\" or temporary. With live, work and study, both are fine.\n- **Why \"I've been running\" if I've already stopped?** Because the activity has only just stopped and the result is visible now (you're sweaty).\n- **Is there a rule for make / do?** A tendency: make = create something; do = activities and tasks. Many are just fixed pairs, so learn them together.\n- **Why not \"How long have you been being here?\"** Be is a state here: How long have you been in Mexico?",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What have you been doing lately? Free conversation; note her errors."
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the introduction email with the correction code."
+          },
+          {
+            "min": 25,
+            "activity": "Present perfect continuous (0:20–0:45)",
+            "notes": "Tell her things about your life with I've been…; she asks How long have you been…? Ex. 1 and 3."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Simple vs continuous (0:55–1:20)",
+            "notes": "Comparison table. Ex. 2 and 5."
+          },
+          {
+            "min": 25,
+            "activity": "Work + make/do (1:20–1:45)",
+            "notes": "Work vocabulary with her real experience. Ex. 4. A quick-fire \"make or do?\" round."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework: prepare answers to interview questions."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's your dream job? Why?"
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:10–0:35)",
+            "notes": "From hobby to business + Ex. 6. Discuss: Would you like to have your own business?"
+          },
+          {
+            "min": 15,
+            "activity": "Listening (0:35–0:50)",
+            "notes": "A job interview video: she notes down the questions and the best answers."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Role-play (1:00–1:30)",
+            "notes": "A full job interview (12 min); feedback (6 min); repeat it, better (12 min)."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play Calling in sick (back to back, like a real phone call)."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the application email together; she finishes it at home."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- I'm working here since 2020 → I've been working here since 2020.\n- I've been knowing him → I've known him.\n- How long are you living here? → How long have you been living here?\n- make homework / do money → do homework / make money.\n\n**A realistic interview**\nFind a real job advert in English (on LinkedIn or a job board) related to her profession. The interview feels much more real — and it's useful for her career.\n\n**Online version**\nOnline interviews are very common now: this is perfect practice. Ask her to dress as she would for a real interview. For the sick call, turn the cameras off.",
+    "keysText": "Exercise 1: 1. 've been studying / have been studying · 2. 's been working / has been working · 3. have / been waiting · 4. 's been raining / has been raining · 5. haven't been sleeping · 6. 've been looking / have been looking\nExercise 2: 1 have read · 2 has been working · 3 have you visited · 4 have known · 5 Have you been crying · 6 has been writing · 7 have painted · 8 have been trying\nExercise 3: 1. How long has she been working at the hospital? Since 2019. · 2. How long have they been dating? For three years. · 3. How long have you been learning English? Since last November. · 4. How long has he been waiting? For two hours.\nExercise 4: 1 make · 2 do · 3 makes · 4 makes · 5 do · 6 made · 7 does · 8 made / have made\nExercise 5: 1. Because I've been working all day. · 2. Because it's been raining / I've been cleaning it. · 3. Because I've been painting. · 4. Because I've been practicing a lot and my English is better!\nExercise 6: 1. Since she was twelve. · 2. Accounting. · 3. Because she lost her job and baking helped her relax. · 4. She posted a photo of a cake on Instagram and friends started to order cakes. · 5. She has hired four employees and opened a second store. · 6. Do something you love, start small, and don't be afraid to ask for help."
+  }
+}

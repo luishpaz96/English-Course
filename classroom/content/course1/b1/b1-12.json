@@ -1,0 +1,696 @@
+{
+  "id": "b1-12",
+  "course": "course1",
+  "level": "B1",
+  "number": 12,
+  "title": "If I had known…",
+  "subtitle": "Decisions, regrets and the third conditional",
+  "language": "Third conditional · should have / could have · review of conditionals 0–3",
+  "vocabulary": "Decisions and opportunities · luck · expressions of regret",
+  "realLife": "I should have checked · Making it up to someone",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Imagine how the past could have been different.",
+    "Express regret and criticism with should have.",
+    "Choose the right conditional (0, 1, 2 or 3).",
+    "Talk about important decisions in your life."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Decisions",
+      "items": [
+        {
+          "term": "make a decision",
+          "gloss": "tomar una decisión",
+          "example": ""
+        },
+        {
+          "term": "take a risk / a chance",
+          "gloss": "arriesgarse",
+          "example": ""
+        },
+        {
+          "term": "miss an opportunity",
+          "gloss": "perder una oportunidad",
+          "example": ""
+        },
+        {
+          "term": "turn down an offer",
+          "gloss": "rechazar una oferta",
+          "example": ""
+        },
+        {
+          "term": "change your mind",
+          "gloss": "cambiar de opinión",
+          "example": ""
+        },
+        {
+          "term": "regret",
+          "gloss": "arrepentirse / arrepentimiento",
+          "example": ""
+        },
+        {
+          "term": "by chance / by accident",
+          "gloss": "por casualidad / por accidente",
+          "example": ""
+        },
+        {
+          "term": "it turned out (that)",
+          "gloss": "resultó que",
+          "example": ""
+        },
+        {
+          "term": "a turning point",
+          "gloss": "un punto de quiebre",
+          "example": ""
+        },
+        {
+          "term": "learn from your mistakes",
+          "gloss": "aprender de tus errores",
+          "example": ""
+        },
+        {
+          "term": "hindsight",
+          "gloss": "visión en retrospectiva",
+          "example": ""
+        },
+        {
+          "term": "It's no use crying over spilled milk.",
+          "gloss": "A lo hecho, pecho.",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Third conditional: the imaginary past",
+      "body": "If + had + past participle, would have + past participle → something that didn't happen and its imaginary consequence:\n\n- If I had studied, I would have passed. (I didn't study, so I didn't pass)\n- If we hadn't missed the bus, we wouldn't have met.\n- What would you have done if you had been there?\n- *could have* / *might have* instead of *would have*: If you had told me, I could have helped.\n- Contractions: If I'd known, I'd have come. (the first 'd = had, the second = would)\n- Never *would have* in the if part: If I would have known ✗ → If I had known ✓"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Should have and could have",
+      "body": "- **should have** + past participle = regret or criticism: I should have called you. You shouldn't have said that.\n- **could have** + past participle = a possibility that didn't happen: You could have died! We could have taken a taxi."
+    },
+    {
+      "id": "grammar-3",
+      "type": "grammar",
+      "title": "Review of conditionals",
+      "body": "| Type | Structure | Example |\n|---|---|---|\n| 0 | If + present, present | If you heat ice, it melts. |\n| 1 | If + present, will | If it rains, we'll stay home. |\n| 2 | If + past, would | If I won the lottery, I'd travel. |\n| 3 | If + had + past participle, would have + past participle | If I had known, I would have come. |"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Would have and should have",
+      "body": "In speech they're heavily contracted: *would have* ≈ \"wood-uv\" (would've), *should have* ≈ \"shood-uv\" (should've). That's why many native speakers wrongly write *should of* — you should always write *should have*!"
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the third conditional.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If I ___ (study) more, I ___ (pass) the exam.",
+          "answers": [
+            "had studied | would have passed"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "If we ___ (not / miss) the bus, we ___ (not / be) late.",
+          "answers": [
+            "hadn't missed | wouldn't have been"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She ___ (come) to the party if you ___ (invite) her.",
+          "answers": [
+            "would have come | had invited"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "If he ___ (take) the job in Canada, he ___ (not / meet) his wife.",
+          "answers": [
+            "had taken | wouldn't have met"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "If you ___ (tell) me, I ___ (help) you.",
+          "answers": [
+            "had told | would have helped",
+            "had told | could have helped"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "What ___ you ___ (do) if you ___ (lose) your passport?",
+          "answers": [
+            "would | have done | had lost"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Write a third conditional sentence for each situation.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I didn't set an alarm. I was late for work.",
+          "answers": [
+            "If I had set an alarm, I wouldn't have been late for work."
+          ],
+          "options": [],
+          "model": "If I had set an alarm, I wouldn't have been late for work."
+        },
+        {
+          "n": 2,
+          "prompt": "It rained. We didn't go to the beach.",
+          "answers": [
+            "If it hadn't rained, we would have gone to the beach."
+          ],
+          "options": [],
+          "model": "If it hadn't rained, we would have gone to the beach."
+        },
+        {
+          "n": 3,
+          "prompt": "She didn't see the sign. She got a fine.",
+          "answers": [
+            "If she had seen the sign, she wouldn't have got a fine.",
+            "If she had seen the sign, she wouldn't have gotten a fine."
+          ],
+          "options": [],
+          "model": "If she had seen the sign, she wouldn't have got a fine."
+        },
+        {
+          "n": 4,
+          "prompt": "I went to that party. I met my best friend.",
+          "answers": [
+            "If I hadn't gone to that party, I wouldn't have met my best friend."
+          ],
+          "options": [],
+          "model": "If I hadn't gone to that party, I wouldn't have met my best friend."
+        },
+        {
+          "n": 5,
+          "prompt": "They didn't book a table. They had to wait an hour.",
+          "answers": [
+            "If they had booked a table, they wouldn't have had to wait an hour."
+          ],
+          "options": [],
+          "model": "If they had booked a table, they wouldn't have had to wait an hour."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with should have or shouldn't have + participle.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I'm so tired. I ___ (go) to bed earlier.",
+          "answers": [
+            "should have gone"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "You ___ (eat) so much. Now you feel sick.",
+          "answers": [
+            "shouldn't have eaten"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "We ___ (bring) an umbrella. It's raining!",
+          "answers": [
+            "should have brought"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "He ___ (tell) her the secret. Now everybody knows.",
+          "answers": [
+            "shouldn't have told"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "I ___ (buy) the tickets online. They were cheaper.",
+          "answers": [
+            "should have bought"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Which conditional? Choose the correct option.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If you mix blue and yellow, you ___ green.",
+          "answers": [
+            "get"
+          ],
+          "options": [
+            "get",
+            "would get"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "If I ___ Ana tomorrow, I'll give her the book.",
+          "answers": [
+            "see"
+          ],
+          "options": [
+            "see",
+            "saw"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "If I ___ taller, I'd play basketball.",
+          "answers": [
+            "were"
+          ],
+          "options": [
+            "were",
+            "had been"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "If you ___ me yesterday, I would have helped you.",
+          "answers": [
+            "had called"
+          ],
+          "options": [
+            "had called",
+            "called"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "If it ___ in Guadalajara, everyone would go crazy.",
+          "answers": [
+            "snowed"
+          ],
+          "options": [
+            "snows",
+            "snowed"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "We ___ the game if Pedro hadn't missed the penalty.",
+          "answers": [
+            "would have won"
+          ],
+          "options": [
+            "would have won",
+            "would win"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Sliding doors: write a chain of events about your life.",
+      "kind": "open",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If I hadn't…, I wouldn't have… And if I hadn't…, I wouldn't have…",
+          "answers": [],
+          "options": [],
+          "model": "If I hadn't gone to my cousin's party in 2021, I wouldn't have met Daniel. If I hadn't met Daniel, I wouldn't have started learning English. And if I hadn't started learning English, I wouldn't be reading this sentence right now!"
+        }
+      ],
+      "grading": "teacher"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Sliding doors",
+      "body": "Ten years ago, I missed a flight to Madrid. I'd been working late the night before, and I didn't hear my alarm. By the time I got to the airport, the plane had left. I was furious. I had to wait six hours for the next flight, so I sat down in a café with my laptop.\n\nThe café was full, and a woman asked if she could share my table. Five minutes later, she knocked over her coffee — all over my laptop. She apologized a hundred times, and to make it up to me, she bought me lunch. Her name was Sofía. We talked for four hours. It turned out we had a lot in common: we both loved old movies, we both hated flying, and we were both going to Madrid.\n\nToday, Sofía is my wife. We have two kids and a dog, and we live in… Madrid, of course.\n\nI often think about that day. If I hadn't worked late, I wouldn't have missed the flight. If I hadn't missed the flight, I wouldn't have been in that café. If Sofía hadn't spilled her coffee, we might never have started talking. And if we hadn't talked, we would never have fallen in love.\n\nSome people say everything happens for a reason. I'm not sure about that. But I know one thing: my laptop never worked again… and it was the best thing that ever happened to me.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Why did he miss the flight?",
+            "answers": [
+              "Because he had worked late and he didn't hear his alarm."
+            ],
+            "options": [],
+            "model": "Because he had worked late and he didn't hear his alarm."
+          },
+          {
+            "n": 2,
+            "prompt": "What did Sofía do to his laptop?",
+            "answers": [
+              "She knocked over her coffee on it."
+            ],
+            "options": [],
+            "model": "She knocked over her coffee on it."
+          },
+          {
+            "n": 3,
+            "prompt": "How did she apologize?",
+            "answers": [
+              "She bought him lunch."
+            ],
+            "options": [],
+            "model": "She bought him lunch."
+          },
+          {
+            "n": 4,
+            "prompt": "What did they have in common?",
+            "answers": [
+              "They loved old movies, hated flying and were both going to Madrid."
+            ],
+            "options": [],
+            "model": "They loved old movies, hated flying and were both going to Madrid."
+          },
+          {
+            "n": 5,
+            "prompt": "Complete: If he hadn't missed the flight, …",
+            "answers": [
+              "If he hadn't missed the flight, he wouldn't have been in that café.",
+              "If he hadn't missed the flight, he wouldn't have been in that café and he wouldn't have met Sofía."
+            ],
+            "options": [],
+            "model": "If he hadn't missed the flight, he wouldn't have been in that café (and he wouldn't have met Sofía)."
+          },
+          {
+            "n": 6,
+            "prompt": "Why does he say losing his laptop was the best thing that ever happened to him?",
+            "answers": [
+              "Because that's how he met his wife."
+            ],
+            "options": [],
+            "model": "Because that's how he met his wife."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Decisions and regrets (Session B)",
+      "body": "- Tell me about three important decisions in your life. What would have happened if you had decided differently?\n- What's something you should have done but didn't? Something you shouldn't have done? (nothing too personal if you don't want to!)\n- Our sliding doors: If we hadn't met at…, what would have happened? 😍\n- Conditional dice: roll a die (1–2 = zero, 3–4 = first, 5 = second, 6 = third) and make a sentence of that type about your life."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I should have checked",
+      "setting": "Valeria forgot her friend Nadia's birthday dinner last night. She calls her the next morning.",
+      "lines": [
+        {
+          "speaker": "Nadia",
+          "text": "Hello?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Nadia, it's me. I'm so sorry about last night. I completely forgot about your dinner."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Yeah… we waited for you for half an hour."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I know. I feel terrible. I'd written it in my diary for Saturday, not Friday. I should have checked."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "You could have answered my messages, at least."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "You're right. My phone was on silent. If I'd seen your messages, I would have come straight away."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Well… it's OK. These things happen."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Let me make it up to you. Can I take you out for lunch this weekend? My treat."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "OK — but you're paying for dessert too!"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Deal. And happy birthday — a day late!"
+        }
+      ],
+      "notice": "**I should have checked** (regret) · **You could have answered** (criticism) · **If I'd seen your messages, I would have come** (third conditional). A good apology has three parts: *I'm so sorry* + an explanation + an offer (*Let me make it up to you*).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Making it up to someone",
+      "situation": "You promised to feed a friend's cat while she was away for the weekend, but you got the days wrong and the cat spent a day alone. The cat is fine — but your friend is upset.",
+      "you": "A friend who made a mistake and wants to apologise properly.",
+      "goals": [
+        "Apologise sincerely and explain what happened.",
+        "Accept the criticism without making excuses.",
+        "Offer to make it up to her — and keep the friendship."
+      ],
+      "moves": [
+        "I'm so sorry about…",
+        "I should have…",
+        "If I had…, I would have…",
+        "You're right.",
+        "Let me make it up to you."
+      ],
+      "swap": "You're the upset friend. Your teacher apologises.",
+      "secret": {
+        "them": "The friend: upset at first, but fair.",
+        "twists": [
+          "Bring up another time: \"And you forgot my birthday last year!\" She should acknowledge it without getting defensive.",
+          "Refuse her first offer (\"I don't want a present\"). She should offer something more personal."
+        ],
+        "check": [
+          "Uses *should have / could have* and the third conditional naturally.",
+          "Apologises sincerely (no \"but it wasn't my fault\").",
+          "Offers a concrete way to make it up and ends on good terms."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A letter to your younger self (140–160 words)",
+      "body": "Write a letter to the person you were at 15. Use should have, the third conditional and some advice.",
+      "model": "Dear 15-year-old Vale, I'm writing from 2027, and I have some things to tell you. First, don't worry so much about what other people think. I spent too many hours trying to be \"cool\", and I should have spent that time with Grandma instead. Second, study English! If I had started earlier, I would have traveled more and I wouldn't have been so nervous in my first job interview. Don't worry, though: you'll learn it later, every Saturday, with someone very special. Third, you're going to make mistakes. You'll turn down a job you should have accepted and you'll trust some people you shouldn't have trusted. But every mistake will teach you something. If things hadn't happened exactly as they did, you wouldn't be where you are now — and I like where you are now. Be brave. Love, Your 28-year-old self"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- Never *would have* after *if*: If I had known ✓ — If I would have known ✗\n- *should've* is written *should have*, never *should of*.\n- *I'd* = *I had* (in the if part) or *I would* (in the result).\n- regret + -ing: I regret not studying more.\n- it turned out = in the end, we discovered that…"
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "third conditional English grammar",
+          "note": "The imaginary past, step by step."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "should have could have would have English",
+          "note": "Regrets and possibilities in the past."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Kathryn Schulz don't regret regret TED",
+          "note": "A TED talk about why regret isn't so bad (challenge: English subtitles)."
+        },
+        {
+          "kind": "song",
+          "title": "When I Was Your Man — Bruno Mars",
+          "note": "A whole song of regrets with should have."
+        },
+        {
+          "kind": "movie",
+          "title": "Sliding Doors (1998)",
+          "note": "A woman catches (or misses) the Tube… and we see her two possible lives. The third-conditional film!"
+        },
+        {
+          "kind": "movie",
+          "title": "The Family Man (2000)",
+          "note": "A businessman wakes up in the life he would have had if he had chosen love instead of his career."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the letter to your 15-year-old self.",
+        "Watch Sliding Doors or The Family Man and write 5 third-conditional sentences about the story.",
+        "Do the B1 self-assessment in your book.",
+        "Review your whole error log: the B1 final test is coming!"
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she imagines a different past with the third conditional (If I had known, I would have come), expresses regrets with should have / could have, and reviews all the conditionals.\n\n**Watch before class (for you)**\nYouTube: \"third conditional how to teach ESL regrets\" — Ideas with real decisions and \"sliding doors.\"\n\n**Before Saturday**\n- ☐ Think of 2 real decisions in your life (and one in hers) for the timeline.\n- ☐ Prepare the conditional dice, or 12 cards with a number (0, 1, 2, 3) and a topic.\n- ☐ Find the Sliding Doors trailer or a couple of scenes for Session B.\n\n**1 · The grammar, for you**\nThird conditional = if + had + participle, would have + participle. It's for imagining a different past: things that did not happen and their imaginary results.\n\nThe Spanish bridge: \"Si hubiera estudiado, habría aprobado\" = If I had studied, I would have passed.\n- hubiera → had\n- habría → would have\n\nNever *would have* in the if part: If I would have known ✗. You'll hear it from some native speakers in the US, but it's considered wrong in standard English and in exams.\n\n**Contractions:** If I'd known, I'd have come.\n- The first 'd = had, because a participle follows (known).\n- The second 'd = would, because have follows.\n\n**Should have / could have:**\n- should have + participle = regret or criticism, \"debí haber\": I should have called you.\n- could have + participle = a possibility that didn't happen, \"pude haber\": You could have died!\n\n**Spelling:** we say \"should've\", so people write should of. It's a spelling mistake; always write should have.\n\n**The 4 conditionals:** the less real the situation, the further back the tenses go (0 → 1 → 2 → 3).\n\n**👂 WHY IT \"SOUNDS WRONG\"**\n- If I would have known ✗ → If I had known.\n- If I had know ✗ → If I had known: you need the participle.\n- I should of called ✗ → I should have called.\n- If I knew, I would have come → mixed up: If I had known, I would have come.\n\n**2 · How to teach it (Session A, \"Third conditional\" block, 30 min)**\n1. **A real decision (3 min).** In 2019 I didn't take a job in Monterrey. If I had taken that job, I wouldn't have met you! (True stories work best.)\n2. **Board: reality vs. imaginary past.**\n\n   **ON THE BOARD**\n   - REALITY: I didn't study. → I didn't pass. 😩\n   - IMAGINARY PAST: If I had studied, I would have passed.\n   - 🇲🇽 Si hubiera estudiado, habría aprobado.\n   - If I'd known, I'd have come. (1st 'd = had · 2nd 'd = would)\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | If I had studied, I would have passed: did I study? | No |\n   | Did I pass? | No |\n   | Is it about the past or the future? | The past |\n   | If I'd known: is 'd had or would? | Had (a participle follows) |\n\n3. **Timeline of a decision (5 min).** Draw her real decision as a fork: what happened vs. what could have happened. She makes 3 sentences.\n4. **Ex. 1–2.** Next block: should have / could have with funny everyday mistakes (I locked my keys in the car. — You should have…).\n\n**3 · Session B: what matters**\nSliding doors and the letter to her 15-year-old self: emotional topics produce great language. Give her time and don't correct during the conversation.\nReal life Making it up to someone: apologies use the unit's grammar naturally (I should have called you. If I had known, I would have…).\n\n**4 · If she asks…**\n- **Is *If I would have known* really wrong?** In standard English and in exams, yes. You'll hear it from some native speakers in the US, but teach *If I had known*.\n- **Is should have the same as \"debí haber\"?** Yes: I should have called = debí haber llamado.\n- **Can I mix the second and third conditionals?** Yes, at B2: If I had taken that job, I would be rich now. That's the mixed conditional (B2, Unit 6).\n- **Why is it so long?** Because it stacks two auxiliaries. In speech it shrinks: If I'd known, I'd've come.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's the best decision you've ever made?"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over Our story."
+          },
+          {
+            "min": 30,
+            "activity": "Third conditional (0:20–0:50)",
+            "notes": "Timelines with real decisions. Ex. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Should have / could have (1:00–1:20)",
+            "notes": "Ex. 3. Funny situations with everyday mistakes."
+          },
+          {
+            "min": 25,
+            "activity": "Review of conditionals (1:20–1:45)",
+            "notes": "Ex. 4 and the conditional dice."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Ex. 5 for homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Her personal sliding doors (Ex. 5)."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:10–0:35)",
+            "notes": "Sliding doors + Ex. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Listening (0:35–0:50)",
+            "notes": "An extract from the TED talk, or scenes from Sliding Doors."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Speaking (1:00–1:30)",
+            "notes": "Decisions and regrets (see Speaking) + Our sliding doors."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play Making it up to someone with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the letter to her 15-year-old self. Announce the review + the B1 final test."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- If I would have known → If I had known.\n- If I had know → If I had known.\n- I should of called → I should have called.\n- Mixing up the two 'd in If I'd known, I'd have come.\n\n**End-of-B1 celebration** 🎬\nAfter the final test, celebrate with an \"English date\": go to the cinema to see a film in the original version and try not to read the subtitles. Compare afterwards what each of you understood. It's a great moment for her to realise how far she has come!\n\n**Online version**\nThere are virtual dice online for the conditional dice; share one on screen.",
+    "keysText": "Exercise 1: 1. had studied / would have passed · 2. hadn't missed / wouldn't have been · 3. would have come / had invited · 4. had taken / wouldn't have met · 5. had told / would have helped / could have helped · 6. would / have done / had lost\nExercise 2: 1. If I had set an alarm, I wouldn't have been late for work. · 2. If it hadn't rained, we would have gone to the beach. · 3. If she had seen the sign, she wouldn't have got(ten) a fine. · 4. If I hadn't gone to that party, I wouldn't have met my best friend. · 5. If they had booked a table, they wouldn't have had to wait an hour.\nExercise 3: 1 should have gone · 2 shouldn't have eaten · 3 should have brought · 4 shouldn't have told · 5 should have bought\nExercise 4: 1 get · 2 see · 3 were · 4 had called · 5 snowed · 6 would have won\nExercise 5: Model: If I hadn't gone to my cousin's party in 2021, I wouldn't have met Daniel. If I hadn't met Daniel, I wouldn't have started learning English. And if I hadn't started learning English, I wouldn't be reading this sentence right now!\nExercise 6: 1. Because he had worked late and he didn't hear his alarm. · 2. She knocked over her coffee on it. · 3. She bought him lunch. · 4. They loved old movies, hated flying and were both going to Madrid. · 5. he wouldn't have been in that café (and he wouldn't have met Sofía). · 6. Because that's how he met his wife."
+  }
+}

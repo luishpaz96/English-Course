@@ -1,0 +1,706 @@
+{
+  "id": "a2-06",
+  "course": "course1",
+  "level": "A2",
+  "number": 6,
+  "title": "Have you ever…?",
+  "subtitle": "Experiencias de vida",
+  "language": "Presente perfecto con ever / never · participios irregulares · been vs. gone",
+  "vocabulary": "Experiencias y aventuras · participios frecuentes",
+  "realLife": "Have you been to the Grand Canyon? · At the tour desk",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Hablar de experiencias de vida sin decir cuándo.",
+    "Preguntar Have you ever…? y contestar.",
+    "Usar los participios irregulares más frecuentes.",
+    "Pasar al pasado simple para dar los detalles."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Experiencias · Experiences",
+      "items": [
+        {
+          "term": "be (been) abroad",
+          "gloss": "estar en el extranjero",
+          "example": ""
+        },
+        {
+          "term": "fly (flown) in a helicopter",
+          "gloss": "volar en helicóptero",
+          "example": ""
+        },
+        {
+          "term": "ride (ridden) a horse",
+          "gloss": "montar a caballo",
+          "example": ""
+        },
+        {
+          "term": "eat (eaten) insects",
+          "gloss": "comer insectos",
+          "example": ""
+        },
+        {
+          "term": "see (seen) a whale",
+          "gloss": "ver una ballena",
+          "example": ""
+        },
+        {
+          "term": "meet (met) a famous person",
+          "gloss": "conocer a alguien famoso",
+          "example": ""
+        },
+        {
+          "term": "win (won) a prize",
+          "gloss": "ganar un premio",
+          "example": ""
+        },
+        {
+          "term": "break (broken) a bone",
+          "gloss": "romperse un hueso",
+          "example": ""
+        },
+        {
+          "term": "lose (lost) your passport",
+          "gloss": "perder tu pasaporte",
+          "example": ""
+        },
+        {
+          "term": "go (gone) camping / skydiving",
+          "gloss": "ir de campamento / saltar en paracaídas",
+          "example": ""
+        },
+        {
+          "term": "climb a mountain",
+          "gloss": "escalar una montaña",
+          "example": ""
+        },
+        {
+          "term": "sing (sung) karaoke",
+          "gloss": "cantar karaoke",
+          "example": ""
+        },
+        {
+          "term": "fall (fallen) in love",
+          "gloss": "enamorarse",
+          "example": ""
+        },
+        {
+          "term": "stay up all night",
+          "gloss": "desvelarse toda la noche",
+          "example": ""
+        },
+        {
+          "term": "once / twice / three times",
+          "gloss": "una vez / dos veces / tres veces",
+          "example": ""
+        },
+        {
+          "term": "in my life",
+          "gloss": "en mi vida",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Presente perfecto: HAVE / HAS + participio",
+      "body": "| | Ejemplo |\n|---|---|\n| + | I've (I have) been to Cancún. She's (she has) seen that movie. |\n| – | I haven't eaten sushi. He hasn't met her parents. |\n| ? | Have you ever been to Europe? — Yes, I have. / No, I haven't. / No, never. |\n\n- Para experiencias de vida, cuando no importa o no decimos cuándo: I've visited Canada.\n- ever (alguna vez) en preguntas · never (nunca) con verbo afirmativo: I've never been to Paris (no I haven't never).\n- Si dices cuándo → pasado simple. La conversación típica:\n\nA: Have you ever been to Oaxaca? — B: Yes, I have. — A: When did you go? — B: I went in 2022. It was amazing!\n\n- been to = fue y regresó · gone to = se fue y está allá: She's been to Paris / She's gone to Paris (she's there now)."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Participios irregulares que vas a usar siempre",
+      "body": "| Base | Pasado | Participio | Base | Pasado | Participio |\n|---|---|---|---|---|---|\n| be | was/were | been | eat | ate | eaten |\n| do | did | done | see | saw | seen |\n| go | went | gone / been | take | took | taken |\n| drive | drove | driven | write | wrote | written |\n| fly | flew | flown | swim | swam | swum |\n| speak | spoke | spoken | break | broke | broken |\n| sing | sang | sung | drink | drank | drunk |\n| fall | fell | fallen | ride | rode | ridden |\n\nLos regulares usan la misma forma que el pasado: worked, visited, tried. Lista completa en el apéndice."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Las contracciones del presente perfecto",
+      "body": "I've = \"áiv\", you've = \"iúv\", she's = \"shis\". ¡Ojo! She's puede ser she is o she has: She's tired (is) · She's been there (has). Have you ever se junta: \"jáviu-éver\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Write the past participle. · Escribe el participio.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "eat → ___",
+          "answers": [
+            "eaten"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "see → ___",
+          "answers": [
+            "seen"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "go → ___",
+          "answers": [
+            "gone",
+            "been"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "drive → ___",
+          "answers": [
+            "driven"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "write → ___",
+          "answers": [
+            "written"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "fly → ___",
+          "answers": [
+            "flown"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "swim → ___",
+          "answers": [
+            "swum"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "break → ___",
+          "answers": [
+            "broken"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Complete with the present perfect. · Completa.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I ___ (never / eat) sushi.",
+          "answers": [
+            "'ve never eaten",
+            "have never eaten"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "She ___ (be) to Spain three times.",
+          "answers": [
+            "'s been",
+            "has been"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "We ___ (not / see) the new Marvel movie.",
+          "answers": [
+            "haven't seen"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "My dad ___ (never / fly) in a plane.",
+          "answers": [
+            "'s never flown",
+            "has never flown"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "___ you ever ___ (ride) a horse?",
+          "answers": [
+            "Have | ridden"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "They ___ (win) two competitions.",
+          "answers": [
+            "'ve won",
+            "have won"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Write Have you ever…? questions and your true answers. · Pregunta y contesta.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "see / a ghost",
+          "answers": [
+            "Have you ever seen a ghost?"
+          ],
+          "options": [],
+          "model": "Have you ever seen a ghost? (Yes, I have. / No, I haven't.)"
+        },
+        {
+          "n": 2,
+          "prompt": "sing / karaoke",
+          "answers": [
+            "Have you ever sung karaoke?"
+          ],
+          "options": [],
+          "model": "Have you ever sung karaoke?"
+        },
+        {
+          "n": 3,
+          "prompt": "lose / your phone",
+          "answers": [
+            "Have you ever lost your phone?"
+          ],
+          "options": [],
+          "model": "Have you ever lost your phone?"
+        },
+        {
+          "n": 4,
+          "prompt": "meet / a famous person",
+          "answers": [
+            "Have you ever met a famous person?"
+          ],
+          "options": [],
+          "model": "Have you ever met a famous person?"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Present perfect or past simple? Choose.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I ___ to Cancún last year.",
+          "answers": [
+            "went"
+          ],
+          "options": [
+            "have been",
+            "went"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "___ Korean food?",
+          "answers": [
+            "Have you ever tried"
+          ],
+          "options": [
+            "Have you ever tried",
+            "Did you ever try"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She ___ her keys yesterday.",
+          "answers": [
+            "lost"
+          ],
+          "options": [
+            "has lost",
+            "lost"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "We ___ snow in our lives.",
+          "answers": [
+            "have never seen"
+          ],
+          "options": [
+            "have never seen",
+            "never saw"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "A: Have you ever been to a concert? B: Yes! I ___ Shakira in 2023.",
+          "answers": [
+            "saw"
+          ],
+          "options": [
+            "have seen",
+            "saw"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "My parents ___ married for 30 years. They're very happy.",
+          "answers": [
+            "have been"
+          ],
+          "options": [
+            "have been",
+            "were"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete with been or gone.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Where's Sofía? — She's ___ to the supermarket. She'll be back soon.",
+          "answers": [
+            "gone"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Have you ever ___ to Chiapas?",
+          "answers": [
+            "been"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I've ___ to London twice.",
+          "answers": [
+            "been"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Mom isn't here. She's ___ to work.",
+          "answers": [
+            "gone"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "My bucket list",
+      "body": "A bucket list is a list of things you want to do in your life. I wrote mine when I was 25. Some things I've already done! I've seen the Northern Lights — I went to Canada in 2023 and it was the most beautiful thing in the world. I've run two marathons, and I've learned to cook Thai food. But there are things I've never done. I've never gone skydiving because I'm too scared. I've never been to Japan, but I'm saving money for the trip. And I've never learned to surf: I tried twice in Sayulita, but I fell every time!",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What is a bucket list?",
+            "answers": [
+              "A list of things you want to do in your life."
+            ],
+            "options": [],
+            "model": "A list of things you want to do in your life."
+          },
+          {
+            "n": 2,
+            "prompt": "Has she seen the Northern Lights? When?",
+            "answers": [
+              "Yes, she has. She went to Canada in 2023."
+            ],
+            "options": [],
+            "model": "Yes, she has. She went to Canada in 2023."
+          },
+          {
+            "n": 3,
+            "prompt": "How many marathons has she run?",
+            "answers": [
+              "Two."
+            ],
+            "options": [],
+            "model": "Two."
+          },
+          {
+            "n": 4,
+            "prompt": "Why hasn't she gone skydiving?",
+            "answers": [
+              "Because she's too scared."
+            ],
+            "options": [],
+            "model": "Because she's too scared."
+          },
+          {
+            "n": 5,
+            "prompt": "Has she learned to surf?",
+            "answers": [
+              "No, she hasn't. She tried twice, but she fell every time!"
+            ],
+            "options": [],
+            "model": "No, she hasn't. She tried twice, but she fell every time!"
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Never have I ever…",
+      "body": "- Hazle 10 preguntas Have you ever…? a tu profesor. Cuando conteste yes, pregunta los detalles en pasado: When? Where? Who with? How was it?\n- Juego Never have I ever (\"Yo nunca nunca\"): uno dice Never have I ever… y el otro contesta Me neither! o I have! y lo cuenta.\n- Tu bucket list: 5 cosas que ya hiciste y 5 que nunca has hecho pero quieres hacer."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Have you been to the Grand Canyon?",
+      "setting": "Valeria está en un hotel de Las Vegas y pregunta en el módulo de tours qué excursión hacer.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "text": "Hi! Are you looking for a tour?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes. What do you recommend?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Have you been to the Grand Canyon?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No, I haven't. I've seen photos, but I've never been there."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Then you have to go! We have a day trip by bus or a helicopter tour."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Have you done the helicopter tour?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Yes, I have. I did it last year. It was amazing!"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "How much is it?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "The bus tour is $120 and the helicopter is $350."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hmm… I'll take the bus tour!"
+        }
+      ],
+      "notice": "**Have you been to…?** (experiencia) · **I've never been there** · **Have you done…? — Yes, I have. I did it last year.** (con fecha, pasado simple) · **What do you recommend?**",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the tour desk",
+      "situation": "Estás en Cancún y vas a la recepción del hotel a preguntar por tours. Tienes un día libre y 150 dólares.",
+      "you": "Una viajera que quiere hacer algo que nunca ha hecho.",
+      "goals": [
+        "Cuenta qué has hecho y qué nunca has hecho en otros viajes.",
+        "Pregunta por 2–3 tours y si el agente los ha hecho.",
+        "Elige un tour y resérvalo."
+      ],
+      "moves": [
+        "Have you ever…?",
+        "I've never…",
+        "I've already…",
+        "Have you done it?",
+        "When did you go?",
+        "What was it like?",
+        "I'll take…"
+      ],
+      "swap": "Ahora tú eres la agente de tours.",
+      "secret": {
+        "them": "Agente de tours. Opciones: snorkel en Isla Mujeres ($90), Chichén Itzá ($120), parque de cenotes ($140).",
+        "twists": [
+          "Cuando ya haya elegido, dile que ese tour está lleno mañana. Ella debe preguntar por otro día o elegir otro tour."
+        ],
+        "check": [
+          "Usa *Have you ever…?* y *I've never…* (sin doble negación).",
+          "Cambia al pasado simple cuando dice cuándo (*I went last year*).",
+          "Usa bien los participios (*been, done, seen*)."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "My bucket list (80–100 palabras)",
+      "body": "Escribe tu propia lista: lo que ya hiciste (con detalles en pasado) y lo que nunca has hecho pero quieres hacer.",
+      "model": "I've done some things on my bucket list. I've swum with dolphins: I did it in Xcaret when I was 20. I've also been to a Bad Bunny concert and I've climbed the Nevado de Toluca. But I've never been to Europe, I've never driven on a highway and I've never tried scuba diving. My dream is to see the pyramids in Egypt. I've never been to Africa, but I'm going to go someday!"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- Con tiempo terminado, pasado simple: I went to Cancún last year ✓ — I've been to Cancún last year ✗\n- never con verbo afirmativo: I've never seen it ✓ — I haven't never seen it ✗\n- She's puede ser she is o she has. Fíjate en lo que sigue.\n- been to (fue y volvió) / gone to (está allá).\n- En EE. UU. también escucharás Did you ever…? al hablar. Se entiende igual."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "present perfect have you ever English lesson",
+          "note": "Experiencias con Have you ever…?"
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "present perfect vs past simple",
+          "note": "Cuándo usar cada uno."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Easy English have you ever street interview",
+          "note": "Personas reales contestando Have you ever…?"
+        },
+        {
+          "kind": "song",
+          "title": "Have You Ever Seen the Rain — Creedence Clearwater Revival",
+          "note": "La pregunta del título es pura gramática de esta unidad."
+        },
+        {
+          "kind": "movie",
+          "title": "The Bucket List (2007)",
+          "note": "Dos señores escriben la lista de cosas que quieren hacer antes de morir… y salen a cumplirla."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe tu bucket list.",
+        "Pregunta Have you ever…? a 3 personas (amigos o familia) y escribe sus respuestas en inglés.",
+        "Haz tarjetas con 20 participios irregulares.",
+        "Repasa las unidades 1–6: ¡el próximo sábado es repaso + examen parcial A2!"
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella habla de experiencias de vida con Have you ever…? / I've never…, sigue la conversación en pasado (When did you go?) y distingue been de gone.\n\n**Mira antes de la clase (para ti):** YouTube: “present perfect for experiences how to teach ESL timeline”. La línea de tiempo de las experiencias.\n\n**Antes del sábado**\n- Escribe 3 preguntas Have you ever…? sobre tu vida para que ella adivine tus respuestas (warm-up).\n- Haz tarjetas de participios con 3 columnas: go – went – gone.\n- Prepara 10 frases para Never have I ever (Never have I ever eaten sushi…).\n\n**1 · La gramática, para ti**\nEsta es LA unidad difícil para los hispanohablantes. Tómale tiempo.\n\nForma: have / has + participio: I've seen, she's been.\n\nIdea central: el presente perfecto conecta el pasado con el ahora. Para experiencias de vida, la pregunta es \"¿en toda tu vida, hasta hoy…?\"; no importa cuándo pasó.\n\nLa regla de oro: si dices cuándo (yesterday, in 2019, last year), cambias al pasado simple.\n\n¿Por qué cuesta? En México casi siempre decimos \"¿fuiste alguna vez a…?\" con pretérito. En inglés, para experiencias sin fecha, es obligatorio el perfecto: Have you ever been…?\n\nEver / never:\n- ever (alguna vez) va en preguntas.\n- never (nunca) va con el verbo en afirmativo: I've never been…\n\nEn inglés no hay doble negación: I haven't never ✗.\n\nBeen o gone:\n- She's been to Paris = fue y ya regresó.\n- She's gone to Paris = se fue y sigue allá.\n\nLa conversación típica abre con perfecto y sigue en pasado: Have you ever been to Oaxaca? — Yes, I have. — When did you go? — I went in 2022.\n\nShe's puede ser she is o she has: She's tired (is) · She's been there (has).\n\n**Por qué \"suena raro\"**\n- I have been in Cancún last year ✗ → I went to Cancún last year: si dices cuándo, pasado simple.\n- Have you ever went…? ✗ → Have you ever been / gone…?: después de have, participio.\n- I haven't never… ✗ → I've never…\n- I've saw / I've ate ✗ → I've seen / I've eaten.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Presente perfecto\", 25 min)**\n1. **Retoma el warm-up.** Tus 3 preguntas ya le dieron el modelo.\n2. **Línea de tiempo en el pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - 👶 born ——— ✕ ——— ✕ ———— ✕ ——— NOW 🙋\n   - I've been to Cancún. I've seen a whale. (¿cuándo? no importa)\n   - I went to Cancún in 2022. (con fecha → pasado simple)\n   - Have you ever been to Europe? → Yes, I have. / No, I haven't. / No, never.\n\n3. **Que ella lo note.**\n   - \"¿En las frases de arriba sabemos cuándo pasó?\" (no)\n   - \"¿Y en la de 2022?\" (sí, por eso cambió el verbo)\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - I've been to Cancún: ¿sabemos cuándo? → No, y no importa\n   - ¿Es una experiencia de mi vida? → Sí\n   - ¿Puedo decir I've been to Cancún last year? → No: I went… last year\n   - She's gone to Paris: ¿está aquí? → No, sigue en París\n\n4. **Participios (5 min).** Verb ping-pong con 3 columnas: tú dices go, ella went, gone.\n5. **Ej. 1–3.** En el bloque siguiente practiquen la conversación típica (perfecto → pasado) con tarjetas.\n\n**3 · Pronunciación**\nI've = \"áiv\" · Have you ever se junta: \"jáviu-éver\".\n\n**4 · Si te pregunta…**\n- **— ¿No es igual que \"he ido\"?** Se parece, pero en México casi siempre usamos el pretérito (\"¿fuiste alguna vez…?\"). En inglés, para experiencias sin fecha, es obligatorio el perfecto. Truco: sin fecha, perfecto; con fecha, pasado.\n- **— ¿Been o gone?** Been = fue y regresó; gone = se fue y sigue allá. La pregunta de experiencias siempre es Have you ever been to…?\n- **— ¿Cómo sé cuál es el participio?** En los regulares es igual que el pasado (-ed). Los irregulares se memorizan; la tabla del apéndice tiene las tres columnas.\n- **— En series oigo Did you ever…? ¿Está mal?** En EE. UU. se oye al hablar, pero lo estándar para experiencias es Have you ever…?",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Hazle 3 preguntas Have you ever…? sobre tu vida para que vea el modelo; que adivine tus respuestas."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa My life in 10 years y el contrato de promesas."
+          },
+          {
+            "min": 25,
+            "activity": "Presente perfecto (0:20–0:45)",
+            "notes": "Tabla, participios, ever / never. Ej. 1–3."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Perfecto vs. pasado (0:55–1:15)",
+            "notes": "La conversación típica (Have you ever…? — When did you…?). Ej. 4–5."
+          },
+          {
+            "min": 30,
+            "activity": "Never have I ever + Real life (1:15–1:45)",
+            "notes": "Juego Never have I ever (8 min). Diálogo Have you been to the Grand Canyon? y role-play en el módulo de tours, con tu giro (12 min). Lectura My bucket list + Ej. 6 (10 min)."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Su bucket list oral. Avisa: próximo sábado, repaso + examen parcial."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- I have been in Cancún last year → I went to Cancún last year.\n- Have you ever went… → Have you ever gone / been…?\n- I haven't never… → I've never…\n- I've saw / I've ate → I've seen / I've eaten.\n\n**Never have I ever**\nVersión pareja: cada uno prepara 6 frases Never have I ever… (algunas verdaderas, otras para \"pescar\" al otro). El otro contesta Me neither o I have! y debe contar la historia en pasado. Mantenlo divertido y respetuoso: sólo cosas que ambos quieran contar.\n\n**Examen parcial A2**\nPróximo sábado: 40 min de repaso con juegos (ping-pong de irregulares, Two truths and a lie, Fortune teller), 60 min de examen parcial A2 y 20 min para revisar juntos.",
+    "keysText": "Ejercicio 1: 1 eaten · 2 seen · 3 gone / been · 4 driven · 5 written · 6 flown · 7 swum · 8 broken\nEjercicio 2: 1 've never eaten / have never eaten · 2 's been / has been · 3 haven't seen · 4 's never flown / has never flown · 5 Have / ridden · 6 've won / have won\nEjercicio 3: 1. Have you ever seen a ghost? (Yes, I have. / No, I haven't.) · 2. Have you ever sung karaoke? · 3. Have you ever lost your phone? · 4. Have you ever met a famous person?\nEjercicio 4: 1 went · 2 Have you ever tried · 3 lost · 4 have never seen · 5 saw · 6 have been\nEjercicio 5: 1 gone · 2 been · 3 been · 4 gone\nEjercicio 6: 1. A list of things you want to do in your life. · 2. Yes, she has. She went to Canada in 2023. · 3. Two. · 4. Because she's too scared. · 5. No, she hasn't. She tried twice, but she fell every time!"
+  }
+}

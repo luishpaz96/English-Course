@@ -1,0 +1,751 @@
+{
+  "id": "a2-03",
+  "course": "course1",
+  "level": "A2",
+  "number": 3,
+  "title": "Bigger, better, the best",
+  "subtitle": "Comparar personas, lugares y cosas",
+  "language": "Comparativos · superlativos · (not) as … as · much / a little + comparativo",
+  "vocabulary": "Adjetivos opuestos · ciudades y lugares",
+  "realLife": "Which plan is better? · Choosing a phone plan",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Comparar dos cosas con -er / more … than.",
+    "Decir cuál es \"el más…\" con superlativos.",
+    "Usar as … as y not as … as.",
+    "Describir y comparar ciudades."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Adjetivos opuestos · Opposites",
+      "items": [
+        {
+          "term": "cheap / expensive",
+          "gloss": "barato / caro",
+          "example": ""
+        },
+        {
+          "term": "easy / difficult",
+          "gloss": "fácil / difícil",
+          "example": ""
+        },
+        {
+          "term": "noisy / quiet",
+          "gloss": "ruidoso / tranquilo",
+          "example": ""
+        },
+        {
+          "term": "fast / slow",
+          "gloss": "rápido / lento",
+          "example": ""
+        },
+        {
+          "term": "crowded / empty",
+          "gloss": "lleno de gente / vacío",
+          "example": ""
+        },
+        {
+          "term": "healthy / unhealthy",
+          "gloss": "sano / poco sano",
+          "example": ""
+        },
+        {
+          "term": "safe / dangerous",
+          "gloss": "seguro / peligroso",
+          "example": ""
+        },
+        {
+          "term": "comfortable / uncomfortable",
+          "gloss": "cómodo / incómodo",
+          "example": ""
+        },
+        {
+          "term": "clean / dirty",
+          "gloss": "limpio / sucio",
+          "example": ""
+        },
+        {
+          "term": "friendly / unfriendly",
+          "gloss": "amigable / poco amigable",
+          "example": ""
+        },
+        {
+          "term": "modern / old",
+          "gloss": "moderno / antiguo",
+          "example": ""
+        },
+        {
+          "term": "near / far",
+          "gloss": "cerca / lejos",
+          "example": ""
+        },
+        {
+          "term": "interesting / boring",
+          "gloss": "interesante / aburrido",
+          "example": ""
+        },
+        {
+          "term": "good / bad",
+          "gloss": "bueno / malo",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Ciudades · Cities",
+      "items": [
+        {
+          "term": "capital",
+          "gloss": "capital",
+          "example": ""
+        },
+        {
+          "term": "town / village",
+          "gloss": "pueblo / pueblito",
+          "example": ""
+        },
+        {
+          "term": "neighborhood",
+          "gloss": "colonia, barrio",
+          "example": ""
+        },
+        {
+          "term": "traffic",
+          "gloss": "tráfico",
+          "example": ""
+        },
+        {
+          "term": "pollution",
+          "gloss": "contaminación",
+          "example": ""
+        },
+        {
+          "term": "nightlife",
+          "gloss": "vida nocturna",
+          "example": ""
+        },
+        {
+          "term": "rent",
+          "gloss": "renta",
+          "example": ""
+        },
+        {
+          "term": "population",
+          "gloss": "población",
+          "example": ""
+        },
+        {
+          "term": "weather",
+          "gloss": "clima",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Comparativos y superlativos",
+      "body": "| Tipo de adjetivo | Comparativo (+ than) | Superlativo |\n|---|---|---|\n| 1 sílaba: cheap, fast | cheaper, faster | the cheapest, the fastest |\n| termina en e: nice, safe | nicer, safer | the nicest, the safest |\n| consonante-vocal-consonante: big, hot | bigger, hotter | the biggest, the hottest |\n| termina en y: easy, happy | easier, happier | the easiest, the happiest |\n| 2+ sílabas: expensive | more expensive | the most expensive |\n| irregulares: good / bad / far | better / worse / farther | the best / the worst / the farthest |\n\n- than = que: Monterrey is bigger than Puebla.\n- Superlativo + in (lugar) / of (grupo): the best tacos in town · the happiest day of my life.\n- Para intensificar: much / a lot bigger (mucho más) · a little / a bit cheaper (un poco más).\n- Lo contrario de more: less → less expensive (menos caro)."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "AS … AS (tan … como)",
+      "body": "- Puebla is as beautiful as Oaxaca. (iguales)\n- My car isn't as fast as yours. (= tu carro es más rápido)\n- Con pronombre, en inglés hablado: She's as tall as me."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "THAN y el sonido débil",
+      "body": "than casi siempre es débil: \"ðən\". Bigger than ≈ \"bíguer-ðən\". No lo confundas con then (luego), que es fuerte: \"ðen\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Write the comparative. · Escribe el comparativo.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "cheap → ___",
+          "answers": [
+            "cheaper"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "big → ___",
+          "answers": [
+            "bigger"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "easy → ___",
+          "answers": [
+            "easier"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "expensive → ___",
+          "answers": [
+            "more expensive"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "good → ___",
+          "answers": [
+            "better"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "bad → ___",
+          "answers": [
+            "worse"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "far → ___",
+          "answers": [
+            "farther",
+            "further"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "happy → ___",
+          "answers": [
+            "happier"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Write the superlative. · Escribe el superlativo.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "hot → ___",
+          "answers": [
+            "the hottest"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "beautiful → ___",
+          "answers": [
+            "the most beautiful"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "funny → ___",
+          "answers": [
+            "the funniest"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "good → ___",
+          "answers": [
+            "the best"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "bad → ___",
+          "answers": [
+            "the worst"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "safe → ___",
+          "answers": [
+            "the safest"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "crowded → ___",
+          "answers": [
+            "the most crowded"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "interesting → ___",
+          "answers": [
+            "the most interesting"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with the comparative + than.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Mexico City is ___ (big) Guadalajara.",
+          "answers": [
+            "bigger than"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "A Ferrari is ___ (expensive) a Toyota.",
+          "answers": [
+            "more expensive than"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "My English is ___ (good) last year!",
+          "answers": [
+            "better than"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Today is ___ (hot) yesterday.",
+          "answers": [
+            "hotter than"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Walking is ___ (healthy) driving.",
+          "answers": [
+            "healthier than"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "The traffic in the morning is ___ (bad) at night.",
+          "answers": [
+            "worse than"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with the superlative.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Everest is ___ (high) mountain in the world.",
+          "answers": [
+            "the highest"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "That was ___ (good) day of my life!",
+          "answers": [
+            "the best"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The Pacific is ___ (big) ocean on Earth.",
+          "answers": [
+            "the biggest"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "This is ___ (comfortable) sofa in the store.",
+          "answers": [
+            "the most comfortable"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "July is ___ (rainy) month here.",
+          "answers": [
+            "the rainiest"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "It was ___ (bad) movie of the year.",
+          "answers": [
+            "the worst"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Rewrite with (not) as … as. · Reescribe.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "My phone is cheaper than yours.",
+          "answers": [
+            "My phone isn't as expensive as yours."
+          ],
+          "options": [],
+          "model": "My phone isn't as expensive as yours."
+        },
+        {
+          "n": 2,
+          "prompt": "Ana and Sofía are both 1.65 m tall.",
+          "answers": [
+            "Ana is as tall as Sofía."
+          ],
+          "options": [],
+          "model": "Ana is as tall as Sofía."
+        },
+        {
+          "n": 3,
+          "prompt": "The bus is slower than the subway.",
+          "answers": [
+            "The bus isn't as fast as the subway."
+          ],
+          "options": [],
+          "model": "The bus isn't as fast as the subway."
+        },
+        {
+          "n": 4,
+          "prompt": "This book is more interesting than the movie.",
+          "answers": [
+            "The movie isn't as interesting as the book."
+          ],
+          "options": [],
+          "model": "The movie isn't as interesting as the book."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Mexico City or Guadalajara?",
+      "body": "I lived in Mexico City for five years and now I live in Guadalajara, so people always ask me: which city is better? Well, Mexico City is much bigger and more exciting. It has the best museums in the country and the nightlife is amazing. But it's also more crowded, the traffic is worse and the rent is more expensive. Guadalajara is smaller and quieter, and for me it's friendlier. The weather is warmer, especially in May — the hottest month. The food? Both cities have delicious food, but I think tortas ahogadas are the best thing in the world! In the end, Mexico City is more interesting for a weekend, but Guadalajara is better for living.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Which city is bigger?",
+            "answers": [
+              "Mexico City."
+            ],
+            "options": [],
+            "model": "Mexico City."
+          },
+          {
+            "n": 2,
+            "prompt": "Where is the traffic worse?",
+            "answers": [
+              "In Mexico City."
+            ],
+            "options": [],
+            "model": "In Mexico City."
+          },
+          {
+            "n": 3,
+            "prompt": "What's the hottest month in Guadalajara?",
+            "answers": [
+              "May."
+            ],
+            "options": [],
+            "model": "May."
+          },
+          {
+            "n": 4,
+            "prompt": "What does the writer think is the best thing in the world?",
+            "answers": [
+              "Tortas ahogadas."
+            ],
+            "options": [],
+            "model": "Tortas ahogadas."
+          },
+          {
+            "n": 5,
+            "prompt": "Which city is better for living, for the writer?",
+            "answers": [
+              "Guadalajara."
+            ],
+            "options": [],
+            "model": "Guadalajara."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Compare!",
+      "body": "- Compara tu ciudad con otra ciudad que conozcas.\n- This or that? — beach or mountains, summer or winter, cats or dogs, movies at home or at the theater. ¿Por qué?\n- What's the best restaurant in your city? The most beautiful place you know? The worst movie you've seen?\n- Couple superlatives: Who's the better cook? Who's the funnier one? Who's the most organized?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Which plan is better?",
+      "setting": "Valeria va a vivir unos meses en Toronto y necesita un plan de celular. Está en una tienda de telefonía.",
+      "lines": [
+        {
+          "speaker": "Clerk",
+          "text": "Hi! How can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi. I need a phone plan. Which one is the best for me?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Well, the Basic plan is the cheapest: $35 a month with 10 gigs of data."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "And the other ones?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "The Plus plan is a bit more expensive, $50, but you get 40 gigs."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hmm. Is it as fast as the Premium plan?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Not really. The Premium is faster, but it's much more expensive: $75."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I use a lot of data, but I don't need the fastest one. I'll take the Plus."
+        }
+      ],
+      "notice": "**the cheapest / the best** (superlativos) · **a bit more expensive / much more expensive** · **Is it as fast as…?** · **I'll take…** (me quedo con…) · **gigs** = gigas.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Choosing a phone plan",
+      "situation": "Te vas a vivir 6 meses a Chicago y necesitas un plan de celular. Tu presupuesto es de 60 dólares al mes.",
+      "you": "Una clienta que compara todo antes de decidir.",
+      "goals": [
+        "Pregunta por 3 planes y compáralos (precio, datos, velocidad).",
+        "Explica qué necesitas (videollamadas a México, redes sociales…).",
+        "Elige uno y explica por qué."
+      ],
+      "moves": [
+        "Which one is cheaper / better?",
+        "Is it as… as…?",
+        "It's a bit / much more…",
+        "the cheapest / the best…",
+        "I'll take…"
+      ],
+      "swap": "Ahora tú eres la vendedora y quieres vender el plan más caro.",
+      "secret": {
+        "them": "Vendedor/a. Planes: Basic $30 (5 GB); Smart $55 (30 GB, con llamadas a México incluidas); Max $80 (ilimitado).",
+        "twists": [
+          "Cuando ya haya elegido, dile que el plan Smart requiere un contrato de 2 años. Ella debe preguntar si hay otra opción sin contrato."
+        ],
+        "check": [
+          "Usa bien comparativos y superlativos (*cheaper, the best*; nunca *more cheaper*).",
+          "Usa *(not) as… as*.",
+          "Justifica su decisión."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Two places (80–100 palabras)",
+      "body": "Compara dos lugares que conozcas (ciudades, colonias, restaurantes, playas). Usa al menos 3 comparativos, 2 superlativos y as … as.",
+      "model": "Puerto Vallarta and Mazatlán are two of the most popular beaches in the Pacific. Puerto Vallarta is more expensive than Mazatlán, but it's also greener and more beautiful. Mazatlán is bigger and older, and the historic center is the most interesting part. The seafood in both places is delicious, but for me the shrimp in Mazatlán are the best. Vallarta isn't as crowded as Mazatlán during Easter. My favorite? Vallarta, because the sunsets are amazing."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- Nunca more + -er: bigger ✓ — more bigger ✗\n- than (que) ≠ then (luego) ≠ that (eso): bigger than, no bigger that.\n- worse (peor) / worst (el peor): suenan casi igual; ¡escúchalas con atención!\n- the best in + lugar · the best of + grupo.\n- as … as = tan … como."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "comparatives and superlatives English grammar",
+          "note": "Todas las reglas con ejemplos."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Mexico City vs Guadalajara which is better",
+          "note": "Videos de viajeros comparando las dos ciudades. Busca uno con subtítulos."
+        },
+        {
+          "kind": "song",
+          "title": "Harder, Better, Faster, Stronger — Daft Punk",
+          "note": "¡Cuatro comparativos en el título!"
+        },
+        {
+          "kind": "song",
+          "title": "The Best — Tina Turner",
+          "note": "Un superlativo convertido en himno: cuenta cuántos comparativos y superlativos escuchas."
+        },
+        {
+          "kind": "movie",
+          "title": "Crazy Rich Asians (2018)",
+          "note": "Una familia súper rica: the richest, the most expensive, the biggest wedding… Con subtítulos."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe la comparación de dos lugares.",
+        "Haz tu \"Top 5\" personal: the best day of my life, the most delicious food I know, the worst job I had…",
+        "Ve un video comparando ciudades y anota 5 comparativos.",
+        "Agrega errores a tu error log."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella compara personas, lugares y cosas (bigger than, more expensive than), dice cuál es el mejor o el peor (the best… in) y usa (not) as… as.\n\n**Mira antes de la clase (para ti):** YouTube: “comparatives and superlatives how to teach ESL”. Ideas con objetos y récords.\n\n**Antes del sábado**\n- Junta 6 pares de objetos reales para comparar (dos celulares, dos tazas, dos zapatos…).\n- Prepara un quiz de 5 récords con sus respuestas. Por ejemplo:\n  - edificio más alto: Burj Khalifa\n  - país más grande: Rusia\n  - montaña más alta: Everest\n  - país más pequeño: el Vaticano\n- Piensa 2 ciudades que los dos conozcan para la comparación del speaking.\n\n**1 · La gramática, para ti**\nLas reglas, por tamaño del adjetivo:\n- 1 sílaba: -er / -est (cheap → cheaper → the cheapest).\n- Consonante-vocal-consonante: se dobla la última letra (big → bigger), para que la vocal siga sonando corta.\n- Termina en -y: -ier / -iest (easy → easier).\n- 2 sílabas o más: more / the most (more expensive).\n- Irregulares: good → better → the best · bad → worse → the worst · far → farther → the farthest.\n\nNunca dos \"más\": bigger ya significa \"más grande\", así que more bigger ✗.\n\nThan, no that: \"que\" en una comparación es than. That es otra palabra (ese, que relativo).\n\nSuperlativo:\n- in para lugares: the best tacos in town.\n- of para grupos o periodos: the happiest day of my life.\n\n(Not) as… as:\n- as tall as = igual de alto.\n- not as… as es la forma suave de decir \"menos\": My car isn't as fast as yours (= el tuyo es más rápido).\n\nIntensificar: much / a lot bigger (mucho más) · a little / a bit cheaper (un poco más).\n\n**Por qué \"suena raro\"**\n- More bigger ✗: bigger ya incluye el \"más\".\n- Bigger that ✗ → bigger than.\n- The most big ✗ → the biggest.\n- The best tacos of the city → in the city: los lugares van con in.\n- She's taller than I → correcto pero rígido; al hablar se dice taller than me.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Comparativos\", 25 min)**\n1. **Objetos reales (3 min).** Toma los dos celulares: My phone is bigger than your phone. Your phone is newer than my phone. Mine is more expensive.\n2. **Que ella clasifique.** Escribe sin orden: cheap, big, easy, expensive, good, happy, hot, beautiful. Ella los agrupa según cómo forman el comparativo. Luego confirma con la tabla del libro.\n3. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - cheap → cheaper than · big → bigger than\n   - easy → easier than · expensive → more expensive than\n   - good → better · bad → worse\n   - Puebla is as beautiful as Oaxaca. (=)\n   - My car isn't as fast as yours. (el tuyo es más rápido)\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - ¿More bigger? → No: bigger\n   - ¿Than o that? → Than\n   - My car isn't as fast as yours: ¿cuál es más rápido? → El tuyo\n   - ¿The best tacos of the city? → No: in the city\n\n4. **Comparen todo (5 min).** Los objetos, ustedes dos (You're taller than me, but I'm older), sus ciudades. Luego Ej. 1 y 3, y el quiz de récords para los superlativos.\n\n**3 · Pronunciación**\nThan casi siempre es débil (\"ðən\"): bigger than ≈ \"bíguer-ðən\". No lo confundas con then (luego), que es fuerte: \"ðen\".\n\n**4 · Si te pregunta…**\n- **— ¿Farther o further?** Para distancia física, las dos (farther se usa más en EE. UU.). Para \"más / adicional\" (further information), solo further.\n- **— ¿Quieter o more quiet?** Con algunos adjetivos de dos sílabas (quiet, simple, clever) las dos formas existen. Si dudas, more casi nunca suena mal.\n- **— ¿Y funner?** Muy informal. Lo correcto es more fun.\n- **— ¿Cómo digo \"cada vez más\"?** Se repite el comparativo: bigger and bigger, more and more expensive.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "This or that? con respuestas rápidas y un \"¿por qué?\"."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa la anécdota escrita."
+          },
+          {
+            "min": 25,
+            "activity": "Comparativos (0:20–0:45)",
+            "notes": "Reglas con objetos reales (My phone is bigger than yours). Ej. 1 y 3."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Superlativos + as…as (0:55–1:15)",
+            "notes": "Quiz de récords del mundo (ver notas). Ej. 2, 4 y 5."
+          },
+          {
+            "min": 30,
+            "activity": "Real life + lectura (1:15–1:45)",
+            "notes": "Diálogo Which plan is better? y role-play en la tienda de celulares, con tu giro (12 min). Comparación rápida de ciudades (5 min). Lectura Mexico City or Guadalajara? + Ej. 6. (Couple superlatives queda para el próximo warm-up.)"
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Su Top 5 oral. Tarea."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- more bigger, more good → bigger, better.\n- the more beautiful (como superlativo) → the most beautiful.\n- bigger that → bigger than.\n- the most big → the biggest.\n\n**Quiz de récords**\nWhat's the biggest ocean? (the Pacific) · the highest mountain? (Everest) · the smallest country? (Vatican City) · the biggest planet? (Jupiter) · the hottest planet? (Venus) · the country with the most people? (India). Que ella también te haga preguntas a ti.\n\n**Versión en línea**\nPara This or that? pon dos imágenes lado a lado en pantalla.",
+    "keysText": "Ejercicio 1: 1 cheaper · 2 bigger · 3 easier · 4 more expensive · 5 better · 6 worse · 7 farther / further · 8 happier\nEjercicio 2: 1 the hottest · 2 the most beautiful · 3 the funniest · 4 the best · 5 the worst · 6 the safest · 7 the most crowded · 8 the most interesting\nEjercicio 3: 1 bigger than · 2 more expensive than · 3 better than · 4 hotter than · 5 healthier than · 6 worse than\nEjercicio 4: 1 the highest · 2 the best · 3 the biggest · 4 the most comfortable · 5 the rainiest · 6 the worst\nEjercicio 5: 1. My phone isn't as expensive as yours. · 2. Ana is as tall as Sofía. · 3. The bus isn't as fast as the subway. · 4. The movie isn't as interesting as the book.\nEjercicio 6: 1 Mexico City. · 2 In Mexico City. · 3 May. · 4 Tortas ahogadas. · 5 Guadalajara."
+  }
+}

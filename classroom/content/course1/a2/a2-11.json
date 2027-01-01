@@ -1,0 +1,737 @@
+{
+  "id": "a2-11",
+  "course": "course1",
+  "level": "A2",
+  "number": 11,
+  "title": "I used to…",
+  "subtitle": "Cómo era tu vida antes · verbo + to o -ing",
+  "language": "used to / didn't use to / Did you use to…? · verbo + to o verbo + -ing · preposición + -ing",
+  "vocabulary": "Infancia y cambios de vida · verbos con patrón to / -ing",
+  "realLife": "I'd like to open an account · At the bank",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Hablar de hábitos y situaciones del pasado que ya no existen.",
+    "Comparar tu vida antes y ahora.",
+    "Usar correctamente verbo + to y verbo + -ing.",
+    "Hablar de tu infancia."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Infancia y cambios · Childhood and changes",
+      "items": [
+        {
+          "term": "childhood",
+          "gloss": "infancia",
+          "example": ""
+        },
+        {
+          "term": "teenager",
+          "gloss": "adolescente",
+          "example": ""
+        },
+        {
+          "term": "grow up (grew up)",
+          "gloss": "crecer",
+          "example": ""
+        },
+        {
+          "term": "elementary school",
+          "gloss": "primaria",
+          "example": ""
+        },
+        {
+          "term": "middle school / junior high",
+          "gloss": "secundaria",
+          "example": ""
+        },
+        {
+          "term": "high school",
+          "gloss": "preparatoria",
+          "example": ""
+        },
+        {
+          "term": "classmate",
+          "gloss": "compañero/a de clase",
+          "example": ""
+        },
+        {
+          "term": "toy / cartoons",
+          "gloss": "juguete / caricaturas",
+          "example": ""
+        },
+        {
+          "term": "nickname",
+          "gloss": "apodo",
+          "example": ""
+        },
+        {
+          "term": "naughty",
+          "gloss": "travieso/a",
+          "example": ""
+        },
+        {
+          "term": "strict",
+          "gloss": "estricto/a",
+          "example": ""
+        },
+        {
+          "term": "get along with",
+          "gloss": "llevarse bien con",
+          "example": ""
+        },
+        {
+          "term": "move (house)",
+          "gloss": "mudarse",
+          "example": ""
+        },
+        {
+          "term": "quit (quit)",
+          "gloss": "dejar (un trabajo, un hábito)",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Verbos + TO",
+      "items": [
+        {
+          "term": "want to",
+          "gloss": "querer",
+          "example": ""
+        },
+        {
+          "term": "need to",
+          "gloss": "necesitar",
+          "example": ""
+        },
+        {
+          "term": "decide to",
+          "gloss": "decidir",
+          "example": ""
+        },
+        {
+          "term": "hope to",
+          "gloss": "esperar (con esperanza)",
+          "example": ""
+        },
+        {
+          "term": "plan to",
+          "gloss": "planear",
+          "example": ""
+        },
+        {
+          "term": "learn to",
+          "gloss": "aprender a",
+          "example": ""
+        },
+        {
+          "term": "promise to",
+          "gloss": "prometer",
+          "example": ""
+        },
+        {
+          "term": "try to",
+          "gloss": "intentar",
+          "example": ""
+        },
+        {
+          "term": "forget to",
+          "gloss": "olvidar",
+          "example": ""
+        },
+        {
+          "term": "would like to",
+          "gloss": "gustaría",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "Verbos + -ING",
+      "items": [
+        {
+          "term": "enjoy",
+          "gloss": "disfrutar",
+          "example": ""
+        },
+        {
+          "term": "finish",
+          "gloss": "terminar",
+          "example": ""
+        },
+        {
+          "term": "stop",
+          "gloss": "dejar de",
+          "example": ""
+        },
+        {
+          "term": "mind",
+          "gloss": "molestar, importar",
+          "example": ""
+        },
+        {
+          "term": "keep",
+          "gloss": "seguir, continuar",
+          "example": ""
+        },
+        {
+          "term": "practice",
+          "gloss": "practicar",
+          "example": ""
+        },
+        {
+          "term": "avoid",
+          "gloss": "evitar",
+          "example": ""
+        },
+        {
+          "term": "miss",
+          "gloss": "extrañar",
+          "example": ""
+        },
+        {
+          "term": "imagine",
+          "gloss": "imaginar",
+          "example": ""
+        },
+        {
+          "term": "suggest",
+          "gloss": "sugerir",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "USED TO (solía)",
+      "body": "| Forma | Ejemplo |\n|---|---|\n| + | I used to play with dolls. We used to live in Puebla. |\n| – | I didn't use to like vegetables. (sin d) |\n| ? | Did you use to have long hair? — Yes, I did. / No, I didn't. |\n\n- Para hábitos y estados del pasado que ya no son así.\n- Sólo pasado. Para el presente usa usually: \"Suelo levantarme a las 7\" = I usually get up at 7 (nunca I use to get up)."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Verbo + TO o verbo + -ING",
+      "body": "| + to | + -ing | like, love, hate, start, begin (casi igual) |\n|---|---|---|\n| want, need, decide, hope, plan, learn, promise, try, forget, would like | enjoy, finish, stop, mind, keep, practice, avoid, miss, imagine, suggest | like, love, hate, start, begin |\n| I decided to study English. | I enjoy reading. | It started to rain / raining. |\n\n- Después de preposición, siempre -ing: I'm good at cooking. · Thanks for helping. · She's interested in learning. · Before going…\n- Would you like to come? (invitación) ≠ Do you like coming here? (gusto en general)"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "USED TO",
+      "body": "used to se dice \"iústa\": la d no suena y la s es suave. I used to live… ≈ \"ái iústa liv\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Write about Rosa's childhood with used to or didn't use to.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "live on a farm (✓)",
+          "answers": [
+            "She used to live on a farm."
+          ],
+          "options": [],
+          "model": "She used to live on a farm."
+        },
+        {
+          "n": 2,
+          "prompt": "have a TV (✗)",
+          "answers": [
+            "She didn't use to have a TV."
+          ],
+          "options": [],
+          "model": "She didn't use to have a TV."
+        },
+        {
+          "n": 3,
+          "prompt": "walk to school (✓)",
+          "answers": [
+            "She used to walk to school."
+          ],
+          "options": [],
+          "model": "She used to walk to school."
+        },
+        {
+          "n": 4,
+          "prompt": "like vegetables (✗)",
+          "answers": [
+            "She didn't use to like vegetables."
+          ],
+          "options": [],
+          "model": "She didn't use to like vegetables."
+        },
+        {
+          "n": 5,
+          "prompt": "play outside all day (✓)",
+          "answers": [
+            "She used to play outside all day."
+          ],
+          "options": [],
+          "model": "She used to play outside all day."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Correct the mistakes. · Corrige.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I use to get up at 7 every day.",
+          "answers": [
+            "I usually get up at 7 every day."
+          ],
+          "options": [],
+          "model": "I usually get up at 7 every day."
+        },
+        {
+          "n": 2,
+          "prompt": "Did you used to have long hair?",
+          "answers": [
+            "Did you use to have long hair?"
+          ],
+          "options": [],
+          "model": "Did you use to have long hair?"
+        },
+        {
+          "n": 3,
+          "prompt": "When I was a child, I use to watch cartoons.",
+          "answers": [
+            "When I was a child, I used to watch cartoons."
+          ],
+          "options": [],
+          "model": "When I was a child, I used to watch cartoons."
+        },
+        {
+          "n": 4,
+          "prompt": "She didn't used to like coffee.",
+          "answers": [
+            "She didn't use to like coffee."
+          ],
+          "options": [],
+          "model": "She didn't use to like coffee."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with the to or -ing form. · Completa.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I decided ___ (study) English last year.",
+          "answers": [
+            "to study"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "She enjoys ___ (cook) for her friends.",
+          "answers": [
+            "cooking"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "We hope ___ (travel) to Japan someday.",
+          "answers": [
+            "to travel"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "He stopped ___ (smoke) two years ago.",
+          "answers": [
+            "smoking"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Do you mind ___ (wait) a few minutes?",
+          "answers": [
+            "waiting"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I forgot ___ (buy) milk!",
+          "answers": [
+            "to buy"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "They promised ___ (call) us.",
+          "answers": [
+            "to call"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "I miss ___ (live) near the beach.",
+          "answers": [
+            "living"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Choose the correct option. · Elige.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I'm good at ___.",
+          "answers": [
+            "cooking"
+          ],
+          "options": [
+            "cook",
+            "cooking"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Thanks for ___ me.",
+          "answers": [
+            "helping"
+          ],
+          "options": [
+            "help",
+            "helping"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Would you like ___?",
+          "answers": [
+            "to dance"
+          ],
+          "options": [
+            "to dance",
+            "dancing"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "She's interested in ___ Korean.",
+          "answers": [
+            "learning"
+          ],
+          "options": [
+            "learn",
+            "learning"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Before ___ to bed, I read for 20 minutes.",
+          "answers": [
+            "going"
+          ],
+          "options": [
+            "go",
+            "going"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "How my life has changed",
+      "body": "When I was a child, life was very different. We used to live on a farm near Zacatecas. We didn't use to have a TV, so my brothers and I used to play outside all day. I used to walk two kilometers to school! My father was very strict: we didn't use to talk at dinner. I hated getting up at 5 a.m. to feed the chickens, but I enjoyed riding horses. Now I live in the city with my daughter. I have a smartphone and I love sending voice messages to my grandchildren. I miss living on the farm… but I don't miss feeding the chickens!\n\n— Rosa, 72",
+      "audio": null,
+      "questions": {
+        "id": "ex-5",
+        "type": "exercise",
+        "number": 5,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Where did Rosa use to live?",
+            "answers": [
+              "On a farm near Zacatecas."
+            ],
+            "options": [],
+            "model": "On a farm near Zacatecas."
+          },
+          {
+            "n": 2,
+            "prompt": "Did she use to watch TV?",
+            "answers": [
+              "No, she didn't. They didn't have a TV."
+            ],
+            "options": [],
+            "model": "No, she didn't. They didn't have a TV."
+          },
+          {
+            "n": 3,
+            "prompt": "How did she use to go to school?",
+            "answers": [
+              "She used to walk (two kilometers)."
+            ],
+            "options": [],
+            "model": "She used to walk (two kilometers)."
+          },
+          {
+            "n": 4,
+            "prompt": "What did she hate doing?",
+            "answers": [
+              "Getting up at 5 a.m. to feed the chickens."
+            ],
+            "options": [],
+            "model": "Getting up at 5 a.m. to feed the chickens."
+          },
+          {
+            "n": 5,
+            "prompt": "What does she miss?",
+            "answers": [
+              "Living on the farm."
+            ],
+            "options": [],
+            "model": "Living on the farm."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Then and now",
+      "body": "- What did you use to do after school? What did you use to eat? What were you afraid of? Who was your best friend?\n- Compárate con hace 10 años: físico, gustos, música, amigos (I used to…, but now I…).\n- Enséñale a tu profesor fotos de cuando eras niña y cuéntale.\n- Quiz de patrones: Tell me something you've decided to do this year / you enjoy doing on Sundays / you need to stop doing / you're planning to do soon."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I'd like to open an account",
+      "setting": "Valeria se acaba de mudar a Canadá por trabajo y quiere abrir una cuenta en un banco de Calgary.",
+      "lines": [
+        {
+          "speaker": "Banker",
+          "text": "Good morning. How can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Good morning. I'd like to open a bank account."
+        },
+        {
+          "speaker": "Banker",
+          "text": "Of course. Have you had an account with us before?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No. I used to have an account in Mexico, but I'm new here."
+        },
+        {
+          "speaker": "Banker",
+          "text": "No problem. I need to see your passport and your work permit."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Here you are. I'm also interested in getting a credit card."
+        },
+        {
+          "speaker": "Banker",
+          "text": "OK. We can start with a debit card, and after three months you can apply for a credit card."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That sounds good. Do I need to deposit any money today?"
+        },
+        {
+          "speaker": "Banker",
+          "text": "Yes, a minimum of $100."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK. I'd prefer to do it in cash."
+        }
+      ],
+      "notice": "**I'd like to open…** · **I used to have…** · **I'm interested in getting…** (preposición + -ing) · **I need to…** · **apply for** (solicitar) · **I'd prefer to…**",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Opening a bank account",
+      "situation": "Te mudaste a Dallas por un año y necesitas abrir una cuenta de banco para recibir tu sueldo.",
+      "you": "Una persona nueva en la ciudad, que hace muchas preguntas.",
+      "goals": [
+        "Explica qué tipo de cuenta quieres y para qué.",
+        "Pregunta qué documentos necesitas y cuánto cuesta.",
+        "Pregunta por una tarjeta y por la app del banco."
+      ],
+      "moves": [
+        "I'd like to open…",
+        "I need to…",
+        "I'm interested in …-ing",
+        "I used to…",
+        "Do I have to…?",
+        "Is there a fee for…?",
+        "I'd prefer to…"
+      ],
+      "swap": "Ahora tú trabajas en el banco.",
+      "secret": {
+        "them": "Ejecutivo/a de banco: pide pasaporte, comprobante de domicilio y un depósito de $50. La cuenta cuesta $12 al mes, salvo que reciba ahí su sueldo.",
+        "twists": [
+          "Dile que le falta un comprobante de domicilio (*proof of address*). Ella debe explicar que acaba de llegar y preguntar qué otro documento sirve (un contrato de renta, una carta del trabajo)."
+        ],
+        "check": [
+          "Usa *to* o -ing correctamente después de cada verbo.",
+          "Usa -ing después de preposiciones (*interested in getting*).",
+          "Resuelve el problema del comprobante."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Then and now (80–100 palabras)",
+      "body": "Compara cómo era tu vida hace 10 o 15 años con tu vida ahora. Usa used to / didn't use to y al menos 4 verbos de la unidad (enjoy, decide, miss…).",
+      "model": "Fifteen years ago my life was very different. I used to live with my parents in Tlaquepaque and I used to take the bus to school every day. I didn't use to like reading, but I loved dancing. I used to have very long hair! Now I live in Zapopan, I have a car and I enjoy reading novels. Two years ago I decided to learn English and now I practice every Saturday. I miss being a teenager sometimes, but I love my life now."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- used to sólo para el pasado. \"Suelo…\" (presente) = I usually…\n- Negativo y pregunta sin d: didn't use to / Did you use to…?\n- Después de preposición, -ing: good at cooking, thanks for helping.\n- Secundaria = middle school / junior high · Preparatoria = high school.\n- stop smoking (dejar de fumar) ≠ stop to smoke (detenerse para fumar). Lo verás a fondo en B2."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "used to past habits English grammar",
+          "note": "Used to con ejemplos de la infancia."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "gerunds and infinitives verb patterns English",
+          "note": "Verbo + to o -ing, con listas útiles."
+        },
+        {
+          "kind": "song",
+          "title": "Somebody That I Used to Know — Gotye",
+          "note": "¡Used to en el título! La historia de una relación que terminó."
+        },
+        {
+          "kind": "song",
+          "title": "Viva la Vida — Coldplay",
+          "note": "Alguien recuerda cómo era su vida de rey… y cómo cambió."
+        },
+        {
+          "kind": "movie",
+          "title": "Toy Story 3 (2010)",
+          "note": "Andy creció y se va a la universidad: infancia, juguetes y cambios. ¡Prepara los pañuelos!"
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe Then and now.",
+        "Entrevista a una persona mayor de tu familia sobre su infancia y escribe 8 frases con used to.",
+        "Haz tarjetas con los verbos + to y verbos + -ing.",
+        "Avanza 10 páginas en tu libro adaptado (graded reader)."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella cuenta cómo era su vida antes con used to, y elige bien entre to y -ing después de verbos (I decided to…, I enjoy…-ing) y de preposiciones.\n\n**Mira antes de la clase (para ti):** YouTube: “used to for past habits how to teach ESL”. Ideas con fotos de infancia.\n\n**Antes del sábado**\n- Pídele que traiga 2–3 fotos de cuando era niña; lleva tú las tuyas.\n- Prepara tu historia \"cuando era niño\" con 5 frases de used to.\n- Haz tarjetas con 16 verbos para clasificar: want, need, decide, hope, plan, learn, promise, enjoy, finish, stop, mind, keep, practice, avoid, miss, imagine.\n\n**1 · La gramática, para ti**\nUsed to = \"solía\", solo para el pasado. Son hábitos o estados que ya no son así: I used to play with dolls. We used to live in Puebla.\n- Negativo: I didn't use to…\n- Pregunta: Did you use to…?\n\nSin d, porque el pasado ya está en did (la misma lógica de siempre).\n\nPara el presente, nunca use to. \"Suelo levantarme a las 7\" = I usually get up at 7. I use to get up… ✗ es un error muy común.\n\nEl copretérito, otra vez: \"De niña jugaba fútbol\" = I used to play soccer (o I played soccer), no I was playing.\n\nVerbo + to o verbo + -ing. No hay una regla perfecta: hay que aprender cada verbo con su pareja. Pero hay una pista útil:\n- Verbos de intención o futuro → to: want, plan, hope, decide, promise, would like.\n- Verbos de experiencia o actividad → -ing: enjoy, finish, practice, avoid, miss, mind, keep.\n- Con algunos dan igual: like, love, hate, start, begin.\n\nDespués de una preposición, SIEMPRE -ing: good at cooking, thanks for helping, before going, interested in learning. Esta regla no tiene excepciones prácticas: dale mucha importancia.\n\n**Por qué \"suena raro\"**\n- I use to go to the gym (hoy) ✗ → I usually go to the gym.\n- Did you used to…? ✗ → Did you use to…?\n- I enjoy to dance ✗ → I enjoy dancing.\n- I want going ✗ → I want to go.\n- I'm good in cook ✗ → I'm good at cooking.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Used to\", 25 min)**\n1. **Tu infancia (3 min).** When I was a kid, I used to play soccer every afternoon. I didn't use to like vegetables. I used to have a dog called Max. Ella te pregunta: Did you use to…?\n2. **Pizarrón con línea de tiempo.**\n\n   **EN EL PIZARRÓN**\n   - ✕ ✕ ✕ ✕ ✕ ✕ (antes, muchas veces) ┃ NOW: ya no\n   - I used to play soccer. (ya no juego)\n   - I didn't use to like vegetables. (ahora sí me gustan)\n   - Did you use to have long hair?\n   - Hoy: I usually get up at 7. (nunca I use to)\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - I used to smoke: ¿fumo ahora? → No\n   - ¿Fumé una vez o muchas? → Muchas (hábito)\n   - \"Suelo levantarme a las 7\": ¿I use to get up? → No: I usually get up\n   - ¿Did you used to? → No: Did you use to\n\n3. **Ej. 1–2.**\n4. **Verbo + to / -ing (bloque siguiente).** Ella clasifica las tarjetas en dos montones, \"TO\" e \"-ING\"; luego revisan con la tabla. Lo que se le quede después de jugar con las tarjetas vale más que memorizar la tabla.\n\n**3 · Pronunciación**\nUsed to = \"iústa\": la d no suena. I used to live… ≈ \"ái iústa liv\".\n\n**4 · Si te pregunta…**\n- **— ¿Used to y be used to son lo mismo?** No. I used to work at night = antes trabajaba de noche (ya no). I'm used to working at night = estoy acostumbrada. Lo segundo lo verá en B1.\n- **— ¿Puedo decir I would play… para hábitos?** Sí, en historias: Every summer we would go to the beach. Suena más narrativo; used to es lo básico.\n- **— ¿Stop to smoke y stop smoking son iguales?** No, cambian de significado (lo verá en B2). Por ahora: stop smoking = dejar de fumar.\n- **— ¿Hay una lista de verbos con to y con -ing?** Sí, la del libro. Pero es mejor aprenderlos en pareja y con ejemplos propios: I enjoy cooking. I decided to learn English.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Fotos de infancia de los dos: Is this you? How old were you? What did you use to…?"
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa su texto sobre una persona importante."
+          },
+          {
+            "min": 25,
+            "activity": "Used to (0:20–0:45)",
+            "notes": "Cuéntale cómo era tu vida de niño; ella pregunta con Did you use to…? Ej. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Verbo + to / -ing (0:55–1:15)",
+            "notes": "Tabla y quiz de patrones (ver speaking). Ej. 3–4."
+          },
+          {
+            "min": 30,
+            "activity": "Real life + lectura (1:15–1:45)",
+            "notes": "Diálogo I'd like to open an account y role-play en el banco, con tu giro (12 min). Then and now (8 min). Lectura de Rosa + Ej. 5."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Tarea: entrevista a un familiar mayor."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- I use to go to the gym (presente) → I usually go to the gym.\n- Did you used to…? → Did you use to…?\n- I enjoy to dance → I enjoy dancing. I want going → I want to go.\n- I'm good in cook → I'm good at cooking.\n\n**Fotos de infancia**\nEs una actividad muy personal y bonita: deja que ella hable lo más posible y haz preguntas de seguimiento. Lo que se cuenta con emoción se recuerda.\n\n**Versión en línea**\nQue comparta pantalla con fotos (o se las mande antes).",
+    "keysText": "Ejercicio 1: 1. She used to live on a farm. · 2. She didn't use to have a TV. · 3. She used to walk to school. · 4. She didn't use to like vegetables. · 5. She used to play outside all day.\nEjercicio 2: 1. I usually get up at 7 every day. · 2. Did you use to have long hair? · 3. When I was a child, I used to watch cartoons. · 4. She didn't use to like coffee.\nEjercicio 3: 1 to study · 2 cooking · 3 to travel · 4 smoking · 5 waiting · 6 to buy · 7 to call · 8 living\nEjercicio 4: 1 cooking · 2 helping · 3 to dance · 4 learning · 5 going\nEjercicio 5: 1. On a farm near Zacatecas. · 2. No, she didn't. They didn't have a TV. · 3. She used to walk (two kilometers). · 4. Getting up at 5 a.m. to feed the chickens. · 5. Living on the farm."
+  }
+}

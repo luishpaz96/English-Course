@@ -14,7 +14,7 @@ const isValue = (v) => isStr(v, 5000) || (Array.isArray(v) && v.length <= 20 && 
 const isAnswers = (v) => isObj(v) && Object.keys(v).length <= 200 && Object.values(v).every(isValue);
 
 // type -> [who may send it, payload check]
-const MESSAGES = {
+export const MESSAGES = {
   createClass: ['host', (m) => isStr(m.ref)],
   setUnit: ['host', (m) => isStr(m.ref)],
   lock: ['host', (m) => isBool(m.on)],
@@ -45,6 +45,7 @@ const MESSAGES = {
     && (m.part === undefined || (Number.isInteger(m.part) && m.part >= 0 && m.part < 20))],
   pron: ['student', (m) => isStr(m.activityId) && isStr(m.itemId, 20)
     && Array.isArray(m.alternatives) && m.alternatives.length <= 10 && m.alternatives.every((x) => isStr(x, 500))],
+  address: ['host', (m) => isStr(m.ip, 45)],
   tunnel: ['host', (m) => isBool(m.on)],
   export: ['host', () => true],
   reveal: ['host', (m) => isStr(m.activityId) && ['answers', 'script'].includes(m.what)],
@@ -59,7 +60,9 @@ const MESSAGES = {
 const MAX_BAD_CODES = 10;
 
 export class Hub {
-  constructor({ content, storage, hostKey, urlsFor }) {
+  constructor({ content, storage, hostKey, urlsFor, addresses, log = () => {} }) {
+    this.addresses = addresses;
+    this.log = log;
     this.content = content;
     this.storage = storage;
     this.hostKey = hostKey;
@@ -72,7 +75,8 @@ export class Hub {
   attach(socket, ip) {
     const client = {
       role: null, id: null, ip, told: 0,
-      limit: createLimiter(),
+      limit: createLimiter(), // audio frames
+      messageLimit: createLimiter({ rate: 30, burst: 150 }), // everything else: a looping client is ignored
       captionLimit: createLimiter({ rate: 10, burst: 20 }),
       chatLimit: createLimiter({ rate: 0.5, burst: 10 }),
     };
@@ -83,6 +87,7 @@ export class Hub {
     socket.on('message', (data, isBinary) => {
       try {
         if (isBinary) return this.audio(client, data);
+        if (!client.messageLimit()) return;
         this.handle(socket, client, JSON.parse(data.toString()));
       } catch (err) {
         if (!(err instanceof SyntaxError)) console.error('[ws]', err);
@@ -95,6 +100,7 @@ export class Hub {
     this.clients.delete(socket);
     if (!client.id || !this.room) return;
     if ([...this.clients.values()].some((c) => c.id === client.id)) return;
+    if (client.role === 'student') this.log(`${this.room.participants.get(client.id)?.name} left`);
     this.room.disconnect(client.id);
     this.broadcastState();
   }
@@ -167,6 +173,7 @@ export class Hub {
       return fail('bad-code', 'That class code is not right.');
     }
     try {
+      const wasOffline = [...this.room.participants.values()].some((p) => p.clientId === msg.clientId && !p.online);
       const { participant, rejoined } = this.room.join({
         clientId: msg.clientId, name: isStr(msg.name, 100) ? msg.name : '', captionsSupported,
       });
@@ -181,6 +188,7 @@ export class Hub {
       this.send(socket, 'welcome', this.welcome(client));
       this.broadcastState();
       if (!rejoined) this.toHosts('toast', { message: `${participant.name} joined the class` });
+      if (!rejoined || wasOffline) this.log(`${participant.name} ${rejoined ? 'is back' : 'joined'}`);
     } catch (err) {
       if (!(err instanceof RoomError)) throw err;
       fail(err.code, err.message);
@@ -213,6 +221,7 @@ export class Hub {
       openMic: room?.openMic ?? false,
       ...(room ? this.breakoutView(client) : { breakouts: null }),
       urls: host && room ? this.urlsFor(room.code) : [],
+      addresses: host ? this.addresses?.list() ?? [] : undefined,
       results: host && room ? room.results : undefined,
       myResults: !host && room ? this.myResults(client.id) : undefined,
       serverTime: Date.now(),
@@ -278,6 +287,11 @@ export class Hub {
     this.resync();
   }
 
+  on_address(msg) {
+    if (!this.addresses?.choose(msg.ip)) return;
+    this.each((c) => c.role === 'host', (s) => this.send(s, 'urls', { urls: this.urlsFor(this.room.code), addresses: this.addresses.list() }));
+  }
+
   on_lock(msg) {
     this.room.setLocked(msg.on);
     this.broadcastState();
@@ -302,7 +316,9 @@ export class Hub {
   on_kick(msg) {
     this.storage.scheduleSave(this.room);
     this.storage.flush();
+    const name = this.room.participants.get(msg.id)?.name;
     if (!this.room.kick(msg.id)) return;
+    this.log(`${name} was removed`);
     this.each((c) => c.id === msg.id, (socket, c) => {
       c.role = null;
       c.id = null;

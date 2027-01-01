@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, writeFileSync, readFileSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { EventEmitter } from 'node:events';
 import os from 'node:os';
@@ -15,6 +15,9 @@ import { compareAnswer, gradeItem, optionalForms, scorePronunciation, numberWord
 import { createVad } from '../public/shared/codec.js';
 import { mayFetchAudio, cookies } from '../server/access.js';
 import { listen } from '../server/index.js';
+import { Hub, MESSAGES } from '../server/ws.js';
+import { lanInterfaces, addressBook } from '../server/net.js';
+import { loadCertificate } from '../server/certs.js';
 import http from 'node:http';
 
 function setup() {
@@ -243,4 +246,61 @@ test('a busy port moves on to the next free one', async () => {
 test('names that would break the saved results are refused', () => {
   const room = new ClassRoom({ ref: 'x' });
   assert.throws(() => room.join({ clientId: 'c', name: '__proto__' }));
+});
+
+const fakeSocket = (hub) => {
+  const socket = new EventEmitter();
+  Object.assign(socket, { readyState: 1, got: [], send(data) { this.got.push(JSON.parse(data)); }, close() {} });
+  hub.attach(socket, '10.0.0.9');
+  socket.say = (msg) => socket.emit('message', Buffer.from(JSON.stringify(msg)), false);
+  return socket;
+};
+
+test('students cannot trigger teacher actions, and a looping client is ignored', () => {
+  const log = [];
+  const content = { get: () => ({ course: 'course1', sections: [] }), index: () => ({ courses: [], exams: [] }) };
+  const hub = new Hub({ content, storage: { scheduleSave() {} }, hostKey: 'k'.repeat(20), urlsFor: () => [], log: (l) => log.push(l) });
+  const host = fakeSocket(hub);
+  host.say({ t: 'hello', role: 'host', clientId: 'h', hostKey: 'k'.repeat(20) });
+  host.say({ t: 'createClass', ref: 'course1/a1/a1-01' });
+  const student = fakeSocket(hub);
+  student.say({ t: 'hello', role: 'host', clientId: 's', hostKey: 'wrong' });
+  assert.equal(student.got.at(-1).code, 'bad-key');
+  student.say({ t: 'hello', role: 'student', clientId: 's', name: 'Ana', code: hub.room.code });
+  assert.deepEqual(log, ['Ana joined']);
+
+  // A payload every teacher message accepts: the teacher's copy gets through, the student's must not.
+  const base = { ref: 'x', on: true, id: 's1', give: true, openMic: true, op: 'play', kind: 'audio', activity: { kind: 'blank' },
+    activityId: 'a', what: 'answers', studentId: 's1', sectionId: 'e', n: 1, status: 'correct', part: 0, points: 1, ip: '1.2.3.4' };
+  const teacherOnly = Object.keys(MESSAGES).filter((t) => MESSAGES[t][0] === 'host');
+  assert.ok(teacherOnly.length > 15);
+  const called = [];
+  for (const t of teacherOnly) hub[`on_${t}`] = (msg, client) => called.push([t, client.role]);
+  for (const t of teacherOnly) {
+    const msg = { ...base, t, ...(t === 'chatDelete' ? { id: 1 } : {}) };
+    student.say(msg);
+    host.say(msg);
+  }
+  assert.deepEqual(called, teacherOnly.map((t) => [t, 'host']));
+
+  for (let i = 0; i < 2000; i++) student.say({ t: 'ping', ts: i });
+  assert.ok(student.got.filter((m) => m.t === 'pong').length < 200);
+  student.emit('close');
+  assert.deepEqual(log, ['Ana joined', 'Ana left']);
+});
+
+test('several network adapters: the best first, the choice remembered, the certificate follows', async () => {
+  const net = (address) => [{ family: 'IPv4', internal: false, address }];
+  const found = lanInterfaces({ 'Radmin VPN': net('26.1.2.3'), Ethernet: net('169.254.3.3'), 'Wi-Fi': net('192.168.1.20'), 'Ethernet 2': net('10.0.0.5') });
+  assert.deepEqual(found.map((f) => f.ip), ['192.168.1.20', '10.0.0.5', '26.1.2.3']);
+  const dir = mkdtempSync(path.join(os.tmpdir(), 'se-net-'));
+  const book = addressBook(dir, found);
+  assert.equal(book.choose('8.8.8.8'), false);
+  assert.equal(book.choose('10.0.0.5'), true);
+  assert.equal(addressBook(dir, found).ips()[0], '10.0.0.5');
+
+  const first = await loadCertificate(dir, ['192.168.1.20', '10.0.0.5']);
+  assert.equal((await loadCertificate(dir, ['10.0.0.5', '192.168.1.20'])).cert, first.cert);
+  assert.notEqual((await loadCertificate(dir, ['192.168.1.21'])).cert, first.cert);
+  rmSync(dir, { recursive: true });
 });

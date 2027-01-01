@@ -59,6 +59,11 @@ def check_exercise(f, s, where):
             warn(f, f'{w}: gap item without ___ in prompt')
         if kind in ('choice', 'match') and not it.get('options'):
             err(f, f'{w}: {kind} item without options')
+        if kind in ('choice', 'match', 'truefalse') and any('|' in a for a in ans):
+            err(f, f'{w}: a {kind} item takes one answer; use kind gap for several gaps')
+        if kind in ('choice', 'match') and ans and it.get('options') and not any(
+                a.strip().lower() in [o.strip().lower() for o in it['options']] for a in ans):
+            err(f, f'{w}: no answer matches an option')
         if kind == 'truefalse' and ans and ans[0] not in ('T', 'F'):
             err(f, f'{w}: truefalse answer must be T or F, got {ans[0]!r}')
     if kind == 'cloze' and '[[' not in (s.get('text') or ''):

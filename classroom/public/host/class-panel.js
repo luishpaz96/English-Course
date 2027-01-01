@@ -7,17 +7,37 @@ const button = (label, onclick, cls = '') => h('button', { type: 'button', class
 
 function joinCard() {
   const { tunnel } = state;
-  const urls = tunnel.state === 'online' ? [tunnel.url, ...state.urls] : state.urls;
+  // Only the chosen local address is shown (the server lists it first).
+  const local = state.urls.slice(0, 1);
+  const urls = tunnel.state === 'online' ? [tunnel.url, ...local] : local;
   const url = urls[0];
   if (!url) return null;
   return h('div', { class: 'card', id: 'joincard' },
     h('p', { class: 'eyebrow' }, tunnel.state === 'online' ? 'Online class · join from anywhere' : 'Students join here'),
     tunnel.message ? h('p', { class: tunnel.state === 'error' ? 'error' : 'muted', role: 'status' }, tunnel.message) : null,
     h('img', { class: 'join-qr', alt: 'QR code with the student link', src: `/api/qr?text=${encodeURIComponent(url)}` }),
+    addressChooser(),
     urls.map((u) => h('p', { class: 'url' }, u)),
     button('Copy link', () => navigator.clipboard?.writeText(url)),
-    howToJoin());
+    howToJoin(),
+    cannotConnect());
 }
+
+function addressChooser() {
+  if (state.addresses.length < 2) return null;
+  // The first entry is the chosen one.
+  return h('label', { class: 'address' }, 'Address ',
+    h('select', { id: 'address', onchange: (e) => state.send('address', { ip: e.target.value }) },
+      state.addresses.map((a) => h('option', { value: a.ip }, `${a.ip} (${a.name})`))));
+}
+
+const cannotConnect = () => h('details', { class: 'howto', id: 'cannot-connect' },
+  h('summary', {}, 'Students can’t connect?'),
+  h('ul', {},
+    h('li', {}, 'Use the same Wi-Fi. Avoid “guest” networks: they often stop devices from seeing each other.'),
+    h('li', {}, 'If the computer asks about the firewall, allow access on private networks.'),
+    state.addresses.length > 1 ? h('li', {}, 'Try another entry in “Address” above.') : null,
+    h('li', {}, 'Or press “Online class” and share that link.')));
 
 const howToJoin = () => h('details', { class: 'howto' },
   h('summary', {}, 'How students join'),
@@ -39,7 +59,7 @@ export function tickQueue() {
 let join = { key: '', el: null };
 
 export function renderClassPanel(el) {
-  const key = JSON.stringify([state.urls, state.tunnel]);
+  const key = JSON.stringify([state.urls, state.addresses, state.tunnel]);
   if (join.key !== key || !join.el) join = { key, el: joinCard() };
   const queue = students().filter((p) => p.handRaised).sort((a, b) => a.handTime - b.handTime);
   fill(el,

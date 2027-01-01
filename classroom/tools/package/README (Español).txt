@@ -6,6 +6,7 @@ SATURDAY ENGLISH · AULA EN VIVO — Guía rápida
    - El programa no está firmado: si Windows muestra "Windows protegió su PC",
      pulsa "Más información" > "Ejecutar de todas formas".
    - Si Windows pregunta por el firewall, marca "Redes privadas" y pulsa "Permitir acceso".
+   - Durante la clase deja la laptop conectada a la corriente y desactiva la suspensión: si se duerme, todos se desconectan.
      Sin eso tus alumnos no podrán conectarse.
    - Se abre una ventana negra y, en tu navegador (usa Chrome o Edge), la página del profesor.
      NO cierres la ventana negra durante la clase. (Si haces clic dentro de ella puede

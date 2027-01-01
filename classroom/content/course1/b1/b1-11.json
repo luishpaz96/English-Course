@@ -1,0 +1,780 @@
+{
+  "id": "b1-11",
+  "course": "course1",
+  "level": "B1",
+  "number": 11,
+  "title": "We get along really well",
+  "subtitle": "Relationships, phrasal verbs and relative clauses",
+  "language": "Phrasal verbs (separable and inseparable) · defining and non-defining relative clauses · each other",
+  "vocabulary": "Relationships: friends, partners and family · phrasal verbs for relationships",
+  "realLife": "Could we sort this out? · A problem with the neighbours",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Talk about relationships with natural phrasal verbs.",
+    "Know where to put the object in a phrasal verb.",
+    "Use relative clauses with and without commas.",
+    "Use each other for mutual actions."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Phrasal verbs for relationships",
+      "items": [
+        {
+          "term": "get along (with)",
+          "gloss": "llevarse bien (con)",
+          "example": ""
+        },
+        {
+          "term": "settle down",
+          "gloss": "sentar cabeza",
+          "example": ""
+        },
+        {
+          "term": "fall out (with)",
+          "gloss": "pelearse, distanciarse",
+          "example": ""
+        },
+        {
+          "term": "look up to",
+          "gloss": "admirar",
+          "example": ""
+        },
+        {
+          "term": "make up",
+          "gloss": "reconciliarse",
+          "example": ""
+        },
+        {
+          "term": "put up with",
+          "gloss": "aguantar, tolerar",
+          "example": ""
+        },
+        {
+          "term": "break up (with)",
+          "gloss": "terminar (una relación)",
+          "example": ""
+        },
+        {
+          "term": "let someone down",
+          "gloss": "decepcionar",
+          "example": ""
+        },
+        {
+          "term": "go out (with)",
+          "gloss": "salir (con), ser novios",
+          "example": ""
+        },
+        {
+          "term": "count on",
+          "gloss": "contar con",
+          "example": ""
+        },
+        {
+          "term": "ask someone out",
+          "gloss": "invitar a salir",
+          "example": ""
+        },
+        {
+          "term": "grow apart",
+          "gloss": "distanciarse con el tiempo",
+          "example": ""
+        },
+        {
+          "term": "fall for someone",
+          "gloss": "enamorarse de alguien",
+          "example": ""
+        },
+        {
+          "term": "bring up",
+          "gloss": "criar / sacar un tema",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Relationships",
+      "items": [
+        {
+          "term": "soulmate",
+          "gloss": "alma gemela",
+          "example": ""
+        },
+        {
+          "term": "trust",
+          "gloss": "confianza / confiar",
+          "example": ""
+        },
+        {
+          "term": "crush",
+          "gloss": "enamoramiento, crush",
+          "example": ""
+        },
+        {
+          "term": "jealousy / jealous",
+          "gloss": "celos / celoso",
+          "example": ""
+        },
+        {
+          "term": "ex",
+          "gloss": "ex",
+          "example": ""
+        },
+        {
+          "term": "argue / an argument",
+          "gloss": "discutir / una discusión",
+          "example": ""
+        },
+        {
+          "term": "partner",
+          "gloss": "pareja",
+          "example": ""
+        },
+        {
+          "term": "compromise",
+          "gloss": "ceder, llegar a un acuerdo (¡no \"compromiso\"!)",
+          "example": ""
+        },
+        {
+          "term": "newlyweds",
+          "gloss": "recién casados",
+          "example": ""
+        },
+        {
+          "term": "commitment",
+          "gloss": "compromiso (obligación, lealtad)",
+          "example": ""
+        },
+        {
+          "term": "long-distance relationship",
+          "gloss": "relación a distancia",
+          "example": ""
+        },
+        {
+          "term": "engagement",
+          "gloss": "compromiso (de matrimonio)",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Phrasal verbs: where does the object go?",
+      "body": "| Type | Example | Rule |\n|---|---|---|\n| No object | They broke up. We made up. She settled down. | The verb stands alone. |\n| Separable | He asked Mary out / asked out Mary. | With a noun: before or after the particle. |\n|  | He asked her out ✓ — asked out her ✗ | With a pronoun: always in the middle. |\n| Inseparable | I look up to my mom. You can count on me. | The object always goes at the end. |\n| Three-part | put up with, get along with, look forward to | Never separated. |"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Relative clauses: with and without commas",
+      "body": "| Defining (no commas) | Non-defining (with commas) |\n|---|---|\n| Necessary information to know who you're talking about. | Extra information; if you remove it, the sentence is still clear. |\n| The man who lives next door is a doctor. | My sister, who lives in Canada, is a doctor. |\n| You can use *that*. | You never use *that*. |\n\n- Guadalajara, which is my hometown, is beautiful.\n- **each other** = mutually: They love each other. (A loves B and B loves A) · **themselves**: They looked at themselves. (each one looked at himself or herself)"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Stress in phrasal verbs",
+      "body": "In phrasal verbs, the main stress usually falls on the particle: break UP, make UP, get aLONG, fall OUT, ask her OUT."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the phrasal verbs in the correct form.",
+      "kind": "gap",
+      "bank": [
+        "get along",
+        "broke up",
+        "made up",
+        "asked her out",
+        "look up to",
+        "put up with",
+        "let me down",
+        "fell for"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "My brother and his girlfriend ___ last week, but they've already ___.",
+          "answers": [
+            "broke up | made up"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I ___ my grandma. She's the strongest person I know.",
+          "answers": [
+            "look up to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I don't know how you ___ your noisy neighbors.",
+          "answers": [
+            "put up with"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "He ___ her the moment he saw her.",
+          "answers": [
+            "fell for"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Do you ___ with your coworkers?",
+          "answers": [
+            "get along"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I trusted him, but he ___.",
+          "answers": [
+            "let me down"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "Diego was nervous, but finally he ___.",
+          "answers": [
+            "asked her out"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Correct the word order when necessary. One sentence is correct.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "He asked out her last night.",
+          "answers": [
+            "He asked her out last night."
+          ],
+          "options": [],
+          "model": "He asked her out last night."
+        },
+        {
+          "n": 2,
+          "prompt": "Can you bring up the topic tomorrow?",
+          "answers": [
+            "Can you bring up the topic tomorrow?"
+          ],
+          "options": [],
+          "model": "Can you bring up the topic tomorrow?"
+        },
+        {
+          "n": 3,
+          "prompt": "I can't put up it with anymore.",
+          "answers": [
+            "I can't put up with it anymore."
+          ],
+          "options": [],
+          "model": "I can't put up with it anymore."
+        },
+        {
+          "n": 4,
+          "prompt": "Don't let down me!",
+          "answers": [
+            "Don't let me down!"
+          ],
+          "options": [],
+          "model": "Don't let me down!"
+        },
+        {
+          "n": 5,
+          "prompt": "I look up him to.",
+          "answers": [
+            "I look up to him."
+          ],
+          "options": [],
+          "model": "I look up to him."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Add commas if necessary and choose who / which / that.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "My best friend (who / which) is a doctor lives in Mérida.",
+          "answers": [
+            "My best friend, who is a doctor, lives in Mérida."
+          ],
+          "options": [],
+          "model": "My best friend, who is a doctor, lives in Mérida."
+        },
+        {
+          "n": 2,
+          "prompt": "The woman (who / which) called you is my boss.",
+          "answers": [
+            "The woman who called you is my boss.",
+            "The woman that called you is my boss."
+          ],
+          "options": [],
+          "model": "The woman who called you is my boss."
+        },
+        {
+          "n": 3,
+          "prompt": "Oaxaca (which / that) is famous for its food is my favorite city.",
+          "answers": [
+            "Oaxaca, which is famous for its food, is my favorite city."
+          ],
+          "options": [],
+          "model": "Oaxaca, which is famous for its food, is my favorite city."
+        },
+        {
+          "n": 4,
+          "prompt": "The ring (which / who) he gave me was his grandmother's.",
+          "answers": [
+            "The ring which he gave me was his grandmother's.",
+            "The ring that he gave me was his grandmother's."
+          ],
+          "options": [],
+          "model": "The ring which he gave me was his grandmother's."
+        },
+        {
+          "n": 5,
+          "prompt": "My parents (who / which) have been married for 35 years are celebrating today.",
+          "answers": [
+            "My parents, who have been married for 35 years, are celebrating today."
+          ],
+          "options": [],
+          "model": "My parents, who have been married for 35 years, are celebrating today."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with each other or themselves / ourselves.",
+      "kind": "gap",
+      "bank": [
+        "each other",
+        "themselves",
+        "ourselves"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "We've known ___ since we were five.",
+          "answers": [
+            "each other"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "The kids enjoyed ___ at the party.",
+          "answers": [
+            "themselves"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "They call ___ every night.",
+          "answers": [
+            "each other"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "We painted the house ___.",
+          "answers": [
+            "ourselves"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete with compromise, commitment, engagement or trust.",
+      "kind": "gap",
+      "bank": [
+        "compromise",
+        "commitment",
+        "engagement",
+        "trust"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "A relationship without ___ doesn't work.",
+          "answers": [
+            "trust"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "We wanted different things, so we made a ___: Italian food on Friday, tacos on Saturday.",
+          "answers": [
+            "compromise"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "They announced their ___ on Instagram. The wedding is in June!",
+          "answers": [
+            "engagement"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Learning English needs time and ___.",
+          "answers": [
+            "commitment"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "How did you meet?",
+      "body": "Andrea & Luis, married for 12 years: \"We met at university, but we didn't get along at first. I thought he was arrogant, and he thought I was bossy! Then we had to do a project together and… we hit it off. He asked me out after the presentation, and we've been together ever since. We've had our ups and downs — we even broke up once for three months — but we made up, and now I can't imagine my life without him.\"\n\nKaren & Tom, together for 2 years: \"We met on a dating app. Karen is from Monterrey and I'm from Chicago, so for the first year we had a long-distance relationship. We called each other every night and visited each other every two months. It wasn't easy, but it taught us to trust each other. Last year I moved to Monterrey, and now I'm learning Spanish… slowly!\"\n\nPepe & Martha, together for 45 years: \"We grew up in the same neighborhood. Martha's brother, who was my best friend, introduced us at a dance in 1979. I fell for her immediately, but she said no three times before she agreed to go out with me! What's our secret? We look up to each other, we laugh a lot, and we never go to bed angry.\"",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Why didn't Andrea and Luis get along at first?",
+            "answers": [
+              "She thought he was arrogant and he thought she was bossy."
+            ],
+            "options": [],
+            "model": "She thought he was arrogant and he thought she was bossy."
+          },
+          {
+            "n": 2,
+            "prompt": "What happened after the presentation?",
+            "answers": [
+              "Luis asked Andrea out."
+            ],
+            "options": [],
+            "model": "Luis asked Andrea out."
+          },
+          {
+            "n": 3,
+            "prompt": "How did Karen and Tom deal with the distance?",
+            "answers": [
+              "They called each other every night and visited each other every two months."
+            ],
+            "options": [],
+            "model": "They called each other every night and visited each other every two months."
+          },
+          {
+            "n": 4,
+            "prompt": "Who introduced Pepe and Martha?",
+            "answers": [
+              "Martha's brother, who was Pepe's best friend."
+            ],
+            "options": [],
+            "model": "Martha's brother, who was Pepe's best friend."
+          },
+          {
+            "n": 5,
+            "prompt": "How many times did Martha say no?",
+            "answers": [
+              "Three times."
+            ],
+            "options": [],
+            "model": "Three times."
+          },
+          {
+            "n": 6,
+            "prompt": "What's Pepe and Martha's secret?",
+            "answers": [
+              "They look up to each other, laugh a lot and never go to bed angry."
+            ],
+            "options": [],
+            "model": "They look up to each other, laugh a lot and never go to bed angry."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Relationships (Session B)",
+      "body": "- Our story: tell your teacher (in English!) how the two of you met: he already knows it, so he can help you with the details. 😍\n- What makes a relationship work? Can men and women be just friends? Would you have a long-distance relationship?\n- Who do you look up to? Who can you always count on? Have you ever fallen out with a close friend? Did you make up?\n- Advice column: read 2 relationship problems from an English-language forum (or invented ones) together and give advice."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Could we sort this out?",
+      "setting": "Valeria knocks on the door of Mike, her new upstairs neighbour in Chicago.",
+      "lines": [
+        {
+          "speaker": "Mike",
+          "text": "Oh, hi! You're the woman who moved in downstairs, right?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's right — I'm Valeria. Sorry to bother you. Have you got a minute?"
+        },
+        {
+          "speaker": "Mike",
+          "text": "Sure. Is everything OK?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Well, it's a bit awkward. The music that you play at night is quite loud, and I have to get up at six for work."
+        },
+        {
+          "speaker": "Mike",
+          "text": "Oh, I'm so sorry! I didn't realise it carried that much. I work late, so I usually unwind with some music."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I totally understand. I don't want to fall out over it — I'd just like us to get along. Could you turn it down after ten?"
+        },
+        {
+          "speaker": "Mike",
+          "text": "Of course. And if it's ever too loud, just text me. Here's my number."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thanks, that's really kind. I'm glad we could sort it out."
+        },
+        {
+          "speaker": "Mike",
+          "text": "Me too. Hey, come by for coffee some time!"
+        }
+      ],
+      "notice": "Phrasal verbs make this sound natural: **move in, turn down, fall out, get along, sort out, come by**. **The music that you play at night** is a defining relative clause. *Sorry to bother you* and *It's a bit awkward* soften the complaint.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "A problem with the neighbours",
+      "situation": "You live in an apartment in Toronto. Your upstairs neighbour's dog barks for hours every day while they're at work — and you work from home.",
+      "you": "A neighbour who wants to solve the problem without falling out.",
+      "goals": [
+        "Introduce yourself and explain the problem politely.",
+        "Suggest a solution you can both live with.",
+        "End on good terms."
+      ],
+      "moves": [
+        "Sorry to bother you…",
+        "It's a bit awkward, but…",
+        "I can't put up with…",
+        "Could you…?",
+        "I'd like us to get along.",
+        "I'm glad we could sort it out."
+      ],
+      "swap": "You're the neighbour with the dog, and you get defensive at first. Your teacher comes to complain.",
+      "secret": {
+        "them": "The upstairs neighbour: friendly, but a bit defensive at first.",
+        "twists": [
+          "Deny it at first: \"My dog? He's always quiet!\" She should give specific details (times, days) without getting angry.",
+          "Complain back: \"Well, your TV is really loud on Sunday mornings.\" She should accept it and negotiate a deal that works for both of you."
+        ],
+        "check": [
+          "Uses at least four phrasal verbs from the unit correctly.",
+          "Stays calm and polite, and gives specific details.",
+          "Reaches an agreement that works for both sides."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Our story (130–150 words)",
+      "body": "Write the story of how you met your partner (or your best friend). Use narrative tenses, at least 4 phrasal verbs and a relative clause with commas.",
+      "model": "I met Daniel in 2021 at my cousin's birthday party, which was in a tiny apartment in Zapopan. At first I didn't notice him: he was in the kitchen, trying to fix the blender. My cousin, who loves matchmaking, introduced us and left us alone. We talked about music for two hours and we got along really well. A week later, he asked me out. We went to a taco place and it started to rain, so we ate in his car. I think that's when I fell for him. Like every couple, we've had arguments, but we always make up quickly. Now he's teaching me English every Saturday… and I'm teaching him patience!"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- Pronoun in the middle with separable verbs: ask her out ✓ — ask out her ✗\n- compromise = each side gives something up · commitment = a promise, dedication · engagement = an agreement to marry.\n- go out with = date someone / be boyfriend and girlfriend.\n- Non-defining clauses have commas — and never *that*.\n- each other = one another: We call each other every day."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "phrasal verbs for relationships English",
+          "note": "The most useful phrasal verbs for talking about relationships."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "defining and non-defining relative clauses",
+          "note": "When to use commas in relative clauses."
+        },
+        {
+          "kind": "song",
+          "title": "We Are Never Ever Getting Back Together — Taylor Swift",
+          "note": "A phrasal verb in the title: get back together."
+        },
+        {
+          "kind": "movie",
+          "title": "About Time (2013)",
+          "note": "A young man who can travel in time tries to win over the girl he likes. Romantic and British."
+        },
+        {
+          "kind": "movie",
+          "title": "When Harry Met Sally… (1989)",
+          "note": "Can a man and a woman be just friends? The great classic romantic comedy."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write Our story.",
+        "Make flashcards with the 14 phrasal verbs from the unit (with an example from your life on each one).",
+        "Watch About Time or When Harry Met Sally… together.",
+        "Friends + this week's 6 Minute English."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she talks about relationships with phrasal verbs (putting pronouns in the right place), uses relative clauses with and without commas, and uses each other.\n\n**Watch before class (for you)**\nYouTube: \"separable and inseparable phrasal verbs how to teach\" — The pronoun rule, explained simply.\n\n**Before Saturday**\n- ☐ Think of real people you both know as examples for each phrasal verb (who broke up, who gets along with whom…).\n- ☐ Prepare cards with the 14 phrasal verbs of the unit.\n- ☐ Make sure she's ready to tell Our story in Session B (you'll help with the details).\n\n**1 · The grammar, for you**\nPhrasal verbs are a verb + particle with a new meaning. The difficult part is where the object goes.\n\n| Type | Examples | Where the object goes |\n|---|---|---|\n| no object | break up, make up, settle down | — |\n| separable | ask Mary out / ask out Mary | A noun can go before or after the particle; a pronoun always goes in the middle: ask her out |\n| inseparable | look up to, count on | The object goes at the end: I look up to my mom. |\n| three-part | put up with, get along with, look forward to | Never separated. |\n\nAsk out her ✗ is the error native speakers notice instantly.\n\nHow do you know which type it is? A good dictionary shows it: ask sb out (separable, sb in the middle) vs. look after sb (inseparable).\n\n**Relative clauses:**\n- Defining (no commas) tells you which one. You can use *that*.\n- Non-defining (with commas) adds extra information. Never *that*.\n\n**The best example:**\n- My sister, who lives in Canada, is a doctor. → I have one sister.\n- My sister who lives in Canada is a doctor. → I have more than one; this is the one in Canada.\n\nEach other = mutually (A → B and B → A) · themselves = each one to himself or herself.\n\n**False friends:**\n- *compromise* = an agreement where both sides give something up. It is not \"compromiso\".\n- *discuss* = talk about something. It is not \"discutir\" (argue).\n\n**👂 WHY IT \"SOUNDS WRONG\"**\n- He asked out her ✗ → He asked her out.\n- She broke with him → She broke up with him.\n- We discussed (to mean \"nos peleamos\") → We argued.\n- We have a compromise (to mean \"we're getting married\") → We're engaged.\n- My mother, that lives in Puebla,… ✗ → My mother, who lives in Puebla,…\n\n**2 · How to teach it (Session A, \"Phrasal verbs\" block, 30 min)**\n1. **A story about real people (3 min).** They met at work and got along really well. One day he asked her out… Last year they broke up, but they made up two weeks later!\n2. **Board: the pronoun rule.**\n\n   **ON THE BOARD**\n   - He asked Mary out. ✓ / He asked out Mary. ✓\n   - He asked her out. ✓ / He asked out her. ✗ (pronoun → in the middle)\n   - I look up to my mom. → I look up to her. (inseparable: object at the end)\n   - We get along with them. (three parts: never separated)\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | ¿He asked out her? | No: He asked her out |\n   | I look up to my dad: do I admire him? | Yes |\n   | They made up: are they still angry? | No |\n   | My sister, who lives in Canada,…: how many sisters do I have? | One |\n\n3. **Ex. 1–2.** Use the cards: she makes a sentence about a real person with each one.\n4. **Next block: relative clauses** with the \"how many sisters?\" question, then Ex. 3–4.\n\n**3 · Session B: what matters**\nOur story: she tells how you met. Be patient and help with the details; correct at the end. It's an emotional, motivating task, so keep the mood light.\nReal life A problem with the neighbours: complaining politely uses phrasal verbs (turn down the music, put up with the noise).\n\n**4 · If she asks…**\n- **How do I know if a phrasal verb is separable?** Dictionaries show it (ask sb out vs. look after sb). When in doubt, put a noun at the end; with pronouns, check the dictionary.\n- **Why can't I use that with commas?** It's a fixed rule of non-defining clauses: only *who* or *which*.\n- **Each other or one another?** The same; one another is more formal.\n- **How do I say \"compromiso\" in English?** It depends: an obligation = commitment; an engagement to marry = engagement; a prior arrangement = plans (I have plans).",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Who's the most important person in your life? Why?"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the mystery story."
+          },
+          {
+            "min": 30,
+            "activity": "Phrasal verbs (0:20–0:50)",
+            "notes": "Present the 14 phrasal verbs with examples about real people you both know. Ex. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Relative clauses (1:00–1:25)",
+            "notes": "With and without commas. Ex. 3–4."
+          },
+          {
+            "min": 20,
+            "activity": "Vocabulary (1:25–1:45)",
+            "notes": "Ex. 5. The false friends in this unit (compromise, commitment)."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "How did your parents meet? Do you know the story?"
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:10–0:35)",
+            "notes": "How did you meet? + Ex. 6. Which story do you like best?"
+          },
+          {
+            "min": 15,
+            "activity": "Speaking (0:35–0:50)",
+            "notes": "Our story, told by her (you help with the details)."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Discussion (1:00–1:30)",
+            "notes": "Relationship questions (see Speaking) + the advice column."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play A problem with the neighbours with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan Our story in writing."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- He asked out her → He asked her out.\n- She broke with him → She broke up with him.\n- We discussed (meaning \"we had an argument\") → We argued.\n- We have a compromise (meaning \"we're getting married\") → We're engaged.\n\n**A special session**\nThis unit is very personal: make the most of it. If she wants, keep her Our story text somewhere special. It will be lovely to read it again when you finish B2.\n\n**Online version**\nFor the advice column, share a real thread from an advice forum on screen (choose an appropriate one).",
+    "keysText": "Exercise 1: 1 broke up / made up · 2 look up to · 3 put up with · 4 fell for · 5 get along · 6 let me down · 7 asked her out\nExercise 2: 1. He asked her out last night. · 2. Correct. · 3. I can't put up with it anymore. · 4. Don't let me down! · 5. I look up to him.\nExercise 3: 1. My best friend, who is a doctor, lives in Mérida. · 2. The woman who / that called you is my boss. · 3. Oaxaca, which is famous for its food, is my favorite city. · 4. The ring which / that he gave me was his grandmother's. · 5. My parents, who have been married for 35 years, are celebrating today.\nExercise 4: 1 each other · 2 themselves · 3 each other · 4 ourselves\nExercise 5: 1 trust · 2 compromise · 3 engagement · 4 commitment\nExercise 6: 1. She thought he was arrogant and he thought she was bossy. · 2. Luis asked Andrea out. · 3. They called each other every night and visited each other every two months. · 4. Martha's brother, who was Pepe's best friend. · 5. Three times. · 6. They look up to each other, laugh a lot and never go to bed angry."
+  }
+}

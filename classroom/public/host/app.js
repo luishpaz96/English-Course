@@ -260,6 +260,7 @@ function receive(t, msg, connection) {
     state.content = msg.content;
     state.activity = msg.activity;
     state.urls = msg.urls;
+    state.addresses = msg.addresses || [];
     state.tunnel = msg.tunnel;
     state.transcript = msg.transcript || [];
     setSpeechCourse(msg.content?.course);
@@ -311,6 +312,10 @@ function receive(t, msg, connection) {
     chat.remove(msg.id);
   } else if (t === 'media') {
     shared.update(msg);
+  } else if (t === 'urls') {
+    state.urls = msg.urls;
+    state.addresses = msg.addresses;
+    renderClassPanel(shell.left);
   } else if (t === 'tunnel') {
     state.tunnel = msg;
     renderBar();

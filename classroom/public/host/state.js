@@ -5,6 +5,7 @@ export const state = {
   content: null,
   activity: null,
   urls: [],
+  addresses: [],
   results: {},
   sheetId: null,
   tab: 'notes',

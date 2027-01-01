@@ -1,0 +1,700 @@
+{
+  "id": "a2-05",
+  "course": "course1",
+  "level": "A2",
+  "number": 5,
+  "title": "I promise I'll call",
+  "subtitle": "Predicciones, decisiones, ofertas y promesas",
+  "language": "will / won't · ¿will o going to? · might · shall I…?",
+  "vocabulary": "El futuro y la tecnología · probabilidad · ofertas y promesas",
+  "realLife": "I'd like to book a table · Booking a table",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Hacer predicciones con will / won't.",
+    "Tomar decisiones en el momento (I'll have the soup).",
+    "Ofrecer ayuda y hacer promesas.",
+    "Expresar posibilidad con might y probably."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "El futuro · The future",
+      "items": [
+        {
+          "term": "artificial intelligence (AI)",
+          "gloss": "inteligencia artificial",
+          "example": ""
+        },
+        {
+          "term": "robot",
+          "gloss": "robot",
+          "example": ""
+        },
+        {
+          "term": "self-driving car",
+          "gloss": "coche autónomo",
+          "example": ""
+        },
+        {
+          "term": "electric car",
+          "gloss": "coche eléctrico",
+          "example": ""
+        },
+        {
+          "term": "online",
+          "gloss": "en línea",
+          "example": ""
+        },
+        {
+          "term": "the environment",
+          "gloss": "el medio ambiente",
+          "example": ""
+        },
+        {
+          "term": "climate change",
+          "gloss": "cambio climático",
+          "example": ""
+        },
+        {
+          "term": "space travel",
+          "gloss": "viajes espaciales",
+          "example": ""
+        },
+        {
+          "term": "invent / invention",
+          "gloss": "inventar / invento",
+          "example": ""
+        },
+        {
+          "term": "cash",
+          "gloss": "efectivo",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Probabilidad · Probability",
+      "items": [
+        {
+          "term": "definitely",
+          "gloss": "definitivamente",
+          "example": ""
+        },
+        {
+          "term": "probably",
+          "gloss": "probablemente",
+          "example": ""
+        },
+        {
+          "term": "maybe / perhaps",
+          "gloss": "quizás",
+          "example": ""
+        },
+        {
+          "term": "I think…",
+          "gloss": "creo que…",
+          "example": ""
+        },
+        {
+          "term": "I don't think…",
+          "gloss": "no creo que…",
+          "example": ""
+        },
+        {
+          "term": "I'm sure…",
+          "gloss": "estoy seguro/a de que…",
+          "example": ""
+        },
+        {
+          "term": "I doubt it.",
+          "gloss": "Lo dudo.",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "Ofertas y promesas · Offers and promises",
+      "items": [
+        {
+          "term": "I'll help you.",
+          "gloss": "Te ayudo.",
+          "example": ""
+        },
+        {
+          "term": "Shall I open the window?",
+          "gloss": "¿Abro la ventana?",
+          "example": ""
+        },
+        {
+          "term": "I'll get it!",
+          "gloss": "¡Yo contesto! / ¡Yo abro!",
+          "example": ""
+        },
+        {
+          "term": "I promise I'll…",
+          "gloss": "Te prometo que…",
+          "example": ""
+        },
+        {
+          "term": "I won't tell anyone.",
+          "gloss": "No le voy a decir a nadie.",
+          "example": ""
+        },
+        {
+          "term": "Don't worry, I'll do it.",
+          "gloss": "No te preocupes, yo lo hago.",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "WILL / WON'T",
+      "body": "| | Ejemplo |\n|---|---|\n| + | I'll (I will) call you. It'll be fine. |\n| – | I won't (will not) be late. |\n| ? | Will you help me? — Yes, I will. / No, I won't. |\n\n**Usos:**\n1. Predicciones (tu opinión): I think it'll be a great year. People will live longer.\n2. Decisiones en el momento: \"The phone's ringing.\" — \"I'll get it!\" · I'll have the chicken, please.\n3. Ofertas y promesas: I'll help you with your bags. I promise I won't forget.\n\n- Shall I / Shall we…? = ¿quieres que…? (ofrecer o sugerir): Shall I call a taxi?\n- might = tal vez (50 %): I might go to the party. It might rain.\n- Orden: I'll probably go. · I probably won't go. · I definitely won't.\n- Más natural: I don't think it will rain (en vez de I think it won't rain)."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "¿WILL o GOING TO?",
+      "body": "| Situación | Usa | Ejemplo |\n|---|---|---|\n| Plan decidido antes | going to | I'm going to visit my mom tomorrow. |\n| Decisión ahora mismo | will | Oh, you're hungry? I'll make you a sandwich. |\n| Predicción con evidencia | going to | Look! He's going to fall! |\n| Predicción como opinión | will | I think you'll love this movie. |"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "WON'T vs. WANT y la contracción I'LL",
+      "body": "won't = \"uóunt\" (con o redonda) · want = \"uánt\". ¡I won't go y I want go suenan parecido si no tienes cuidado!\n\nI'll = \"áil\" (con una l suave al final). I'll call ≠ I call."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with will or won't + verb. · Predicciones.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "In 2050, most cars ___ (be) electric.",
+          "answers": [
+            "will be"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I think robots ___ (do) the housework.",
+          "answers": [
+            "will do"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Don't worry, it ___ (not / hurt).",
+          "answers": [
+            "won't hurt"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "I'm sure you ___ (pass) the exam.",
+          "answers": [
+            "'ll pass",
+            "will pass"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "People ___ (not / use) cash in the future.",
+          "answers": [
+            "won't use"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "___ it ___ (be) cold tomorrow?",
+          "answers": [
+            "Will | be"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Respond with an offer or decision with I'll. · Reacciona con I'll…",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "\"It's really cold in here.\"",
+          "answers": [
+            "I'll close the window."
+          ],
+          "options": [],
+          "model": "I'll close the window."
+        },
+        {
+          "n": 2,
+          "prompt": "\"The phone is ringing!\"",
+          "answers": [
+            "I'll get it!"
+          ],
+          "options": [],
+          "model": "I'll get it!"
+        },
+        {
+          "n": 3,
+          "prompt": "\"I don't understand this exercise.\"",
+          "answers": [
+            "I'll help you."
+          ],
+          "options": [],
+          "model": "I'll help you."
+        },
+        {
+          "n": 4,
+          "prompt": "\"We don't have any milk.\"",
+          "answers": [
+            "I'll go to the store.",
+            "I'll buy some."
+          ],
+          "options": [],
+          "model": "I'll go to the store."
+        },
+        {
+          "n": 5,
+          "prompt": "\"I'm so thirsty.\"",
+          "answers": [
+            "I'll get you some water."
+          ],
+          "options": [],
+          "model": "I'll get you some water."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Will or going to? Choose.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "A: We need bread. — B: OK, ___ buy some.",
+          "answers": [
+            "I'll"
+          ],
+          "options": [
+            "I'll",
+            "I'm going to"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I've decided: ___ study medicine.",
+          "answers": [
+            "I'm going to"
+          ],
+          "options": [
+            "I'll",
+            "I'm going to"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Look at that car! It ___ crash!",
+          "answers": [
+            "is going to"
+          ],
+          "options": [
+            "will",
+            "is going to"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "I think you ___ like my parents.",
+          "answers": [
+            "will"
+          ],
+          "options": [
+            "will",
+            "are going to"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "We bought the tickets: we ___ see Coldplay in March!",
+          "answers": [
+            "are going to"
+          ],
+          "options": [
+            "will",
+            "are going to"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "A: What would you like? — B: ___ have the soup, please.",
+          "answers": [
+            "I'll"
+          ],
+          "options": [
+            "I'll",
+            "I'm going to"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Rewrite with might. · Reescribe con might.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Maybe I'll go to the party.",
+          "answers": [
+            "I might go to the party."
+          ],
+          "options": [],
+          "model": "I might go to the party."
+        },
+        {
+          "n": 2,
+          "prompt": "Perhaps it will rain later.",
+          "answers": [
+            "It might rain later."
+          ],
+          "options": [],
+          "model": "It might rain later."
+        },
+        {
+          "n": 3,
+          "prompt": "Maybe she won't come.",
+          "answers": [
+            "She might not come."
+          ],
+          "options": [],
+          "model": "She might not come."
+        },
+        {
+          "n": 4,
+          "prompt": "Perhaps we'll move next year.",
+          "answers": [
+            "We might move next year."
+          ],
+          "options": [],
+          "model": "We might move next year."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Write 4 promises for this course. · Escribe 4 promesas para este curso.",
+      "kind": "open",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Write 4 promises for this course. · Escribe 4 promesas para este curso.",
+          "answers": [],
+          "options": [],
+          "model": "I'll do my homework every week. I won't give up when it's difficult. I'll watch one series in English every week. I'll speak English with you on Saturdays, even when I'm tired!"
+        }
+      ],
+      "grading": "teacher"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Life in 2050",
+      "body": "What will life be like in 2050? Experts think that most cars will be electric and many will drive themselves. We probably won't use cash anymore: we'll pay for everything with our phones or even with our faces. Artificial intelligence will help doctors find diseases earlier, and many people will work from home. Some people think we'll live on Mars, but I don't think that will happen so soon. One thing is sure: the climate will be hotter, so cities will need more trees and better public transportation. Will life be better? That depends on us.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What will most cars be like?",
+            "answers": [
+              "They'll be electric and many will drive themselves."
+            ],
+            "options": [],
+            "model": "They'll be electric and many will drive themselves."
+          },
+          {
+            "n": 2,
+            "prompt": "Will people use cash?",
+            "answers": [
+              "Probably not. They'll pay with their phones or their faces."
+            ],
+            "options": [],
+            "model": "Probably not. They'll pay with their phones or their faces."
+          },
+          {
+            "n": 3,
+            "prompt": "How will AI help doctors?",
+            "answers": [
+              "It will help them find diseases earlier."
+            ],
+            "options": [],
+            "model": "It will help them find diseases earlier."
+          },
+          {
+            "n": 4,
+            "prompt": "Does the writer think people will live on Mars soon?",
+            "answers": [
+              "No, he doesn't."
+            ],
+            "options": [],
+            "model": "No, he doesn't."
+          },
+          {
+            "n": 5,
+            "prompt": "Why will cities need more trees?",
+            "answers": [
+              "Because the climate will be hotter."
+            ],
+            "options": [],
+            "model": "Because the climate will be hotter."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Predictions and promises",
+      "body": "- What will your life be like in 10 years? Where will you live? Will you speak English fluently? (¡Sí!)\n- Juego Fortune teller: \"lee\" la mano de tu profesor y predice su futuro: You'll be rich… You'll travel to…\n- Situaciones rápidas: tu profesor dice un problema (I'm hungry / I can't open this) y tú ofreces ayuda con I'll…\n- Will robots take our jobs? Will people travel to Mars? What do you think?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I'd like to book a table",
+      "setting": "Valeria llama a un restaurante en San Diego para reservar una mesa para el cumpleaños de su novio.",
+      "lines": [
+        {
+          "speaker": "Host",
+          "text": "Good evening, Ocean Grill. How can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi! I'd like to book a table for Saturday, please."
+        },
+        {
+          "speaker": "Host",
+          "text": "Sure. For how many people?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "For two. At eight o'clock, if possible."
+        },
+        {
+          "speaker": "Host",
+          "text": "Let me check… I'm sorry, we're full at eight. We have a table at 7:30 or at 9."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK, I'll take the table at 7:30."
+        },
+        {
+          "speaker": "Host",
+          "text": "Great. Can I have your name and phone number?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Valeria López, 619 555 0172. Oh, and it's my boyfriend's birthday."
+        },
+        {
+          "speaker": "Host",
+          "text": "Lovely! I'll put a candle on his dessert."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you so much!"
+        }
+      ],
+      "notice": "**I'd like to book a table** · **For how many people?** · **I'll take…** (decisión en el momento) · **I'll put…** (un ofrecimiento) · El teléfono se dice número por número.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Booking a table",
+      "situation": "Quieres reservar una mesa en un restaurante elegante de Nueva York para una cena especial con amigos.",
+      "you": "La organizadora de la cena: 5 personas, el viernes a las 8:30.",
+      "goals": [
+        "Reserva la mesa (día, hora y número de personas).",
+        "Da tu nombre (deletréalo) y tu teléfono.",
+        "Pide algo especial (una mesa en la terraza, un pastel, una silla para bebé…)."
+      ],
+      "moves": [
+        "I'd like to book a table for…",
+        "At…, if possible.",
+        "I'll take…",
+        "Could you…?",
+        "We might be six.",
+        "Shall I…?"
+      ],
+      "swap": "Ahora tú trabajas en el restaurante.",
+      "secret": {
+        "them": "Host del restaurante, muy profesional.",
+        "twists": [
+          "Dile que el viernes solo hay mesa para 4 o lugares en la barra. Ella debe decidir en el momento (*I'll…*) o preguntar por otro día."
+        ],
+        "check": [
+          "Usa *will* para decidir en el momento (*I'll take…*).",
+          "Usa *might* para lo que no es seguro (*We might be six*).",
+          "Confirma todos los datos al final."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "My life in 10 years (80 palabras)",
+      "body": "Escribe predicciones sobre tu vida en 10 años con will, won't, might, probably, definitely.",
+      "model": "In ten years I'll be 38. I think I'll live in a house with a garden, and I'll probably have two dogs. I definitely won't work in the same job: I might have my own business. I'll speak English fluently and I'll travel a lot. I don't think I'll live in another country, but I might live in another city. And I'm sure I'll still make the best chilaquiles in town!"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- No uses will para planes decididos: I'm going to visit my mom tomorrow (ya lo planeaste).\n- won't (\"uóunt\") ≠ want (\"uánt\").\n- Ofrecer ayuda en el momento = I'll help you, no I help you.\n- I don't think it will… es más natural que I think it won't…\n- might = tal vez: I might go (quizá vaya)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "will vs going to English grammar",
+          "note": "La diferencia explicada con muchos ejemplos."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "might may possibility English lesson",
+          "note": "Cómo expresar posibilidad."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "what will the world look like in 2050",
+          "note": "Videos de predicciones del futuro. Elige uno corto con subtítulos."
+        },
+        {
+          "kind": "song",
+          "title": "Que Sera, Sera — Doris Day",
+          "note": "Clásico sobre preguntarse cómo será el futuro: lleno de will."
+        },
+        {
+          "kind": "song",
+          "title": "Thinking Out Loud — Ed Sheeran",
+          "note": "Promesas de amor a futuro: perfecta para esta unidad."
+        },
+        {
+          "kind": "movie",
+          "title": "Big Hero 6 (2014)",
+          "note": "Robots, tecnología e inventos en una ciudad del futuro."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe My life in 10 years.",
+        "Firmen el \"contrato\" de promesas del curso (las tuyas y las suyas) y pónganlo en el refri.",
+        "Ve un video sobre el futuro y anota 5 predicciones.",
+        "Repaso de vocabulario y error log."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella usa will para predecir, decidir en el momento, ofrecer y prometer; might para el \"tal vez\", y sabe cuándo es will y cuándo going to.\n\n**Mira antes de la clase (para ti):** YouTube: “will vs going to how to teach ESL”. Ejemplos claros de decisiones en el momento.\n\n**Antes del sábado**\n- Abre el pronóstico del clima de la semana (para el warm-up).\n- Escribe 8 situaciones rápidas para reaccionar con I'll…: I'm cold. The phone's ringing. I can't open this jar. I'm hungry…\n- Imprime o copia el \"contrato de promesas\" del Ej. 5. ¡Tú también vas a firmar!\n\n**1 · La gramática, para ti**\nWill es un modal, como can: sin to y sin -s. Contracciones: I'll, won't (= will not).\n\nUsos:\n1. Predicción como opinión: I think you'll love it.\n2. Decisión en el momento: \"The phone's ringing.\" — \"I'll get it!\"\n3. Ofrecimientos y promesas: I'll help you. I promise I won't forget.\n\nShall I / Shall we…? sirve para ofrecer o sugerir: Shall I call a taxi?\n\nMight = tal vez, un 50 %: I might go.\n\nLa trampa del español: \"ahorita te llamo\", \"te ayudo\" usan presente. En inglés, un ofrecimiento o una promesa necesita will: I'll call you, I'll help you. I help you suena a que lo haces siempre, no a una oferta.\n\n¿Will o going to? No es lejano vs. cercano (¡eso es un mito!). Es:\n- decidido antes → going to\n- decidido ahora → will\n- con evidencia → going to\n- opinión → will\n\nOrden con probably / definitely: después de will, pero antes de won't: I'll probably go. I probably won't go.\n\nMás natural: I don't think it will rain, en vez de I think it won't rain.\n\n**Por qué \"suena raro\"**\n- I will to go ✗ → I will go.\n- I help you (para ofrecer) ✗ → I'll help you.\n- Maybe I will go → se entiende; I might go suena más natural.\n- I think it won't rain → correcto, pero lo natural es I don't think it'll rain.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Decisiones, ofertas, promesas, might\", 25 min)**\n1. **Reacciones rápidas (5 min).** Tú dices un problema y ella reacciona con I'll…:\n   - I'm cold. → I'll close the window.\n   - I can't open this jar. → I'll help you.\n   Al principio dale tú el modelo; luego hazlo cada vez más rápido.\n2. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - 💭 Predicción (opinión): I think you'll love it.\n   - ⚡ Decisión ahora: \"I'm hungry.\" — \"I'll make you a sandwich!\"\n   - 🤝 Oferta / promesa: I'll help you. I won't forget.\n   - 🤔 Tal vez: I might go.\n   - 📅 Plan decidido antes: I'm going to visit my mom.\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - I'll make you a sandwich: ¿lo planeé antes? → No, lo decidí ahora\n   - I'm going to make lasagna tonight (ya compré todo): ¿plan o decisión de ahora? → Plan (going to)\n   - I might go: ¿voy seguro? → No, tal vez (50 %)\n   - ¿I will to call you? → No: I'll call you\n\n3. **La escala (3 min).** Dibuja: will (100 %) → probably (80 %) → might (50 %) → probably won't (20 %) → won't (0 %). Pregúntale cosas de la semana y que conteste con la escala.\n4. **Ej. 2–4** y la pronunciación de won't / want.\n\n**3 · Pronunciación**\nwon't (\"uóunt\", con la o redonda) vs. want (\"uánt\"). Practiquen el par: I won't go / I want to go. ¡Significan casi lo contrario!\n\n**4 · Si te pregunta…**\n- **— ¿Will es para el futuro lejano y going to para el cercano?** No, es un mito. La diferencia es si ya estaba decidido (o hay evidencia), no la distancia.\n- **— ¿Shall se usa en EE. UU.?** Poco, salvo en Shall I…? y Shall we…? para ofrecer o sugerir. En otros casos suena muy formal o británico.\n- **— ¿Might y may son iguales?** Casi: may es un poco más formal. Al hablar, might.\n- **— ¿I'll y I will son lo mismo?** Sí. Sin contraer suena enfático, como promesa solemne: I WILL call you, I promise.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Revisen el pronóstico del clima: Will it rain tomorrow? Repaso rápido de going to."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa su invitación y su agenda."
+          },
+          {
+            "min": 25,
+            "activity": "Predicciones con will (0:20–0:45)",
+            "notes": "Lectura Life in 2050 + Ej. 1 y 6. Mini debate: Will robots do all the housework?"
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Decisiones, ofertas, promesas, might (0:55–1:20)",
+            "notes": "Situaciones rápidas (I'm hungry → I'll make you a sandwich). Ej. 2–4. Pronunciación won't / want."
+          },
+          {
+            "min": 25,
+            "activity": "Speaking + Real life (1:20–1:45)",
+            "notes": "Diálogo I'd like to book a table y role-play por teléfono, con tu giro (12 min). Fortune teller (5 min). Contrato de promesas (Ej. 5)."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Writing My life in 10 years. Tarea."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- I will to go → I will go.\n- I help you (como ofrecimiento) → I'll help you.\n- I'll go to the dentist tomorrow at 10 (cita ya hecha) → mejor I'm going to the dentist…\n- won't pronunciado como want.\n\n**El contrato del curso**\nCada uno escribe 3 promesas (ella: I'll do my homework…; tú: I'll be patient. I won't laugh at your mistakes…). Fírmenlo y péguenlo en el refri. Volverán a leerlo al final de A2.\n\n**Versión en línea**\nPara Fortune teller, que ella te muestre la palma a la cámara. Funciona igual de bien (y es igual de chistoso).",
+    "keysText": "Ejercicio 1: 1 will be · 2 will do · 3 won't hurt · 4 'll pass / will pass · 5 won't use · 6 Will / be\nEjercicio 2: 1. I'll close the window. · 2. I'll get it! · 3. I'll help you. · 4. I'll go to the store / I'll buy some. · 5. I'll get you some water.\nEjercicio 3: 1 I'll · 2 I'm going to · 3 is going to · 4 will · 5 are going to · 6 I'll\nEjercicio 4: 1 I might go to the party. · 2 It might rain later. · 3 She might not come. · 4 We might move next year.\nEjercicio 5: Modelo: I'll do my homework every week. I won't give up when it's difficult. I'll watch one series in English every week. I'll speak English with you on Saturdays, even when I'm tired!\nEjercicio 6: 1. They'll be electric and many will drive themselves. · 2. Probably not. They'll pay with their phones or their faces. · 3. It will help them find diseases earlier. · 4. No, he doesn't. · 5. Because the climate will be hotter."
+  }
+}

@@ -1,0 +1,817 @@
+{
+  "id": "b1-03",
+  "course": "course1",
+  "level": "B1",
+  "number": 3,
+  "title": "It had already started",
+  "subtitle": "Telling complete stories with the three past tenses",
+  "language": "Past perfect · narrative tenses · linkers (so, because, although, however, by the time)",
+  "vocabulary": "Travel problems · crime · linkers and reactions",
+  "realLife": "It had already left! · Missed it!",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Tell stories clearly and in order using the three past tenses.",
+    "Use the past perfect for what happened earlier.",
+    "Connect ideas with linkers of time, cause and contrast.",
+    "React naturally to other people's stories."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Travel problems",
+      "items": [
+        {
+          "term": "the flight was delayed / canceled",
+          "gloss": "el vuelo se retrasó / canceló",
+          "example": ""
+        },
+        {
+          "term": "miss a connection",
+          "gloss": "perder una conexión",
+          "example": ""
+        },
+        {
+          "term": "lose your luggage",
+          "gloss": "perder tu equipaje",
+          "example": ""
+        },
+        {
+          "term": "get stuck in traffic",
+          "gloss": "quedarse atorado en el tráfico",
+          "example": ""
+        },
+        {
+          "term": "run out of gas / money",
+          "gloss": "quedarse sin gasolina / dinero",
+          "example": ""
+        },
+        {
+          "term": "break down",
+          "gloss": "descomponerse (un coche)",
+          "example": ""
+        },
+        {
+          "term": "get a flat tire",
+          "gloss": "ponchar una llanta",
+          "example": ""
+        },
+        {
+          "term": "oversleep (overslept)",
+          "gloss": "quedarse dormido",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Crime",
+      "items": [
+        {
+          "term": "steal (stole, stolen)",
+          "gloss": "robar (algo)",
+          "example": ""
+        },
+        {
+          "term": "rob (robbed)",
+          "gloss": "robar (a alguien o un lugar)",
+          "example": ""
+        },
+        {
+          "term": "thief / pickpocket",
+          "gloss": "ladrón / carterista",
+          "example": ""
+        },
+        {
+          "term": "burglar / break into",
+          "gloss": "ladrón de casas / meterse a robar",
+          "example": ""
+        },
+        {
+          "term": "report a crime",
+          "gloss": "denunciar un delito",
+          "example": ""
+        },
+        {
+          "term": "witness",
+          "gloss": "testigo",
+          "example": ""
+        },
+        {
+          "term": "arrest",
+          "gloss": "arrestar",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "Linkers and reactions",
+      "items": [
+        {
+          "term": "as soon as",
+          "gloss": "en cuanto",
+          "example": ""
+        },
+        {
+          "term": "by the time",
+          "gloss": "para cuando",
+          "example": ""
+        },
+        {
+          "term": "although",
+          "gloss": "aunque",
+          "example": ""
+        },
+        {
+          "term": "however",
+          "gloss": "sin embargo",
+          "example": ""
+        },
+        {
+          "term": "so / because",
+          "gloss": "así que / porque",
+          "example": ""
+        },
+        {
+          "term": "No way!",
+          "gloss": "¡No inventes!",
+          "example": ""
+        },
+        {
+          "term": "Seriously?",
+          "gloss": "¿En serio?",
+          "example": ""
+        },
+        {
+          "term": "What happened next?",
+          "gloss": "¿Y qué pasó después?",
+          "example": ""
+        },
+        {
+          "term": "How awful!",
+          "gloss": "¡Qué horror!",
+          "example": ""
+        },
+        {
+          "term": "Lucky you!",
+          "gloss": "¡Qué suerte!",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Past perfect: HAD + past participle",
+      "body": "For an action before another action in the past:\n- When I arrived at the station, the train had already left. (first the train left, then I arrived)\n- She was nervous because she had never flown before.\n- Had you ever been there before? — No, I hadn't.\n\n| Past simple | Past perfect |\n|---|---|\n| When I arrived, the train left. | When I arrived, the train had left. |\n| I arrived and the train left at that moment. | I arrived and the train had already gone. |\n\nTypical words: already, just, never… before, by the time, after, because."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Narrative tenses and linkers",
+      "body": "| Tense | Role in the story | Example |\n|---|---|---|\n| Past continuous | the background | It was raining and we were driving home. |\n| Past simple | the main events | Suddenly, a dog ran into the road. |\n| Past perfect | what happened before | We had just left the party. |\n\n- so (result): The flight was canceled, so we stayed at a hotel.\n- because (reason): We stayed at a hotel because the flight was canceled.\n- although joins two ideas in one sentence: Although it rained, we had fun.\n- However starts a new sentence, with a comma: It rained. However, we had fun."
+    },
+    {
+      "id": "grammar-3",
+      "type": "grammar",
+      "title": "I'D: HAD or WOULD?",
+      "body": "I'd can be I had or I would. Look at what follows: a past participle → had (I'd left) · a base verb → would (I'd like). In speech, had almost disappears: We'd already eaten ≈ \"weed-al-ready-eaten\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the past perfect.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "When we got to the cinema, the movie ___ (already / start).",
+          "answers": [
+            "had already started"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "She was nervous because she ___ (never / fly) before.",
+          "answers": [
+            "had never flown"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I couldn't open the door because I ___ (lose) my keys.",
+          "answers": [
+            "had lost"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "By the time the police arrived, the thief ___ (escape).",
+          "answers": [
+            "had escaped"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "They ___ (not / eat), so they were very hungry.",
+          "answers": [
+            "hadn't eaten"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "___ you ___ (meet) her before the party?",
+          "answers": [
+            "Had | met"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Past simple or past perfect? Choose.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "When I got home, my husband ___ dinner. It was ready!",
+          "answers": [
+            "had cooked"
+          ],
+          "options": [
+            "cooked",
+            "had cooked"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "When I got home, my husband ___ dinner, so I helped him.",
+          "answers": [
+            "cooked"
+          ],
+          "options": [
+            "cooked",
+            "had cooked"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I ___ him because he had grown a beard.",
+          "answers": [
+            "didn't recognize"
+          ],
+          "options": [
+            "didn't recognize",
+            "hadn't recognized"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "She told me she ___ the movie before.",
+          "answers": [
+            "had seen"
+          ],
+          "options": [
+            "saw",
+            "had seen"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "As soon as I ___ the news, I called my mom.",
+          "answers": [
+            "heard"
+          ],
+          "options": [
+            "heard",
+            "had heard"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "We were late because we ___ the bus.",
+          "answers": [
+            "had missed"
+          ],
+          "options": [
+            "missed",
+            "had missed"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Join the sentences with the word in brackets.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The flight was canceled. We stayed at a hotel. (so)",
+          "answers": [
+            "The flight was canceled, so we stayed at a hotel."
+          ],
+          "options": [],
+          "model": "The flight was canceled, so we stayed at a hotel."
+        },
+        {
+          "n": 2,
+          "prompt": "We stayed at a hotel. The flight was canceled. (because)",
+          "answers": [
+            "We stayed at a hotel because the flight was canceled."
+          ],
+          "options": [],
+          "model": "We stayed at a hotel because the flight was canceled."
+        },
+        {
+          "n": 3,
+          "prompt": "It was raining. We went to the beach. (although)",
+          "answers": [
+            "Although it was raining, we went to the beach."
+          ],
+          "options": [],
+          "model": "Although it was raining, we went to the beach."
+        },
+        {
+          "n": 4,
+          "prompt": "The hotel was expensive. The room was tiny. (However)",
+          "answers": [
+            "The hotel was expensive. However, the room was tiny."
+          ],
+          "options": [],
+          "model": "The hotel was expensive. However, the room was tiny."
+        },
+        {
+          "n": 5,
+          "prompt": "We got to the airport. The plane had left. (By the time)",
+          "answers": [
+            "By the time we got to the airport, the plane had left."
+          ],
+          "options": [],
+          "model": "By the time we got to the airport, the plane had left."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete the story with the correct past tense.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Last summer, Ana and I ___ (drive) to Oaxaca.",
+          "answers": [
+            "drove"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "It was late and it ___ (rain) hard.",
+          "answers": [
+            "was raining"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "We ___ (drive) for six hours when the car suddenly stopped.",
+          "answers": [
+            "had been driving",
+            "had driven"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "We ___ (run out) of gas!",
+          "answers": [
+            "had run out"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Ana ___ (forget) to fill the tank before we left.",
+          "answers": [
+            "had forgotten"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "While we ___ (wait) for help, a farmer stopped.",
+          "answers": [
+            "were waiting"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "He ___ (give) us some gas and we finally arrived at 2 a.m.",
+          "answers": [
+            "gave"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "Luckily, the hotel ___ (not / give) our room to anyone else!",
+          "answers": [
+            "hadn't given"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete with the correct form of steal or rob.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Someone ___ my wallet on the subway.",
+          "answers": [
+            "stole"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Two men ___ a bank downtown yesterday.",
+          "answers": [
+            "robbed"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "My car was ___ last night!",
+          "answers": [
+            "stolen"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "I was ___ when I was walking home.",
+          "answers": [
+            "robbed"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The vacation from hell",
+      "body": "When we finally arrived at the airport in Cancún after a three-hour delay, we realized that the airline had lost our luggage. We had packed everything in those bags: swimsuits, sunscreen, my new dress… While we were filling in forms at the lost-luggage desk, it started to rain. \"It's just a tropical storm,\" the woman said with a smile.\n\nBy the time we got to the hotel, it was almost midnight. The receptionist looked at his computer and then looked at us. \"I'm very sorry,\" he said, \"but we gave your room to another couple. We thought you weren't coming.\" Because the flight had been delayed, the system had canceled our reservation. In the end, they gave us a room next to the kitchen. It smelled of onions all night.\n\nThe next morning, we decided to have breakfast on the beach. I had just ordered a delicious sandwich when a seagull flew down and stole it from my hand! Everybody laughed — except me.\n\nOur bags arrived on the last day, two hours before our flight home. Although it was a disaster, it's now our favorite story. Every time we tell it at a party, everyone asks: \"So… did you ever go back to Cancún?\" Of course we did. But we always pack a swimsuit in our hand luggage now.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What had the airline done when they arrived?",
+            "answers": [
+              "They had lost their luggage."
+            ],
+            "options": [],
+            "model": "They had lost their luggage."
+          },
+          {
+            "n": 2,
+            "prompt": "What happened while they were filling in forms?",
+            "answers": [
+              "It started to rain."
+            ],
+            "options": [],
+            "model": "It started to rain."
+          },
+          {
+            "n": 3,
+            "prompt": "Why didn't they have a room?",
+            "answers": [
+              "Because the flight had been delayed, the system had canceled their reservation, and the hotel gave their room to another couple."
+            ],
+            "options": [],
+            "model": "Because the flight had been delayed, the system had canceled their reservation, and the hotel gave their room to another couple."
+          },
+          {
+            "n": 4,
+            "prompt": "What was the problem with their new room?",
+            "answers": [
+              "It was next to the kitchen and it smelled of onions all night."
+            ],
+            "options": [],
+            "model": "It was next to the kitchen and it smelled of onions all night."
+          },
+          {
+            "n": 5,
+            "prompt": "What happened to the sandwich?",
+            "answers": [
+              "A seagull stole it from her hand."
+            ],
+            "options": [],
+            "model": "A seagull stole it from her hand."
+          },
+          {
+            "n": 6,
+            "prompt": "What do they do differently now?",
+            "answers": [
+              "They always pack a swimsuit in their hand luggage."
+            ],
+            "options": [],
+            "model": "They always pack a swimsuit in their hand luggage."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Storytelling (Session B)",
+      "body": "- Tell the story of a travel disaster or a theft (real or invented) using the three past tenses. Your teacher reacts (No way! What happened next?). Then swap.\n- Story dice: your teacher gives you 3 random words (a seagull, a wedding, a flat tire) and you invent a 2-minute story.\n- Two truths and a lie, B1 version: 3 long anecdotes with details.\n- Have you ever been robbed? Have you ever lost something important? What happened?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "It had already left!",
+      "setting": "Valeria is travelling from London to Oxford. She reaches the platform just too late and goes to the ticket office.",
+      "lines": [
+        {
+          "speaker": "Clerk",
+          "text": "Next, please!"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi. I've just missed the 10:15 to Oxford. By the time I got to the platform, it had already left."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Oh dear. Can I see your ticket?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Here you are. The Underground was delayed, so I couldn't get here in time."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "I see. I'm afraid this ticket is only valid on the 10:15."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Oh no. I hadn't noticed that when I booked it. Is there anything you can do?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "You'll need a new ticket, but I can sell you an off-peak single for the next train. That's nineteen fifty."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK, I'll take it. When's the next train?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "10:45, from platform 6. It's usually quite busy, so get there early."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thanks very much — you've been really helpful."
+        }
+      ],
+      "notice": "**By the time I got to the platform, it had already left**: the past perfect shows what happened first. *I'm afraid* introduces bad news politely, and *Is there anything you can do?* is a great, non-aggressive way to ask for help.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Missed it!",
+      "situation": "You're travelling by train from New York to Philadelphia. Your subway was delayed and you missed your train by two minutes. You go to the ticket office.",
+      "you": "A traveller who must get to Philadelphia today for an important meeting at 2 p.m.",
+      "goals": [
+        "Explain what happened, in order (use the past perfect).",
+        "Find the cheapest way to travel today.",
+        "Make sure you'll arrive before 2 p.m."
+      ],
+      "moves": [
+        "By the time I got there, it had already left.",
+        "The subway was delayed, so…",
+        "Is there anything you can do?",
+        "When's the next one?",
+        "Is it a direct train?"
+      ],
+      "swap": "You're the ticket clerk. Your teacher is the traveller who missed the train.",
+      "secret": {
+        "them": "A ticket clerk who is polite but follows the rules.",
+        "twists": [
+          "The next train is full; the one after that arrives at 1:55 p.m. — very tight.",
+          "Changing the ticket has a fee. She should ask whether there's a cheaper option (a bus, a different train, a different class)."
+        ],
+        "check": [
+          "Tells what happened clearly and in order, with *had* where needed.",
+          "Stays polite and asks for alternatives instead of giving up.",
+          "Confirms the final details (time, platform, price)."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A story (120–150 words)",
+      "body": "Write a story that ends with this sentence: \"…and that was the last time I trusted a GPS.\" Use the three past tenses and at least 3 linkers.",
+      "model": "It was a sunny Saturday morning and we were driving to a wedding in a small town near Tequila. We had never been there before, so we were following the GPS on my phone. After an hour, the road became narrower and narrower. Suddenly, the GPS told us to turn left — into a field full of cows! We were already late because we had stopped for coffee, so we decided to follow it. Big mistake. The car got stuck in the mud and we had to call a farmer to pull us out with his tractor. By the time we arrived, the ceremony had finished. Although we were dirty and embarrassed, everybody loved our story. We laughed all night… and that was the last time I trusted a GPS."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- You steal something · you rob a person or a place: They stole my phone. / They robbed me.\n- so = result · because = reason.\n- although joins two ideas in one sentence; However starts a new sentence, with a comma.\n- realize = notice, understand suddenly. You do or carry out a project — you don't realize it (a false friend of realizar).\n- Don't overuse the past perfect: only use it when you need to make clear what happened earlier."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "past perfect narrative tenses English",
+          "note": "How to combine the three past tenses in a story."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "how to tell a story in English",
+          "note": "Techniques for telling stories in an interesting way."
+        },
+        {
+          "kind": "movie",
+          "title": "Forrest Gump (1994)",
+          "note": "Forrest tells his life story to strangers on a bench: the great film of past-tense storytelling."
+        },
+        {
+          "kind": "movie",
+          "title": "Home Alone (1990)",
+          "note": "Burglars, a house and a boy left behind: crime vocabulary and lots of past tenses."
+        },
+        {
+          "kind": "series",
+          "title": "Brooklyn Nine-Nine (S1)",
+          "note": "A police comedy: thefts, witnesses and reports. With English subtitles."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write your GPS story (final version after correction).",
+        "Watch Forrest Gump (or an hour of it) and write 6 important events in order, with the past perfect where needed.",
+        "Friends + this week's 6 Minute English.",
+        "Review your error log."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she tells complete stories with a background (past continuous), main events (past simple) and what happened before (past perfect), linked with so, because, although, however, by the time.\n\n**Watch before class (for you)**\nYouTube: \"past perfect timeline how to teach ESL\" — How to draw \"the past of the past.\"\n\n**Before Saturday**\n- ☐ Prepare a 1-minute mini-disaster story of your own that uses the three past tenses: We were driving… we realized… we had left the tickets at home!\n- ☐ Draw the two timelines (left vs. had left) on paper first, so you feel confident.\n- ☐ Have story dice (or a random word generator) ready for Session B.\n- ☐ Choose the Forrest Gump scene or the Brooklyn Nine-Nine episode for listening.\n\n**1 · The grammar, for you**\nPast perfect = had + past participle. It's \"the past of the past\": an action that happened before another past action. When I arrived, the train had left. The train left first; then I arrived.\n\nCompare:\n- When I arrived, the train left. → at the same moment: I saw it leave.\n- When I arrived, the train had left. → it was already gone.\n\nOnly use it when the order isn't clear. With before / after, or in a simple sequence, the past simple is enough: After I finished, I left. I woke up, had breakfast and left. Don't let her overuse it.\n\nSpanish helps here: \"había + participio\" works the same way. \"Ya se había ido el tren\" = The train had already left.\n\n**Narrative tenses:**\n- background → past continuous: It was raining…\n- main events → past simple: Suddenly, a dog ran…\n- earlier events → past perfect: We had just left the party.\n\n**Linkers:**\n- so → result\n- because → reason\n- although → contrast inside one sentence\n- however → contrast that starts a new sentence, followed by a comma\n- by the time → when (and it was already too late): By the time we got there, the movie had started.\n\n**Rob or steal:** you steal a thing; you rob a person or a place. They stole my phone. They robbed me / the bank.\n\n**I'd** can be I had or I would. Look at what follows:\n- a participle → had: I'd left\n- a base verb → would: I'd like\n\n**Why it \"sounds wrong\"**\n- When I arrived, the train already left ✗ → had already left.\n- They stole me ✗ → They robbed me or They stole my phone.\n- Although it rained. We had fun. ✗ → Although it rained, we had fun. (one sentence)\n- However we had fun. → However, we had fun. (with a comma)\n- I had gone to the beach last year (with no other past action) → I went…\n\n**2 · How to teach it (Session A, \"Past perfect\" block, 25 min)**\n1. **Your mini-disaster (2 min).** Last year we went to a concert. When we arrived, it had already started! We had gotten lost on the way.\n2. **Board: two stories, two timelines.**\n\n   **ON THE BOARD**\n   - Story A: I arrived ✕ = the train left ✕ (same moment: I saw it go) → \"When I arrived, the train left.\"\n   - Story B: the train left ✕ ……… I arrived ✕ (it was gone) → \"When I arrived, the train had left.\"\n\n3. **Ask:** \"In which story did I see the train?\" → A. \"In which story was the platform empty?\" → B.\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | When I got home, he had cooked dinner: did he cook before or after I arrived? | Before |\n   | Was dinner ready when I arrived? | Yes |\n   | When I got home, he cooked dinner: when did he start cooking? | When I arrived |\n   | ¿They stole me? | No: They robbed me / They stole my phone |\n\n4. **Ex. 1–2.**\n5. **Next block (narrative tenses + linkers).** Build a story together, one sentence each. Each sentence must use a linker card that you put on the table (so, because, although, however, by the time).\n\n**3 · Session B: what matters**\nStorytelling: this is a fluency activity, so don't interrupt. Note 4–6 errors and correct them together at the end.\nReal life \"Missed it!\": the past perfect appears naturally (The train had already left when I got there). Listen for it.\n\n**4 · If she asks…**\n- **Do I always need the past perfect when something happened earlier?** No. Only when the order isn't clear. With before / after, or in a simple sequence, the past simple is enough.\n- **Is it like Spanish \"había ido\"?** Very similar: \"ya se había ido\" = had already gone / left.\n- **What's the difference between by the time and when?** By the time stresses that it was already too late: By the time we arrived, everyone had left.\n- **Rob or steal?** You steal things; you rob people or places.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's the worst trip you've ever had? Free conversation."
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the job application email."
+          },
+          {
+            "min": 25,
+            "activity": "Past perfect (0:20–0:45)",
+            "notes": "Draw two timelines (left vs had left). Ex. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Narrative tenses + linkers (0:55–1:20)",
+            "notes": "Ex. 3–4. Build an oral story together: each of you adds a sentence with a linker."
+          },
+          {
+            "min": 25,
+            "activity": "Vocabulary (1:20–1:45)",
+            "notes": "Travel problems and crime. Ex. 5. Reactions: you tell mini-disasters and she reacts with the new phrases."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Two truths and a lie (long version)."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:10–0:35)",
+            "notes": "The vacation from hell: predict what goes wrong from the title. Reading + Ex. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Listening (0:35–0:50)",
+            "notes": "A scene from Forrest Gump or an episode of Brooklyn Nine-Nine: she notes down the sequence of events."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Storytelling (1:00–1:30)",
+            "notes": "Story dice and her own travel story, with reactions (see Speaking). Delayed correction at the end."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play Missed it! with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the GPS story with the A2 \"recipe\" (setting, problem, solution, ending)."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- When I arrived, the train already left → had already left.\n- They stole me → They robbed me / They stole my phone.\n- I realized the project → I did / carried out the project.\n- Using the past perfect for everything: remind her it's only for \"the earlier thing\".\n\n**Homemade story dice**\nWrite 30 words on slips of paper (people, places, strange objects). She picks 3 and has 1 minute to think and 2 to tell the story. Ideal as a warm-up throughout B1.\n\n**Online version**\nThere are \"random word\" generators online; share one on screen for the random words. Do the ticket-office role-play with the cameras on — facial expressions help at the counter.",
+    "keysText": "Exercise 1: 1 had already started · 2 had never flown · 3 had lost · 4 had escaped · 5 hadn't eaten · 6 Had / met\nExercise 2: 1 had cooked · 2 cooked · 3 didn't recognize · 4 had seen · 5 heard · 6 had missed\nExercise 3: 1. The flight was canceled, so we stayed at a hotel. · 2. We stayed at a hotel because the flight was canceled. · 3. Although it was raining, we went to the beach. · 4. The hotel was expensive. However, the room was tiny. · 5. By the time we got to the airport, the plane had left.\nExercise 4: 1 drove · 2 was raining · 3 had been driving / had driven · 4 had run out · 5 had forgotten · 6 were waiting · 7 gave · 8 hadn't given\nExercise 5: 1 stole · 2 robbed · 3 stolen · 4 robbed\nExercise 6: 1. They had lost their luggage. · 2. It started to rain. · 3. Because the flight had been delayed, the system had canceled their reservation, and the hotel gave their room to another couple. · 4. It was next to the kitchen and it smelled of onions all night. · 5. A seagull stole it from her hand. · 6. They always pack a swimsuit in their hand luggage."
+  }
+}

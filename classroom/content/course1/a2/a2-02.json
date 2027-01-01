@@ -1,0 +1,783 @@
+{
+  "id": "a2-02",
+  "course": "course1",
+  "level": "A2",
+  "number": 2,
+  "title": "What were you doing?",
+  "subtitle": "Anécdotas con pasado continuo y pasado simple",
+  "language": "Pasado continuo: was / were + -ing · when / while · adverbios de modo",
+  "vocabulary": "Imprevistos y accidentes · emociones · adverbios para contar historias",
+  "realLife": "Someone stole my bag · At the police station",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Describir lo que estaba pasando en un momento del pasado.",
+    "Contar una anécdota combinando pasado continuo y pasado simple.",
+    "Usar when y while.",
+    "Hacer tus historias más vivas con adverbios (suddenly, luckily…)."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Imprevistos · Things that happen",
+      "items": [
+        {
+          "term": "break (broke)",
+          "gloss": "romper",
+          "example": ""
+        },
+        {
+          "term": "fall (fell)",
+          "gloss": "caerse",
+          "example": ""
+        },
+        {
+          "term": "drop",
+          "gloss": "tirar sin querer, dejar caer",
+          "example": ""
+        },
+        {
+          "term": "spill",
+          "gloss": "derramar",
+          "example": ""
+        },
+        {
+          "term": "lose (lost) / find (found)",
+          "gloss": "perder / encontrar",
+          "example": ""
+        },
+        {
+          "term": "crash",
+          "gloss": "chocar",
+          "example": ""
+        },
+        {
+          "term": "hurt (hurt)",
+          "gloss": "lastimar(se)",
+          "example": ""
+        },
+        {
+          "term": "miss the bus / the flight",
+          "gloss": "perder el autobús / el vuelo",
+          "example": ""
+        },
+        {
+          "term": "run into someone (ran)",
+          "gloss": "encontrarse a alguien por casualidad",
+          "example": ""
+        },
+        {
+          "term": "ring (rang)",
+          "gloss": "sonar (teléfono, timbre)",
+          "example": ""
+        },
+        {
+          "term": "go out (went out)",
+          "gloss": "apagarse (la luz)",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Emociones · Feelings",
+      "items": [
+        {
+          "term": "scared",
+          "gloss": "asustado/a",
+          "example": ""
+        },
+        {
+          "term": "angry",
+          "gloss": "enojado/a",
+          "example": ""
+        },
+        {
+          "term": "embarrassed",
+          "gloss": "apenado/a (¡no \"embarazada\"!)",
+          "example": ""
+        },
+        {
+          "term": "worried",
+          "gloss": "preocupado/a",
+          "example": ""
+        },
+        {
+          "term": "surprised",
+          "gloss": "sorprendido/a",
+          "example": ""
+        },
+        {
+          "term": "nervous",
+          "gloss": "nervioso/a",
+          "example": ""
+        },
+        {
+          "term": "relieved",
+          "gloss": "aliviado/a",
+          "example": ""
+        },
+        {
+          "term": "proud",
+          "gloss": "orgulloso/a",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "Adverbios · Storytelling adverbs",
+      "items": [
+        {
+          "term": "suddenly",
+          "gloss": "de repente",
+          "example": ""
+        },
+        {
+          "term": "luckily / fortunately",
+          "gloss": "por suerte",
+          "example": ""
+        },
+        {
+          "term": "unfortunately",
+          "gloss": "desafortunadamente",
+          "example": ""
+        },
+        {
+          "term": "at first",
+          "gloss": "al principio",
+          "example": ""
+        },
+        {
+          "term": "a few minutes later",
+          "gloss": "unos minutos después",
+          "example": ""
+        },
+        {
+          "term": "quickly / slowly",
+          "gloss": "rápido / lento",
+          "example": ""
+        },
+        {
+          "term": "carefully",
+          "gloss": "con cuidado",
+          "example": ""
+        },
+        {
+          "term": "quietly / loudly",
+          "gloss": "en silencio / fuerte",
+          "example": ""
+        },
+        {
+          "term": "badly / well",
+          "gloss": "mal / bien",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Pasado continuo: WAS / WERE + -ING",
+      "body": "| | Ejemplo |\n|---|---|\n| + | I was working. They were sleeping. |\n| – | She wasn't listening. We weren't watching TV. |\n| ? | Were you driving? — Yes, I was. / No, I wasn't. · What were you doing at 10? |\n\n**Usos:**\n- Una acción en progreso en un momento del pasado: At 8 p.m. I was cooking.\n- El escenario de una historia: It was raining and people were running.\n- Una acción larga interrumpida por una corta: I was cooking when the phone rang."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "WHEN, WHILE y adverbios de modo",
+      "body": "| when + acción corta (pasado simple) | while + acción larga (pasado continuo) |\n|---|---|\n| I was walking home when I saw an accident. | While I was walking home, I saw an accident. |\n| | While I was cooking, he was watching TV. (dos acciones largas) |\n\n- Adverbios de modo (¿cómo?): adjetivo + -ly → quick → quickly, careful → carefully, easy → easily.\n- Irregulares: good → well, fast → fast, hard → hard. Van después del verbo o del objeto: She drives carefully. He speaks English well."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "WAS y WERE débiles",
+      "body": "En la frase normal was y were casi desaparecen: I was working ≈ \"ái uəs uérking\". Sólo suenan fuertes en respuestas cortas o negaciones: Yes, I WAS. No, I WASN'T."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the past continuous. · Completa con el pasado continuo.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "At 9 p.m. yesterday I ___ (watch) a series.",
+          "answers": [
+            "was watching"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "My parents ___ (have) dinner when I called.",
+          "answers": [
+            "were having"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "It ___ (rain) when we left the restaurant.",
+          "answers": [
+            "was raining"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "What ___ you ___ (do) at midnight?",
+          "answers": [
+            "were | doing"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "She ___ (not / listen) to the teacher.",
+          "answers": [
+            "wasn't listening"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "We ___ (drive) to the beach when the car broke down.",
+          "answers": [
+            "were driving"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Choose the correct option. · Elige.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I ___ home when I ___ my ex! (walked / was walking · saw / was seeing)",
+          "answers": [
+            "was walking | saw"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "While she ___, the lights ___. (cooked / was cooking · went out / were going out)",
+          "answers": [
+            "was cooking | went out"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "He ___ his phone while he ___ off the bus. (dropped / was dropping · got / was getting)",
+          "answers": [
+            "dropped | was getting"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "When I ___, they ___. (arrived / was arriving · danced / were dancing)",
+          "answers": [
+            "arrived | were dancing"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "We ___ when the earthquake ___. (slept / were sleeping · started / was starting)",
+          "answers": [
+            "were sleeping | started"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I ___ my best friend in 2015. (met / was meeting)",
+          "answers": [
+            "met"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with when or while.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I was taking a shower ___ the doorbell rang.",
+          "answers": [
+            "when"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "___ we were having dinner, my mom called.",
+          "answers": [
+            "While"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She fell ___ she was running in the park.",
+          "answers": [
+            "while"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "I was reading ___ I heard a strange noise.",
+          "answers": [
+            "when"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "___ I was waiting for the bus, I ran into an old friend.",
+          "answers": [
+            "While"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "They were sleeping ___ the baby started to cry.",
+          "answers": [
+            "when"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Write the adverb. · Escribe el adverbio.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "quick → ___",
+          "answers": [
+            "quickly"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "careful → ___",
+          "answers": [
+            "carefully"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "easy → ___",
+          "answers": [
+            "easily"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "good → ___",
+          "answers": [
+            "well"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "loud → ___",
+          "answers": [
+            "loudly"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "bad → ___",
+          "answers": [
+            "badly"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "happy → ___",
+          "answers": [
+            "happily"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "fast → ___",
+          "answers": [
+            "fast"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete with the adverb. · Completa con el adverbio.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Please drive ___ (careful). The road is wet.",
+          "answers": [
+            "carefully"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "She speaks English very ___ (good).",
+          "answers": [
+            "well"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The kids were playing ___ (quiet) in their room.",
+          "answers": [
+            "quietly"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "He answered the questions ___ (easy).",
+          "answers": [
+            "easily"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The worst first date",
+      "body": "It was a Friday night and I was waiting for my date in a nice restaurant. I was wearing my best dress. He arrived thirty minutes late — and he was talking on the phone when he walked in! While we were ordering, he was looking at his messages. Then, while the waiter was serving the wine, he moved his arm suddenly and… the wine fell on my dress! I was so embarrassed. Everybody was looking at us. Luckily, the waiter was very kind and gave me a towel. In the end, I went home early. Two years later I met Daniel at a friend's party… but that's another story!",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What was she wearing?",
+            "answers": [
+              "Her best dress."
+            ],
+            "options": [],
+            "model": "Her best dress."
+          },
+          {
+            "n": 2,
+            "prompt": "What was her date doing when he walked in?",
+            "answers": [
+              "He was talking on the phone."
+            ],
+            "options": [],
+            "model": "He was talking on the phone."
+          },
+          {
+            "n": 3,
+            "prompt": "What happened while the waiter was serving the wine?",
+            "answers": [
+              "Her date moved his arm and the wine fell on her dress."
+            ],
+            "options": [],
+            "model": "Her date moved his arm and the wine fell on her dress."
+          },
+          {
+            "n": 4,
+            "prompt": "How did she feel?",
+            "answers": [
+              "She was very embarrassed."
+            ],
+            "options": [],
+            "model": "She was very embarrassed."
+          },
+          {
+            "n": 5,
+            "prompt": "Who helped her?",
+            "answers": [
+              "The waiter. He gave her a towel."
+            ],
+            "options": [],
+            "model": "The waiter. He gave her a towel."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Tell me a story",
+      "body": "- Juego de la coartada: Where were you and what were you doing yesterday at 7 a.m., 1 p.m. and 9 p.m.?\n- Cuenta una historia vergonzosa, de miedo o chistosa: Where were you? What were you doing? What happened? How did you feel?\n- Ve una escena de Mr. Bean sin sonido y cuéntala en pasado con while, when, suddenly."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Someone stole my bag",
+      "setting": "A Valeria le robaron la bolsa en un café de San Francisco. Va a la estación de policía.",
+      "lines": [
+        {
+          "speaker": "Officer",
+          "text": "Good afternoon. How can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Someone stole my bag about an hour ago."
+        },
+        {
+          "speaker": "Officer",
+          "text": "I'm sorry to hear that. Where were you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I was having a coffee at a café on Market Street."
+        },
+        {
+          "speaker": "Officer",
+          "text": "What were you doing when it happened?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I was looking at my phone. My bag was on the chair next to me."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Did you see the person?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes. A tall man was standing near my table. He left very quickly."
+        },
+        {
+          "speaker": "Officer",
+          "text": "What does the bag look like?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "It's a small black leather bag. My wallet and my keys were in it."
+        },
+        {
+          "speaker": "Officer",
+          "text": "OK. Please fill in this form."
+        }
+      ],
+      "notice": "**What were you doing when it happened?** (pasado continuo + pasado simple) · **was standing / left quickly** · **What does it look like?** (¿cómo es?) · **fill in a form** (llenar un formulario).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the police station",
+      "situation": "Te robaron la mochila en el metro de Nueva York. Vas a la estación de policía a reportarlo.",
+      "you": "Una turista nerviosa, pero que da todos los detalles.",
+      "goals": [
+        "Explica qué pasó, dónde estabas y qué estabas haciendo.",
+        "Describe la mochila y lo que había dentro.",
+        "Describe a la persona que viste."
+      ],
+      "moves": [
+        "Someone stole my…",
+        "I was …-ing when…",
+        "While I was…, …",
+        "It's a small / big… bag.",
+        "There was / were… in it.",
+        "He / She was wearing…"
+      ],
+      "swap": "Ahora tú eres la policía.",
+      "secret": {
+        "them": "Policía paciente que pregunta: *Where were you? What were you doing? What time was it? What does it look like?*",
+        "twists": [
+          "Pregúntale por un número de teléfono local. Ella no tiene (¡su celular estaba en la mochila!): debe explicar el problema y dar otra forma de contacto (el hotel o un correo)."
+        ],
+        "check": [
+          "Usa *was / were* + -ing para el escenario y el pasado simple para la acción.",
+          "Describe con los adjetivos en orden (*a small black bag*).",
+          "Resuelve el giro del teléfono."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A story that happened to me (80–100 palabras)",
+      "body": "Cuenta una anécdota real. Empieza con el escenario (pasado continuo), luego lo que pasó (pasado simple) y cómo te sentiste. Usa 3 adverbios.",
+      "model": "Last year I was traveling to Monterrey for work. I was sitting at the airport and I was reading a book. Suddenly, I heard my name: \"Last call for passenger López!\" I was so focused on my book that I didn't hear the first calls. I ran quickly to the gate with my bag. Luckily, the doors were still open. When I sat down on the plane, everybody was looking at me. I was very embarrassed, but also relieved!"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- embarrassed = apenada. \"Embarazada\" = pregnant. ¡No te confundas!\n- Acciones cortas en pasado simple: I saw an accident ✓ — I was seeing an accident ✗\n- when + acción corta · while + acción larga.\n- good (adjetivo) / well (adverbio): She's a good dancer. She dances well.\n- La receta de una buena historia: escenario (It was raining…) → problema (Suddenly…) → solución (Luckily…) → final (In the end…) + emoción."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "past continuous vs past simple when while",
+          "note": "Cómo combinar los dos pasados para contar historias."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "adverbs of manner English lesson",
+          "note": "Adverbios terminados en -ly y los irregulares."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Mr Bean official channel",
+          "note": "Elige un episodio y cuéntalo después en pasado."
+        },
+        {
+          "kind": "movie",
+          "title": "Inside Out (2015)",
+          "note": "Las emociones de una niña como personajes: scared, angry, surprised, embarrassed…"
+        },
+        {
+          "kind": "series",
+          "title": "How I Met Your Mother (T1, ep. 1)",
+          "note": "Un papá cuenta a sus hijos cómo conoció a su mamá: ¡una serie entera narrando el pasado! Con subtítulos."
+        },
+        {
+          "kind": "song",
+          "title": "I Will Survive — Gloria Gaynor",
+          "note": "Empieza contando cómo se sentía en el pasado y termina fuerte en presente."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe tu anécdota.",
+        "Graba un audio de 2 minutos contando un episodio de Mr. Bean en pasado.",
+        "Agrega 5 errores a tu error log.",
+        "Repaso diario de vocabulario y de irregulares."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella cuenta anécdotas con escenario (It was raining…) y una acción que interrumpe (…when the phone rang), y dice cómo se hacen las cosas (carefully, well).\n\n**Mira antes de la clase (para ti):** YouTube: “past continuous vs past simple timeline how to teach”. Cómo dibujar la \"acción interrumpida\".\n\n**Antes del sábado**\n- Prepara una anécdota tuya corta con la estructura I was …-ing when…\n- Escribe 6 preguntas para el juego de la coartada: What were you doing yesterday at 8 p.m.?\n- Ten listos 3 minutos de Mr. Bean (sin sonido) para el storytelling.\n\n**1 · La gramática, para ti**\nPasado continuo = was / were + -ing. Tiene tres usos:\n1. Una acción en progreso en un momento del pasado: At 8 p.m. I was cooking.\n2. El escenario de una historia: It was raining and people were running.\n3. Una acción larga interrumpida por una corta: I was cooking when the phone rang.\n\nLa larga va en continuo. La corta va en simple.\n\nWhen / while:\n- when + la acción corta (simple).\n- while + la acción larga (continuo).\n\n**La gran trampa: el copretérito.** \"Cocinaba\" no siempre es was cooking:\n- \"Ayer a las 8 cocinaba\" (en progreso) → I was cooking ✓\n- \"De niña cocinaba todos los días\" (hábito) → I cooked / I used to cook ✓, no I was cooking\n\nSi ella traduce todo el copretérito con was -ing, aquí está el porqué.\n\n**Adverbios de modo:**\n- El adjetivo describe una cosa: a careful driver.\n- El adverbio describe cómo se hace algo: She drives carefully.\n- Irregulares: good → well, fast → fast, hard → hard.\n- Van después del verbo y de su objeto: He speaks English well. Nunca speaks well English.\n\n**Por qué \"suena raro\"**\n- I was see an accident ✗ → I saw…: acción corta y terminada → pasado simple.\n- When I was walk ✗ → was walking.\n- He drives careful ✗ → carefully: describe cómo maneja.\n- He speaks well English ✗ → He speaks English well.\n- I was meeting my best friend in 2015 → I met…: acción completa, no en progreso.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Pasado continuo + when/while\", 25 min)**\n1. **Tu anécdota (2 min).** Last month I was driving to work. It was raining. I was listening to music when a dog ran into the street!\n2. **Línea de tiempo en el pizarrón.** Dos dibujos explican más que diez reglas.\n\n   **EN EL PIZARRÓN**\n   - 〰〰〰〰〰〰〰〰〰 I was driving (larga, en progreso)\n   - 〰〰〰〰 ✕ 〰〰〰 a dog ran (corta, interrumpe)\n   - I was driving when a dog ran into the street.\n   - While I was driving, a dog ran into the street.\n\n3. **Que ella lo note.** \"¿Qué acción duró más? ¿Cuál interrumpió a la otra? ¿Cuál va con was?\"\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - I was cooking when the phone rang: ¿qué empezó primero? → Cocinar\n   - ¿Terminé de cocinar antes de la llamada? → No, me interrumpió\n   - ¿La llamada fue larga o corta? → Corta (por eso va en simple)\n   - \"De niña jugaba mucho\": ¿I was playing a lot? → No: I played / I used to play a lot (hábito)\n\n4. **Ej. 1–3.** Luego el bloque de adverbios con mímica de emociones: You look worried! She's speaking angrily.\n\n**3 · Pronunciación**\nWas y were son débiles en la frase (\"uəs\", \"uər\") y solo suenan fuertes en respuestas cortas: Yes, I WAS.\n\n**4 · Si te pregunta…**\n- **— ¿Hardly es \"duro\"?** No: hardly = casi no (I hardly slept). \"Trabajar duro\" es work hard.\n- **— ¿Cuándo uso while y cuándo when?** While + la acción larga; when + la corta. Al hablar, when también se usa con la larga, pero while + acción corta suena raro.\n- **— ¿Good o well?** Good describe cosas o personas (a good singer). Well describe cómo haces algo (she sings well). Excepción: I'm well = estoy bien de salud.\n- **— ¿Puedo empezar con while?** Sí, y entonces lleva coma: While I was cooking, he arrived.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Juego de la coartada (Where were you and what were you doing yesterday at…?)."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa My best vacation y agrega errores al error log."
+          },
+          {
+            "min": 25,
+            "activity": "Pasado continuo + when/while (0:20–0:45)",
+            "notes": "Cuéntale una anécdota tuya corta. Tabla y ejemplos. Ej. 1–3."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Adverbios + emociones (0:55–1:15)",
+            "notes": "Ej. 4–5. Mímica de emociones: You look worried!"
+          },
+          {
+            "min": 30,
+            "activity": "Storytelling + Real life (1:15–1:45)",
+            "notes": "Mr. Bean sin sonido: ella lo cuenta en pasado con while, when, suddenly (8 min). Diálogo Someone stole my bag y role-play en la estación de policía, con tu giro (12 min). Lectura The worst first date + Ej. 6 (10 min)."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Ella cuenta una anécdota propia con la \"receta\" de los tips. Tarea."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- I was see → I saw. When I was walk → was walking.\n- He drives careful → carefully.\n- I was meeting my best friend in 2015 → I met (acción terminada, no en progreso).\n\n**La receta de una historia**\nEscríbela en una hoja y que la tenga a la vista: escenario (pasado continuo) → problema (suddenly + pasado simple) → solución (luckily) → final (in the end) + cómo se sintió. Úsenla también en B1.\n\n**Versión en línea**\nComparte la escena de Mr. Bean con sonido; pausa cada 30 segundos y que ella narre.",
+    "keysText": "Ejercicio 1: 1 was watching · 2 were having · 3 was raining · 4 were / doing · 5 wasn't listening · 6 were driving\nEjercicio 2: 1 was walking / saw · 2 was cooking / went out · 3 dropped / was getting · 4 arrived / were dancing · 5 were sleeping / started · 6 met\nEjercicio 3: 1 when · 2 While · 3 while · 4 when · 5 While · 6 when\nEjercicio 4: 1 quickly · 2 carefully · 3 easily · 4 well · 5 loudly · 6 badly · 7 happily · 8 fast\nEjercicio 5: 1 carefully · 2 well · 3 quietly · 4 easily\nEjercicio 6: 1. Her best dress. · 2. He was talking on the phone. · 3. Her date moved his arm and the wine fell on her dress. · 4. She was very embarrassed. · 5. The waiter. He gave her a towel."
+  }
+}

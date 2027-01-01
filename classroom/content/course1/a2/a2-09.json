@@ -1,0 +1,794 @@
+{
+  "id": "a2-09",
+  "course": "course1",
+  "level": "A2",
+  "number": 9,
+  "title": "How much is it?",
+  "subtitle": "Compras, dinero y cantidades",
+  "language": "Cantidades: a lot of / many / much / a few / a little · too / enough · too much / too many",
+  "vocabulary": "Compras y tiendas · tallas · dinero · devoluciones",
+  "realLife": "I think there's a mistake · At the checkout",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Hablar de cantidades con precisión.",
+    "Decir que algo es demasiado o no es suficiente.",
+    "Comprar ropa: tallas, probador, pagar y devolver.",
+    "Hablar de dinero y de cómo lo gastas."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "De compras · Shopping",
+      "items": [
+        {
+          "term": "customer / cashier",
+          "gloss": "cliente / cajero/a",
+          "example": ""
+        },
+        {
+          "term": "discount",
+          "gloss": "descuento",
+          "example": ""
+        },
+        {
+          "term": "fitting room",
+          "gloss": "probador",
+          "example": ""
+        },
+        {
+          "term": "receipt",
+          "gloss": "ticket, comprobante",
+          "example": ""
+        },
+        {
+          "term": "size (small, medium, large)",
+          "gloss": "talla (chica, mediana, grande)",
+          "example": ""
+        },
+        {
+          "term": "return / exchange",
+          "gloss": "devolver / cambiar",
+          "example": ""
+        },
+        {
+          "term": "refund",
+          "gloss": "reembolso",
+          "example": ""
+        },
+        {
+          "term": "try on",
+          "gloss": "probarse (ropa)",
+          "example": ""
+        },
+        {
+          "term": "fit",
+          "gloss": "quedar de talla",
+          "example": ""
+        },
+        {
+          "term": "look good on",
+          "gloss": "quedar bien (de estilo)",
+          "example": ""
+        },
+        {
+          "term": "on sale",
+          "gloss": "en oferta, en rebaja",
+          "example": ""
+        },
+        {
+          "term": "pay cash / by card",
+          "gloss": "pagar en efectivo / con tarjeta",
+          "example": ""
+        },
+        {
+          "term": "in monthly installments",
+          "gloss": "a meses",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "El dinero · Money",
+      "items": [
+        {
+          "term": "spend (spent)",
+          "gloss": "gastar",
+          "example": ""
+        },
+        {
+          "term": "save",
+          "gloss": "ahorrar",
+          "example": ""
+        },
+        {
+          "term": "earn",
+          "gloss": "ganar (sueldo)",
+          "example": ""
+        },
+        {
+          "term": "borrow / lend (lent)",
+          "gloss": "pedir prestado / prestar",
+          "example": ""
+        },
+        {
+          "term": "owe",
+          "gloss": "deber (dinero)",
+          "example": ""
+        },
+        {
+          "term": "afford",
+          "gloss": "poder pagar algo",
+          "example": ""
+        },
+        {
+          "term": "cash / change",
+          "gloss": "efectivo / cambio",
+          "example": ""
+        },
+        {
+          "term": "coins / bills",
+          "gloss": "monedas / billetes",
+          "example": ""
+        },
+        {
+          "term": "budget",
+          "gloss": "presupuesto",
+          "example": ""
+        },
+        {
+          "term": "ATM",
+          "gloss": "cajero automático",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "Frases en la tienda · In the store",
+      "items": [
+        {
+          "term": "Can I help you? — I'm just looking, thanks.",
+          "gloss": "¿Le ayudo? — Sólo estoy viendo, gracias.",
+          "example": ""
+        },
+        {
+          "term": "Do you have this in a medium / in blue?",
+          "gloss": "¿Lo tiene en mediana / en azul?",
+          "example": ""
+        },
+        {
+          "term": "Can I try it on?",
+          "gloss": "¿Me lo puedo probar?",
+          "example": ""
+        },
+        {
+          "term": "It's too big / too small.",
+          "gloss": "Me queda grande / chico.",
+          "example": ""
+        },
+        {
+          "term": "It doesn't fit.",
+          "gloss": "No me queda.",
+          "example": ""
+        },
+        {
+          "term": "I'll take it.",
+          "gloss": "Me lo llevo.",
+          "example": ""
+        },
+        {
+          "term": "I'd like to return this.",
+          "gloss": "Quisiera devolver esto.",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Cantidades · Quantifiers",
+      "body": "| Cantidad | Contables (friends, shoes) | Incontables (money, time) |\n|---|---|---|\n| mucho (sirve para todo) | a lot of friends | a lot of money |\n| mucho (– y ?) | I don't have many friends. How many…? | I don't have much money. How much…? |\n| algunos, un poco (positivo) | I have a few friends. | I have a little money. |\n| demasiado | too many people | too much sugar |\n| suficiente | enough chairs | enough time |\n\n- a lot of funciona siempre. Much en afirmativo suena muy formal: I have a lot of money ✓ (no I have much money).\n- a few / a little = algunos, un poco (idea positiva) · few / little (sin a) = casi nada (idea negativa, más formal)."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "TOO y ENOUGH con adjetivos",
+      "body": "- too + adjetivo = demasiado: This dress is too expensive.\n- adjetivo + enough = suficientemente: It isn't big enough. (¡enough va después!)\n- enough + sustantivo: We don't have enough money.\n- It's too small = It isn't big enough."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "ENOUGH, RECEIPT y BUY",
+      "body": "- enough = \"ináf\" (la gh suena como f).\n- receipt = \"risít\" (¡la p no suena!).\n- buy y by suenan igual: \"bái\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with much, many or a lot of.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I don't have ___ time today.",
+          "answers": [
+            "much"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "How ___ people came to the party?",
+          "answers": [
+            "many"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She has ___ shoes — more than 50 pairs!",
+          "answers": [
+            "a lot of"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "There isn't ___ milk in the fridge.",
+          "answers": [
+            "much"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "How ___ does this jacket cost?",
+          "answers": [
+            "much"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "We don't have ___ friends in this city.",
+          "answers": [
+            "many"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Complete with a few or a little.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Can I have ___ sugar in my coffee?",
+          "answers": [
+            "a little"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I bought ___ things at the market.",
+          "answers": [
+            "a few"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She speaks ___ French.",
+          "answers": [
+            "a little"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "We stayed in Paris for ___ days.",
+          "answers": [
+            "a few"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "There's ___ cake left. Do you want it?",
+          "answers": [
+            "a little"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I have ___ questions for you.",
+          "answers": [
+            "a few"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with too much, too many or enough.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "There are ___ people in this store. Let's go!",
+          "answers": [
+            "too many"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I can't buy it. I don't have ___ money.",
+          "answers": [
+            "enough"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "You put ___ salt in the soup!",
+          "answers": [
+            "too much"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "We have ___ chairs for everyone. Don't worry.",
+          "answers": [
+            "enough"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "He spends ___ time on his phone.",
+          "answers": [
+            "too much"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I ate ___ tacos. I feel sick!",
+          "answers": [
+            "too many"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Rewrite with enough. · Reescribe con enough.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "These jeans are too small.",
+          "answers": [
+            "These jeans aren't big enough."
+          ],
+          "options": [],
+          "model": "These jeans aren't big enough."
+        },
+        {
+          "n": 2,
+          "prompt": "The coffee is too cold.",
+          "answers": [
+            "The coffee isn't hot enough."
+          ],
+          "options": [],
+          "model": "The coffee isn't hot enough."
+        },
+        {
+          "n": 3,
+          "prompt": "This phone is too expensive for me.",
+          "answers": [
+            "This phone isn't cheap enough for me."
+          ],
+          "options": [],
+          "model": "This phone isn't cheap enough for me."
+        },
+        {
+          "n": 4,
+          "prompt": "I'm too young to rent a car.",
+          "answers": [
+            "I'm not old enough to rent a car."
+          ],
+          "options": [],
+          "model": "I'm not old enough to rent a car."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete the conversation in a clothing store.",
+      "kind": "gap",
+      "bank": [
+        "help",
+        "looking",
+        "size",
+        "try it on",
+        "fitting room",
+        "fit",
+        "take",
+        "card"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Clerk: Hi! Can I ___ you?",
+          "answers": [
+            "help"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "You: I'm just ___, thanks… Actually, do you have this sweater in a medium?",
+          "answers": [
+            "looking"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Clerk: What ___ are you? A medium? Here you are.",
+          "answers": [
+            "size"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "You: Can I ___?",
+          "answers": [
+            "try it on"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Clerk: Sure. The ___ is over there.",
+          "answers": [
+            "fitting room"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "You: It doesn't ___ — it's too big. Do you have a small?",
+          "answers": [
+            "fit"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "You: Perfect, I'll ___ it.",
+          "answers": [
+            "take"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "Clerk: Cash or ___?",
+          "answers": [
+            "card"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Five easy ways to save money",
+      "body": "1. Make a budget. Write how much money you earn and how much you spend every month. A lot of people don't know where their money goes!\n2. Don't go shopping when you're hungry, sad or bored. You'll buy too many things you don't need.\n3. Wait 48 hours before you buy something expensive. Many times you'll see that you don't really want it.\n4. Pay cash when you can. With a card, it's too easy to spend too much.\n5. Cook at home. Eating out a few times a month is fine, but eating out every day is too expensive.\n\nSmall changes, big savings!",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Why should you make a budget?",
+            "answers": [
+              "To know how much you earn and spend (where your money goes)."
+            ],
+            "options": [],
+            "model": "To know how much you earn and spend (where your money goes)."
+          },
+          {
+            "n": 2,
+            "prompt": "When shouldn't you go shopping?",
+            "answers": [
+              "When you're hungry, sad or bored."
+            ],
+            "options": [],
+            "model": "When you're hungry, sad or bored."
+          },
+          {
+            "n": 3,
+            "prompt": "How long should you wait before you buy something expensive?",
+            "answers": [
+              "48 hours."
+            ],
+            "options": [],
+            "model": "48 hours."
+          },
+          {
+            "n": 4,
+            "prompt": "Why can paying by card be a problem?",
+            "answers": [
+              "Because it's too easy to spend too much."
+            ],
+            "options": [],
+            "model": "Because it's too easy to spend too much."
+          },
+          {
+            "n": 5,
+            "prompt": "Is it OK to eat out?",
+            "answers": [
+              "Yes, a few times a month, but not every day."
+            ],
+            "options": [],
+            "model": "Yes, a few times a month, but not every day."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Shopping and money",
+      "body": "- Role-play en una tienda de ropa: cliente y vendedor (tallas, colores, probador, pagar).\n- Role-play de devolución: I'd like to return this. It doesn't fit. (¡con ticket!)\n- Are you a spender or a saver? What do you spend too much money on? What can't you afford right now?\n- Do you prefer shopping online or in stores? Why?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I think there's a mistake",
+      "setting": "Valeria está pagando en un supermercado de Chicago y el total le parece demasiado alto.",
+      "lines": [
+        {
+          "speaker": "Cashier",
+          "text": "That's $64.80, please."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Sorry, that seems too much. Can I see the receipt?"
+        },
+        {
+          "speaker": "Cashier",
+          "text": "Sure, here you are."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Look, the strawberries were on sale: two for $5. But you charged $4.99 each."
+        },
+        {
+          "speaker": "Cashier",
+          "text": "Oh, you're right. Let me fix that."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "And I only bought one bag of rice, not two."
+        },
+        {
+          "speaker": "Cashier",
+          "text": "Sorry about that! The new total is $55.83."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. Can I pay by card?"
+        },
+        {
+          "speaker": "Cashier",
+          "text": "Of course. Would you like a bag?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No, thanks. I have enough bags."
+        }
+      ],
+      "notice": "**That seems too much** · **I think there's a mistake** · **you charged…** (me cobró…) · **on sale** (en oferta) · **two for $5** (dos por 5 dólares) · **I have enough…**",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the checkout",
+      "situation": "Estás pagando en una tienda de ropa de Los Ángeles. Compraste 3 cosas en oferta, pero el total es más alto de lo que esperabas.",
+      "you": "Una clienta atenta, que revisa el recibo.",
+      "goals": [
+        "Di que hay un error y explica cuál es.",
+        "Pide que corrijan el precio.",
+        "Paga y pide el recibo correcto."
+      ],
+      "moves": [
+        "Sorry, I think there's a mistake.",
+        "This was on sale.",
+        "You charged me twice for…",
+        "It's too much.",
+        "Can I see the receipt?",
+        "Can I pay…?"
+      ],
+      "swap": "Ahora tú eres la cajera.",
+      "secret": {
+        "them": "Cajero/a: cobró una blusa al precio normal ($40 en vez de $28) y cobró dos veces unos calcetines ($6).",
+        "twists": [
+          "Dile que la oferta terminó ayer. Ella debe señalar el letrero de la tienda (*The sign says…*) o pedir hablar con el gerente (*Can I speak to the manager?*)."
+        ],
+        "check": [
+          "Usa bien *too much / too many / enough*.",
+          "Explica el problema con cortesía y claridad.",
+          "No se rinde con el giro de la oferta."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "An online review (60–80 palabras)",
+      "body": "Escribe una reseña de algo que compraste (de 1 a 5 estrellas): qué compraste, qué te gustó, qué problemas tuvo y si lo recomiendas.",
+      "model": "★★★★☆ I bought these sneakers last month and I love them. They're very comfortable and they look good with jeans and dresses. They were on sale, so they weren't too expensive. The only problem: the size is a little small, so you should buy a bigger size. Delivery was fast: it took only a few days. I recommend them!"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- a lot of sirve para todo; much casi sólo en negativo y preguntas.\n- enough va después del adjetivo: big enough ✓ — enough big ✗\n- fit = talla · look good on = estilo: It doesn't fit (es chico) · Red looks good on you.\n- borrow ≠ lend: Can I borrow your pen? = Can you lend me your pen?\n- receipt se dice \"risít\": la p es muda."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "shopping for clothes English conversation",
+          "note": "Diálogos en una tienda de ropa."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "much many a lot of a few a little English",
+          "note": "Las cantidades bien explicadas."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "too and enough English grammar",
+          "note": "too y enough con ejemplos."
+        },
+        {
+          "kind": "movie",
+          "title": "Confessions of a Shopaholic (2009)",
+          "note": "Una chica que gasta demasiado: compras, deudas y dinero."
+        },
+        {
+          "kind": "song",
+          "title": "Price Tag — Jessie J",
+          "note": "Una canción sobre que no todo se trata de dinero."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe tu reseña.",
+        "Escribe tu presupuesto del mes en inglés (rent, food, transportation, fun, savings…).",
+        "Compra algo en una tienda en línea en inglés (o sólo navega y aprende el vocabulario).",
+        "Repaso de vocabulario y error log."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella habla de cantidades (a lot of, many, much, a few, a little), dice \"demasiado\" y \"suficiente\" (too much, enough) y compra o devuelve algo en una tienda.\n\n**Mira antes de la clase (para ti):** YouTube: “too and enough how to teach ESL”. Ideas con ropa y objetos.\n\n**Antes del sábado**\n- Presencial: elige algunas prendas que les queden grandes o chicas para el bloque de too / enough. En línea: fotos de ropa.\n- Prepara una etiqueta de precio y un \"recibo\" para el role-play de la devolución.\n- Repasa lend (prestar) y borrow (pedir prestado): ella te va a preguntar.\n\n**1 · La gramática, para ti**\nCantidades:\n- a lot of sirve siempre, para contables e incontables: a lot of friends, a lot of money.\n- many / much van sobre todo en negativos y preguntas: not many friends, How much money? Much en afirmativo suena muy formal: I have much money ✗.\n- a few / a little = algunos, un poco (idea positiva): I have a few friends (tengo algunos, ¡bien!).\n- few / little, sin a = casi nada (idea negativa y más formal).\n\nToo / enough:\n- too + adjetivo = demasiado (un problema): too expensive. Nunca too much expensive.\n- too much + incontable · too many + plural: too much sugar, too many people.\n- enough va antes del sustantivo (enough money) y después del adjetivo (big enough).\n\nVery o too:\n- very = muy (un dato).\n- too = demasiado (un problema).\n- It's very expensive, but I'll buy it ✓ · It's too expensive, so I won't buy it ✓.\n\nLend / borrow:\n- lend = prestar (dar): Can you lend me $20?\n- borrow = pedir prestado (recibir): Can I borrow $20?\n\n**Por qué \"suena raro\"**\n- I have much money → suena raro; a lot of money.\n- Too much people ✗ → too many people.\n- Too much expensive ✗ → too expensive.\n- Enough big ✗ → big enough.\n- Can you borrow me…? ✗ → Can you lend me…?\n\n**2 · Cómo enseñarla, paso a paso (bloques \"Cantidades\", 25 min, y \"Too / enough\", 20 min)**\n1. **Su clóset y su refri (5 min).** I have a lot of shoes, but I don't have many bags. There's a little milk, but there isn't much bread.\n2. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - 👟 Contables · 💧 Incontables\n   - mucho (siempre): a lot of shoes · a lot of money\n   - mucho (– / ?): not many · How many? · not much · How much?\n   - algunos / un poco: a few friends · a little time\n   - demasiado: too many people · too much sugar\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - I have a few friends: ¿pocos pero algunos, o casi ninguno? → Algunos (idea positiva)\n   - It's too expensive: ¿lo compro? → No, es un problema\n   - It's very expensive: ¿puedo comprarlo? → Tal vez; solo es caro\n   - It isn't big enough = It's too…? → too small\n\n3. **Probador (bloque siguiente).** Se prueban la ropa (o ven fotos) y opinan: It's too big. The sleeves aren't long enough. Luego, Ej. 4.\n\n**3 · Pronunciación**\n- enough = \"ináf\": la gh suena como f.\n- receipt = \"risít\": la p no suena.\n- buy y by suenan igual: \"bái\".\n\n**4 · Si te pregunta…**\n- **— ¿Lots of es igual que a lot of?** Sí, igual de común e informal.\n- **— ¿Enough va antes o después?** Antes del sustantivo (enough money); después del adjetivo (big enough).\n- **— ¿Cómo pido un descuento?** Is this on sale? Is there a discount? En las tiendas de EE. UU. casi nunca se regatea; en los mercados, a veces sí.\n- **— ¿Qué digo para devolver algo?** I'd like to return this. It's too small. Here's the receipt. Y si te preguntan Would you like a refund or an exchange?, eliges.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What was the last thing you bought? How much was it? Was it a good buy?"
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa las reglas de su casa o trabajo."
+          },
+          {
+            "min": 25,
+            "activity": "Cantidades (0:20–0:45)",
+            "notes": "Hablen de su clóset y su refri: I have a lot of shoes, but not many bags. Ej. 1–3."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Too / enough (0:55–1:15)",
+            "notes": "Pruébense ropa real (o fotos) y opinen: It's too big. It isn't long enough. Ej. 4."
+          },
+          {
+            "min": 30,
+            "activity": "Real life + lectura (1:15–1:45)",
+            "notes": "Diálogo I think there's a mistake y role-play en la caja, con tu giro (12 min). Compra y devolución en la tienda (Ej. 5, 6 min). Lectura Five easy ways to save money + Ej. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Spender or saver? discusión. Tarea."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- I have much money → I have a lot of money.\n- There are too much people → too many people.\n- enough big → big enough.\n- Can you borrow me…? → Can you lend me…?\n\n**Tienda en casa**\nPresencial: armen una \"tienda\" con ropa de los dos, etiquetas de precio y una caja. Ella es la clienta; luego la vendedora. Súper efectivo para las frases de la unidad.\n\n**Versión en línea**\nAbran juntos una tienda en línea de EE. UU. y \"compren\" (sin pagar): tallas, colores, carrito, envío.",
+    "keysText": "Ejercicio 1: 1 much · 2 many · 3 a lot of · 4 much · 5 much · 6 many\nEjercicio 2: 1 a little · 2 a few · 3 a little · 4 a few · 5 a little · 6 a few\nEjercicio 3: 1 too many · 2 enough · 3 too much · 4 enough · 5 too much · 6 too many\nEjercicio 4: 1. These jeans aren't big enough. · 2. The coffee isn't hot enough. · 3. This phone isn't cheap enough for me. · 4. I'm not old enough to rent a car.\nEjercicio 5: 1 help · 2 looking · 3 size · 4 try it on · 5 fitting room · 6 fit · 7 take · 8 card\nEjercicio 6: 1. To know how much you earn and spend (where your money goes). · 2. When you're hungry, sad or bored. · 3. 48 hours. · 4. Because it's too easy to spend too much. · 5. Yes, a few times a month, but not every day."
+  }
+}

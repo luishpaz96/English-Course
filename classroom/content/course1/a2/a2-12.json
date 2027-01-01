@@ -1,0 +1,674 @@
+{
+  "id": "a2-12",
+  "course": "course1",
+  "level": "A2",
+  "number": 12,
+  "title": "If it rains…",
+  "subtitle": "Condiciones reales, medio ambiente y supersticiones",
+  "language": "Condicional cero · primer condicional · unless · when, as soon as, until + presente",
+  "vocabulary": "Medio ambiente · clima extremo · supersticiones",
+  "realLife": "If it rains, you can… · At the tourist information office",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Hablar de verdades generales con el condicional cero.",
+    "Hablar de situaciones posibles y sus consecuencias (primer condicional).",
+    "Usar when, as soon as, until con presente para hablar del futuro.",
+    "Hablar del medio ambiente y de supersticiones."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Medio ambiente · The environment",
+      "items": [
+        {
+          "term": "recycle / reuse / reduce",
+          "gloss": "reciclar / reutilizar / reducir",
+          "example": ""
+        },
+        {
+          "term": "waste (water, food)",
+          "gloss": "desperdiciar",
+          "example": ""
+        },
+        {
+          "term": "plastic bags / bottles",
+          "gloss": "bolsas / botellas de plástico",
+          "example": ""
+        },
+        {
+          "term": "trash / garbage",
+          "gloss": "basura",
+          "example": ""
+        },
+        {
+          "term": "pollution",
+          "gloss": "contaminación",
+          "example": ""
+        },
+        {
+          "term": "save energy",
+          "gloss": "ahorrar energía",
+          "example": ""
+        },
+        {
+          "term": "turn off the lights",
+          "gloss": "apagar la luz",
+          "example": ""
+        },
+        {
+          "term": "public transportation",
+          "gloss": "transporte público",
+          "example": ""
+        },
+        {
+          "term": "global warming",
+          "gloss": "calentamiento global",
+          "example": ""
+        },
+        {
+          "term": "drought / flood",
+          "gloss": "sequía / inundación",
+          "example": ""
+        },
+        {
+          "term": "hurricane / earthquake",
+          "gloss": "huracán / sismo",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Supersticiones · Superstitions",
+      "items": [
+        {
+          "term": "good luck / bad luck",
+          "gloss": "buena suerte / mala suerte",
+          "example": ""
+        },
+        {
+          "term": "black cat",
+          "gloss": "gato negro",
+          "example": ""
+        },
+        {
+          "term": "break a mirror",
+          "gloss": "romper un espejo",
+          "example": ""
+        },
+        {
+          "term": "walk under a ladder",
+          "gloss": "pasar debajo de una escalera",
+          "example": ""
+        },
+        {
+          "term": "Friday the 13th",
+          "gloss": "viernes 13 (en México, martes 13)",
+          "example": ""
+        },
+        {
+          "term": "knock on wood",
+          "gloss": "tocar madera",
+          "example": ""
+        },
+        {
+          "term": "cross your fingers",
+          "gloss": "cruzar los dedos",
+          "example": ""
+        },
+        {
+          "term": "make a wish",
+          "gloss": "pedir un deseo",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Condicional cero: verdades generales",
+      "body": "If / When + presente, presente → siempre pasa así:\n\n- If you heat water to 100 °C, it boils.\n- If I drink coffee at night, I can't sleep.\n- When it rains, the traffic is terrible."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Primer condicional: situaciones posibles",
+      "body": "If + presente, will / won't + verbo → algo que puede pasar en el futuro y su consecuencia:\n\n- If it rains tomorrow, we'll stay at home.\n- If you don't study, you won't pass.\n- What will you do if…?\n- También con might, can o imperativo: If you see her, tell her to call me.\n- ¡Nunca will después de if! If it will rain ✗ → If it rains ✓\n- unless = if… not: You won't pass unless you study.\n\nCon when, as soon as, before, after, until pasa lo mismo: presente, aunque hables del futuro.\n\n- I'll call you when I arrive. (no when I will arrive)\n- As soon as I get home, I'll text you. · Wait here until I come back."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "I'LL y la entonación del condicional",
+      "body": "En If it rains, we'll stay home la voz sube un poco en la coma (rains↗) y baja al final (home↘). Practícalo como una ola: así suena natural."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Match to make zero conditional sentences. · Une.",
+      "kind": "match",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If you heat ice,",
+          "answers": [
+            "it melts."
+          ],
+          "options": [
+            "you get pink.",
+            "they die.",
+            "it melts.",
+            "the machine turns off.",
+            "I'm in a bad mood all day."
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "If I don't sleep well,",
+          "answers": [
+            "I'm in a bad mood all day."
+          ],
+          "options": [
+            "you get pink.",
+            "they die.",
+            "it melts.",
+            "the machine turns off.",
+            "I'm in a bad mood all day."
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "If you mix red and white,",
+          "answers": [
+            "you get pink."
+          ],
+          "options": [
+            "you get pink.",
+            "they die.",
+            "it melts.",
+            "the machine turns off.",
+            "I'm in a bad mood all day."
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "If plants don't get water,",
+          "answers": [
+            "they die."
+          ],
+          "options": [
+            "you get pink.",
+            "they die.",
+            "it melts.",
+            "the machine turns off.",
+            "I'm in a bad mood all day."
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "When you press this button,",
+          "answers": [
+            "the machine turns off."
+          ],
+          "options": [
+            "you get pink.",
+            "they die.",
+            "it melts.",
+            "the machine turns off.",
+            "I'm in a bad mood all day."
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Complete with the first conditional. · Completa.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If it ___ (rain) tomorrow, we ___ (stay) at home.",
+          "answers": [
+            "rains | 'll / will stay"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "If you ___ (not / hurry), you ___ (miss) the bus.",
+          "answers": [
+            "don't hurry | 'll / will miss"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She ___ (be) angry if you ___ (not / call) her.",
+          "answers": [
+            "'ll / will be | don't call"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "If I ___ (get) the job, I ___ (buy) a car.",
+          "answers": [
+            "get | 'll / will buy"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "What ___ you ___ (do) if they ___ (not / come)?",
+          "answers": [
+            "will | do | don't come"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "If we ___ (recycle) more, there ___ (be) less trash.",
+          "answers": [
+            "recycle | 'll / will be"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Choose the correct option. · Elige.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I'll call you when I ___.",
+          "answers": [
+            "arrive"
+          ],
+          "options": [
+            "arrive",
+            "will arrive"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "As soon as she ___, we'll leave.",
+          "answers": [
+            "finishes"
+          ],
+          "options": [
+            "finishes",
+            "will finish"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Wait here until I ___ back.",
+          "answers": [
+            "come"
+          ],
+          "options": [
+            "come",
+            "will come"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "If it ___ sunny, we'll go to the beach.",
+          "answers": [
+            "is"
+          ],
+          "options": [
+            "is",
+            "will be"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "You won't lose weight unless you ___.",
+          "answers": [
+            "exercise"
+          ],
+          "options": [
+            "exercise",
+            "don't exercise"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Chain story: continue the chain. · Continúa la cadena.",
+      "kind": "open",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If I go to the party tonight, I'll go to bed late. If I go to bed late, …",
+          "answers": [],
+          "options": [],
+          "model": "If I go to bed late, I'll be tired tomorrow. If I'm tired tomorrow, I won't go to the gym. If I don't go to the gym, I'll feel guilty. If I feel guilty, I'll eat chocolate… and if I eat chocolate, I'll be happy again!"
+        }
+      ],
+      "grading": "teacher"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Superstitions: complete with what people believe in Mexico. · Supersticiones.",
+      "kind": "open",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If a black cat crosses your path, …",
+          "answers": [],
+          "options": [],
+          "model": "If a black cat crosses your path, you'll have bad luck."
+        },
+        {
+          "n": 2,
+          "prompt": "If you break a mirror, …",
+          "answers": [],
+          "options": [],
+          "model": "If you break a mirror, you'll have seven years of bad luck."
+        },
+        {
+          "n": 3,
+          "prompt": "If you open an umbrella inside the house, …",
+          "answers": [],
+          "options": [],
+          "model": "If you open an umbrella inside the house, something bad will happen."
+        }
+      ],
+      "grading": "teacher"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Small changes, big difference",
+      "body": "Do you want to help the planet? You don't have to do something big: small changes are important too. If you leave the water running while you brush your teeth, you waste a lot of water, so turn it off! If you go shopping, take your own bag: you won't need plastic bags. If you see a light on in an empty room, turn it off. If it's a short trip, walk or ride a bike — you'll save money and you'll get in shape at the same time! And remember: if everybody does a little, we'll all make a big difference.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What happens if you leave the water running while you brush your teeth?",
+            "answers": [
+              "You waste a lot of water."
+            ],
+            "options": [],
+            "model": "You waste a lot of water."
+          },
+          {
+            "n": 2,
+            "prompt": "What should you take if you go shopping?",
+            "answers": [
+              "Your own bag."
+            ],
+            "options": [],
+            "model": "Your own bag."
+          },
+          {
+            "n": 3,
+            "prompt": "What should you do if you see a light on in an empty room?",
+            "answers": [
+              "Turn it off."
+            ],
+            "options": [],
+            "model": "Turn it off."
+          },
+          {
+            "n": 4,
+            "prompt": "What two things will happen if you walk or ride a bike?",
+            "answers": [
+              "You'll save money and you'll get in shape."
+            ],
+            "options": [],
+            "model": "You'll save money and you'll get in shape."
+          },
+          {
+            "n": 5,
+            "prompt": "What will happen if everybody does a little?",
+            "answers": [
+              "We'll all make a big difference."
+            ],
+            "options": [],
+            "model": "We'll all make a big difference."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · What will you do if…?",
+      "body": "- What will you do if… it rains on Saturday / you get a raise / you pass the A2 exam / your English is fluent in two years?\n- Cadena de consecuencias en voz alta (como el Ej. 4), por turnos, hasta que alguien se equivoque.\n- Are you superstitious? What do people in Mexico believe? Are there superstitions in your family?\n- What do you do to help the environment? What will happen if we don't change?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "If it rains, you can…",
+      "setting": "Valeria está de vacaciones en Vancouver. Pregunta en la oficina de turismo qué puede hacer mañana.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "text": "Hi! How can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi! I'd like to do something fun tomorrow, but the forecast isn't very good."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Well, if it's sunny, you can rent a bike and ride around Stanley Park."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "And if it rains?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "If it rains, you can visit the aquarium. It's indoors."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. How do I get there?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Take the number 19 bus. If you buy a day pass, you'll save money."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Will it be very crowded?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Not if you get there early. When it opens, it's usually quiet."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thanks! I'll go as soon as I have breakfast."
+        }
+      ],
+      "notice": "**If it's sunny, you can…** · **If you buy a day pass, you'll save money** (primer condicional) · **Not if you get there early** · **as soon as I have breakfast** (presente, aunque sea futuro).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the tourist information office",
+      "situation": "Estás un fin de semana en San Francisco, con un presupuesto limitado. Vas a la oficina de turismo para planear el sábado.",
+      "you": "Una turista que quiere un plan A y un plan B.",
+      "goals": [
+        "Pregunta qué hacer si hace buen tiempo y si llueve.",
+        "Pregunta cómo llegar y cómo ahorrar dinero.",
+        "Confirma tu plan con *If…, I'll… / When…, I'll…*"
+      ],
+      "moves": [
+        "What can I do if…?",
+        "If it rains, …",
+        "If I buy…, will I…?",
+        "When I get there, …",
+        "As soon as…",
+        "I'll… unless…"
+      ],
+      "swap": "Ahora tú trabajas en la oficina de turismo.",
+      "secret": {
+        "them": "Agente de turismo. Si hace sol: el ferry a Alcatraz ($45) o cruzar el Golden Gate en bici ($35). Si llueve: el museo de ciencias ($40) o un tour de comida en Chinatown ($30).",
+        "twists": [
+          "Dile que para Alcatraz hay que reservar con días de anticipación y que mañana ya está lleno. Ella debe armar un nuevo plan con *If… / Unless…*"
+        ],
+        "check": [
+          "Usa el primer condicional sin *will* después de *if*.",
+          "Usa el presente después de *when / as soon as*.",
+          "Termina con un plan claro: plan A y plan B."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A weekend plan with conditions (60–80 palabras)",
+      "body": "Escribe un mensaje a un amigo con tus planes del fin de semana y qué harán si hace buen o mal clima. Usa if, when, as soon as, unless.",
+      "model": "Hi Sofi! This weekend we're going to Tapalpa. If the weather is good, we'll go hiking in the mountains and we'll have a picnic. If it rains, we'll stay in the cabin, play board games and drink hot chocolate. We'll leave as soon as Daniel finishes work on Friday. I'll send you photos when we get there. Unless it's too cold, I'm going to try the lake! Talk soon!"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- Nunca will después de if: If it rains ✓ — If it will rain ✗\n- Igual con when, as soon as, until: I'll call you when I arrive.\n- unless = if not: I won't go unless you come with me.\n- Martes 13 en México = Friday the 13th en EE. UU.\n- knock on wood (EE. UU.) / touch wood (R. U.) = tocar madera."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "first conditional English grammar",
+          "note": "Condiciones posibles y sus consecuencias."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "zero conditional English lesson",
+          "note": "Verdades generales con if."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "environment vocabulary recycling English",
+          "note": "Vocabulario del medio ambiente."
+        },
+        {
+          "kind": "song",
+          "title": "Count on Me — Bruno Mars",
+          "note": "Promesas de amistad: primer condicional en estado puro."
+        },
+        {
+          "kind": "song",
+          "title": "Stand by Me — Ben E. King",
+          "note": "Clásico lento sobre estar ahí pase lo que pase."
+        },
+        {
+          "kind": "movie",
+          "title": "The Lorax (2012)",
+          "note": "Una historia animada sobre el medio ambiente: ¿qué pasa si cortamos todos los árboles?"
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe el mensaje con tus planes del fin de semana.",
+        "Escribe 5 \"eco-promesas\" con primer condicional (If I go shopping, I'll take my own bag.).",
+        "Haz la autoevaluación A2 del libro.",
+        "Repasa tu error log completo: ¡se acerca el examen final A2!"
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella habla de verdades generales (If you heat water, it boils) y de situaciones posibles (If it rains, we'll stay home), y usa el presente después de when, as soon as, until aunque hable del futuro.\n\n**Mira antes de la clase (para ti):** YouTube: “first conditional how to teach ESL chain game”. El juego de la cadena de consecuencias.\n\n**Antes del sábado**\n- Prepara el inicio de 2 cadenas de consecuencias: If I wake up late… y If I win the lottery…\n- Escribe 5 supersticiones mexicanas que conozcas para el warm-up (sal derramada, martes 13, el espejo roto…).\n- Busca el contrato de promesas de la Unidad 5 para el cierre.\n\n**1 · La gramática, para ti**\nUn condicional tiene dos partes: la condición (if…) y el resultado.\n\nCondicional cero: if / when + presente, presente. Es para cosas que siempre pasan: If you heat water to 100 °C, it boils.\n\nPrimer condicional: if + presente, will + verbo. Es para algo posible en el futuro y su consecuencia: If it rains, we'll stay home.\n\n**Dónde está la trampa:**\n- La parte del if es fácil, porque el español también usa presente: \"si llueve\".\n- La parte del resultado es donde se equivoca: en español decimos \"nos quedamos\"; en inglés hace falta will: we'll stay.\n\nNunca will después de if: If it will rain ✗.\n\n**La regla de oro:** subjuntivo español = presente inglés. \"Cuando llegue, te llamo\" → When I arrive, I'll call you. When I will arrive ✗. Lo mismo con as soon as (en cuanto), before, after y until (hasta que).\n\nUnless = if… not: You won't pass unless you study. No lleva doble negación: unless you don't study ✗.\n\n**La coma:**\n- Va solo si el if va primero: If it rains, we'll stay.\n- Al revés, sin coma: We'll stay if it rains.\n\n**Por qué \"suena raro\"**\n- If it will rain ✗ → If it rains: después de if, presente.\n- When I will arrive ✗ → When I arrive: donde el español usa subjuntivo (\"cuando llegue\"), el inglés usa presente.\n- If I see her, I tell her → falta will: I'll tell her.\n- Unless you don't study ✗ → unless you study.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Condicional cero y primero\", 25 min)**\n1. **La cadena (5 min).**\n   - Tú empiezas: If I wake up late, I'll miss the bus.\n   - Ella sigue desde tu resultado: If you miss the bus, you'll be late for work.\n   - Tú otra vez: If I'm late for work…\n   - Sigan hasta llegar a algo absurdo y divertido.\n2. **Pizarrón con dos colores.**\n\n   **EN EL PIZARRÓN**\n   - 🔵 If + presente | 🟢 resultado\n   - If you heat water, | it boils. (siempre → presente)\n   - If it rains tomorrow, | we'll stay home. (posible → will)\n   - When I arrive, | I'll call you. (\"cuando llegue\")\n   - You won't pass unless you study. (= if you don't study)\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - If it rains, we'll stay home: ¿está lloviendo ahora? → No, es posible mañana\n   - ¿If it will rain? → No: If it rains\n   - \"Cuando llegue, te llamo\": ¿when I will arrive? → No: when I arrive\n   - Unless you study = if you…? → If you don't study\n\n3. **Ej. 1–2.** Después, el bloque de time clauses (Ej. 3–5) con las supersticiones.\n\n**3 · Pronunciación**\nEn If it rains, we'll stay home, la voz sube en la coma (rains ↗) y baja al final (home ↘). Practíquenlo como una ola.\n\n**4 · Si te pregunta…**\n- **— ¿Puedo usar can o might en lugar de will?** Sí: If you finish early, you can go. If it rains, we might stay home.\n- **— ¿If y when son lo mismo?** If = tal vez pase; when = seguro va a pasar. When I get home… (llegaré seguro) vs. If I get home early… (tal vez).\n- **— ¿Y \"si tuviera dinero…\"?** Eso es el segundo condicional (B1). ¡Buena señal de que ya lo está pensando!\n- **— ¿Siempre lleva coma?** Solo si el if va primero.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Supersticiones: Are you superstitious? What happens if you break a mirror?"
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa su entrevista al familiar (used to)."
+          },
+          {
+            "min": 25,
+            "activity": "Condicional cero y primero (0:20–0:45)",
+            "notes": "Cadena de consecuencias con su vida real. Ej. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Time clauses (0:55–1:15)",
+            "notes": "I'll call you when I arrive. Ej. 3–5."
+          },
+          {
+            "min": 30,
+            "activity": "Real life + lectura (1:15–1:45)",
+            "notes": "Diálogo If it rains, you can… y role-play en la oficina de turismo, con tu giro (12 min). Lectura Small changes, big difference + Ej. 6 y mini debate del medio ambiente."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Relean el contrato de promesas de la Unidad 5: ¿las cumplieron? Anuncia el repaso general y el examen final A2."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- If it will rain → If it rains.\n- when I will arrive → when I arrive.\n- If I will see her, I tell her → If I see her, I'll tell her.\n- unless you don't study (doble negación) → unless you study.\n\n**Cierre del nivel**\nRelean juntos el \"contrato\" de promesas que firmaron en la Unidad 5. Celebren lo que sí cumplieron y renueven las promesas para B1. Pequeños rituales así mantienen la motivación.\n\n**Versión en línea**\nPara la cadena de consecuencias, pongan un temporizador de 10 segundos por turno: quien se tarde más, pierde.",
+    "keysText": "Ejercicio 1: 1c · 2e · 3a · 4b · 5d\nEjercicio 2: 1 rains / 'll stay · 2 don't hurry / 'll miss · 3 'll be / don't call · 4 get / 'll buy · 5 will / do / don't come · 6 recycle / 'll be\nEjercicio 3: 1 arrive · 2 finishes · 3 come · 4 is · 5 exercise\nEjercicio 4: Modelo: If I go to bed late, I'll be tired tomorrow. If I'm tired tomorrow, I won't go to the gym. If I don't go to the gym, I'll feel guilty. If I feel guilty, I'll eat chocolate… and if I eat chocolate, I'll be happy again!\nEjercicio 5: Respuestas personales: revisa que use la estructura de la unidad. Modelo: If a black cat crosses your path, you'll have bad luck. If you break a mirror, you'll have seven years of bad luck. If you open an umbrella inside the house, something bad will happen.\nEjercicio 6: 1. You waste a lot of water. · 2. Your own bag. · 3. Turn it off. · 4. You'll save money and you'll get in shape. · 5. We'll all make a big difference."
+  }
+}

@@ -1,0 +1,853 @@
+{
+  "id": "b1-09",
+  "course": "course1",
+  "level": "B1",
+  "number": 9,
+  "title": "You are what you eat",
+  "subtitle": "Food, health and lifestyle",
+  "language": "The gerund as a subject and after prepositions · infinitive of purpose · so / such",
+  "vocabulary": "Cooking · describing food · diets and habits",
+  "realLife": "I'm allergic to nuts · Special requests",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Describe food and dishes in detail.",
+    "Use the gerund as a subject and after prepositions.",
+    "Explain why you do something (to, in order to, so that).",
+    "Add emphasis with so and such."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Cooking",
+      "items": [
+        {
+          "term": "boil",
+          "gloss": "hervir",
+          "example": ""
+        },
+        {
+          "term": "chop / slice",
+          "gloss": "picar / rebanar",
+          "example": ""
+        },
+        {
+          "term": "fry",
+          "gloss": "freír",
+          "example": ""
+        },
+        {
+          "term": "peel",
+          "gloss": "pelar",
+          "example": ""
+        },
+        {
+          "term": "bake",
+          "gloss": "hornear",
+          "example": ""
+        },
+        {
+          "term": "mix / stir",
+          "gloss": "mezclar / revolver",
+          "example": ""
+        },
+        {
+          "term": "roast",
+          "gloss": "asar (en horno)",
+          "example": ""
+        },
+        {
+          "term": "add",
+          "gloss": "agregar",
+          "example": ""
+        },
+        {
+          "term": "grill",
+          "gloss": "asar a la parrilla",
+          "example": ""
+        },
+        {
+          "term": "heat",
+          "gloss": "calentar",
+          "example": ""
+        },
+        {
+          "term": "steam",
+          "gloss": "cocer al vapor",
+          "example": ""
+        },
+        {
+          "term": "season",
+          "gloss": "sazonar",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Describing food",
+      "items": [
+        {
+          "term": "tasty / bland",
+          "gloss": "sabroso / insípido",
+          "example": ""
+        },
+        {
+          "term": "greasy",
+          "gloss": "grasoso",
+          "example": ""
+        },
+        {
+          "term": "spicy",
+          "gloss": "picante",
+          "example": ""
+        },
+        {
+          "term": "raw",
+          "gloss": "crudo",
+          "example": ""
+        },
+        {
+          "term": "sweet / sour / bitter / salty",
+          "gloss": "dulce / agrio / amargo / salado",
+          "example": ""
+        },
+        {
+          "term": "homemade",
+          "gloss": "casero",
+          "example": ""
+        },
+        {
+          "term": "crunchy",
+          "gloss": "crujiente",
+          "example": ""
+        },
+        {
+          "term": "mouth-watering",
+          "gloss": "que se antoja",
+          "example": ""
+        },
+        {
+          "term": "juicy",
+          "gloss": "jugoso",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "Food habits",
+      "items": [
+        {
+          "term": "a balanced diet",
+          "gloss": "una dieta balanceada",
+          "example": ""
+        },
+        {
+          "term": "junk food / processed food",
+          "gloss": "comida chatarra / procesada",
+          "example": ""
+        },
+        {
+          "term": "vegetarian / vegan",
+          "gloss": "vegetariano / vegano",
+          "example": ""
+        },
+        {
+          "term": "portion",
+          "gloss": "porción",
+          "example": ""
+        },
+        {
+          "term": "cut down on",
+          "gloss": "reducir (el consumo de)",
+          "example": ""
+        },
+        {
+          "term": "skip a meal",
+          "gloss": "saltarse una comida",
+          "example": ""
+        },
+        {
+          "term": "give up",
+          "gloss": "dejar (por completo)",
+          "example": ""
+        },
+        {
+          "term": "have a sweet tooth",
+          "gloss": "ser goloso/a",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "The gerund (-ING) and the infinitive of purpose",
+      "body": "- **The gerund as a subject:** Cooking is my therapy. Eating late is bad for you. (The subject is the -ing form — not *Cook is my therapy*.)\n- **After a preposition, always -ing:** I'm thinking of becoming vegetarian. She's tired of eating fast food. Instead of frying, try baking.\n- **To say why you do something:** to + verb (never *for* + verb): I went to the market to buy avocados.\n- More formal: *in order to* → We cook at home in order to save money.\n- With a different subject, or with *can / will*: *so that* → I cook on Sundays so that I can relax during the week.\n- **Adjective + infinitive:** It's easy to make. It's important to drink water."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "So and such for emphasis",
+      "body": "| so + adjective / adverb | such + (a/an) + (adjective) + noun |\n|---|---|\n| The soup was so good! | It was such a good soup! |\n| They're so nice. | They're such nice people. |\n| It was so spicy that I cried. | It was such a big portion that we couldn't finish it. |"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Tricky food words",
+      "body": "- recipe = /ˈresəpi/ (3 syllables) · salmon = /ˈsæmən/ (no l) · chocolate = /ˈtʃɒklət/ (2 syllables).\n- dessert (the sweet course) = /dɪˈzɜːt/ · desert (the dry place) = /ˈdezət/."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the -ing form or to + verb.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "___ (cook) is my favorite way to relax.",
+          "answers": [
+            "Cooking"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I went to the supermarket ___ (buy) some eggs.",
+          "answers": [
+            "to buy"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She's thinking of ___ (become) vegan.",
+          "answers": [
+            "becoming"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "It's important ___ (drink) water every day.",
+          "answers": [
+            "to drink"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Instead of ___ (fry) the fish, try grilling it.",
+          "answers": [
+            "frying"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I'm tired of ___ (eat) the same thing every day.",
+          "answers": [
+            "eating"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "We need more eggs ___ (make) the cake.",
+          "answers": [
+            "to make"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "___ (skip) breakfast isn't a good idea.",
+          "answers": [
+            "Skipping"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Explain the purpose. Use to or so that.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why did you go to the market? (buy fresh vegetables)",
+          "answers": [
+            "I went to the market to buy fresh vegetables."
+          ],
+          "options": [],
+          "model": "I went to the market to buy fresh vegetables."
+        },
+        {
+          "n": 2,
+          "prompt": "Why do you cook on Sundays? (I / can relax during the week)",
+          "answers": [
+            "I cook on Sundays so that I can relax during the week."
+          ],
+          "options": [],
+          "model": "I cook on Sundays so that I can relax during the week."
+        },
+        {
+          "n": 3,
+          "prompt": "Why are you saving money? (go to a nice restaurant for our anniversary)",
+          "answers": [
+            "I'm saving money to go to a nice restaurant for our anniversary."
+          ],
+          "options": [],
+          "model": "I'm saving money to go to a nice restaurant for our anniversary."
+        },
+        {
+          "n": 4,
+          "prompt": "Why did she write the recipe? (her daughter / can make it)",
+          "answers": [
+            "She wrote the recipe so that her daughter could make it."
+          ],
+          "options": [],
+          "model": "She wrote the recipe so that her daughter could make it."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with so or such.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The tacos were ___ delicious!",
+          "answers": [
+            "so"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "It was ___ a good restaurant.",
+          "answers": [
+            "such"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Your grandma is ___ a good cook.",
+          "answers": [
+            "such"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "The sauce was ___ spicy that I couldn't eat it.",
+          "answers": [
+            "so"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "They're ___ nice people.",
+          "answers": [
+            "such"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I was ___ hungry that I ate two plates.",
+          "answers": [
+            "so"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete the recipe with the cooking verbs.",
+      "kind": "gap",
+      "bank": [
+        "Boil",
+        "Chop",
+        "Fry",
+        "Add",
+        "Stir",
+        "Season"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "___ the onion and the garlic into small pieces.",
+          "answers": [
+            "Chop"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "___ them in a little oil for three minutes.",
+          "answers": [
+            "Fry"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "___ the tomatoes and the chiles.",
+          "answers": [
+            "Add"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "___ everything with salt and pepper.",
+          "answers": [
+            "Season"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "___ the water in another pot and add the pasta.",
+          "answers": [
+            "Boil"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "___ the sauce from time to time so it doesn't burn.",
+          "answers": [
+            "Stir"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Match the food with the best description.",
+      "kind": "match",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a lemon",
+          "answers": [
+            "sour"
+          ],
+          "options": [
+            "raw / rare",
+            "bland",
+            "sour",
+            "sweet and juicy",
+            "crunchy and salty"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "potato chips",
+          "answers": [
+            "crunchy and salty"
+          ],
+          "options": [
+            "raw / rare",
+            "bland",
+            "sour",
+            "sweet and juicy",
+            "crunchy and salty"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "a steak cooked for one minute",
+          "answers": [
+            "raw / rare"
+          ],
+          "options": [
+            "raw / rare",
+            "bland",
+            "sour",
+            "sweet and juicy",
+            "crunchy and salty"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "hospital food",
+          "answers": [
+            "bland"
+          ],
+          "options": [
+            "raw / rare",
+            "bland",
+            "sour",
+            "sweet and juicy",
+            "crunchy and salty"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "a mango in May",
+          "answers": [
+            "sweet and juicy"
+          ],
+          "options": [
+            "raw / rare",
+            "bland",
+            "sour",
+            "sweet and juicy",
+            "crunchy and salty"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "What can we learn from the people who live the longest?",
+      "body": "Some places in the world have an unusual number of people who live to 100 or more. Researchers have studied several of these places — sometimes called \"Blue Zones\" — like Okinawa in Japan, Sardinia in Italy and the Nicoya Peninsula in Costa Rica. Although these places are very different, the people who live there share some food habits.\n\nFirst, they eat a lot of plants: beans, vegetables, fruit and whole grains. In Nicoya, for example, people have been eating beans, corn tortillas and squash for centuries — a diet that sounds very familiar to Mexicans! Meat is eaten, but only a few times a month and in small portions.\n\nSecond, they don't eat until they're completely full. In Okinawa, many older people repeat a saying before meals to remind themselves to stop eating when they're about 80 % full.\n\nThird, eating is a social activity. Meals are shared with family and friends, and people take their time. Nobody eats lunch in front of a computer!\n\nFinally, food is only part of the story. People in these places also move a lot during the day — walking, gardening, cooking — and they have strong communities and a sense of purpose.\n\nOf course, scientists still debate how much each habit really matters. But the lesson seems clear: eating simple food, not too much, with people you love, is a good way to live a long and happy life.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What are \"Blue Zones\"?",
+            "answers": [
+              "Places with an unusual number of people who live to 100 or more."
+            ],
+            "options": [],
+            "model": "Places with an unusual number of people who live to 100 or more."
+          },
+          {
+            "n": 2,
+            "prompt": "What have people in Nicoya been eating for centuries?",
+            "answers": [
+              "Beans, corn tortillas and squash."
+            ],
+            "options": [],
+            "model": "Beans, corn tortillas and squash."
+          },
+          {
+            "n": 3,
+            "prompt": "How often do people in these places eat meat?",
+            "answers": [
+              "Only a few times a month, in small portions."
+            ],
+            "options": [],
+            "model": "Only a few times a month, in small portions."
+          },
+          {
+            "n": 4,
+            "prompt": "When do older people in Okinawa try to stop eating?",
+            "answers": [
+              "When they're about 80 % full."
+            ],
+            "options": [],
+            "model": "When they're about 80 % full."
+          },
+          {
+            "n": 5,
+            "prompt": "Apart from food, what other habits do these people share?",
+            "answers": [
+              "They move a lot, have strong communities and a sense of purpose."
+            ],
+            "options": [],
+            "model": "They move a lot, have strong communities and a sense of purpose."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Food talk (Session B)",
+      "body": "- Explain your favourite dish and how it's made (with cooking verbs).\n- Have you ever been on a diet? What would you like to cut down on? What could you never give up?\n- What's the best meal you've ever had? And the worst restaurant experience?\n- MasterChef at home (in person): cook something simple together speaking only English. She gives the instructions."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I'm allergic to nuts",
+      "setting": "Valeria and her friend Jess are having lunch at a busy café in San Francisco.",
+      "lines": [
+        {
+          "speaker": "Server",
+          "text": "Hi, guys! Are you ready to order?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Almost. Before ordering, can I ask about the Thai salad? I'm allergic to nuts."
+        },
+        {
+          "speaker": "Server",
+          "text": "Oh, good thing you asked — the dressing has peanuts in it. But we can make it with a lime and ginger dressing instead."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Perfect, I'll have that. And is the soup of the day vegetarian?"
+        },
+        {
+          "speaker": "Server",
+          "text": "Yes, it's roasted tomato. It's made with vegetable stock."
+        },
+        {
+          "speaker": "Jess",
+          "text": "I'll have the burger, please — medium, with no onions."
+        },
+        {
+          "speaker": "Server",
+          "text": "Sure. Anything to drink?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Just water, please. I'm trying to cut down on sugar."
+        },
+        {
+          "speaker": "Server",
+          "text": "No problem. I'll let the kitchen know about the allergy, to make sure they use clean equipment."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you so much. Being careful is really important for me."
+        }
+      ],
+      "notice": "**Before ordering** (preposition + *-ing*) · **I'm trying to cut down on…** · **to make sure** (purpose) · **Being careful is important** (*-ing* as the subject). Always mention an allergy **before** you order.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Special requests",
+      "situation": "You're having dinner at a busy restaurant in New York. You're vegetarian, and you're allergic to shellfish.",
+      "you": "A customer with dietary requirements who wants a good meal — and no surprises.",
+      "goals": [
+        "Explain your diet and your allergy clearly before ordering.",
+        "Find a starter and a main course you can eat, with any changes you need.",
+        "Check how the food is prepared."
+      ],
+      "moves": [
+        "I'm allergic to…",
+        "Does this contain…?",
+        "Is it made with…?",
+        "Could I have it without…?",
+        "What would you recommend for a vegetarian?"
+      ],
+      "swap": "You're the server on a very busy night. Your teacher has the special requests.",
+      "secret": {
+        "them": "A server who is friendly but in a rush; the kitchen closes in 20 minutes.",
+        "twists": [
+          "The vegetarian dish she chooses is \"finished\" — they've run out. She must choose again.",
+          "The risotto is made with fish stock — but only say so if she asks how it's made. Praise her if she does!"
+        ],
+        "check": [
+          "States her allergy clearly, before ordering.",
+          "Uses *-ing* and purpose structures naturally (*before ordering, to make sure…*).",
+          "Asks how the dishes are made instead of assuming."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A restaurant review (130–150 words)",
+      "body": "Write a review of a restaurant you know for a review website: where it is, the atmosphere, the food (in detail), the service, the prices and whether you'd recommend it.",
+      "model": "★★★★☆ La Cocina de Doña Mary — I went to this small restaurant in Tlaquepaque last Saturday to celebrate my boyfriend's birthday, and it was such a great experience! The place is cozy and colorful, with live music on weekends. We ordered the mole poblano and the chiles en nogada. The mole was so rich and tasty that I wanted to lick the plate, and the chiles were fresh and beautifully presented. For dessert, we shared a homemade flan — sweet but not too sweet. The service was friendly, although it was a bit slow because the restaurant was full. Prices are reasonable: we paid about 900 pesos for two people. I'd definitely recommend booking a table in advance. We're going back next month!"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- Purpose with *to*, never *for* + verb: I came to learn ✓ — I came for learn ✗\n- *such a* + adjective + noun: such a nice day (not so nice day).\n- The gerund as a subject: Eating late is bad (not Eat late is bad).\n- rare = meat cooked very little · raw = not cooked at all.\n- cut down on (= have less of it) ≠ give up (= stop completely)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "gerunds and infinitives intermediate English",
+          "note": "Uses of -ing and the infinitive."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "so vs such English grammar",
+          "note": "How to add emphasis correctly."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Gordon Ramsay scrambled eggs",
+          "note": "A famous chef cooking step by step: cooking verbs in action."
+        },
+        {
+          "kind": "movie",
+          "title": "Julie & Julia (2009)",
+          "note": "A blogger cooks every recipe in a famous cookbook in one year."
+        },
+        {
+          "kind": "movie",
+          "title": "Chef (2014)",
+          "note": "A chef leaves his restaurant and starts a food truck: food, social media and family."
+        },
+        {
+          "kind": "series",
+          "title": "The Great British Baking Show",
+          "note": "A very kind baking competition (nobody shouts!): bake, mix, add, crunchy…"
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the restaurant review.",
+        "Cook a recipe in English from YouTube and write the steps in your own words.",
+        "Watch Julie & Julia or Chef with English subtitles.",
+        "Friends + this week's 6 Minute English."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she uses -ing as a subject (Cooking is my therapy), to + verb for purpose (I went to buy…), -ing after prepositions, and so / such for emphasis.\n\n**Watch before class (for you)**\nYouTube: \"infinitive of purpose and gerund as subject ESL\" — Two key structures for Spanish speakers.\n\n**Before Saturday**\n- ☐ Choose 5 kitchen items with very different flavours (lime, chili, chocolate, cheese, coffee) for the description task.\n- ☐ Find a Gordon Ramsay video on his official channel for Session B.\n- ☐ In person: plan a simple \"MasterChef at home\" dish (quesadillas, guacamole) and buy the ingredients.\n\n**1 · The grammar, for you**\nThe gerund as a subject. When an action is the subject, English uses -ing: Cooking is my therapy.\n\nThe bridge: Spanish uses the infinitive (\"Cocinar es mi terapia\"), so she'll say Cook is my therapy ✗. Remember: Spanish infinitive as a subject = English -ing.\n\nAfter a preposition, always -ing (a review from A2): thinking of becoming, tired of eating, instead of frying.\n\n**Purpose:** \"para + verbo\" = to + verb, never for + verb: I went to the market to buy avocados.\n- For goes with a noun: I went for avocados.\n- In order to is more formal.\n- So that + subject + can / will / could: I cook on Sundays so that I can relax.\n\n**So / such:**\n- so + adjective: so good\n- such (a) + (adjective) + noun: such a good soup, such nice people\n\n**👂 WHY IT \"SOUNDS WRONG\"**\n- I went for buy ✗ → I went to buy: \"para + verbo\" = to.\n- Eat late is bad ✗ → Eating late is bad.\n- It was so nice day ✗ → It was such a nice day.\n- I'm thinking to become vegetarian ✗ → I'm thinking of becoming vegetarian.\n\n**2 · How to teach it (Session A, \"Gerund + purpose\" block, 25 min)**\n1. **Why? (3 min).** Ask Why do you go to the market? Why do you drink coffee? Why are you learning English? Elicit to + verb answers.\n2. **Board with the Spanish bridge.**\n\n   **ON THE BOARD**\n   - 🇲🇽 \"Cocinar es mi terapia.\" → Cooking is my therapy. (subject = -ing)\n   - 🇲🇽 \"Fui al mercado para comprar aguacates.\" → I went to the market to buy avocados.\n   - ❌ for buy · ✅ for avocados (for + noun)\n   - I cook on Sundays so that I can relax.\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | ¿Cook is my therapy? | No: Cooking is my therapy |\n   | \"Para aprender\" = for learn or to learn? | To learn |\n   | I went for bread: correct? | Yes (for + noun) |\n   | Tired of ___ (eat) fast food | eating (after a preposition) |\n\n3. **Ex. 1–2.**\n4. **Next block (so / such).** She describes memorable meals: It was such a delicious meal! The salsa was so spicy that I cried.\n\n**3 · Session B: what matters**\nMasterChef at home: she explains while you cook together (imperatives, sequencers, flavours). Online: she explains a recipe with photos.\nReal life Special requests: allergies and special requests in a restaurant. Listen for so that: Could you bring it without nuts, so that I can eat it?\n\n**4 · If she asks…**\n- **Can I say To cook is my therapy?** Grammatically yes, but it sounds old-fashioned or poetic. Normal English: Cooking is…\n- **For or to?** To + verb for purpose. For + noun (for dinner), or for + -ing to describe what a thing is used for (a knife for cutting bread).\n- **So that or to?** To when the subject is the same. So that when there's a different subject or a modal: I left early so that we could talk.\n- **Such with plurals?** Yes, without a: such nice people.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What did you eat yesterday? Describe it in detail."
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the landlord email."
+          },
+          {
+            "min": 25,
+            "activity": "Gerund + purpose (0:20–0:45)",
+            "notes": "Ex. 1–2. Quick questions: Why do you…? Why did you…?"
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "So / such (0:55–1:15)",
+            "notes": "Ex. 3. She describes memorable meals with so and such."
+          },
+          {
+            "min": 30,
+            "activity": "Cooking + description (1:15–1:45)",
+            "notes": "Ex. 4–5. In person: describe the flavours of 5 things from the kitchen."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "If you could only eat one dish for the rest of your life, what would it be?"
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:10–0:35)",
+            "notes": "What can we learn from the people who live the longest? + Ex. 6."
+          },
+          {
+            "min": 10,
+            "activity": "Listening (0:35–0:45)",
+            "notes": "A cooking video (Gordon Ramsay): she notes down the verbs and the steps."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 35,
+            "activity": "Speaking (0:55–1:30)",
+            "notes": "MasterChef at home (in person) or explaining a recipe with photos (online) + conversation about habits (see Speaking)."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play Special requests with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the restaurant review."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- I went for buy → I went to buy.\n- Eat late is bad → Eating late is bad.\n- It was so nice day → It was such a nice day.\n- I'm thinking to become vegetarian → I'm thinking of becoming vegetarian.\n\n**MasterChef at home** 👩‍🍳\nChoose a simple recipe (guacamole, gourmet quesadillas, pancakes). The rule: only English in the kitchen. She gives the instructions and you follow them… exactly (if she says something wrong, do it wrong!). It's real practice — and a lovely date. 😄\n\n**Online version**\nCook at the same time, each in your own kitchen, with the camera pointing at the stove. For the restaurant role-play, share a real menu on screen.",
+    "keysText": "Exercise 1: 1 Cooking · 2 to buy · 3 becoming · 4 to drink · 5 frying · 6 eating · 7 to make · 8 Skipping\nExercise 2: 1. I went to the market to buy fresh vegetables. · 2. I cook on Sundays so that I can relax during the week. · 3. I'm saving money to go to a nice restaurant for our anniversary. · 4. She wrote the recipe so that her daughter could make it.\nExercise 3: 1 so · 2 such · 3 such · 4 so · 5 such · 6 so\nExercise 4: 1 Chop · 2 Fry · 3 Add · 4 Season · 5 Boil · 6 Stir\nExercise 5: 1c · 2e · 3a · 4b · 5d\nExercise 6: 1. Places with an unusual number of people who live to 100 or more. · 2. Beans, corn tortillas and squash. · 3. Only a few times a month, in small portions. · 4. When they're about 80 % full. · 5. They move a lot, have strong communities and a sense of purpose."
+  }
+}

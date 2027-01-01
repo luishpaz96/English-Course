@@ -1,0 +1,735 @@
+{
+  "id": "b1-05",
+  "course": "course1",
+  "level": "B1",
+  "number": 5,
+  "title": "If I won the lottery…",
+  "subtitle": "Imaginary situations, dilemmas and advice",
+  "language": "Second conditional · If I were you… · would / could / might · first vs second conditional",
+  "vocabulary": "Money and dreams · dilemmas · expressions for giving advice",
+  "realLife": "If I were you, I'd… · Choosing a membership",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Imagine unreal or unlikely situations.",
+    "Give advice with If I were you… and other expressions.",
+    "Choose between the first and the second conditional.",
+    "Discuss dilemmas and defend your opinion."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Money and dreams",
+      "items": [
+        {
+          "term": "win the lottery",
+          "gloss": "ganarse la lotería",
+          "example": ""
+        },
+        {
+          "term": "become a millionaire",
+          "gloss": "volverse millonario/a",
+          "example": ""
+        },
+        {
+          "term": "inherit",
+          "gloss": "heredar",
+          "example": ""
+        },
+        {
+          "term": "donate to charity",
+          "gloss": "donar a la caridad",
+          "example": ""
+        },
+        {
+          "term": "invest",
+          "gloss": "invertir",
+          "example": ""
+        },
+        {
+          "term": "retire",
+          "gloss": "jubilarse",
+          "example": ""
+        },
+        {
+          "term": "travel the world",
+          "gloss": "viajar por el mundo",
+          "example": ""
+        },
+        {
+          "term": "quit your job",
+          "gloss": "renunciar a tu trabajo",
+          "example": ""
+        },
+        {
+          "term": "be wealthy / be broke",
+          "gloss": "ser rico/a / estar quebrado/a",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Dilemmas",
+      "items": [
+        {
+          "term": "tell the truth / lie",
+          "gloss": "decir la verdad / mentir",
+          "example": ""
+        },
+        {
+          "term": "keep a secret",
+          "gloss": "guardar un secreto",
+          "example": ""
+        },
+        {
+          "term": "return something",
+          "gloss": "devolver algo",
+          "example": ""
+        },
+        {
+          "term": "cheat (on a test / on someone)",
+          "gloss": "hacer trampa / ser infiel",
+          "example": ""
+        },
+        {
+          "term": "take advantage of",
+          "gloss": "aprovecharse de",
+          "example": ""
+        },
+        {
+          "term": "feel guilty",
+          "gloss": "sentirse culpable",
+          "example": ""
+        },
+        {
+          "term": "do the right thing",
+          "gloss": "hacer lo correcto",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "Giving advice",
+      "items": [
+        {
+          "term": "If I were you, I'd…",
+          "gloss": "Yo que tú…",
+          "example": ""
+        },
+        {
+          "term": "Why don't you…?",
+          "gloss": "¿Por qué no…?",
+          "example": ""
+        },
+        {
+          "term": "Have you thought about + -ing?",
+          "gloss": "¿Has pensado en…?",
+          "example": ""
+        },
+        {
+          "term": "It might be a good idea to…",
+          "gloss": "Podría ser buena idea…",
+          "example": ""
+        },
+        {
+          "term": "You'd better…",
+          "gloss": "Más te vale…",
+          "example": ""
+        },
+        {
+          "term": "I wouldn't… if I were you.",
+          "gloss": "Yo no… si fuera tú.",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Second conditional",
+      "body": "If + past simple, would + verb → imaginary or unlikely situations (present or future):\n- If I had more time, I'd learn to play the piano. (but I don't have time)\n- If I won the lottery, I'd buy a house for my parents.\n- What would you do if you found a wallet?\n- If I were you, I'd… to give advice: If I were you, I'd talk to her. (Informally, you'll also hear If I was you.)\n- could and might instead of would: If I spoke English fluently, I could work abroad.\n- The past form after if works just like Spanish tuviera in Si tuviera dinero, compraría… = If I had money, I would buy…\n- Never use would in the if part: If I would have money ✗"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "First or second conditional?",
+      "body": "| First conditional: possible, real | Second conditional: imaginary, unlikely |\n|---|---|\n| If I get the job, I'll move to Monterrey. (I had the interview and it went well) | If I got a job in Paris, I'd move there. (it's a dream) |\n| If it rains, we'll stay home. | If it snowed in Guadalajara, I'd build a snowman. |"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "I'D (I WOULD)",
+      "body": "I'd sounds like \"eyed\" and links to the verb: I'd buy ≈ \"eyed-buy\". In the negative, wouldn't ≈ \"wood-nt\" (the l is silent)."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the second conditional.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If I ___ (win) the lottery, I ___ (travel) around the world.",
+          "answers": [
+            "won | 'd travel",
+            "won | would travel"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "If she ___ (have) a car, she ___ (not / take) the bus.",
+          "answers": [
+            "had | wouldn't take"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "What ___ you ___ (do) if you ___ (see) a ghost?",
+          "answers": [
+            "would | do | saw"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "If we ___ (live) near the beach, we ___ (go) surfing every day.",
+          "answers": [
+            "lived | 'd go",
+            "lived | would go"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "I ___ (call) him if I ___ (know) his number.",
+          "answers": [
+            "'d call | knew",
+            "would call | knew"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "If I ___ (be) you, I ___ (accept) the offer.",
+          "answers": [
+            "were | 'd accept",
+            "were | would accept"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "First or second conditional? Choose.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If I ___ time tomorrow, I'll help you.",
+          "answers": [
+            "have"
+          ],
+          "options": [
+            "have",
+            "had"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "If I ___ the president, I would build more parks.",
+          "answers": [
+            "were"
+          ],
+          "options": [
+            "am",
+            "were"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "If she ___ hard, she'll pass the exam.",
+          "answers": [
+            "studies"
+          ],
+          "options": [
+            "studies",
+            "studied"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "If I could have any superpower, I ___ fly.",
+          "answers": [
+            "would"
+          ],
+          "options": [
+            "will",
+            "would"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "If it ___ rain, we'll go to the beach.",
+          "answers": [
+            "doesn't"
+          ],
+          "options": [
+            "doesn't",
+            "didn't"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "If I spoke ten languages, I ___ work for the UN.",
+          "answers": [
+            "would"
+          ],
+          "options": [
+            "would",
+            "will"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Give advice with If I were you…",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "\"I've had a toothache for a week.\"",
+          "answers": [
+            "If I were you, I'd see a dentist."
+          ],
+          "options": [],
+          "model": "If I were you, I'd see a dentist."
+        },
+        {
+          "n": 2,
+          "prompt": "\"My boss doesn't pay me enough.\"",
+          "answers": [
+            "If I were you, I'd ask for a raise.",
+            "If I were you, I'd look for another job."
+          ],
+          "options": [],
+          "model": "If I were you, I'd ask for a raise."
+        },
+        {
+          "n": 3,
+          "prompt": "\"I can't decide between two apartments.\"",
+          "answers": [
+            "If I were you, I'd choose the one closer to work."
+          ],
+          "options": [],
+          "model": "If I were you, I'd choose the one closer to work."
+        },
+        {
+          "n": 4,
+          "prompt": "\"My neighbors are very noisy at night.\"",
+          "answers": [
+            "If I were you, I'd talk to them."
+          ],
+          "options": [],
+          "model": "If I were you, I'd talk to them."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Correct the mistakes.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "If I would have money, I would travel.",
+          "answers": [
+            "If I had money, I would travel."
+          ],
+          "options": [],
+          "model": "If I had money, I would travel."
+        },
+        {
+          "n": 2,
+          "prompt": "If I was you, I will tell her.",
+          "answers": [
+            "If I were you, I would tell her."
+          ],
+          "options": [],
+          "model": "If I were you, I would tell her."
+        },
+        {
+          "n": 3,
+          "prompt": "What you would do if you lost your job?",
+          "answers": [
+            "What would you do if you lost your job?"
+          ],
+          "options": [],
+          "model": "What would you do if you lost your job?"
+        },
+        {
+          "n": 4,
+          "prompt": "I would to buy a big house if I won.",
+          "answers": [
+            "I would buy a big house if I won."
+          ],
+          "options": [],
+          "model": "I would buy a big house if I won."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Write 4 What would you do if…? questions for your teacher. Then ask him!",
+      "kind": "open",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "",
+          "answers": [],
+          "options": [],
+          "model": "What would you do if you could live anywhere in the world? What would you do if you were invisible for a day? What would you do if you found $10,000 in the street? If you could have dinner with any person, alive or dead, who would it be?"
+        }
+      ],
+      "grading": "teacher"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "What would you do with a million dollars?",
+      "body": "We asked five people one simple question: what would you do if you won a million dollars tomorrow? Here are their answers.\n\nRodrigo, 26, student: \"First, I'd pay my student loans. Then I'd travel around Asia for a year. I've always wanted to see Japan and Vietnam. I wouldn't buy a car — I'd rather spend money on experiences.\"\n\nElena, 41, teacher: \"Honestly? I wouldn't tell anyone. If people knew, everybody would ask me for money! I'd buy a small house with a garden, and I'd keep working, because I love my job. Maybe I'd work fewer hours.\"\n\nTomás, 58, taxi driver: \"I'd retire immediately! I'd buy a little restaurant in Puerto Escondido and spend my days cooking fish for my friends.\"\n\nSofía, 33, designer: \"I'd donate half of it. There are so many animals that need help. With the other half, I'd start my own design studio.\"\n\nMarco, 35, accountant: \"I'd invest most of it. If you invest well, a million dollars can become two or three million. Boring? Maybe. But my grandchildren would thank me!\"\n\nSo, would money make you happier? Most people we asked said yes… but only a little. As Elena put it: \"Money would solve some problems, but it wouldn't solve all of them.\"",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What would Rodrigo do first?",
+            "answers": [
+              "He'd pay his student loans."
+            ],
+            "options": [],
+            "model": "He'd pay his student loans."
+          },
+          {
+            "n": 2,
+            "prompt": "Why wouldn't Elena tell anyone?",
+            "answers": [
+              "Because everybody would ask her for money."
+            ],
+            "options": [],
+            "model": "Because everybody would ask her for money."
+          },
+          {
+            "n": 3,
+            "prompt": "Who would retire immediately? What would he do?",
+            "answers": [
+              "Tomás. He'd buy a little restaurant in Puerto Escondido."
+            ],
+            "options": [],
+            "model": "Tomás. He'd buy a little restaurant in Puerto Escondido."
+          },
+          {
+            "n": 4,
+            "prompt": "What would Sofía do with the other half of the money?",
+            "answers": [
+              "She'd start her own design studio."
+            ],
+            "options": [],
+            "model": "She'd start her own design studio."
+          },
+          {
+            "n": 5,
+            "prompt": "Why would Marco invest the money?",
+            "answers": [
+              "Because a million dollars can become two or three million."
+            ],
+            "options": [],
+            "model": "Because a million dollars can become two or three million."
+          },
+          {
+            "n": 6,
+            "prompt": "Who do you agree with most? Why?",
+            "answers": [],
+            "options": [],
+            "model": "Respuesta personal."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Dilemmas (Session B)",
+      "body": "What would you do if…\n- …you found a wallet with $500 and an ID card?\n- …you saw your best friend's partner on a dating app?\n- …your boss asked you to lie to a client?\n- …you could read your partner's mind for one day? (Would you do it?)\n- …you could live in any country in the world? Where and why?\n- Real advice: tell your teacher about a real (or invented) problem and he gives you advice; then swap."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "If I were you, I'd…",
+      "setting": "Valeria wants to join a gym near her new office in Toronto. She talks to Jordan at reception.",
+      "lines": [
+        {
+          "speaker": "Jordan",
+          "text": "Hi there! How can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi. I'm thinking of joining. Could you tell me about the memberships?"
+        },
+        {
+          "speaker": "Jordan",
+          "text": "Sure. There's the full membership, at $65 a month, and the off-peak one, at $40 — that's before 4 p.m. and at weekends."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hmm. I work until six, so I'd mostly come in the evenings."
+        },
+        {
+          "speaker": "Jordan",
+          "text": "Then the full one makes sense. But if I were you, I'd try a one-week pass first. It's only $20."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's a good idea. If I liked it, could I use the $20 towards the membership?"
+        },
+        {
+          "speaker": "Jordan",
+          "text": "Yes, you could. And if you signed up this month, you wouldn't pay the joining fee."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Oh, nice. Is there a minimum contract?"
+        },
+        {
+          "speaker": "Jordan",
+          "text": "Twelve months for the full membership — or you can pay month to month for $75."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK. I'll start with the one-week pass and decide after that. Thanks for the advice!"
+        }
+      ],
+      "notice": "**If I were you, I'd…** is the classic way to give advice. **If I liked it, could I…?** asks about an imaginary situation politely. *I'm thinking of joining* = I'm considering it.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Choosing a membership",
+      "situation": "You've just moved to a new neighbourhood and you want to join a gym. You go to the reception desk.",
+      "you": "A new member who exercises three times a week, usually after work. Your budget is $50 a month.",
+      "goals": [
+        "Find out about the options and prices.",
+        "Ask for advice: *What would you do if you were me?*",
+        "Make a decision — or leave without signing if the conditions aren't good."
+      ],
+      "moves": [
+        "I'm thinking of joining…",
+        "What would you recommend?",
+        "If I chose…, would I…?",
+        "Is there a minimum contract?",
+        "I'd like to think about it."
+      ],
+      "swap": "You're the receptionist — and you get a bonus for every new member! Your teacher is the customer.",
+      "secret": {
+        "them": "An enthusiastic receptionist who wants to sign her up today.",
+        "twists": [
+          "There's a $99 joining fee — unless she signs up today.",
+          "The cheapest option has a 12-month contract, and cancelling early costs $150. She should ask about it and decide calmly."
+        ],
+        "check": [
+          "Uses the second conditional to ask hypothetical questions (*If I…, would I…?*).",
+          "Asks for advice naturally (*What would you do if you were me?*).",
+          "Doesn't sign under pressure; asks about the contract and cancellation first."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "An email of advice (130–150 words)",
+      "body": "Your friend Fer writes to you: \"I got a job offer in Barcelona! The salary is great, but my boyfriend and my family are here. I don't know what to do. What would you do?\" Reply with advice and explain what you would do.",
+      "model": "Hi Fer! Congratulations on the job offer! I know it's a difficult decision, so here's what I think. If I were you, I'd talk to my boyfriend first. If he supported the idea, maybe he could visit you often, or even move with you later. Have you thought about asking the company if you could start in six months? That would give you time to prepare. Personally, if I got an offer like that, I'd probably accept it, because opportunities like this don't come every day. But I wouldn't decide only because of the money. Make a list of pros and cons, and listen to your heart. Whatever you decide, I'll support you. Love, Vale"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- If I were you (correct) — If I was you only in informal speech.\n- Never use would after if: If I had money… ✓\n- I'd can be I would or I had: I'd buy (would) / I'd bought (had).\n- You'd better = a strong recommendation or warning: You'd better hurry.\n- would = what you'd do in an imaginary situation · could = what you'd be able to do."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "second conditional English grammar",
+          "note": "Imaginary situations with clear examples."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "first vs second conditional English",
+          "note": "When to use each one."
+        },
+        {
+          "kind": "song",
+          "title": "If I Had $1,000,000 — Barenaked Ladies",
+          "note": "A very funny list of what they'd buy if they were millionaires."
+        },
+        {
+          "kind": "song",
+          "title": "If I Were a Boy — Beyoncé",
+          "note": "She imagines what her life would be like if she were a man: pure second conditional."
+        },
+        {
+          "kind": "movie",
+          "title": "Bruce Almighty (2003)",
+          "note": "What would you do if you were God for a week? The perfect comedy for If I were…"
+        },
+        {
+          "kind": "movie",
+          "title": "Yesterday (2019)",
+          "note": "What if you were the only person in the world who remembered the Beatles' songs?"
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the email of advice (final version after correction).",
+        "Prepare 3 dilemmas of your own for the next class.",
+        "Watch Bruce Almighty or Yesterday with English subtitles.",
+        "Friends + this week's 6 Minute English."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she talks about imaginary situations (If I had…, I'd…), gives advice (If I were you, I'd…) and can tell a real possibility (first conditional) from a dream (second conditional).\n\n**Watch before class (for you)**\nYouTube: \"second conditional how to teach ESL\" — Ideas with dreams and dilemmas.\n\n**Before Saturday**\n- ☐ Prepare 3 of your real dreams for the presentation: If I had more time, I'd learn…\n- ☐ Write 10 situation cards, some real (You have a job interview tomorrow) and some imaginary (You meet the President).\n- ☐ Prepare 6 dilemma cards for Session B (or use the ones in the book).\n- ☐ Load the song If I Had $1,000,000 from an official source.\n\n**1 · The grammar, for you**\nSecond conditional = if + past simple, would + base verb. It's for imaginary or unlikely situations, in the present or the future. The past form here doesn't mean past time; it means \"not real.\"\n\nSpanish is the perfect bridge: \"Si tuviera dinero, compraría…\" = If I had money, I would buy… She already thinks this way in Spanish:\n- the imperfect subjunctive (tuviera) → past simple (had)\n- the conditional (compraría) → would + verb\n\n**If I were you, I'd…** is used for advice. In this structure, were is used for every person (the standard form); If I was you is common in conversation.\n\n**In the result part:**\n- would = certain\n- could = possible\n- might = maybe\n\n**Never would in the if part:** If I would have ✗. Many Spanish speakers also say \"si tendría\", which is wrong in Spanish too!\n\n**First or second?** The difference is how real the speaker thinks it is, not the time:\n- If I get the job, I'll move. → I had a good interview.\n- If I got a job in Paris, I'd move. → It's a dream.\n\n**Why it \"sounds wrong\"**\n- If I would have money… ✗ → If I had money…: no would after if.\n- I would to buy ✗ → I would buy.\n- What you would do? ✗ → What would you do?\n- If I win the lottery, I'll… → not wrong, but it sounds as if you really expect to win!\n\n**2 · How to teach it (Session A, \"Second conditional\" block, 25 min)**\n1. **A dream (2 min).** If I had more time, I'd learn to play the piano. But I don't have time!\n2. **Board.**\n\n   **ON THE BOARD**\n   - REAL: I don't have time. 😕\n   - DREAM: If I had more time, I'd (= would) learn the piano. 🎹\n   - 🇲🇽 Si tuviera… → If I had… · compraría → would buy\n   - ADVICE: If I were you, I'd talk to her.\n\n3. **Ask:** \"Do I have time? Is had about the past?\" → No and no: it's imaginary.\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | If I had a car, I'd drive to work: do I have a car? | No |\n   | Is it about the past? | No, it's imaginary (now) |\n   | If I get the job, I'll move vs. If I got the job, I'd move: which person thinks it's more likely? | The first |\n   | ¿If I would have…? | No: If I had… |\n\n4. **Ex. 1 and 4.**\n5. **Next block: real or imaginary?** Read a situation card; she decides which conditional fits and makes the sentence.\n\n**3 · Session B: what matters**\nDilemmas: always insist on because: I would… because… The reasons are where the fluency grows.\nReal life \"Choosing a membership\": in the second round she's the receptionist, so she has to explain the options herself.\n\n**4 · If she asks…**\n- **\"If I were\" or \"If I was\"?** Both are used. Were is the standard form and the one for exams; was is common in conversation. In If I were you, always were.\n- **Can the if part go second?** Yes, without a comma: I'd travel more if I had more money.\n- **What is would in Spanish?** The conditional ending: would buy = compraría; would go = iría.\n- **And \"si hubiera tenido…\"?** That's the third conditional (B2, Unit 6). It's a good sign she's asking!",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "If you could live anywhere, where would you live?"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the 2050 article."
+          },
+          {
+            "min": 25,
+            "activity": "Second conditional (0:20–0:45)",
+            "notes": "Present it with real dreams of yours and hers. Ex. 1 and 4."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "First vs second (0:55–1:20)",
+            "notes": "Ex. 2. Game: you describe a situation; she decides whether it's real or imaginary and makes the sentence."
+          },
+          {
+            "min": 25,
+            "activity": "Advice (1:20–1:45)",
+            "notes": "Expressions for giving advice. Ex. 3. She writes her questions (Ex. 5) and asks you."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "If you won a million dollars, what's the first thing you'd buy?"
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:10–0:35)",
+            "notes": "What would you do with a million dollars? + Ex. 6. Who does she agree with?"
+          },
+          {
+            "min": 10,
+            "activity": "Listening (0:35–0:45)",
+            "notes": "The song If I Had $1,000,000: she notes down 5 things they'd buy."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Dilemmas (0:55–1:25)",
+            "notes": "Dilemma cards (see Speaking) + her 3 dilemmas. Insist on reasons: I would… because…"
+          },
+          {
+            "min": 20,
+            "activity": "Real life (1:25–1:45)",
+            "notes": "Dialogue + role-play Choosing a membership with your twists. Second round: she's the receptionist."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the email of advice for Fer; she finishes it at home."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- If I would have money… → If I had money…\n- I would to buy → I would buy.\n- What you would do…? → What would you do…?\n- If I win the lottery, I'll… → not wrong, but explain the nuance: it sounds as if she really bought a ticket. 😉\n\n**Dilemma cards**\nPrepare 8–10 cards. The rule: just answering I would / I wouldn't isn't allowed — she has to give two reasons and a condition (I'd return it, unless…).\n\n**Online version**\nShare the dilemmas on a slide, one at a time. For the gym role-play, share a real gym's price page on screen.",
+    "keysText": "Exercise 1: 1 won / 'd travel · 2 had / wouldn't take · 3 would / do / saw · 4 lived / 'd go · 5 'd call / knew · 6 were / 'd accept\nExercise 2: 1 have · 2 were · 3 studies · 4 would · 5 doesn't · 6 would\nExercise 3: 1. If I were you, I'd see a dentist. · 2. If I were you, I'd ask for a raise / look for another job. · 3. If I were you, I'd choose the one closer to work. · 4. If I were you, I'd talk to them.\nExercise 4: 1. If I had money, I would travel. · 2. If I were you, I would tell her. · 3. What would you do if you lost your job? · 4. I would buy a big house if I won.\nExercise 5: Model: What would you do if you could live anywhere in the world? What would you do if you were invisible for a day? What would you do if you found $10,000 in the street? If you could have dinner with any person, alive or dead, who would it be?\nExercise 6: 1. He'd pay his student loans. · 2. Because everybody would ask her for money. · 3. Tomás. He'd buy a little restaurant in Puerto Escondido. · 4. She'd start her own design studio. · 5. Because a million dollars can become two or three million. · 6. Respuesta personal."
+  }
+}
