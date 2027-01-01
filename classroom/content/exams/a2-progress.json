@@ -1,0 +1,674 @@
+{
+  "id": "a2-progress",
+  "course": "course1",
+  "level": "A2",
+  "title": "A2 Progress Test",
+  "covers": "Units 1–6",
+  "time": "75 minutes + speaking",
+  "instructions": "Read every instruction carefully. Lee todo antes de contestar y revisa al final.",
+  "parts": [
+    {
+      "title": "Vocabulary · Vocabulario",
+      "points": 15,
+      "sections": [
+        {
+          "id": "ex-1",
+          "type": "exercise",
+          "number": 1,
+          "title": "Completa con una palabra del recuadro.",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "We went ___ and visited three museums.",
+              "answers": [
+                "sightseeing"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "I bought some ___ for my family: magnets and T-shirts.",
+              "answers": [
+                "souvenirs"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "Our flight was ___ for three hours.",
+              "answers": [
+                "delayed"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "We didn't have a map, so we got ___.",
+              "answers": [
+                "lost"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "The beach was very ___: there were people everywhere.",
+              "answers": [
+                "crowded"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "I fell in front of everybody. I was so ___!",
+              "answers": [
+                "embarrassed"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "When I found my passport, I felt really ___.",
+              "answers": [
+                "relieved"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "The bus is ___ than the plane.",
+              "answers": [
+                "cheaper"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "Mexico City has amazing ___: bars, clubs and concerts.",
+              "answers": [
+                "nightlife"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "I ___ a table for 8 p.m.",
+              "answers": [
+                "booked"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto",
+          "bank": [
+            "crowded",
+            "embarrassed",
+            "sightseeing",
+            "lost",
+            "souvenirs",
+            "delayed",
+            "relieved",
+            "cheaper",
+            "nightlife",
+            "booked"
+          ]
+        },
+        {
+          "id": "ex-2",
+          "type": "exercise",
+          "number": 2,
+          "title": "Une con la respuesta correcta.",
+          "kind": "match",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Are you free on Saturday?",
+              "answers": [
+                "Yes, I think so. Why?"
+              ],
+              "options": [
+                "Sounds great! What do you want to see?",
+                "Yes, I think so. Why?",
+                "Yes, I have. I went there in 2022.",
+                "I'd love to! What time does it start?",
+                "Thanks, that's very kind of you."
+              ],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "Would you like to come to my party?",
+              "answers": [
+                "I'd love to! What time does it start?"
+              ],
+              "options": [
+                "Sounds great! What do you want to see?",
+                "Yes, I think so. Why?",
+                "Yes, I have. I went there in 2022.",
+                "I'd love to! What time does it start?",
+                "Thanks, that's very kind of you."
+              ],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "How about going to the movies?",
+              "answers": [
+                "Sounds great! What do you want to see?"
+              ],
+              "options": [
+                "Sounds great! What do you want to see?",
+                "Yes, I think so. Why?",
+                "Yes, I have. I went there in 2022.",
+                "I'd love to! What time does it start?",
+                "Thanks, that's very kind of you."
+              ],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "I'll help you with your bags.",
+              "answers": [
+                "Thanks, that's very kind of you."
+              ],
+              "options": [
+                "Sounds great! What do you want to see?",
+                "Yes, I think so. Why?",
+                "Yes, I have. I went there in 2022.",
+                "I'd love to! What time does it start?",
+                "Thanks, that's very kind of you."
+              ],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "Have you ever been to Cancún?",
+              "answers": [
+                "Yes, I have. I went there in 2022."
+              ],
+              "options": [
+                "Sounds great! What do you want to see?",
+                "Yes, I think so. Why?",
+                "Yes, I have. I went there in 2022.",
+                "I'd love to! What time does it start?",
+                "Thanks, that's very kind of you."
+              ],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Grammar · Gramática",
+      "points": 25,
+      "sections": [
+        {
+          "id": "ex-3",
+          "type": "exercise",
+          "number": 1,
+          "title": "Completa la historia con pasado simple o pasado continuo.",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Last summer, I ___ (travel) to Oaxaca with my sister.",
+              "answers": [
+                "traveled"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "On the second day, we ___ (walk) in the center when it started to rain.",
+              "answers": [
+                "were walking"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "We ___ (run) into a small café.",
+              "answers": [
+                "ran"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "While we ___ (drink) hot chocolate, a man started playing the guitar.",
+              "answers": [
+                "were drinking"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "It ___ (be) beautiful!",
+              "answers": [
+                "was"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "When we ___ (leave) the café, the sun was shining again.",
+              "answers": [
+                "left"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "We ___ (not / take) an umbrella that day.",
+              "answers": [
+                "didn't take"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "___ you ___ (have) a good trip last year?",
+              "answers": [
+                "Did | have"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-4",
+          "type": "exercise",
+          "number": 2,
+          "title": "Completa con el comparativo o el superlativo.",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "My brother is ___ (tall) than me.",
+              "answers": [
+                "taller"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "This is ___ (good) restaurant in town.",
+              "answers": [
+                "the best"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "Trains are ___ (comfortable) than buses.",
+              "answers": [
+                "more comfortable"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "Yesterday was ___ (hot) day of the year.",
+              "answers": [
+                "the hottest"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "My new job is ___ (bad) than my old one!",
+              "answers": [
+                "worse"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "The movie wasn't as ___ (good) as the book.",
+              "answers": [
+                "good"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-5",
+          "type": "exercise",
+          "number": 3,
+          "title": "Elige la opción correcta.",
+          "kind": "choice",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Look at those clouds! It ___ rain.",
+              "answers": [
+                "is going to"
+              ],
+              "options": [
+                "will",
+                "is going to"
+              ],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "A: The phone's ringing. B: I ___ get it!",
+              "answers": [
+                "will"
+              ],
+              "options": [
+                "will",
+                "am going to"
+              ],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "We ___ visit my parents next weekend. We bought the tickets.",
+              "answers": [
+                "are going to"
+              ],
+              "options": [
+                "are going to",
+                "will"
+              ],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "I think you ___ love this movie.",
+              "answers": [
+                "will"
+              ],
+              "options": [
+                "will",
+                "are going to"
+              ],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "I'm ___ Ana at 6 tomorrow.",
+              "answers": [
+                "meeting"
+              ],
+              "options": [
+                "meet",
+                "meeting"
+              ],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "Have you ever ___ sushi?",
+              "answers": [
+                "eaten"
+              ],
+              "options": [
+                "eat",
+                "eaten"
+              ],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "I ___ to Peru in 2019.",
+              "answers": [
+                "went"
+              ],
+              "options": [
+                "have been",
+                "went"
+              ],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "She has never ___ to Europe.",
+              "answers": [
+                "been"
+              ],
+              "options": [
+                "be",
+                "been"
+              ],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "___ ridden a horse?",
+              "answers": [
+                "Have you ever"
+              ],
+              "options": [
+                "Did you ever",
+                "Have you ever"
+              ],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "My sister isn't here. She's ___ to the supermarket.",
+              "answers": [
+                "gone"
+              ],
+              "options": [
+                "been",
+                "gone"
+              ],
+              "model": ""
+            },
+            {
+              "n": 11,
+              "prompt": "I promise I ___ tell anyone.",
+              "answers": [
+                "won't"
+              ],
+              "options": [
+                "won't",
+                "don't"
+              ],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Reading · Lectura",
+      "points": 15,
+      "sections": [
+        {
+          "id": "reading-1",
+          "type": "reading",
+          "title": "A trip I'll never forget",
+          "body": "Two years ago, I went to Chiapas with my best friend, Ximena. We flew to Tuxtla Gutiérrez and then took a bus to San Cristóbal de las Casas. San Cristóbal was colder than we expected, so we bought warm sweaters at the market. On the third day, we visited the Sumidero Canyon by boat. While we were looking at the crocodiles, Ximena dropped her phone in the river! She was very sad, but the guide was really kind: he took a lot of photos of us with his camera and sent them to us by email. After that, we went to Palenque. It was the most beautiful place I have ever seen. I have traveled to many places in Mexico, but I've never had a trip like that one. Next year we're going to visit Oaxaca together.",
+          "audio": null,
+          "questions": {
+            "id": "ex-6",
+            "type": "exercise",
+            "number": 1,
+            "title": "Contesta las preguntas.",
+            "kind": "transform",
+            "items": [
+              {
+                "n": 1,
+                "prompt": "How did they travel from Tuxtla to San Cristóbal?",
+                "answers": [
+                  "By bus."
+                ],
+                "options": [],
+                "model": "By bus."
+              },
+              {
+                "n": 2,
+                "prompt": "Why did they buy sweaters?",
+                "answers": [
+                  "Because San Cristóbal was colder than they expected."
+                ],
+                "options": [],
+                "model": "Because San Cristóbal was colder than they expected."
+              },
+              {
+                "n": 3,
+                "prompt": "What happened while they were looking at the crocodiles?",
+                "answers": [
+                  "Ximena dropped her phone in the river."
+                ],
+                "options": [],
+                "model": "Ximena dropped her phone in the river."
+              },
+              {
+                "n": 4,
+                "prompt": "How did the guide help them?",
+                "answers": [
+                  "He took photos of them with his camera and sent them by email."
+                ],
+                "options": [],
+                "model": "He took photos of them with his camera and sent them by email."
+              },
+              {
+                "n": 5,
+                "prompt": "What are they going to do next year?",
+                "answers": [
+                  "Visit Oaxaca together."
+                ],
+                "options": [],
+                "model": "Visit Oaxaca together."
+              }
+            ],
+            "points": 3,
+            "grading": "auto"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Listening · Comprensión auditiva",
+      "points": 15,
+      "script": "Tom: Hi, Laura! What are you doing this weekend?\nLaura: Hmm, on Saturday morning I'm going to the dentist, and in the afternoon I'm having lunch with my parents. Why?\nTom: There's a jazz concert in the park on Saturday night. Would you like to come?\nLaura: I'd love to! What time does it start?\nTom: At eight. How about having dinner before the concert? There's a new Italian restaurant next to the park.\nLaura: Sounds great. But I don't have a car this week.\nTom: No problem. I'll pick you up at seven.\nLaura: Perfect. Oh, and on Sunday I'm going to clean my apartment… so I'm not going to stay out too late!",
+      "audio": null,
+      "sections": [
+        {
+          "id": "ex-7",
+          "type": "exercise",
+          "number": 1,
+          "title": "Escucha y contesta.",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Where is Laura going on Saturday morning?",
+              "answers": [
+                "To the dentist."
+              ],
+              "options": [],
+              "model": "To the dentist."
+            },
+            {
+              "n": 2,
+              "prompt": "Who is she having lunch with?",
+              "answers": [
+                "With her parents."
+              ],
+              "options": [],
+              "model": "With her parents."
+            },
+            {
+              "n": 3,
+              "prompt": "What time does the concert start?",
+              "answers": [
+                "At eight."
+              ],
+              "options": [],
+              "model": "At eight."
+            },
+            {
+              "n": 4,
+              "prompt": "Where is the Italian restaurant?",
+              "answers": [
+                "Next to the park."
+              ],
+              "options": [],
+              "model": "Next to the park."
+            },
+            {
+              "n": 5,
+              "prompt": "Why isn't Laura going to stay out late?",
+              "answers": [
+                "Because she's going to clean her apartment on Sunday."
+              ],
+              "options": [],
+              "model": "Because she's going to clean her apartment on Sunday."
+            }
+          ],
+          "points": 3,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Writing · Escritura",
+      "points": 15,
+      "sections": [
+        {
+          "id": "writing-1",
+          "type": "writing",
+          "title": "Un día inolvidable (70–90 palabras)",
+          "body": "Cuenta un viaje o un día que nunca vas a olvidar. Usa pasado simple y pasado continuo, first, then, after that, y di cómo te sentiste.",
+          "model": "Last year, my friends and I went to the beach in Sayulita. First, we drove for four hours and then we rented surfboards. While I was trying to surf, a big wave hit me and I lost my board! I was very embarrassed because everyone was looking at me. After that, a surfer helped me and taught me a few tricks. In the evening we ate fish tacos and watched the sunset. It was one of the best days of my life."
+        }
+      ]
+    },
+    {
+      "title": "Speaking · Expresión oral (con tu profesor)",
+      "points": 15,
+      "sections": [
+        {
+          "id": "speaking-1",
+          "type": "speaking",
+          "title": "Expresión oral (con tu profesor)",
+          "body": "El examen oral dura unos 10 minutos:\n\n- Parte 1: tus experiencias (Have you ever…?).\n- Parte 2: compara dos lugares.\n- Parte 3: tus planes para las próximas vacaciones."
+        }
+      ]
+    }
+  ],
+  "teacher": {
+    "notes": "**Listening · instrucción para el profesor**\nLee la conversación dos veces.\n\n**Speaking · guion del examinador y criterios**\n- **Parte 1 (3 min):** Have you ever been to another country / to a concert / on a plane? When? How was it? Have you ever lost something important? What happened?\n- **Parte 2 (3 min):** Compare the city and the countryside (or two cities you know). Which is cheaper, quieter, more interesting? Where would you prefer to live?\n- **Parte 3 (3 min):** What are you going to do on your next vacation? Where are you going to stay? What do you think the weather will be like? Pídele que te invite a acompañarla; tú aceptas o rechazas.\n\n**Puntaje (speaking):** rúbrica de speaking con descriptores de A2.\n\n**Total del examen:** 100 puntos: Vocabulary 15 · Grammar 25 · Reading 15 · Listening 15 · Writing 15 · Speaking 15. Vocabulary, Grammar, Reading y Listening se califican automáticamente con las respuestas de la clave; Writing y Speaking los califica el profesor con la rúbrica.\n"
+  }
+}

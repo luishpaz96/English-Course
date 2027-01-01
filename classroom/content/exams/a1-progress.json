@@ -1,0 +1,661 @@
+{
+  "id": "a1-progress",
+  "course": "course1",
+  "level": "A1",
+  "title": "A1 Progress Test",
+  "covers": "Units 1–6",
+  "time": "60 minutes + speaking",
+  "instructions": "Lee cada instrucción con calma. Si no sabes una respuesta, sigue adelante y regresa al final. No uses el libro ni el celular. ¡Tú puedes!",
+  "parts": [
+    {
+      "title": "Vocabulary · Vocabulario",
+      "points": 15,
+      "sections": [
+        {
+          "id": "ex-1",
+          "type": "exercise",
+          "number": 1,
+          "title": "Completa con la palabra correcta.",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Your mother's mother is your ___.",
+              "answers": [
+                "grandmother"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "Your father's brother is your ___.",
+              "answers": [
+                "uncle"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "The day after Monday is ___.",
+              "answers": [
+                "Tuesday"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "The day before Sunday is ___.",
+              "answers": [
+                "Saturday"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "A person who works in a hospital with doctors is a ___.",
+              "answers": [
+                "nurse"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "A person who brings your food in a restaurant is a ___.",
+              "answers": [
+                "waiter",
+                "waitress",
+                "server"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "13 = ___ (escribe el número con letra)",
+              "answers": [
+                "thirteen"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "40 = ___",
+              "answers": [
+                "forty"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "The opposite of big is ___.",
+              "answers": [
+                "small"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "The opposite of expensive is ___.",
+              "answers": [
+                "cheap"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-2",
+          "type": "exercise",
+          "number": 2,
+          "title": "Une las preguntas con las respuestas.",
+          "kind": "match",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "How are you?",
+              "answers": [
+                "I'm fine, thanks."
+              ],
+              "options": [
+                "I'm Laura.",
+                "I'm from Peru.",
+                "I'm fine, thanks.",
+                "I'm an accountant.",
+                "Nice to meet you, too."
+              ],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "Nice to meet you.",
+              "answers": [
+                "Nice to meet you, too."
+              ],
+              "options": [
+                "I'm Laura.",
+                "I'm from Peru.",
+                "I'm fine, thanks.",
+                "I'm an accountant.",
+                "Nice to meet you, too."
+              ],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "What's your name?",
+              "answers": [
+                "I'm Laura."
+              ],
+              "options": [
+                "I'm Laura.",
+                "I'm from Peru.",
+                "I'm fine, thanks.",
+                "I'm an accountant.",
+                "Nice to meet you, too."
+              ],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "Where are you from?",
+              "answers": [
+                "I'm from Peru."
+              ],
+              "options": [
+                "I'm Laura.",
+                "I'm from Peru.",
+                "I'm fine, thanks.",
+                "I'm an accountant.",
+                "Nice to meet you, too."
+              ],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "What do you do?",
+              "answers": [
+                "I'm an accountant."
+              ],
+              "options": [
+                "I'm Laura.",
+                "I'm from Peru.",
+                "I'm fine, thanks.",
+                "I'm an accountant.",
+                "Nice to meet you, too."
+              ],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Grammar · Gramática",
+      "points": 25,
+      "sections": [
+        {
+          "id": "ex-3",
+          "type": "exercise",
+          "number": 1,
+          "title": "Completa con am, is, are, isn't o aren't.",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "I ___ 29 years old.",
+              "answers": [
+                "am"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "My parents ___ from Puebla.",
+              "answers": [
+                "are"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "___ your sister a teacher?",
+              "answers": [
+                "Is"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "No, she ___ a teacher. She's a lawyer.",
+              "answers": [
+                "isn't"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "We ___ at home. We're at work.",
+              "answers": [
+                "aren't"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "It ___ a nice day today!",
+              "answers": [
+                "is"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-4",
+          "type": "exercise",
+          "number": 2,
+          "title": "Elige la opción correcta.",
+          "kind": "choice",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "She's ___ engineer.",
+              "answers": [
+                "an"
+              ],
+              "options": [
+                "a",
+                "an"
+              ],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "I have two ___.",
+              "answers": [
+                "children"
+              ],
+              "options": [
+                "childs",
+                "children"
+              ],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "___ are my keys.",
+              "answers": [
+                "These"
+              ],
+              "options": [
+                "This",
+                "These"
+              ],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "___ house over there is my house.",
+              "answers": [
+                "That"
+              ],
+              "options": [
+                "That",
+                "Those"
+              ],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "This is Ana and that's ___ husband.",
+              "answers": [
+                "her"
+              ],
+              "options": [
+                "his",
+                "her"
+              ],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "Carlos and ___ wife live in Monterrey.",
+              "answers": [
+                "his"
+              ],
+              "options": [
+                "he's",
+                "his"
+              ],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "My brother ___ a beard.",
+              "answers": [
+                "has"
+              ],
+              "options": [
+                "have",
+                "has"
+              ],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "They ___ a big family.",
+              "answers": [
+                "have"
+              ],
+              "options": [
+                "have",
+                "has"
+              ],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "___ your mom work?",
+              "answers": [
+                "Do"
+              ],
+              "options": [
+                "Do",
+                "Does"
+              ],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "We ___ work on Sundays.",
+              "answers": [
+                "don't"
+              ],
+              "options": [
+                "don't",
+                "doesn't"
+              ],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-5",
+          "type": "exercise",
+          "number": 3,
+          "title": "Completa con el presente simple.",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "My dad ___ (work) in a bank.",
+              "answers": [
+                "works"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "I ___ (get up) at 6:30 every day.",
+              "answers": [
+                "get up"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "Lucía ___ (watch) TV at night.",
+              "answers": [
+                "watches"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "___ you ___ (live) in Guadalajara?",
+              "answers": [
+                "Do | live"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "He ___ (not / like) coffee.",
+              "answers": [
+                "doesn't like"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "My sister ___ (study) English on Saturdays.",
+              "answers": [
+                "studies"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "We ___ (have) lunch at 2:00.",
+              "answers": [
+                "have"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "What time ___ she ___ (start) work?",
+              "answers": [
+                "does | start"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "They ___ (not / go) to the gym on Fridays.",
+              "answers": [
+                "don't go"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Reading · Lectura",
+      "points": 15,
+      "sections": [
+        {
+          "id": "reading-1",
+          "type": "reading",
+          "title": "My cousin Daniela",
+          "body": "Hi! I'm Rafa and this is my cousin Daniela. She's 25 and she's from Mérida. She's a doctor and she works in a big hospital. She starts work at 7:00 a.m. and she finishes at 3:00 p.m. She has short black hair and brown eyes, and she's very funny! She doesn't live with her parents: she lives with her two cats, Pancho and Lola. On Saturdays she goes to the beach with her friends.",
+          "audio": null,
+          "questions": {
+            "id": "ex-6",
+            "type": "exercise",
+            "number": 1,
+            "title": "Lee el texto. ¿Verdadero (T) o falso (F)?",
+            "kind": "truefalse",
+            "items": [
+              {
+                "n": 1,
+                "prompt": "Daniela is Rafa's sister.",
+                "answers": [
+                  "F"
+                ],
+                "options": [],
+                "model": ""
+              },
+              {
+                "n": 2,
+                "prompt": "She works in a hospital.",
+                "answers": [
+                  "T"
+                ],
+                "options": [],
+                "model": ""
+              },
+              {
+                "n": 3,
+                "prompt": "She finishes work at 7:00 a.m.",
+                "answers": [
+                  "F"
+                ],
+                "options": [],
+                "model": ""
+              },
+              {
+                "n": 4,
+                "prompt": "She has brown eyes.",
+                "answers": [
+                  "T"
+                ],
+                "options": [],
+                "model": ""
+              },
+              {
+                "n": 5,
+                "prompt": "She lives with her parents.",
+                "answers": [
+                  "F"
+                ],
+                "options": [],
+                "model": ""
+              }
+            ],
+            "points": 3,
+            "grading": "auto"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Listening · Comprensión auditiva",
+      "points": 15,
+      "script": "A: Hi! What's your name?\nB: My name's Sofía Ruiz.\nA: How do you spell \"Ruiz\"?\nB: R-U-I-Z.\nA: Where are you from, Sofía?\nB: I'm from Monterrey, but I live in Guadalajara.\nA: How old are you?\nB: I'm thirty-two.\nA: What's your phone number?\nB: It's 33 4518 2907.\nA: And what do you do?\nB: I'm an engineer. I work in an office downtown.",
+      "audio": null,
+      "sections": [
+        {
+          "id": "ex-7",
+          "type": "exercise",
+          "number": 1,
+          "title": "Escucha y completa la ficha de Sofía.",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Last name: ___",
+              "answers": [
+                "Ruiz"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "City she's from: ___",
+              "answers": [
+                "Monterrey"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "Age: ___",
+              "answers": [
+                "32"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "Phone number: ___",
+              "answers": [
+                "33 4518 2907"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "Job: ___",
+              "answers": [
+                "engineer"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 3,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Writing · Escritura",
+      "points": 15,
+      "sections": [
+        {
+          "id": "writing-1",
+          "type": "writing",
+          "title": "Escribe sobre ti (40–50 palabras)",
+          "body": "Incluye tu nombre, edad, de dónde eres, tu trabajo, tu familia y tu rutina (2 o 3 horas del día).",
+          "model": "My name is Valeria and I'm 28 years old. I'm from Guadalajara, Mexico. I'm a nurse and I work in a hospital. I have one brother and one sister. I get up at 6:00 and I start work at 7:00. I finish at 3:00 and I watch a series at night."
+        }
+      ]
+    },
+    {
+      "title": "Speaking · Expresión oral (con tu profesor)",
+      "points": 15,
+      "sections": [
+        {
+          "id": "speaking-1",
+          "type": "speaking",
+          "title": "Expresión oral (con tu profesor)",
+          "body": "El examen oral dura unos 8 minutos. Tu profesor te va a hacer preguntas sobre:\n\n- Parte 1: tú, tu familia y tu trabajo.\n- Parte 2: tu rutina diaria.\n- Parte 3: role-play: conoces a una persona nueva en una fiesta."
+        }
+      ]
+    }
+  ],
+  "teacher": {
+    "notes": "**Listening · instrucción para el profesor**\nLee el diálogo dos veces, despacio pero con naturalidad. Lee los turnos A y B tal como aparecen en el guion (B es Sofía). Los números pueden leerse en dígitos.\n\n**Speaking · guion del examinador (8 minutos)**\n- **Parte 1 (3 min):** What's your name? How do you spell your last name? Where are you from? How old are you? Do you have brothers or sisters? What do they do? What do you do?\n- **Parte 2 (2 min):** Tell me about your typical day. What time do you get up? What do you do in the evening? What do you do on Saturdays?\n- **Parte 3 (3 min):** tú eres una persona nueva en una fiesta. Ella debe saludar, presentarse, preguntarte tu nombre, de dónde eres y a qué te dedicas, y despedirse.\n\n**Puntaje (speaking):** rúbrica de speaking (fluidez 5 + precisión 5 + pronunciación e interacción 5), con descriptores de A1.\n\n**Total del examen:** 100 puntos: Vocabulary 15 · Grammar 25 · Reading 15 · Listening 15 · Writing 15 · Speaking 15. Vocabulary, Grammar, Reading y Listening se califican automáticamente con las respuestas de la clave; Writing y Speaking los califica el profesor con la rúbrica.\n"
+  }
+}

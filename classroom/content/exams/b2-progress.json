@@ -1,0 +1,659 @@
+{
+  "id": "b2-progress",
+  "course": "course1",
+  "level": "B2",
+  "title": "B2 Progress Test",
+  "covers": "Units 1–6",
+  "time": "100 minutes + speaking",
+  "instructions": "Read all the instructions carefully. In the transformations, do not change the word in brackets. In the writing task, plan before you write and count your words.",
+  "parts": [
+    {
+      "title": "Vocabulary",
+      "points": 15,
+      "sections": [
+        {
+          "id": "ex-1",
+          "type": "exercise",
+          "number": 1,
+          "title": "Complete with a word or phrase from the box. (1 point each)",
+          "kind": "gap",
+          "bank": [
+            "a night owl",
+            "laid-back",
+            "burnout",
+            "meet the deadline",
+            "homesick",
+            "fit in",
+            "allegedly",
+            "scam",
+            "hoax",
+            "vanished",
+            "take it for granted",
+            "miss out on",
+            "settle for",
+            "second thoughts",
+            "work-life balance"
+          ],
+          "items": [
+            {
+              "n": 1,
+              "prompt": "She never goes to bed before 2 a.m. She's ___.",
+              "answers": [
+                "a night owl"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "He's very ___: nothing stresses him.",
+              "answers": [
+                "laid-back"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "After working 70 hours a week for a year, she suffered from ___.",
+              "answers": [
+                "burnout"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "We worked all weekend to ___.",
+              "answers": [
+                "meet the deadline"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "During my first months in Canada, I felt very ___.",
+              "answers": [
+                "homesick"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "It was hard to ___ at my new school.",
+              "answers": [
+                "fit in"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "The mayor ___ took money from the project.",
+              "answers": [
+                "allegedly"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "Be careful with that website: it's a ___.",
+              "answers": [
+                "scam"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "The photo of the \"ghost\" turned out to be a ___.",
+              "answers": [
+                "hoax"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "The pilot and her plane ___ over the Pacific in 1937.",
+              "answers": [
+                "vanished"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 11,
+              "prompt": "Your health is precious. Don't ___.",
+              "answers": [
+                "take it for granted"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 12,
+              "prompt": "I don't want to ___ the party. Everyone's going!",
+              "answers": [
+                "miss out on"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 13,
+              "prompt": "Don't ___ a job you hate. You deserve better.",
+              "answers": [
+                "settle for"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 14,
+              "prompt": "I agreed to the plan, but now I'm having ___.",
+              "answers": [
+                "second thoughts"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 15,
+              "prompt": "Working from home has improved my ___.",
+              "answers": [
+                "work-life balance"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Grammar",
+      "points": 25,
+      "sections": [
+        {
+          "id": "ex-2",
+          "type": "exercise",
+          "number": 1,
+          "title": "Complete the second sentence so it means the same as the first. Use the word in brackets. (1 point each)",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Where is the station? (tell) Could you ___",
+              "answers": [
+                "tell me where the station is?"
+              ],
+              "options": [],
+              "model": "tell me where the station is?"
+            },
+            {
+              "n": 2,
+              "prompt": "I'm sure she forgot the meeting. (must) She ___",
+              "answers": [
+                "must have forgotten the meeting."
+              ],
+              "options": [],
+              "model": "must have forgotten the meeting."
+            },
+            {
+              "n": 3,
+              "prompt": "It's impossible that he saw us. (can't) He ___",
+              "answers": [
+                "can't have seen us."
+              ],
+              "options": [],
+              "model": "can't have seen us."
+            },
+            {
+              "n": 4,
+              "prompt": "People say that he is a millionaire. (said) He ___",
+              "answers": [
+                "is said to be a millionaire."
+              ],
+              "options": [],
+              "model": "is said to be a millionaire."
+            },
+            {
+              "n": 5,
+              "prompt": "A mechanic repaired my car yesterday. (had) I ___",
+              "answers": [
+                "had my car repaired yesterday."
+              ],
+              "options": [],
+              "model": "had my car repaired yesterday."
+            },
+            {
+              "n": 6,
+              "prompt": "I regret not studying medicine. (wish) I ___",
+              "answers": [
+                "wish I had studied medicine."
+              ],
+              "options": [],
+              "model": "wish I had studied medicine."
+            },
+            {
+              "n": 7,
+              "prompt": "Please stop interrupting me! (would) I wish you ___",
+              "answers": [
+                "would stop interrupting me!"
+              ],
+              "options": [],
+              "model": "would stop interrupting me!"
+            },
+            {
+              "n": 8,
+              "prompt": "I didn't take the job, so I'm not living in Madrid now. (would) If I had taken the job, I ___",
+              "answers": [
+                "would be living in Madrid now."
+              ],
+              "options": [],
+              "model": "would be living in Madrid now."
+            },
+            {
+              "n": 9,
+              "prompt": "Living in the cold is normal for me now. (used) I'm ___",
+              "answers": [
+                "used to living in the cold."
+              ],
+              "options": [],
+              "model": "used to living in the cold."
+            },
+            {
+              "n": 10,
+              "prompt": "When I was a child, we went to the beach every summer. (would) When I was a child, we ___",
+              "answers": [
+                "would go to the beach every summer."
+              ],
+              "options": [],
+              "model": "would go to the beach every summer."
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-3",
+          "type": "exercise",
+          "number": 2,
+          "title": "Choose the correct option. (1 point each)",
+          "kind": "choice",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "You're coming tonight, ___?",
+              "answers": [
+                "aren't you"
+              ],
+              "options": [
+                "aren't you",
+                "don't you"
+              ],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "I'm late, ___?",
+              "answers": [
+                "aren't I"
+              ],
+              "options": [
+                "am I not",
+                "aren't I"
+              ],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "Do you know what time ___?",
+              "answers": [
+                "the bank opens"
+              ],
+              "options": [
+                "does the bank open",
+                "the bank opens"
+              ],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "By 2030, I ___ off my mortgage.",
+              "answers": [
+                "will have paid"
+              ],
+              "options": [
+                "will have paid",
+                "will be paying"
+              ],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "This time tomorrow, we ___ to Rome.",
+              "answers": [
+                "will be flying"
+              ],
+              "options": [
+                "will have flown",
+                "will be flying"
+              ],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "The train is due ___ at 6:45.",
+              "answers": [
+                "to arrive"
+              ],
+              "options": [
+                "to arrive",
+                "arriving"
+              ],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "I ___ have very long hair.",
+              "answers": [
+                "used to"
+              ],
+              "options": [
+                "used to",
+                "would"
+              ],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "I'll never get used to ___ up at 5 a.m.",
+              "answers": [
+                "waking"
+              ],
+              "options": [
+                "wake",
+                "waking"
+              ],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "The thief is believed ___ to Guatemala.",
+              "answers": [
+                "to have escaped"
+              ],
+              "options": [
+                "to escape",
+                "to have escaped"
+              ],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "I needn't ___ so much food. Only three people came.",
+              "answers": [
+                "have bought"
+              ],
+              "options": [
+                "have bought",
+                "buy"
+              ],
+              "model": ""
+            },
+            {
+              "n": 11,
+              "prompt": "You ___ told me! I would have helped.",
+              "answers": [
+                "should have"
+              ],
+              "options": [
+                "should have",
+                "must have"
+              ],
+              "model": ""
+            },
+            {
+              "n": 12,
+              "prompt": "I wish I ___ speak Japanese.",
+              "answers": [
+                "could"
+              ],
+              "options": [
+                "can",
+                "could"
+              ],
+              "model": ""
+            },
+            {
+              "n": 13,
+              "prompt": "It's time we ___ home.",
+              "answers": [
+                "went"
+              ],
+              "options": [
+                "go",
+                "went"
+              ],
+              "model": ""
+            },
+            {
+              "n": 14,
+              "prompt": "I'd rather ___ at home tonight.",
+              "answers": [
+                "stay"
+              ],
+              "options": [
+                "stay",
+                "to stay"
+              ],
+              "model": ""
+            },
+            {
+              "n": 15,
+              "prompt": "If I ___ so shy, I would have talked to her.",
+              "answers": [
+                "weren't"
+              ],
+              "options": [
+                "weren't",
+                "hadn't been"
+              ],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Reading",
+      "points": 15,
+      "sections": [
+        {
+          "id": "reading-1",
+          "type": "reading",
+          "title": "Digital nomads: the dream and the reality",
+          "body": "Imagine answering emails from a hammock in Tulum, or holding video meetings from a café in Oaxaca with a view of the mountains. For a growing number of people known as \"digital nomads\", this is everyday life. Thanks to fast internet and companies that allow remote work, they can live almost anywhere — and many of them have chosen Mexico.\n\nThe advantages seem obvious. Digital nomads can explore new cultures, enjoy good weather all year round and, if they earn salaries from richer countries, live comfortably for much less money than at home. \"By the time I turn forty, I'll have lived in ten different countries,\" says Jake, a 32-year-old web designer from Chicago who has been living in Mexico City for eight months. \"I can't imagine going back to an office.\"\n\nBut the lifestyle has a less glamorous side. Many nomads admit that they feel lonely, since friendships rarely last when everyone is constantly moving. Time differences can be exhausting, too: Jake sometimes has meetings at six in the morning. And getting used to a new country every few months is harder than it looks on social media.\n\nThere are also concerns about the impact on local communities. In some neighborhoods of Mexico City, residents have complained that rents have risen sharply, partly because landlords prefer to rent to foreigners who can pay in dollars. Some locals say they can no longer afford to live in the areas where they grew up.\n\nExperts suggest that the solution is not to stop remote workers from coming, but to manage the situation better: regulating short-term rentals, for instance, and making sure that visitors contribute to the local economy. As for the nomads themselves, many say the best advice is simple: learn the language, respect local customs and remember that you are a guest.",
+          "audio": null,
+          "questions": {
+            "id": "ex-4",
+            "type": "exercise",
+            "number": 1,
+            "title": "Choose the correct answer: a, b or c. (3 points each)",
+            "kind": "choice",
+            "items": [
+              {
+                "n": 1,
+                "prompt": "What makes the digital nomad lifestyle possible?",
+                "answers": [
+                  "fast internet and remote work"
+                ],
+                "options": [
+                  "cheap flights",
+                  "fast internet and remote work",
+                  "special visas"
+                ],
+                "model": ""
+              },
+              {
+                "n": 2,
+                "prompt": "What does Jake say about his future?",
+                "answers": [
+                  "he'll have lived in ten countries by 40"
+                ],
+                "options": [
+                  "he'll have lived in ten countries by 40",
+                  "he'll go back to Chicago soon",
+                  "he'll open an office in Mexico"
+                ],
+                "model": ""
+              },
+              {
+                "n": 3,
+                "prompt": "Why do many nomads feel lonely?",
+                "answers": [
+                  "friendships rarely last because everyone moves"
+                ],
+                "options": [
+                  "they work too much",
+                  "friendships rarely last because everyone moves",
+                  "they don't speak the language"
+                ],
+                "model": ""
+              },
+              {
+                "n": 4,
+                "prompt": "What have some residents of Mexico City complained about?",
+                "answers": [
+                  "rising rents"
+                ],
+                "options": [
+                  "noise",
+                  "rising rents",
+                  "traffic"
+                ],
+                "model": ""
+              },
+              {
+                "n": 5,
+                "prompt": "What do experts suggest?",
+                "answers": [
+                  "managing the situation better, for example regulating short-term rentals"
+                ],
+                "options": [
+                  "banning remote workers",
+                  "managing the situation better, for example regulating short-term rentals",
+                  "raising taxes for locals"
+                ],
+                "model": ""
+              }
+            ],
+            "points": 3,
+            "grading": "auto"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Listening",
+      "points": 15,
+      "script": "Host: Today on Mexicans Abroad we're talking to Fernanda, who moved from Puebla to Osaka, Japan, three years ago. Fernanda, what was the biggest shock when you arrived?\nFernanda: Honestly, the silence. In Mexico I was used to music everywhere — in the streets, on the bus, in shops. On my first train ride in Osaka, nobody was talking. People don't even take phone calls on the train. I thought something was wrong!\nHost: Have you gotten used to it?\nFernanda: Completely. Now when I go back to Puebla, I find the noise a bit overwhelming. Which is funny, because I used to love it.\nHost: What about the food?\nFernanda: The food is amazing, but I really miss spicy food. I had my mom send me a box of chiles last month. It cost a fortune in shipping!\nHost: And work?\nFernanda: I work for a car company as a translator. People tend to work very long hours here, and at first I felt guilty leaving at six. But my boss is quite laid-back, which helps.\nHost: Do you think you'll stay in Japan?\nFernanda: By next year I'll have been here for four years, and my Japanese will be good enough for a better job. So yes, I think I'll stay for a while. But I'd rather retire in Mexico. Near the beach, with very loud music!",
+      "audio": null,
+      "sections": [
+        {
+          "id": "ex-5",
+          "type": "exercise",
+          "number": 1,
+          "title": "Listen and answer. (3 points each)",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "What surprised Fernanda most when she arrived in Osaka?",
+              "answers": [
+                "The silence: nobody was talking on the train."
+              ],
+              "options": [],
+              "model": "The silence: nobody was talking on the train."
+            },
+            {
+              "n": 2,
+              "prompt": "How does she feel about the noise in Puebla now?",
+              "answers": [
+                "She finds it a bit overwhelming."
+              ],
+              "options": [],
+              "model": "She finds it a bit overwhelming."
+            },
+            {
+              "n": 3,
+              "prompt": "What did she have her mom send her?",
+              "answers": [
+                "A box of chiles."
+              ],
+              "options": [],
+              "model": "A box of chiles."
+            },
+            {
+              "n": 4,
+              "prompt": "What is her job?",
+              "answers": [
+                "She's a translator for a car company."
+              ],
+              "options": [],
+              "model": "She's a translator for a car company."
+            },
+            {
+              "n": 5,
+              "prompt": "Where would she rather retire?",
+              "answers": [
+                "In Mexico, near the beach."
+              ],
+              "options": [],
+              "model": "In Mexico, near the beach."
+            }
+          ],
+          "points": 3,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Writing",
+      "points": 15,
+      "sections": [
+        {
+          "id": "writing-1",
+          "type": "writing",
+          "title": "An essay (200–230 words)",
+          "body": "\"Working from home is better than working in an office.\" Do you agree? Write an essay giving arguments for and against, and your own opinion.",
+          "model": "Since 2020, millions of people have discovered what it is like to work from home, and many of them never want to go back. But is working from home really better than working in an office? On the one hand, remote work has clear advantages. People save hours every week because they don't have to commute, and they can organize their day more flexibly. Many employees say they concentrate better without interruptions from colleagues, and parents can spend more time with their children. For companies, it can also mean lower costs. On the other hand, working from home is not ideal for everyone. Some people feel lonely and miss the energy of a team. Others find it difficult to switch off: when your office is your kitchen table, it is easy to keep answering emails at 10 p.m. Moreover, younger employees may learn more slowly if they can't watch and ask experienced colleagues. In my opinion, the best solution is a combination of both. Working from home two or three days a week gives people time and flexibility, while days in the office keep teams connected. If I had to choose only one option, I would probably miss my colleagues too much to work from home every day."
+        }
+      ]
+    },
+    {
+      "title": "Speaking (with your teacher)",
+      "points": 15,
+      "sections": [
+        {
+          "id": "speaking-1",
+          "type": "speaking",
+          "title": "Speaking (with your teacher)",
+          "body": "The speaking test takes about 17 minutes:\n\n- Part 1: interview.\n- Part 2: compare two photos (1 minute).\n- Part 3: discussion.\n- Part 4: a real-life role-play (3 minutes)."
+        }
+      ]
+    }
+  ],
+  "teacher": {
+    "notes": "**Listening · instruction for the teacher**\nRead the interview twice. If you can, change your voice a little for each person. Students read the questions before listening. Score 3 points per correct answer (auto-graded against the key answers). The script is stored with the host's and Fernanda's turns as printed.\n\n**Writing · marking**\nTeacher marks the essay (200–230 words) with the B2 rubric used in the course; the source gives no separate writing criteria. Students plan before writing and count their words. The key's model answer is stored in `writing.model`.\n\n**Speaking · examiner's script and marking criteria (about 17 minutes)**\n- **Part 1 (3 min):** Are you a morning person or a night owl? How has your life changed in the last five years? What do you think you'll have achieved by 2030?\n- **Part 2 (4 min):** show the student two photos: a person working from home and a crowded office. *(The photos are not in the source text: use two pictures of this kind.)* The student talks for 1 minute: Compare the photos. What are the advantages and disadvantages of working in each place? Then the student talks about the photos for 30 seconds and the examiner reacts.\n- **Part 3 (5 min):** Would you like to live abroad? What would you find hardest to get used to? Do you think it's better to regret something you did or something you didn't do? What do you wish you could change about your daily routine?\n- **Part 4 (3 min):** a real-life role-play. Choose one: Finding out politely (U1), Reporting a theft (U4) or Changing a booking (U6). Use one twist from your card, without warning the student. *(The role-play cards with their twists are not in the source text: take the situation from the unit's Real life section and add the twist from the examiner's card.)*\n- **Score:** the speaking rubric, with the B2 descriptors. In Part 4, also assess register: is the student polite, clear and firm when they need to be?\n\n**Scoring of the whole test (100 points):** Vocabulary 15 · Grammar 25 · Reading 15 · Listening 15 · Writing 15 · Speaking 15. Vocabulary, Grammar, Reading and Listening are graded automatically from the key; Writing and Speaking are graded by the teacher with the rubric. Pass mark: 70 points.\n"
+  }
+}

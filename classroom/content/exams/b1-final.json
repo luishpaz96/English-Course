@@ -1,0 +1,641 @@
+{
+  "id": "b1-final",
+  "course": "course1",
+  "level": "B1",
+  "title": "B1 Final Test",
+  "covers": "Units 1–12",
+  "time": "100 minutes + speaking",
+  "instructions": "Read all the instructions carefully. Write clearly. In the writing task, count your words. Good luck!",
+  "parts": [
+    {
+      "title": "Vocabulary",
+      "points": 15,
+      "sections": [
+        {
+          "id": "ex-1",
+          "type": "exercise",
+          "number": 1,
+          "title": "Complete with a word or phrase from the box. (1 point each)",
+          "kind": "gap",
+          "bank": [
+            "made of",
+            "grown",
+            "gossip",
+            "spicy",
+            "clue",
+            "get along",
+            "break up",
+            "regret",
+            "turned down",
+            "chop",
+            "fake news",
+            "bald",
+            "reliable",
+            "compromise",
+            "scruffy"
+          ],
+          "items": [
+            {
+              "n": 1,
+              "prompt": "This table is ___ wood.",
+              "answers": [
+                "made of"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "Coffee is ___ in Chiapas and Veracruz.",
+              "answers": [
+                "grown"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "I never believe office ___.",
+              "answers": [
+                "gossip"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "This salsa is too ___ for me!",
+              "answers": [
+                "spicy"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "The detective found an important ___.",
+              "answers": [
+                "clue"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "Do you ___ with your coworkers?",
+              "answers": [
+                "get along"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "They decided to ___ after five years together.",
+              "answers": [
+                "break up"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "I ___ not studying more when I was young.",
+              "answers": [
+                "regret"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "She ___ the job offer because the salary was low.",
+              "answers": [
+                "turned down"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "First, ___ the onions into small pieces.",
+              "answers": [
+                "chop"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 11,
+              "prompt": "Always check the source: there's a lot of ___ online.",
+              "answers": [
+                "fake news"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 12,
+              "prompt": "My grandpa is ___: he has no hair at all.",
+              "answers": [
+                "bald"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 13,
+              "prompt": "Is this website a ___ source of information?",
+              "answers": [
+                "reliable"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 14,
+              "prompt": "We wanted different things, so we made a ___.",
+              "answers": [
+                "compromise"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 15,
+              "prompt": "He looked ___: his clothes were old and dirty.",
+              "answers": [
+                "scruffy"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Grammar",
+      "points": 25,
+      "sections": [
+        {
+          "id": "ex-2",
+          "type": "exercise",
+          "number": 1,
+          "title": "Rewrite the sentences so they mean the same. (1 point each)",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "They grow avocados in Michoacán. → Avocados ___",
+              "answers": [
+                "are grown in Michoacán."
+              ],
+              "options": [],
+              "model": "Avocados are grown in Michoacán."
+            },
+            {
+              "n": 2,
+              "prompt": "\"I'm tired,\" she said. → She said ___",
+              "answers": [
+                "that she was tired.",
+                "she was tired."
+              ],
+              "options": [],
+              "model": "She said that she was tired."
+            },
+            {
+              "n": 3,
+              "prompt": "\"Where do you live?\" he asked me. → He asked me ___",
+              "answers": [
+                "where I lived."
+              ],
+              "options": [],
+              "model": "He asked me where I lived."
+            },
+            {
+              "n": 4,
+              "prompt": "\"Don't be late,\" my boss said to me. → My boss told me ___",
+              "answers": [
+                "not to be late."
+              ],
+              "options": [],
+              "model": "My boss told me not to be late."
+            },
+            {
+              "n": 5,
+              "prompt": "I'm sure he's at home. → He must ___",
+              "answers": [
+                "be at home."
+              ],
+              "options": [],
+              "model": "He must be at home."
+            },
+            {
+              "n": 6,
+              "prompt": "It's impossible that she's 50! → She can't ___",
+              "answers": [
+                "be 50!"
+              ],
+              "options": [],
+              "model": "She can't be 50!"
+            },
+            {
+              "n": 7,
+              "prompt": "I didn't study, so I failed. → If I had studied, I ___",
+              "answers": [
+                "wouldn't have failed."
+              ],
+              "options": [],
+              "model": "If I had studied, I wouldn't have failed."
+            },
+            {
+              "n": 8,
+              "prompt": "It was a very good movie. (such) → It was ___",
+              "answers": [
+                "such a good movie."
+              ],
+              "options": [],
+              "model": "It was such a good movie."
+            },
+            {
+              "n": 9,
+              "prompt": "Someone stole my bike. → My bike ___",
+              "answers": [
+                "was stolen."
+              ],
+              "options": [],
+              "model": "My bike was stolen."
+            },
+            {
+              "n": 10,
+              "prompt": "He went to the store because he wanted to buy milk. → He went to the store ___",
+              "answers": [
+                "to buy milk."
+              ],
+              "options": [],
+              "model": "He went to the store to buy milk."
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-3",
+          "type": "exercise",
+          "number": 2,
+          "title": "Choose the correct option. (1 point each)",
+          "kind": "choice",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "The house ___ in 1950.",
+              "answers": [
+                "was built"
+              ],
+              "options": [
+                "was built",
+                "built"
+              ],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "She told ___ that she was leaving.",
+              "answers": [
+                "me"
+              ],
+              "options": [
+                "me",
+                "to me"
+              ],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "He asked me if I ___ married.",
+              "answers": [
+                "was"
+              ],
+              "options": [
+                "am",
+                "was"
+              ],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "I went to the bank ___ some money.",
+              "answers": [
+                "to get"
+              ],
+              "options": [
+                "to get",
+                "for get"
+              ],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "___ late is bad for you.",
+              "answers": [
+                "Eating"
+              ],
+              "options": [
+                "Eat",
+                "Eating"
+              ],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "The movie was ___ boring that I fell asleep.",
+              "answers": [
+                "so"
+              ],
+              "options": [
+                "so",
+                "such"
+              ],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "That ___ be Pablo — he's in Spain this week.",
+              "answers": [
+                "can't"
+              ],
+              "options": [
+                "must",
+                "can't"
+              ],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "You look ___.",
+              "answers": [
+                "tired"
+              ],
+              "options": [
+                "tired",
+                "like tired"
+              ],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "He asked ___ last night.",
+              "answers": [
+                "her out"
+              ],
+              "options": [
+                "her out",
+                "out her"
+              ],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "My sister, ___ lives in Canada, is a doctor.",
+              "answers": [
+                "who"
+              ],
+              "options": [
+                "who",
+                "that"
+              ],
+              "model": ""
+            },
+            {
+              "n": 11,
+              "prompt": "If I ___, I would have helped you.",
+              "answers": [
+                "had known"
+              ],
+              "options": [
+                "had known",
+                "would have known"
+              ],
+              "model": ""
+            },
+            {
+              "n": 12,
+              "prompt": "I should ___ you. Sorry!",
+              "answers": [
+                "have called"
+              ],
+              "options": [
+                "have called",
+                "called"
+              ],
+              "model": ""
+            },
+            {
+              "n": 13,
+              "prompt": "They love ___ very much.",
+              "answers": [
+                "each other"
+              ],
+              "options": [
+                "each other",
+                "themselves"
+              ],
+              "model": ""
+            },
+            {
+              "n": 14,
+              "prompt": "My phone is being ___.",
+              "answers": [
+                "repaired"
+              ],
+              "options": [
+                "repaired",
+                "repair"
+              ],
+              "model": ""
+            },
+            {
+              "n": 15,
+              "prompt": "I'm thinking of ___ a vegetarian.",
+              "answers": [
+                "becoming"
+              ],
+              "options": [
+                "become",
+                "becoming"
+              ],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Reading",
+      "points": 15,
+      "sections": [
+        {
+          "id": "reading-1",
+          "type": "reading",
+          "title": "The girl who saved her town's library",
+          "body": "When the public library in San Miguel, a small town in Jalisco, announced that it was going to close, most people simply shrugged. \"Nobody reads anymore,\" they said. But Ana Paula, a 16-year-old student who had spent every afternoon of her childhood there, refused to accept it.\n\n\"The library was where I learned to love stories,\" she explains. \"If it had closed, the kids in my town would have lost the only quiet place they have to study.\" So she decided to do something. First, she created a social media account where she posted short videos of herself reading the first page of a book every day and asked people to guess the title. The videos went viral, and within a month she had more than 50,000 followers.\n\nThen she organized a \"read-a-thon\": a weekend in which volunteers read aloud in the library for 48 hours without stopping. Visitors paid a small donation to listen. Local restaurants donated food, and a band played music in the square. The event raised enough money to keep the library open for two more years.\n\nThe town council was so impressed that it promised to include the library in next year's budget. Ana Paula says she was surprised by the reaction. \"I thought only my friends would come,\" she admits. \"But it turned out that a lot of people missed the library — they just needed a reason to go back.\"\n\nToday, the library is busier than ever. And Ana Paula? She's planning to study literature at university.",
+          "audio": null,
+          "questions": {
+            "id": "ex-4",
+            "type": "exercise",
+            "number": 1,
+            "title": "Answer the questions. (3 points each)",
+            "kind": "transform",
+            "items": [
+              {
+                "n": 1,
+                "prompt": "Why didn't most people react when the library announced it would close?",
+                "answers": [
+                  "Because they thought nobody reads anymore."
+                ],
+                "options": [],
+                "model": "Because they thought nobody reads anymore."
+              },
+              {
+                "n": 2,
+                "prompt": "Why was the library important to Ana Paula?",
+                "answers": [
+                  "It was where she learned to love stories; it's the only quiet place for kids to study."
+                ],
+                "options": [],
+                "model": "It was where she learned to love stories; it's the only quiet place for kids to study."
+              },
+              {
+                "n": 3,
+                "prompt": "What did she post on social media?",
+                "answers": [
+                  "Short videos of herself reading the first page of a book; people had to guess the title."
+                ],
+                "options": [],
+                "model": "Short videos of herself reading the first page of a book; people had to guess the title."
+              },
+              {
+                "n": 4,
+                "prompt": "What was the \"read-a-thon\"?",
+                "answers": [
+                  "A weekend when volunteers read aloud in the library for 48 hours; visitors paid a donation to listen."
+                ],
+                "options": [],
+                "model": "A weekend when volunteers read aloud in the library for 48 hours; visitors paid a donation to listen."
+              },
+              {
+                "n": 5,
+                "prompt": "What did the town council promise?",
+                "answers": [
+                  "To include the library in next year's budget."
+                ],
+                "options": [],
+                "model": "To include the library in next year's budget."
+              }
+            ],
+            "points": 3,
+            "grading": "auto"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Listening",
+      "points": 15,
+      "script": "Reporter: Good evening. A strange story from Mérida today, where a family has found a valuable painting in their garage. The painting, which is believed to be more than 150 years old, was discovered by twelve-year-old Diego Canché while he was looking for his old bicycle. \"It was wrapped in a blanket behind some boxes,\" Diego told reporters. \"At first I thought it was just an ugly picture of a horse.\" His mother decided to send photos of it to a museum in Mexico City. Experts there said the painting must have belonged to Diego's great-great-grandfather, who was a well-known artist in the nineteenth century. \"We had no idea,\" said Diego's father. \"My grandmother used to say that our family had an artist, but we thought it was just a story.\" The painting will be shown at a museum in Mérida next month. Asked what he would do if the painting was worth a lot of money, Diego answered: \"I'd buy a new bike. And maybe a new garage.\"",
+      "audio": null,
+      "sections": [
+        {
+          "id": "ex-5",
+          "type": "exercise",
+          "number": 1,
+          "title": "Listen and answer. (3 points each)",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Where was the painting found?",
+              "answers": [
+                "In a family's garage in Mérida."
+              ],
+              "options": [],
+              "model": "In a family's garage in Mérida."
+            },
+            {
+              "n": 2,
+              "prompt": "What was Diego looking for?",
+              "answers": [
+                "His old bicycle."
+              ],
+              "options": [],
+              "model": "His old bicycle."
+            },
+            {
+              "n": 3,
+              "prompt": "What did Diego think of the painting at first?",
+              "answers": [
+                "That it was just an ugly picture of a horse."
+              ],
+              "options": [],
+              "model": "That it was just an ugly picture of a horse."
+            },
+            {
+              "n": 4,
+              "prompt": "Who must the painting have belonged to?",
+              "answers": [
+                "Diego's great-great-grandfather, a well-known 19th-century artist."
+              ],
+              "options": [],
+              "model": "Diego's great-great-grandfather, a well-known 19th-century artist."
+            },
+            {
+              "n": 5,
+              "prompt": "What would Diego buy if the painting was worth a lot of money?",
+              "answers": [
+                "A new bike.",
+                "A new bike and maybe a new garage."
+              ],
+              "options": [],
+              "model": "A new bike (and maybe a new garage)."
+            }
+          ],
+          "points": 3,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Writing",
+      "points": 15,
+      "sections": [
+        {
+          "id": "writing-1",
+          "type": "writing",
+          "title": "An article (130–150 words)",
+          "body": "An online magazine is looking for articles with the title \"A person who changed my life\". Write your article: who the person is, how you met, what they did and why they are important to you.",
+          "model": "A person who changed my life. When I was fifteen, I was shy and I didn't believe in myself. Then I met Mrs. Ortega, my high school biology teacher, who saw something in me that I couldn't see. She was strict, but she was also the most patient person I've ever known. One day she asked me to give a presentation in front of the whole school. I was terrified and I almost said no. She told me that if I prepared well, I would be fine — and she stayed after class for a week to help me. The presentation was a success, and something changed in me. If I hadn't met her, I probably wouldn't have studied nursing. I still write to her every Christmas. Teachers like her don't just teach subjects; they change lives."
+        }
+      ]
+    },
+    {
+      "title": "Speaking (with your teacher)",
+      "points": 15,
+      "sections": [
+        {
+          "id": "speaking-1",
+          "type": "speaking",
+          "title": "Speaking (with your teacher)",
+          "body": "The speaking test takes about 17 minutes:\n\n- Part 1: interview.\n- Part 2: describe a photo and make deductions.\n- Part 3: discussion.\n- Part 4: a real-life role-play (3 minutes)."
+        }
+      ]
+    }
+  ],
+  "teacher": {
+    "notes": "**Listening · instruction for the teacher**\nRead the recording twice. Students read the questions before listening. Score 3 points per correct answer (auto-graded against the key answers). The source script is a radio report; it is given as one turn by \"Reporter\".\n\n**Writing · marking**\nTeacher marks the article (130–150 words) with the B1 rubric used in the course; the source gives no separate writing criteria. Check the word count. The key's model answer is stored in `writing.model`.\n\n**Speaking · examiner's script and marking criteria (about 17 minutes)**\n- **Part 1 (3 min):** Tell me about someone you get along really well with. What's the best piece of advice anyone has ever given you? Is there anything you wish you had done differently?\n- **Part 2 (4 min):** show the student a photo of an unclear situation (a person alone at an airport, a party, a crowded street). *(The photo is not in the source text: use a picture of this kind.)* The student describes the photo. Who might these people be? Where could they be going? How do you think they feel? (deductions with *must / might / can't*).\n- **Part 3 (5 min):** topic: social media and fake news or food and healthy habits. Do you believe what you read online? How can people spot fake news? Should junk food be banned in schools? If you could change one habit, what would it be?\n- **Part 4 (3 min):** a real-life role-play from the second half of the level. Choose one: At the repair shop (U7), Lost and found (U10) or A problem with the neighbours (U11). Use one twist from your card, without warning the student. *(The role-play cards with their twists are not in the source text: take the situation from the unit's Real life section and add the twist from the examiner's card.)*\n- **Score:** the speaking rubric, with the B1 descriptors. In Part 4, pay special attention to interaction: does the student ask, confirm and solve the problem?\n\n**Scoring of the whole test (100 points):** Vocabulary 15 · Grammar 25 · Reading 15 · Listening 15 · Writing 15 · Speaking 15. Vocabulary, Grammar, Reading and Listening are graded automatically from the key; Writing and Speaking are graded by the teacher with the rubric. Pass mark: 70 points.\n"
+  }
+}

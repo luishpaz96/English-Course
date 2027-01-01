@@ -1,0 +1,671 @@
+{
+  "id": "a2-final",
+  "course": "course1",
+  "level": "A2",
+  "title": "A2 Final Test",
+  "covers": "Units 1–12",
+  "time": "90 minutes + speaking",
+  "instructions": "Read every instruction carefully. Lee todo antes de contestar y revisa al final. ¡Mucho éxito!",
+  "parts": [
+    {
+      "title": "Vocabulary · Vocabulario",
+      "points": 15,
+      "sections": [
+        {
+          "id": "ex-1",
+          "type": "exercise",
+          "number": 1,
+          "title": "Completa con una palabra del recuadro.",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "I can't ___ a new car. It's too expensive.",
+              "answers": [
+                "afford"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "The doctor gave me a ___ for some pills.",
+              "answers": [
+                "prescription"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "Keep the ___ in case you want to return it.",
+              "answers": [
+                "receipt"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "These jeans don't ___ me. They're too small.",
+              "answers": [
+                "fit"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "Can I ___ your pen? I'll give it back.",
+              "answers": [
+                "borrow"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "I hate doing household ___ like ironing.",
+              "answers": [
+                "chores"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "She loves parties and meeting new people. She's very ___.",
+              "answers": [
+                "outgoing"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "I'm so ___. There's nothing to do!",
+              "answers": [
+                "bored"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "We should ___ plastic bottles.",
+              "answers": [
+                "recycle"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "I ___ in a small town near Puebla.",
+              "answers": [
+                "grew up"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto",
+          "bank": [
+            "prescription",
+            "receipt",
+            "fit",
+            "borrow",
+            "chores",
+            "outgoing",
+            "bored",
+            "recycle",
+            "grew up",
+            "afford"
+          ]
+        },
+        {
+          "id": "ex-2",
+          "type": "exercise",
+          "number": 2,
+          "title": "Une el problema con el consejo.",
+          "kind": "match",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "I have a terrible toothache.",
+              "answers": [
+                "You should see a dentist."
+              ],
+              "options": [
+                "You shouldn't drink coffee after 4 p.m.",
+                "You should make a budget.",
+                "You should see a dentist.",
+                "You should watch series in English every day.",
+                "You should go to bed earlier."
+              ],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "I can't sleep at night.",
+              "answers": [
+                "You shouldn't drink coffee after 4 p.m."
+              ],
+              "options": [
+                "You shouldn't drink coffee after 4 p.m.",
+                "You should make a budget.",
+                "You should see a dentist.",
+                "You should watch series in English every day.",
+                "You should go to bed earlier."
+              ],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "I'm always tired at work.",
+              "answers": [
+                "You should go to bed earlier."
+              ],
+              "options": [
+                "You shouldn't drink coffee after 4 p.m.",
+                "You should make a budget.",
+                "You should see a dentist.",
+                "You should watch series in English every day.",
+                "You should go to bed earlier."
+              ],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "I spend too much money.",
+              "answers": [
+                "You should make a budget."
+              ],
+              "options": [
+                "You shouldn't drink coffee after 4 p.m.",
+                "You should make a budget.",
+                "You should see a dentist.",
+                "You should watch series in English every day.",
+                "You should go to bed earlier."
+              ],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "My English isn't improving.",
+              "answers": [
+                "You should watch series in English every day."
+              ],
+              "options": [
+                "You shouldn't drink coffee after 4 p.m.",
+                "You should make a budget.",
+                "You should see a dentist.",
+                "You should watch series in English every day.",
+                "You should go to bed earlier."
+              ],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Grammar · Gramática",
+      "points": 25,
+      "sections": [
+        {
+          "id": "ex-3",
+          "type": "exercise",
+          "number": 1,
+          "title": "Elige la opción correcta.",
+          "kind": "choice",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "I've ___ finished my homework.",
+              "answers": [
+                "just"
+              ],
+              "options": [
+                "just",
+                "yet"
+              ],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "Have you called her ___?",
+              "answers": [
+                "yet"
+              ],
+              "options": [
+                "already",
+                "yet"
+              ],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "We've lived here ___ 2019.",
+              "answers": [
+                "since"
+              ],
+              "options": [
+                "for",
+                "since"
+              ],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "She's worked in this company ___ ten years.",
+              "answers": [
+                "for"
+              ],
+              "options": [
+                "for",
+                "since"
+              ],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "You ___ smoke here. It's forbidden.",
+              "answers": [
+                "mustn't"
+              ],
+              "options": [
+                "mustn't",
+                "don't have to"
+              ],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "You ___ bring food. There's a lot!",
+              "answers": [
+                "don't have to"
+              ],
+              "options": [
+                "mustn't",
+                "don't have to"
+              ],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "There are too ___ people here.",
+              "answers": [
+                "many"
+              ],
+              "options": [
+                "much",
+                "many"
+              ],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "This box isn't ___.",
+              "answers": [
+                "big enough"
+              ],
+              "options": [
+                "enough big",
+                "big enough"
+              ],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "She's the woman ___ lives next door.",
+              "answers": [
+                "who"
+              ],
+              "options": [
+                "who",
+                "which"
+              ],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "I ___ have long hair when I was a kid.",
+              "answers": [
+                "used to"
+              ],
+              "options": [
+                "used to",
+                "use to"
+              ],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-4",
+          "type": "exercise",
+          "number": 2,
+          "title": "Completa con to + verbo o verbo + -ing.",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "I enjoy ___ (read) before bed.",
+              "answers": [
+                "reading"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "We decided ___ (buy) a new sofa.",
+              "answers": [
+                "to buy"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "She's good at ___ (draw).",
+              "answers": [
+                "drawing"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "I want ___ (learn) to dance salsa.",
+              "answers": [
+                "to learn"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "He stopped ___ (smoke) last year.",
+              "answers": [
+                "smoking"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-5",
+          "type": "exercise",
+          "number": 3,
+          "title": "Completa con el condicional cero o primero.",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "If it ___ (rain) tomorrow, we ___ (stay) at home.",
+              "answers": [
+                "rains | 'll stay"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "If you heat ice, it ___ (melt).",
+              "answers": [
+                "melts"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "I ___ (call) you when I ___ (arrive).",
+              "answers": [
+                "'ll call | arrive"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "If you ___ (not / study), you ___ (not / pass).",
+              "answers": [
+                "don't study | won't pass"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "She ___ (be) angry if you ___ (be) late again.",
+              "answers": [
+                "'ll be | are"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "As soon as I ___ (get) home, I'll text you.",
+              "answers": [
+                "get"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "If I ___ (see) Pedro, I'll give him the message.",
+              "answers": [
+                "see"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "Unless you ___ (hurry), you'll miss the bus.",
+              "answers": [
+                "hurry"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "If you ___ (mix) blue and yellow, you get green.",
+              "answers": [
+                "mix"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "We ___ (go) to the beach if the weather ___ (be) good.",
+              "answers": [
+                "'ll go | is"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Reading · Lectura",
+      "points": 15,
+      "sections": [
+        {
+          "id": "reading-1",
+          "type": "reading",
+          "title": "How Cancún has changed",
+          "body": "My grandparents moved to Cancún in 1975, when it was still a very small town. \"There used to be only a few hotels,\" my grandpa says. \"We didn't use to have big supermarkets, so we bought fish directly from the fishermen.\" My grandma remembers that the beaches were almost empty and that people used to know all their neighbors. Today, Cancún is one of the most famous tourist destinations in the world. There are hundreds of hotels, a big international airport and millions of visitors every year. Life is easier in some ways: there are hospitals, universities and lots of jobs. But my grandparents miss the quiet life. \"The city is more exciting now,\" my grandma says, \"but it isn't as friendly as before.\" Some people worry about the environment, too. If the city keeps growing so fast, there won't be enough water for everyone.",
+          "audio": null,
+          "questions": {
+            "id": "ex-6",
+            "type": "exercise",
+            "number": 1,
+            "title": "Contesta las preguntas.",
+            "kind": "transform",
+            "items": [
+              {
+                "n": 1,
+                "prompt": "When did the grandparents move to Cancún?",
+                "answers": [
+                  "In 1975."
+                ],
+                "options": [],
+                "model": "In 1975."
+              },
+              {
+                "n": 2,
+                "prompt": "Where did they use to buy fish?",
+                "answers": [
+                  "Directly from the fishermen."
+                ],
+                "options": [],
+                "model": "Directly from the fishermen."
+              },
+              {
+                "n": 3,
+                "prompt": "What were the beaches like?",
+                "answers": [
+                  "Almost empty."
+                ],
+                "options": [],
+                "model": "Almost empty."
+              },
+              {
+                "n": 4,
+                "prompt": "Name two good things about Cancún today.",
+                "answers": [
+                  "There are hospitals, universities and lots of jobs."
+                ],
+                "options": [],
+                "model": "There are hospitals, universities and lots of jobs."
+              },
+              {
+                "n": 5,
+                "prompt": "What will happen if the city keeps growing so fast?",
+                "answers": [
+                  "There won't be enough water for everyone."
+                ],
+                "options": [],
+                "model": "There won't be enough water for everyone."
+              }
+            ],
+            "points": 3,
+            "grading": "auto"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Listening · Comprensión auditiva",
+      "points": 15,
+      "script": "Pharmacist: Good afternoon. Can I help you?\nMan: Yes, please. I have a sore throat and a terrible cough. I haven't slept well for three days.\nPharmacist: Do you have a fever?\nMan: A little. It was 38 degrees this morning.\nPharmacist: OK. You should take these pills twice a day, after breakfast and after dinner. And this syrup is for the cough: you have to take one spoon every eight hours.\nMan: Can I drink coffee?\nPharmacist: Yes, but you mustn't drink alcohol with these pills. And you should drink plenty of water and rest.\nMan: Do I have to see a doctor?\nPharmacist: If you still have a fever in two days, yes, you should see a doctor.\nMan: Thank you. How much is it?\nPharmacist: That's 245 pesos.",
+      "audio": null,
+      "sections": [
+        {
+          "id": "ex-7",
+          "type": "exercise",
+          "number": 1,
+          "title": "Escucha y contesta.",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "How long has the man had problems sleeping?",
+              "answers": [
+                "For three days."
+              ],
+              "options": [],
+              "model": "For three days."
+            },
+            {
+              "n": 2,
+              "prompt": "How often does he have to take the pills?",
+              "answers": [
+                "Twice a day, after breakfast and after dinner."
+              ],
+              "options": [],
+              "model": "Twice a day, after breakfast and after dinner."
+            },
+            {
+              "n": 3,
+              "prompt": "What mustn't he drink with the pills?",
+              "answers": [
+                "Alcohol."
+              ],
+              "options": [],
+              "model": "Alcohol."
+            },
+            {
+              "n": 4,
+              "prompt": "When should he see a doctor?",
+              "answers": [
+                "If he still has a fever in two days."
+              ],
+              "options": [],
+              "model": "If he still has a fever in two days."
+            },
+            {
+              "n": 5,
+              "prompt": "How much does he pay?",
+              "answers": [
+                "245 pesos."
+              ],
+              "options": [],
+              "model": "245 pesos."
+            }
+          ],
+          "points": 3,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Writing · Escritura",
+      "points": 15,
+      "sections": [
+        {
+          "id": "writing-1",
+          "type": "writing",
+          "title": "Then and now (80–100 palabras)",
+          "body": "Compara tu vida de hace 10 años con tu vida ahora: dónde vivías, qué hacías y qué te gustaba. Usa used to y al menos dos frases con presente perfecto (I've…, since…, for…).",
+          "model": "Ten years ago my life was very different. I used to live with my parents in Tlaquepaque and I used to take two buses to get to school. I didn't use to like vegetables and I used to spend hours on my phone. Now I live in Zapopan with my boyfriend. I've worked as a nurse for six years and I've studied English every Saturday since 2026. I've also started cooking healthy food. I still love music, but now I prefer jazz to reggaeton!"
+        }
+      ]
+    },
+    {
+      "title": "Speaking · Expresión oral (con tu profesor)",
+      "points": 15,
+      "sections": [
+        {
+          "id": "speaking-1",
+          "type": "speaking",
+          "title": "Expresión oral (con tu profesor)",
+          "body": "El examen oral dura unos 12 minutos:\n\n- Parte 1: tu vida antes y ahora.\n- Parte 2: role-play: pedir y dar consejos.\n- Parte 3: conversación sobre el futuro y el medio ambiente."
+        }
+      ]
+    }
+  ],
+  "teacher": {
+    "notes": "**Listening · instrucción para el profesor**\nLee la conversación dos veces.\n\n**Speaking · guion del examinador y criterios**\n- **Parte 1 (3 min):** What did you use to do when you were a child? How long have you lived in your house? What have you done this week? What haven't you done yet?\n- **Parte 2 (4 min):** tarjeta: You want to get in shape, but you don't have time. Ella explica su problema y tú das consejos; luego tú le cuentas un problema (I'm always stressed at work) y ella te aconseja con should / have to / mustn't.\n- **Parte 3 (4 min):** What will you do if you pass this exam? What will you do if it rains on Saturday? What do you do to help the environment? What should people do?\n\n**Puntaje (speaking):** rúbrica de speaking con descriptores de A2.\n\n**Total del examen:** 100 puntos: Vocabulary 15 · Grammar 25 · Reading 15 · Listening 15 · Writing 15 · Speaking 15. Vocabulary, Grammar, Reading y Listening se califican automáticamente con las respuestas de la clave; Writing y Speaking los califica el profesor con la rúbrica.\n"
+  }
+}

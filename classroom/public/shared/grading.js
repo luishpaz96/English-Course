@@ -29,6 +29,9 @@ const NEGATIVES = {
   "won't": 'will not', "can't": 'can not', "shan't": 'shall not',
 };
 
+// A gap may take the contraction alone: "'ll" is "will".
+const BARE = { ll: ['will'], re: ['are'], ve: ['have'], m: ['am'], d: ['would', 'had'], s: ['is', 'has'] };
+
 /** All the expanded spellings of a normalised string ("I'd" → "i would" and "i had"). */
 export function variants(s) {
   let t = normalize(s).replace(/\bcannot\b/g, 'can not');
@@ -42,7 +45,9 @@ export function variants(s) {
 
   // 'd and 's are ambiguous, so keep every reading.
   const pattern = new RegExp(`\\b(${S_HOSTS})'s\\b|([a-z])'d\\b`, 'g');
-  let results = [''];
+  const bare = /^'(ll|re|ve|m|d|s)(?=\s|$)/.exec(t);
+  if (bare) t = t.slice(bare[0].length);
+  let results = bare ? BARE[bare[1]] : [''];
   let last = 0;
   for (const m of t.matchAll(pattern)) {
     const head = t.slice(last, m.index);
@@ -52,6 +57,116 @@ export function variants(s) {
   }
   const tail = t.slice(last);
   return results.map((r) => r + tail);
+}
+
+// ---------- numbers, prices and times written in different ways ----------
+
+const ONES = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',
+  'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+const ORDINALS = {
+  first: 'one', second: 'two', third: 'three', fifth: 'five', eighth: 'eight', ninth: 'nine', twelfth: 'twelve',
+  ...Object.fromEntries(TENS.slice(2).map((w) => [`${w.slice(0, -1)}ieth`, w])),
+  ...Object.fromEntries([...ONES.filter((w) => !['one', 'two', 'three', 'five', 'eight', 'nine', 'twelve'].includes(w)), 'hundred', 'thousand'].map((w) => [`${w}th`, w])),
+};
+
+const suffix = (n) => (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
+
+/** Number words (0–9999, ordinals too) as digits: "thirty-two" → "32", "fifth" → "5th". */
+export function toDigits(s) {
+  const words = s.replace(/(\d),(?=\d{3}\b)/g, '$1')
+    .replace(/([a-z]+)-(?=([a-z]+))/g, (m, a, b) => ([a, b].every((w) => ONES.includes(w) || TENS.indexOf(w) >= 2 || w in ORDINALS || w === 'hundred') ? `${a} ` : m))
+    .split(' ');
+  const read = (i) => {
+    const word = words[i] ?? '';
+    const ordinal = Object.hasOwn(ORDINALS, word);
+    const base = ordinal ? ORDINALS[word] : word;
+    const ten = TENS.indexOf(base);
+    const value = ten >= 2 ? ten * 10 : base === 'hundred' ? 100 : base === 'thousand' ? 1000 : ONES.indexOf(base);
+    return { value, ordinal };
+  };
+  const out = [];
+  for (let i = 0; i < words.length;) {
+    let total = 0;
+    let part = null; // the group below a thousand being read
+    let ordinal = false;
+    let j = i;
+    for (; j < words.length && !ordinal; j++) {
+      if (words[j] === 'and' && part !== null && part % 100 === 0 && read(j + 1).value > 0 && read(j + 1).value < 100) continue;
+      if (words[j] === 'a' && part === null && !total && [100, 1000].includes(read(j + 1).value)) { part = 1; continue; }
+      const w = read(j);
+      if (w.value < 0) break;
+      if (w.value === 1000) {
+        if (total) break;
+        total = (part ?? 1) * 1000;
+        part = 0;
+      } else if (w.value === 100) {
+        if (part !== null && (part === 0 || part > 99)) break;
+        part = (part ?? 1) * 100;
+      } else if (part === null) part = w.value;
+      else if (part % 100 === 0 && (part || total) && w.value > 0) part += w.value;
+      else if (part % 100 >= 20 && part % 10 === 0 && w.value > 0 && w.value < 10) part += w.value;
+      else break;
+      ordinal = w.ordinal;
+    }
+    if (j === i) { out.push(words[i]); i += 1; continue; }
+    const n = total + (part ?? 0);
+    out.push(ordinal ? `${n}${suffix(n)}` : String(n));
+    i = j;
+  }
+  return out.join(' ');
+}
+
+const CURRENCY = { $: 'usd', dollar: 'usd', dollars: 'usd', bucks: 'usd', '£': 'gbp', pound: 'gbp', pounds: 'gbp', '€': 'eur', euro: 'eur', euros: 'eur' };
+const PRICE = /^([$£€])? ?(\d+)(?:[.,](\d{1,2}))? ?([$£€])?(?: ?(dollars?|bucks|pounds?|euros?))?(?:(?: and)? (\d{1,2})(?: ?(cents?|pence|p))?)?$/;
+
+/** { cents, currency } for "$9.50", "9,50", "9 dollars 50", "nine fifty"…; otherwise null. */
+function price(s) {
+  const t = toDigits(normalize(s));
+  const small = /^(\d{1,2}) ?(cents?|pence)$/.exec(t);
+  if (small) return { cents: Number(small[1]), currency: null };
+  const m = PRICE.exec(t);
+  if (!m) return null;
+  const [, before, whole, decimals, after, word, extra, unit] = m;
+  if (extra && (decimals || (!word && !unit && extra.length < 2))) return null;
+  return {
+    cents: Number(whole) * 100 + Number(extra ?? (decimals ?? '').padEnd(2, '0')),
+    currency: CURRENCY[before || after || word] ?? null,
+  };
+}
+
+/** { at: minutes on a 12-hour clock, half: 'a'|'p'|null, clear } for "7:30", "half past seven"…; otherwise null. */
+function clockTime(s) {
+  let t = normalize(s);
+  const half = /\b([ap])\.? ?m\.?$/.exec(t)?.[1] ?? null;
+  t = toDigits(t.replace(/ ?\b[ap]\.? ?m\.?$/, '')).replace(/\ba quarter\b/, 'quarter');
+  const at = (hour, minute, clear) => (hour >= 0 && hour <= 23 && minute >= 0 && minute < 60
+    ? { at: (hour % 12) * 60 + minute, half, clear } : null);
+  let m = /^(\d{1,2})[:.](\d\d)$/.exec(t);
+  if (m) return at(+m[1], +m[2], t.includes(':'));
+  m = /^(\d{1,2}) o'clock$/.exec(t);
+  if (m) return at(+m[1], 0, true);
+  m = /^(half|quarter|\d{1,2})(?: minutes?)? (past|to) (\d{1,2})$/.exec(t);
+  if (m) {
+    const minutes = m[1] === 'half' ? 30 : m[1] === 'quarter' ? 15 : +m[1];
+    return m[2] === 'past' ? at(+m[3], minutes, true) : at((+m[3] + 11) % 12, 60 - minutes, true);
+  }
+  m = /^(\d{1,2})(?: (?:oh |0 )?(\d{1,2}))?$/.exec(t);
+  return m ? at(+m[1], +(m[2] ?? 0), false) : null;
+}
+
+/** The same number, price or time written another way. */
+function sameValue(given, key) {
+  const k = price(key);
+  if (k?.currency) {
+    const g = price(given);
+    if (g && g.cents === k.cents && (!g.currency || g.currency === k.currency)) return true;
+  }
+  const a = clockTime(given);
+  const b = clockTime(key);
+  if (a && b && (a.clear || b.clear) && a.at === b.at && (!a.half || !b.half || a.half === b.half)) return true;
+  const right = variants(key).map(toDigits);
+  return variants(given).map(toDigits).some((x) => right.includes(x));
 }
 
 /** Damerau–Levenshtein distance (with adjacent transpositions). */
@@ -102,12 +217,18 @@ export function optionalForms(s) {
 
 const keyVariants = (expected) => optionalForms(expected).flatMap(variants);
 
-/** Compare what was typed with one accepted answer. */
-export function compareAnswer(given, expected) {
+/**
+ * Compare what was typed with one accepted answer. Copying the prompt is not an answer:
+ * in "3 → ___" (write it in words) typing "3" does not count as "three".
+ */
+export function compareAnswer(given, expected, prompt = '') {
   const g = variants(given);
   const e = keyVariants(expected);
   if (!normalize(given)) return 'wrong';
   if (g.some((x) => e.includes(x))) return 'correct';
+  const typed = normalize(given);
+  const copied = ` ${normalize(prompt).replace(/[,;!?()]|\.(?!\d)/g, ' ').replace(/\s+/g, ' ')} `.includes(` ${typed} `);
+  if (!copied && optionalForms(expected).some((form) => sameValue(given, form))) return 'correct';
   for (const x of g) {
     for (const y of e) {
       // Digits are never "typos": 1990 is not nearly 1991.
@@ -181,7 +302,7 @@ export function gradeItem(item, value, { kind = 'gap', grading = 'auto' } = {}) 
     let top = 0;
     for (const key of keys) {
       const k = keyVariants(key);
-      if (g.some((x) => k.includes(x))) return { status: 'correct' };
+      if (compareAnswer(given, key, item.prompt) === 'correct') return { status: 'correct' };
       for (const x of g) for (const y of k) top = Math.max(top, similarity(x, y));
     }
     return { status: top >= 0.8 ? 'close' : 'pending' };
@@ -206,7 +327,7 @@ export function gradeItem(item, value, { kind = 'gap', grading = 'auto' } = {}) 
   if (count === 1) {
     const given = Array.isArray(value) ? value.join(' ') : value;
     const keys = answers.flatMap((a) => (kind === 'order' ? [a] : alternatives(a)));
-    const status = best(keys.map((k) => compareAnswer(given, k)));
+    const status = best(keys.map((k) => compareAnswer(given, k, item.prompt)));
     return status === 'wrong' && extraWords(given, keys, 0) ? { status: 'close', note: NOTE } : { status };
   }
 
@@ -215,7 +336,7 @@ export function gradeItem(item, value, { kind = 'gap', grading = 'auto' } = {}) 
   const gaps = Array.from({ length: count }, (_, i) => {
     const keys = answers.flatMap((a) => alternatives(String(a).split('|')[i] ?? ''));
     if (!keys.length) return 'pending';
-    const status = best(keys.map((k) => compareAnswer(values[i] ?? '', k)));
+    const status = best(keys.map((k) => compareAnswer(values[i] ?? '', k, item.prompt)));
     if (status !== 'wrong' || !extraWords(values[i] ?? '', keys, i)) return status;
     repeated = true;
     return 'close';
@@ -247,10 +368,7 @@ export function tally(records) {
 
 // ---------- pronunciation (SPEC §9) ----------
 
-const ONES = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',
-  'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
-const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
-const ORDINALS = { 1: 'first', 2: 'second', 3: 'third', 5: 'fifth', 8: 'eighth', 9: 'ninth', 12: 'twelfth' };
+const ORDINAL_WORDS = { 1: 'first', 2: 'second', 3: 'third', 5: 'fifth', 8: 'eighth', 9: 'ninth', 12: 'twelfth' };
 
 export function numberWords(n) {
   if (n < 20) return ONES[n];
@@ -262,7 +380,7 @@ export function numberWords(n) {
 }
 
 const ordinal = (n) => {
-  if (ORDINALS[n]) return ORDINALS[n];
+  if (ORDINAL_WORDS[n]) return ORDINAL_WORDS[n];
   if (n > 20 && n % 10) return `${TENS[Math.floor(n / 10)]} ${ordinal(n % 10)}`;
   const word = numberWords(n);
   return word.endsWith('y') ? `${word.slice(0, -1)}ieth` : `${word}th`;

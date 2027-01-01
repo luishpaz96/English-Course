@@ -1,0 +1,660 @@
+{
+  "id": "b2-final",
+  "course": "course1",
+  "level": "B2",
+  "title": "B2 Final Test",
+  "covers": "Units 1–12",
+  "time": "120 minutes + speaking",
+  "instructions": "Read all the instructions carefully. In the transformations, do not change the word in brackets. In the writing task, choose ONE option, plan before you write and count your words. Good luck — you've earned it!",
+  "parts": [
+    {
+      "title": "Vocabulary",
+      "points": 15,
+      "sections": [
+        {
+          "id": "ex-1",
+          "type": "exercise",
+          "number": 1,
+          "title": "Complete with a word or phrase from the box. (1 point each)",
+          "kind": "gap",
+          "bank": [
+            "carry out",
+            "come up with",
+            "called off",
+            "ran out of",
+            "cost an arm and a leg",
+            "under the weather",
+            "once in a blue moon",
+            "biased",
+            "fact-check",
+            "breakthrough",
+            "side effects",
+            "carbon footprint",
+            "endangered",
+            "get the hang of",
+            "on the tip of my tongue"
+          ],
+          "items": [
+            {
+              "n": 1,
+              "prompt": "The scientists will ___ more research next year.",
+              "answers": [
+                "carry out"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "We need to ___ a better idea for the campaign.",
+              "answers": [
+                "come up with"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "The concert was ___ because of the storm.",
+              "answers": [
+                "called off"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "We ___ gas in the middle of the desert!",
+              "answers": [
+                "ran out of"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "That designer bag must have ___.",
+              "answers": [
+                "cost an arm and a leg"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "I'm feeling a bit ___ today. I think I have a cold.",
+              "answers": [
+                "under the weather"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "We only go to the theater ___.",
+              "answers": [
+                "once in a blue moon"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "That newspaper is very ___: it only shows one side.",
+              "answers": [
+                "biased"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "Always ___ a story before you share it.",
+              "answers": [
+                "fact-check"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "The new vaccine was a huge ___ in medicine.",
+              "answers": [
+                "breakthrough"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 11,
+              "prompt": "This medicine has very few ___.",
+              "answers": [
+                "side effects"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 12,
+              "prompt": "Flying less is a good way to reduce your ___.",
+              "answers": [
+                "carbon footprint"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 13,
+              "prompt": "The axolotl is an ___ species.",
+              "answers": [
+                "endangered"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 14,
+              "prompt": "Driving a manual car is hard, but you'll ___ it.",
+              "answers": [
+                "get the hang of"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 15,
+              "prompt": "What's that actor's name? It's ___!",
+              "answers": [
+                "on the tip of my tongue"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Grammar",
+      "points": 25,
+      "sections": [
+        {
+          "id": "ex-2",
+          "type": "exercise",
+          "number": 1,
+          "title": "Complete the second sentence so it means the same as the first. Use the word in brackets. (1 point each)",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "\"I didn't take the money,\" he said. (denied) He ___",
+              "answers": [
+                "denied taking the money."
+              ],
+              "options": [],
+              "model": "denied taking the money."
+            },
+            {
+              "n": 2,
+              "prompt": "\"You should see a doctor,\" she told me. (advised) She ___",
+              "answers": [
+                "advised me to see a doctor."
+              ],
+              "options": [],
+              "model": "advised me to see a doctor."
+            },
+            {
+              "n": 3,
+              "prompt": "\"Why don't we go out for dinner?\" she said. (suggested) She ___",
+              "answers": [
+                "suggested going out for dinner."
+              ],
+              "options": [],
+              "model": "suggested going out for dinner."
+            },
+            {
+              "n": 4,
+              "prompt": "She was very tired, but she finished the report. (despite) She finished the report ___",
+              "answers": [
+                "despite being very tired."
+              ],
+              "options": [],
+              "model": "despite being very tired."
+            },
+            {
+              "n": 5,
+              "prompt": "Although it rained, we had a great time. (spite) In ___",
+              "answers": [
+                "spite of the rain, we had a great time."
+              ],
+              "options": [],
+              "model": "spite of the rain, we had a great time."
+            },
+            {
+              "n": 6,
+              "prompt": "If you practice more, it gets easier. (the) The more ___",
+              "answers": [
+                "you practice, the easier it gets."
+              ],
+              "options": [],
+              "model": "you practice, the easier it gets."
+            },
+            {
+              "n": 7,
+              "prompt": "The woman who is sitting by the window is my boss. (sitting) The woman ___",
+              "answers": [
+                "sitting by the window is my boss."
+              ],
+              "options": [],
+              "model": "sitting by the window is my boss."
+            },
+            {
+              "n": 8,
+              "prompt": "I have two brothers. Both of them live in Canada. (whom) I have two brothers, ___",
+              "answers": [
+                "both of whom live in Canada."
+              ],
+              "options": [],
+              "model": "both of whom live in Canada."
+            },
+            {
+              "n": 9,
+              "prompt": "I don't smoke anymore. (stopped) I ___",
+              "answers": [
+                "stopped smoking."
+              ],
+              "options": [],
+              "model": "stopped smoking."
+            },
+            {
+              "n": 10,
+              "prompt": "I really like your cooking! (do) I ___",
+              "answers": [
+                "do like your cooking!"
+              ],
+              "options": [],
+              "model": "do like your cooking!"
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-3",
+          "type": "exercise",
+          "number": 2,
+          "title": "Choose the correct option. (1 point each)",
+          "kind": "choice",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "She apologized ___ late.",
+              "answers": [
+                "for being"
+              ],
+              "options": [
+                "for being",
+                "to be"
+              ],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "He insisted ___ for dinner.",
+              "answers": [
+                "on paying"
+              ],
+              "options": [
+                "on paying",
+                "to pay"
+              ],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "My boss warned me ___ late again.",
+              "answers": [
+                "not to be"
+              ],
+              "options": [
+                "not to be",
+                "to not being"
+              ],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "Marie Curie, ___ research changed science, won two Nobel Prizes.",
+              "answers": [
+                "whose"
+              ],
+              "options": [
+                "whose",
+                "who's"
+              ],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "He passed the exam, ___ surprised everyone.",
+              "answers": [
+                "which"
+              ],
+              "options": [
+                "that",
+                "which"
+              ],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "The money ___ from the bank was never found.",
+              "answers": [
+                "stolen"
+              ],
+              "options": [
+                "stolen",
+                "stealing"
+              ],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "Remember ___ the door when you leave.",
+              "answers": [
+                "to lock"
+              ],
+              "options": [
+                "to lock",
+                "locking"
+              ],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "I'll never forget ___ you for the first time.",
+              "answers": [
+                "meeting"
+              ],
+              "options": [
+                "to meet",
+                "meeting"
+              ],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "We stopped ___ gas on the way to Tequila.",
+              "answers": [
+                "to buy"
+              ],
+              "options": [
+                "to buy",
+                "buying"
+              ],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "___ the traffic, we arrived on time.",
+              "answers": [
+                "Despite"
+              ],
+              "options": [
+                "Despite",
+                "Although"
+              ],
+              "model": ""
+            },
+            {
+              "n": 11,
+              "prompt": "I left early ___ I wouldn't miss the train.",
+              "answers": [
+                "so that"
+              ],
+              "options": [
+                "so that",
+                "in order to"
+              ],
+              "model": ""
+            },
+            {
+              "n": 12,
+              "prompt": "The flight was canceled ___ the storm.",
+              "answers": [
+                "due to"
+              ],
+              "options": [
+                "due to",
+                "because"
+              ],
+              "model": ""
+            },
+            {
+              "n": 13,
+              "prompt": "Rent here is ___ expensive as in Puebla.",
+              "answers": [
+                "twice as"
+              ],
+              "options": [
+                "twice as",
+                "two times more"
+              ],
+              "model": ""
+            },
+            {
+              "n": 14,
+              "prompt": "What I love about Oaxaca ___ the food.",
+              "answers": [
+                "is"
+              ],
+              "options": [
+                "is",
+                "are"
+              ],
+              "model": ""
+            },
+            {
+              "n": 15,
+              "prompt": "I would be grateful if you ___ send me more information.",
+              "answers": [
+                "could"
+              ],
+              "options": [
+                "could",
+                "can"
+              ],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Reading",
+      "points": 15,
+      "sections": [
+        {
+          "id": "reading-1",
+          "type": "reading",
+          "title": "Does your language shape the way you think?",
+          "body": "Do Spanish speakers and English speakers see the world differently? For decades, scientists have argued about whether the language we speak affects the way we think. Today, a number of studies suggest that it does — at least a little.\n\nTake the example of the Kuuk Thaayorre, an Aboriginal community in northern Australia. In their language, there are no words for \"left\" and \"right\". Instead, people use cardinal directions: they might say \"there's an ant on your south-west leg\". As a result, even young children seem to know which direction they are facing at all times, an ability that most English speakers simply don't have.\n\nColors are another example. Russian has two different basic words for light blue and dark blue. In one well-known experiment, Russian speakers were slightly faster than English speakers at telling apart shades that crossed that boundary.\n\nOne of the most interesting studies for Spanish speakers looked at accidents. In English, people usually say \"He broke the vase\", even when it was an accident. In Spanish, it's more natural to say \"Se rompió el jarrón\" — as if the vase broke by itself. Researchers showed videos of accidents to English and Spanish speakers and later asked them who had caused each one. English speakers remembered the people responsible for the accidents better than Spanish speakers did.\n\nDoes this mean that language traps us in one way of thinking? Not at all. Most researchers insist that the effects are small and that people can easily notice things their language doesn't emphasize. However, the studies do suggest that learning a new language gives you more than new words. It offers you another way of paying attention to the world — which, if you've studied English all the way to B2, you have probably already noticed.",
+          "audio": null,
+          "questions": {
+            "id": "ex-4",
+            "type": "exercise",
+            "number": 1,
+            "title": "Choose the correct answer: a, b or c. (3 points each)",
+            "kind": "choice",
+            "items": [
+              {
+                "n": 1,
+                "prompt": "What is unusual about the Kuuk Thaayorre language?",
+                "answers": [
+                  "it has no words for left and right"
+                ],
+                "options": [
+                  "it has no words for colors",
+                  "it has no words for left and right",
+                  "it has no past tense"
+                ],
+                "model": ""
+              },
+              {
+                "n": 2,
+                "prompt": "What ability do Kuuk Thaayorre children seem to have?",
+                "answers": [
+                  "they always know which direction they're facing"
+                ],
+                "options": [
+                  "they always know which direction they're facing",
+                  "they can see more colors",
+                  "they remember accidents better"
+                ],
+                "model": ""
+              },
+              {
+                "n": 3,
+                "prompt": "What did the experiment with Russian speakers show?",
+                "answers": [
+                  "they were slightly faster at distinguishing certain shades of blue"
+                ],
+                "options": [
+                  "they can't see blue",
+                  "they were slightly faster at distinguishing certain shades of blue",
+                  "they prefer dark colors"
+                ],
+                "model": ""
+              },
+              {
+                "n": 4,
+                "prompt": "In the accident study, what did English speakers remember better?",
+                "answers": [
+                  "the people who caused the accidents"
+                ],
+                "options": [
+                  "the objects that broke",
+                  "the people who caused the accidents",
+                  "the place where it happened"
+                ],
+                "model": ""
+              },
+              {
+                "n": 5,
+                "prompt": "What is the main conclusion of the text?",
+                "answers": [
+                  "the effects are small, but a new language offers another way of paying attention to the world"
+                ],
+                "options": [
+                  "language completely controls how we think",
+                  "the effects are small, but a new language offers another way of paying attention to the world",
+                  "bilingual people think faster"
+                ],
+                "model": ""
+              }
+            ],
+            "points": 3,
+            "grading": "auto"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Listening",
+      "points": 15,
+      "script": "Presenter: Welcome back. With me today is Dr. Laura Méndez, a biologist who works in Xochimilco, in Mexico City. Dr. Méndez, the axolotl has become a celebrity, hasn't it?\nDr. Méndez: It certainly has! It's on the fifty-peso bill, there are axolotl toys everywhere, and people love its little smile. But ironically, in the wild it's critically endangered.\nPresenter: Why is that?\nDr. Méndez: There are several reasons. The canals of Xochimilco, which are the axolotl's only natural home, have been affected by pollution and by the growth of the city. On top of that, fish such as tilapia and carp were introduced decades ago. They eat axolotl eggs and compete with them for food.\nPresenter: What makes the axolotl so special for science?\nDr. Méndez: It can regenerate parts of its body — not just its legs and tail, but even parts of its heart and brain. Scientists all over the world study it, hoping to understand how regeneration works.\nPresenter: Is there any hope for the wild population?\nDr. Méndez: Yes. We're working with local farmers to create refuges in the traditional chinampas, where the water is cleaned naturally and invasive fish can't get in. It's slow work, but it's starting to show results.\nPresenter: What can our listeners do?\nDr. Méndez: Visit Xochimilco with responsible eco-tourism projects, buy products from local chinampa farmers, and please — don't buy wild axolotls as pets.",
+      "audio": null,
+      "sections": [
+        {
+          "id": "ex-5",
+          "type": "exercise",
+          "number": 1,
+          "title": "Listen and answer. (3 points each)",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Where is the axolotl's only natural home?",
+              "answers": [
+                "The canals of Xochimilco, in Mexico City."
+              ],
+              "options": [],
+              "model": "The canals of Xochimilco, in Mexico City."
+            },
+            {
+              "n": 2,
+              "prompt": "Give two reasons why it's endangered.",
+              "answers": [
+                "Pollution, the growth of the city and introduced fish (tilapia and carp)."
+              ],
+              "options": [],
+              "model": "Pollution, the growth of the city and introduced fish (tilapia and carp)."
+            },
+            {
+              "n": 3,
+              "prompt": "How do tilapia and carp affect axolotls?",
+              "answers": [
+                "They eat their eggs and compete with them for food."
+              ],
+              "options": [],
+              "model": "They eat their eggs and compete with them for food."
+            },
+            {
+              "n": 4,
+              "prompt": "Why are scientists interested in axolotls?",
+              "answers": [
+                "Because they can regenerate parts of their body (legs, tail, even parts of the heart and brain).",
+                "Because they can regenerate parts of their body."
+              ],
+              "options": [],
+              "model": "Because they can regenerate parts of their body (legs, tail, even parts of the heart and brain)."
+            },
+            {
+              "n": 5,
+              "prompt": "Give two things listeners can do to help.",
+              "answers": [
+                "Visit with responsible eco-tourism projects, buy from chinampa farmers, don't buy wild axolotls as pets."
+              ],
+              "options": [],
+              "model": "Visit with responsible eco-tourism projects, buy from chinampa farmers, don't buy wild axolotls as pets."
+            }
+          ],
+          "points": 3,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Writing",
+      "points": 15,
+      "sections": [
+        {
+          "id": "writing-1",
+          "type": "writing",
+          "title": "Choose ONE option (220–250 words)",
+          "body": "Choose ONE option (220–250 words)\n\n(a) A formal email. You have seen this advertisement: \"Volunteers needed for an axolotl conservation project in Xochimilco. Weekends, 3 months. Some English required to work with international scientists.\" Write an email applying for the position: explain who you are, why you are interested and what you could contribute.\n\n(b) An article. Write an article for an international magazine with the title \"How learning a language changes you\".",
+          "model": "(a) Dear Project Coordinator, I am writing to apply for the volunteer position in the axolotl conservation project which I saw advertised on your website. I am a 29-year-old nurse from Guadalajara, and I have been interested in environmental issues for many years. I first learned about the situation of the axolotl in a radio interview, and I was shocked to discover that an animal which appears on our fifty-peso bill is critically endangered in the wild. I believe I could make a useful contribution to your project. Firstly, as a nurse, I am used to working carefully, following protocols and dealing with stressful situations calmly. Secondly, I have reached an upper-intermediate level of English after two years of intensive study, so I would be able to communicate with the international scientists and help to translate for local volunteers if necessary. Finally, I am available every weekend for the next three months, and I am happy to do any kind of task, from cleaning canals to collecting data. Although I have no formal training in biology, I learn quickly and I am genuinely passionate about protecting Mexico's biodiversity. I would be grateful for the opportunity to learn from your team. I have attached my résumé and I would be happy to provide references. I look forward to hearing from you. Yours sincerely, Valeria López"
+        }
+      ]
+    },
+    {
+      "title": "Speaking (with your teacher)",
+      "points": 15,
+      "sections": [
+        {
+          "id": "speaking-1",
+          "type": "speaking",
+          "title": "Speaking (with your teacher)",
+          "body": "The speaking test takes about 18 minutes:\n\n- Part 1: interview.\n- Part 2: a 2-minute mini presentation on a topic.\n- Part 3: discussion.\n- Part 4: a real-life role-play (3 minutes)."
+        }
+      ]
+    }
+  ],
+  "teacher": {
+    "notes": "**Listening · instruction for the teacher**\nRead the interview twice, at natural speed. Students read the questions before listening. Score 3 points per correct answer (auto-graded against the key answers). The script is stored with the presenter's and Dr. Méndez's turns as printed. Question 4 also accepts the short answer \"Because they can regenerate parts of their body.\" (the key's parenthesis is an example).\n\n**Writing · marking**\nThe student chooses ONE option: (a) a formal email (220–250 words) or (b) an article with the title \"How learning a language changes you\". Teacher marks the chosen option with the B2 rubric used in the course; the source gives no separate writing criteria. Plan before writing and count the words. The key's model answer is option (a) only and is stored in `writing.model`; the key gives no model for option (b).\n\n**Speaking · examiner's script and marking criteria (about 18 minutes)**\n- **Part 1 (3 min):** What do you remember about your first English class? What advice would you give someone who's starting to learn a language? Do you think you'll keep studying English? Why?\n- **Part 2 (4 min):** the student chooses a topic, prepares for 1 minute and talks for 2 minutes without interruption: (a) a scientific discovery or invention that changed the world (b) how to spot fake news (c) the most important environmental problem in Mexico. Then the examiner asks 2 follow-up questions.\n- **Part 3 (5 min):** Should social media companies be responsible for misinformation? Is technology making us better or worse at remembering things? Who should do more for the environment: governments or individuals? What do you love most about English, and what do you still find difficult?\n- **Part 4 (3 min):** a real-life role-play from any unit of B2. Choose one: A misleading offer (U7), Speaking up at a residents' meeting (U10) or A formal enquiry by phone (U12). Use one twist from your card, without warning the student. *(The role-play cards with their twists are not in the source text: the key's \"Tarjetas de conversación\" section is empty in the source. Take the situation from the unit's Real life section and add the twist from the examiner's card.)*\n- **Score:** the speaking rubric, with the B2 descriptors. In Part 4, also assess register: is the student polite, clear and firm when they need to be?\n\n**Scoring of the whole test (100 points):** Vocabulary 15 · Grammar 25 · Reading 15 · Listening 15 · Writing 15 · Speaking 15. Vocabulary, Grammar, Reading and Listening are graded automatically from the key; Writing and Speaking are graded by the teacher with the rubric. Pass mark: 70 points.\n"
+  }
+}

@@ -1,0 +1,659 @@
+{
+  "id": "b1-progress",
+  "course": "course1",
+  "level": "B1",
+  "title": "B1 Progress Test",
+  "covers": "Units 1–6",
+  "time": "90 minutes + speaking",
+  "instructions": "Read all the instructions carefully. Write clearly. In the writing task, count your words.",
+  "parts": [
+    {
+      "title": "Vocabulary",
+      "points": 15,
+      "sections": [
+        {
+          "id": "ex-1",
+          "type": "exercise",
+          "number": 1,
+          "title": "Complete with make or do in the correct form. (1 point each)",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "I need to ___ a decision about the job.",
+              "answers": [
+                "make"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "Can you ___ me a favor?",
+              "answers": [
+                "do"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "She ___ a lot of mistakes when she's nervous.",
+              "answers": [
+                "makes"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "I ___ exercise three times a week.",
+              "answers": [
+                "do"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "We haven't ___ any plans for the weekend.",
+              "answers": [
+                "made"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-2",
+          "type": "exercise",
+          "number": 2,
+          "title": "Complete with a word from the box. (1 point each)",
+          "kind": "gap",
+          "bank": [
+            "deadline",
+            "hit it off",
+            "fine",
+            "commute",
+            "delayed",
+            "broke down",
+            "promoted",
+            "stole",
+            "although",
+            "witness"
+          ],
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Someone ___ my wallet on the subway.",
+              "answers": [
+                "stole"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "Our car ___ on the highway and we had to call a mechanic.",
+              "answers": [
+                "broke down"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "We met at a party and we ___ immediately.",
+              "answers": [
+                "hit it off"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "My ___ to work takes an hour every day.",
+              "answers": [
+                "commute"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "I got a ___ for parking in the wrong place.",
+              "answers": [
+                "fine"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "She worked hard and she was ___ to manager.",
+              "answers": [
+                "promoted"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "The ___ for the project is next Friday.",
+              "answers": [
+                "deadline"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "___ it was raining, we went to the beach.",
+              "answers": [
+                "Although"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "The police asked the ___ to describe the thief.",
+              "answers": [
+                "witness"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "The flight was ___ because of the storm.",
+              "answers": [
+                "delayed"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Grammar",
+      "points": 25,
+      "sections": [
+        {
+          "id": "ex-3",
+          "type": "exercise",
+          "number": 1,
+          "title": "Choose the correct option. (1 point each)",
+          "kind": "choice",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "Who ___ last night?",
+              "answers": [
+                "called you"
+              ],
+              "options": [
+                "called you",
+                "did call you"
+              ],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "I ___ her since we were kids.",
+              "answers": [
+                "have known"
+              ],
+              "options": [
+                "have known",
+                "know"
+              ],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "She's tired because she ___ all day.",
+              "answers": [
+                "has been working"
+              ],
+              "options": [
+                "has worked",
+                "has been working"
+              ],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "I ___ three books this month.",
+              "answers": [
+                "have read"
+              ],
+              "options": [
+                "have read",
+                "have been reading"
+              ],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "When we arrived, the movie ___.",
+              "answers": [
+                "had already started"
+              ],
+              "options": [
+                "already started",
+                "had already started"
+              ],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "The train ___ at 7:15 tomorrow. It's on the schedule.",
+              "answers": [
+                "leaves"
+              ],
+              "options": [
+                "leaves",
+                "will be leaving"
+              ],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "This time next week, I ___ on a beach.",
+              "answers": [
+                "will be lying"
+              ],
+              "options": [
+                "will lie",
+                "will be lying"
+              ],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "If I ___ more money, I would travel more.",
+              "answers": [
+                "had"
+              ],
+              "options": [
+                "had",
+                "would have"
+              ],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "If I ___ you, I'd accept the offer.",
+              "answers": [
+                "were"
+              ],
+              "options": [
+                "were",
+                "am"
+              ],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "When I was a teenager, I ___ to go out at night.",
+              "answers": [
+                "wasn't allowed"
+              ],
+              "options": [
+                "wasn't allowed",
+                "didn't allow"
+              ],
+              "model": ""
+            },
+            {
+              "n": 11,
+              "prompt": "You ___ pay. It's free.",
+              "answers": [
+                "don't have to"
+              ],
+              "options": [
+                "mustn't",
+                "don't have to"
+              ],
+              "model": ""
+            },
+            {
+              "n": 12,
+              "prompt": "We ___ wear a uniform at my old school.",
+              "answers": [
+                "had to"
+              ],
+              "options": [
+                "had to",
+                "must"
+              ],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        },
+        {
+          "id": "ex-4",
+          "type": "exercise",
+          "number": 2,
+          "title": "Complete with the correct form of the verb. (1 point each)",
+          "kind": "gap",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "How long ___ you ___ (wait)?",
+              "answers": [
+                "have | been waiting"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 2,
+              "prompt": "By the time we got to the station, the train ___ (leave).",
+              "answers": [
+                "had left"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 3,
+              "prompt": "What ___ you ___ (do) if you won the lottery?",
+              "answers": [
+                "would | do"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 4,
+              "prompt": "While I ___ (cook), the lights went out.",
+              "answers": [
+                "was cooking"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 5,
+              "prompt": "I think it ___ (rain) tomorrow.",
+              "answers": [
+                "will rain"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 6,
+              "prompt": "She ___ (never / fly) before her trip to Spain.",
+              "answers": [
+                "had never flown"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 7,
+              "prompt": "If he ___ (not / be) so lazy, he would get better grades.",
+              "answers": [
+                "weren't",
+                "wasn't"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 8,
+              "prompt": "I ___ (meet) my boss at 10 tomorrow. It's in my calendar.",
+              "answers": [
+                "'m meeting",
+                "am meeting"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 9,
+              "prompt": "Laura ___ (study) English for two years. She started in 2025.",
+              "answers": [
+                "has been studying"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 10,
+              "prompt": "Look at that car! It ___ (crash)!",
+              "answers": [
+                "'s going to crash",
+                "is going to crash"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 11,
+              "prompt": "We ___ (not / need) to bring anything. The hotel had everything.",
+              "answers": [
+                "didn't need"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 12,
+              "prompt": "___ you ___ (ever / be) to Canada?",
+              "answers": [
+                "Have | ever been"
+              ],
+              "options": [],
+              "model": ""
+            },
+            {
+              "n": 13,
+              "prompt": "If I ___ (find) a wallet, I'd take it to the police.",
+              "answers": [
+                "found"
+              ],
+              "options": [],
+              "model": ""
+            }
+          ],
+          "points": 1,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Reading",
+      "points": 15,
+      "sections": [
+        {
+          "id": "reading-1",
+          "type": "reading",
+          "title": "The best job in the world?",
+          "body": "Every year, thousands of people dream about getting paid to travel. For Mariana Cruz, a 31-year-old travel writer from Querétaro, that dream has been her reality for six years. \"People think I'm always on vacation,\" she laughs. \"But this is a real job, with real deadlines.\"\n\nMariana didn't plan to become a writer. She studied engineering and worked for a car company for four years. \"I had a good salary, but I wasn't happy,\" she explains. In 2019, she decided to take a year off and travel around South America. She started a blog to keep in touch with her family, and within a few months thousands of people were reading it. Then a travel magazine contacted her and offered her a job.\n\nToday she visits about fifteen countries a year. A typical trip lasts ten days, and she has to write three articles and take hundreds of photos. \"The hardest part is being away from home,\" she says. \"I've missed weddings, birthdays… I even missed my sister's graduation.\" She has also had some bad experiences: in Peru, someone stole her laptop with two weeks of work on it. Would she change jobs? \"Not right now. But if I had children, I would probably travel less.\"\n\nHer advice for people who want to do the same? \"Start writing now. You don't need to travel far: write about your own city. If your stories are good, people will read them.",
+          "audio": null,
+          "questions": {
+            "id": "ex-5",
+            "type": "exercise",
+            "number": 1,
+            "title": "Choose the correct answer: a, b or c. (3 points each)",
+            "kind": "choice",
+            "items": [
+              {
+                "n": 1,
+                "prompt": "How long has Mariana worked as a travel writer?",
+                "answers": [
+                  "six years"
+                ],
+                "options": [
+                  "four years",
+                  "six years",
+                  "ten years"
+                ],
+                "model": ""
+              },
+              {
+                "n": 2,
+                "prompt": "Why did she leave her job at the car company?",
+                "answers": [
+                  "she wasn't happy"
+                ],
+                "options": [
+                  "she wasn't happy",
+                  "her salary was low",
+                  "she was fired"
+                ],
+                "model": ""
+              },
+              {
+                "n": 3,
+                "prompt": "Why did she start her blog?",
+                "answers": [
+                  "to keep in touch with her family"
+                ],
+                "options": [
+                  "to make money",
+                  "to find a job",
+                  "to keep in touch with her family"
+                ],
+                "model": ""
+              },
+              {
+                "n": 4,
+                "prompt": "What is the hardest part of her job?",
+                "answers": [
+                  "being away from home"
+                ],
+                "options": [
+                  "writing articles",
+                  "being away from home",
+                  "taking photos"
+                ],
+                "model": ""
+              },
+              {
+                "n": 5,
+                "prompt": "What is her advice?",
+                "answers": [
+                  "write about your own city"
+                ],
+                "options": [
+                  "travel as far as possible",
+                  "write about your own city",
+                  "study journalism first"
+                ],
+                "model": ""
+              }
+            ],
+            "points": 3,
+            "grading": "auto"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Listening",
+      "points": 15,
+      "script": "A: Last year I had the strangest day at work. I'm a flight attendant, and that morning we were flying from Mexico City to Cancún. Everything was normal until, about thirty minutes after we had taken off, a passenger started shouting. At first we thought someone was sick. But when I got to his seat, I saw that he was looking at his phone and laughing and crying at the same time. It turned out that he had just found out that he had won the lottery! He had bought the ticket the week before and had completely forgotten about it. He was so happy that he bought drinks for everyone on the plane. When we landed, the captain announced the news and all the passengers applauded. The best part? Before he left the plane, he told me he was going to use the money to open a school in his hometown. I've worked for this airline for nine years, and I've never seen anything like it.",
+      "audio": null,
+      "sections": [
+        {
+          "id": "ex-6",
+          "type": "exercise",
+          "number": 1,
+          "title": "Listen and answer. (3 points each)",
+          "kind": "transform",
+          "items": [
+            {
+              "n": 1,
+              "prompt": "What is the speaker's job?",
+              "answers": [
+                "She's a flight attendant."
+              ],
+              "options": [],
+              "model": "She's a flight attendant."
+            },
+            {
+              "n": 2,
+              "prompt": "Where was the plane going?",
+              "answers": [
+                "From Mexico City to Cancún."
+              ],
+              "options": [],
+              "model": "From Mexico City to Cancún."
+            },
+            {
+              "n": 3,
+              "prompt": "What did the crew think at first?",
+              "answers": [
+                "That someone was sick."
+              ],
+              "options": [],
+              "model": "That someone was sick."
+            },
+            {
+              "n": 4,
+              "prompt": "Why was the passenger shouting?",
+              "answers": [
+                "He had just found out that he had won the lottery."
+              ],
+              "options": [],
+              "model": "He had just found out that he had won the lottery."
+            },
+            {
+              "n": 5,
+              "prompt": "What is he going to do with the money?",
+              "answers": [
+                "Open a school in his hometown."
+              ],
+              "options": [],
+              "model": "Open a school in his hometown."
+            }
+          ],
+          "points": 3,
+          "grading": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Writing",
+      "points": 15,
+      "sections": [
+        {
+          "id": "writing-1",
+          "type": "writing",
+          "title": "A story (100–120 words)",
+          "body": "Write a story that begins with this sentence: \"When I opened the door, I couldn't believe my eyes.\" Use the three past tenses and linking words.",
+          "model": "When I opened the door, I couldn't believe my eyes. My living room was full of balloons and all my friends were standing there in silence. I had completely forgotten that it was my birthday! I had been working so hard that week that I hadn't even checked the date. While everybody was singing, my best friend brought out a huge chocolate cake. Then I realized that my sister had organized everything: she had borrowed my keys the day before, \"to water the plants\". I was so surprised that I started to cry. Although I was exhausted, we danced until three in the morning. It was the best surprise of my life."
+        }
+      ]
+    },
+    {
+      "title": "Speaking (with your teacher)",
+      "points": 15,
+      "sections": [
+        {
+          "id": "speaking-1",
+          "type": "speaking",
+          "title": "Speaking (with your teacher)",
+          "body": "The speaking test takes about 15 minutes:\n\n- Part 1: questions about you, your job and your plans.\n- Part 2: talk for 2 minutes about a topic.\n- Part 3: discuss some dilemmas with your teacher.\n- Part 4: a real-life role-play (3 minutes)."
+        }
+      ]
+    }
+  ],
+  "teacher": {
+    "notes": "**Listening · instruction for the teacher**\nRead the recording twice. Students read the questions before listening. Score 3 points per correct answer (auto-graded against the key answers).\n\n**Writing · marking**\nTeacher marks the story (100–120 words) with the B1 rubric used in the course; the source gives no separate writing criteria. Check the word count. The key's model answer is stored in `writing.model`.\n\n**Speaking · examiner's script and marking criteria (about 15 minutes)**\n- **Part 1 (3 min):** How long have you been studying English? What have you been doing lately? What are your plans for the next few months? What will you be doing this time next year?\n- **Part 2 (3 min):** the student chooses a topic and talks for 2 minutes without interruption: (a) a trip that went wrong (b) your job: what you do and what you'd change (c) the rules in your house when you were a teenager. Then the student asks the examiner 1 or 2 questions.\n- **Part 3 (4 min):** What would you do if you found $10,000 in a taxi? If you could change one thing about your city, what would it be? Should phones be banned in schools?\n- **Part 4 (3 min):** a real-life role-play the student has not practised in this exact form. Choose one: Calling in sick (U2), Booking by phone (U4) or Picking up a rental car (U6). Use one twist from your card, without warning the student. *(The role-play cards with their twists are not in the source text: take them from the unit's Real life section and add the twist from the examiner's card.)*\n- **Score:** the speaking rubric, with the B1 descriptors. In Part 4, pay special attention to interaction: does the student ask, confirm and solve the problem?\n\n**Scoring of the whole test (100 points):** Vocabulary 15 · Grammar 25 · Reading 15 · Listening 15 · Writing 15 · Speaking 15. Vocabulary, Grammar, Reading and Listening are graded automatically from the key; Writing and Speaking are graded by the teacher with the rubric. Pass mark: 70 points.\n"
+  }
+}

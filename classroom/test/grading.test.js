@@ -117,3 +117,29 @@ test('repeating the words around the gap is "close", with a hint', () => {
   assert.equal(check('I ___ Sofía.', ['am'], 'I').status, 'wrong');
   assert.deepEqual(check('A ___ B ___ C', ['one | two'], ['A one', 'two']), { ...hint, gaps: ['close', 'correct'] });
 });
+
+test('numbers, ordinals, prices, times and bare contractions', () => {
+  const same = (key, values, status = 'correct') => values.forEach((v) => assert.equal(grade([].concat(key), v), status, `${v} ↔ ${key}`));
+  same('32', ['thirty-two', 'thirty two']);
+  same('thirty-two', ['32']);
+  same('fifth', ['5th']);
+  same('21st', ['twenty-first']);
+  same('1250', ['one thousand two hundred and fifty', '1,250', 'twelve hundred fifty']);
+  same('105', ['a hundred and five']);
+  same('32', ['thirty-three', '23'], 'wrong');
+  same(['$9.50', 'nine fifty'], ['9.50', '$9.5', '9,50', 'nine dollars and fifty cents', '9 dollars 50', 'nine fifty']);
+  same(['$9.50', 'nine fifty'], ['950', '£9.50', '9.05', 'nine five'], 'wrong');
+  same("'ll", ['will', '’ll']);
+  same("'ll be", ['will be']);
+  same("'re going", ['are going']);
+  same("'s", ['is', 'has']);
+  same("'d", ['would', 'had']);
+  same('7:30', ['seven thirty', 'half past seven', '7.30']);
+  same('quarter to eight', ['7:45', 'a quarter to eight']);
+  same('7:30', ['half past eight', '7:03'], 'wrong');
+  same('7:30 a.m.', ['7:30 p.m.'], 'wrong');
+  const write = (prompt, key, value) => gradeItem({ prompt, answers: [key] }, value).status;
+  assert.equal(write('3 → ___', 'three', '3'), 'wrong', 'copying the figure is not writing the word');
+  assert.equal(write('7:30 → ___', 'half past seven', '7:30'), 'wrong');
+  assert.equal(write('I am 3___.', 'rd', 'rd'), 'correct');
+});
