@@ -104,7 +104,7 @@ export function renderExercise(exercise, opts = {}) {
     const parts = [];
     if (marked?.status) {
       const [symbol, label] = MARKS[marked.status];
-      parts.push(h('span', { class: `mark ${marked.status}` }, `${symbol} ${label}`));
+      parts.push(h('span', { class: `mark ${marked.status}` }, `${symbol} ${label}${marked.note ? ` — ${marked.note[0].toLowerCase()}${marked.note.slice(1)}` : ''}`));
     }
     const shown = (answers || []).join('  ·  ');
     if (shown && marked?.status !== 'correct') {

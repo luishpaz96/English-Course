@@ -1,0 +1,725 @@
+{
+  "id": "b2-09",
+  "course": "course1",
+  "level": "B2",
+  "number": 9,
+  "title": "Remember to… or remember …ing?",
+  "subtitle": "Memory, learning and verbs that change their meaning",
+  "language": "Gerund vs infinitive with a change in meaning (remember, forget, stop, try, regret, go on, mean) · verbs of perception (see someone do / doing)",
+  "vocabulary": "Memory and the brain · learning and studying · memory idioms",
+  "realLife": "\"I tried signing up online\" · Signing up for a course",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Choose between the gerund and the infinitive when the meaning changes.",
+    "Use verbs of perception with the base form or with -ing.",
+    "Talk about memory, the brain and learning.",
+    "Share techniques for learning better (and apply them to your English!)."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Memory",
+      "items": [
+        {
+          "term": "memorize / learn by heart",
+          "gloss": "learn something so you can repeat it exactly",
+          "example": ""
+        },
+        {
+          "term": "remind someone (of / to)",
+          "gloss": "make someone remember something",
+          "example": ""
+        },
+        {
+          "term": "forgetful / absent-minded",
+          "gloss": "often forgets things / often thinking about something else",
+          "example": ""
+        },
+        {
+          "term": "have a memory like a sieve",
+          "gloss": "forget things very easily",
+          "example": ""
+        },
+        {
+          "term": "it's on the tip of my tongue",
+          "gloss": "I almost remember it, but not quite",
+          "example": ""
+        },
+        {
+          "term": "ring a bell",
+          "gloss": "sound familiar",
+          "example": ""
+        },
+        {
+          "term": "jog someone's memory",
+          "gloss": "help someone remember",
+          "example": ""
+        },
+        {
+          "term": "a vivid memory",
+          "gloss": "a very clear memory",
+          "example": ""
+        },
+        {
+          "term": "my earliest memory",
+          "gloss": "the first thing I can remember",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Learning",
+      "items": [
+        {
+          "term": "concentrate / focus (on)",
+          "gloss": "give all your attention to something",
+          "example": ""
+        },
+        {
+          "term": "get distracted",
+          "gloss": "stop paying attention because of something else",
+          "example": ""
+        },
+        {
+          "term": "multitask",
+          "gloss": "do several things at the same time",
+          "example": ""
+        },
+        {
+          "term": "take notes",
+          "gloss": "write down the important points",
+          "example": ""
+        },
+        {
+          "term": "review",
+          "gloss": "study something again",
+          "example": ""
+        },
+        {
+          "term": "procrastinate",
+          "gloss": "keep delaying something you should do",
+          "example": ""
+        },
+        {
+          "term": "acquire a skill",
+          "gloss": "learn to do something well",
+          "example": ""
+        },
+        {
+          "term": "get the hang of something",
+          "gloss": "learn how to do it",
+          "example": ""
+        },
+        {
+          "term": "practice makes perfect",
+          "gloss": "the more you practise, the better you get",
+          "example": ""
+        },
+        {
+          "term": "spaced repetition",
+          "gloss": "reviewing at longer and longer intervals to remember better",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Verbs that change their meaning",
+      "body": "| Verb | + to + verb | + -ing |\n|---|---|---|\n| remember | remember to = not forget to do something: Remember to lock the door. | remember -ing = have a memory of something: I remember locking the door. |\n| forget | forget to = not do something you should do: I forgot to call her. | forget -ing = lose the memory of something: I'll never forget meeting you. |\n| stop | stop to = stop in order to do something: We stopped to buy gas. | stop -ing = quit: I stopped smoking in 2020. |\n| try | try to = make an effort (it's difficult): I tried to open the window, but it was stuck. | try -ing = do something as an experiment: Try drinking some water. |\n| regret | regret to = be sorry to say: We regret to inform you… | regret -ing = be sorry you did it: I regret saying that. |\n| go on | go on to = move on to something new: After the intro, she went on to explain the data. | go on -ing = continue: He went on talking for an hour. |\n| mean | mean to = intend: I didn't mean to hurt you. | mean -ing = involve: A new job means moving to Monterrey. |"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Verbs of perception",
+      "body": "see, hear, watch, notice, feel + person + base verb (the complete action) or + -ing (an action in progress):\n\n- I saw him cross the street. (I saw the whole action, from start to finish)\n- I saw him crossing the street. (I saw him while he was crossing)\n- I heard someone singing in the shower. · I felt the building shake."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Linking sounds in fast speech",
+      "body": "I remember locking ≈ \"I-ri-mem-ber-lock-ing\" · I forgot to call her ≈ \"I-fer-got-ta-call-er\". Native speakers link words together; if you practise like that, you'll understand series better too."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Choose the correct form.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Remember ___ bread on your way home!",
+          "answers": [
+            "to buy"
+          ],
+          "options": [
+            "to buy",
+            "buying"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I remember ___ to the beach with my grandpa when I was little.",
+          "answers": [
+            "going"
+          ],
+          "options": [
+            "to go",
+            "going"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "We stopped ___ lunch in Tequila on the way to Puerto Vallarta.",
+          "answers": [
+            "to have"
+          ],
+          "options": [
+            "to have",
+            "having"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "My dad stopped ___ sugar and he feels much better.",
+          "answers": [
+            "eating"
+          ],
+          "options": [
+            "to eat",
+            "eating"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "If you can't sleep, try ___ chamomile tea.",
+          "answers": [
+            "drinking"
+          ],
+          "options": [
+            "to drink",
+            "drinking"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I tried ___ the box, but it was too heavy.",
+          "answers": [
+            "to lift"
+          ],
+          "options": [
+            "to lift",
+            "lifting"
+          ],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "I'll never forget ___ the ocean for the first time.",
+          "answers": [
+            "seeing"
+          ],
+          "options": [
+            "to see",
+            "seeing"
+          ],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "I regret ___ him my secret. Now everybody knows.",
+          "answers": [
+            "telling"
+          ],
+          "options": [
+            "to tell",
+            "telling"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Explain the difference in meaning.",
+      "kind": "open",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a) I stopped to smoke. b) I stopped smoking.",
+          "answers": [],
+          "options": [],
+          "model": "a) I stopped what I was doing in order to smoke. b) I quit smoking."
+        },
+        {
+          "n": 2,
+          "prompt": "a) She remembered to call him. b) She remembered calling him.",
+          "answers": [],
+          "options": [],
+          "model": "a) She didn't forget to call him. b) She had a memory of calling him."
+        },
+        {
+          "n": 3,
+          "prompt": "a) I tried to call you. b) I tried calling you.",
+          "answers": [],
+          "options": [],
+          "model": "a) I made an effort to call you (but I couldn't). b) I called you as an experiment, to see if it would work."
+        },
+        {
+          "n": 4,
+          "prompt": "a) He went on to study law. b) He went on studying law.",
+          "answers": [],
+          "options": [],
+          "model": "a) Later, he started studying law. b) He continued studying law."
+        }
+      ],
+      "grading": "teacher"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with the verb in the base form or the -ing form.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I heard someone ___ (knock) at the door, so I opened it.",
+          "answers": [
+            "knock",
+            "knocking"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "We watched the sun ___ (set) over the ocean.",
+          "answers": [
+            "set"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I saw him ___ (wait) at the bus stop when I drove past.",
+          "answers": [
+            "waiting"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Did you feel the ground ___ (shake) during the earthquake?",
+          "answers": [
+            "shake"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with the memory idioms.",
+      "bank": [
+        "on the tip of my tongue",
+        "rings a bell",
+        "a memory like a sieve",
+        "jog your memory",
+        "absent-minded",
+        "get the hang of"
+      ],
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What's his name? It's ___!",
+          "answers": [
+            "on the tip of my tongue"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I forget everything. I have ___.",
+          "answers": [
+            "a memory like a sieve"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "\"Do you know Laura Martínez?\" — \"Hmm, the name ___.\"",
+          "answers": [
+            "rings a bell"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Maybe this photo will ___.",
+          "answers": [
+            "jog your memory"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Driving was difficult at first, but I'm starting to ___ it.",
+          "answers": [
+            "get the hang of"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "My dad is so ___: he once went to work in his slippers!",
+          "answers": [
+            "absent-minded"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "How to learn anything faster: what science says about memory",
+      "body": "In the 1880s, a German psychologist called Hermann Ebbinghaus spent years memorizing lists of nonsense syllables — like \"DAX\" or \"BOK\" — and testing himself to see how quickly he forgot them. What he discovered is still one of the most useful ideas in education: we forget new information very quickly, often within days, unless we review it. He called this pattern the \"forgetting curve\".\n\nThe good news is that the curve can be flattened. Every time you review something just before you're about to forget it, the memory becomes stronger and lasts longer. This technique, known as spaced repetition, is the idea behind flashcard apps like Anki. Instead of studying vocabulary for three hours the night before an exam, it's far more effective to study it for ten minutes a day, with longer gaps each time.\n\nA second powerful technique is retrieval practice. Rereading your notes feels productive, but it's surprisingly ineffective. Trying to remember information — for example, covering the English column of your vocabulary list and testing yourself — forces your brain to work, and that effort is exactly what makes memories stick.\n\nSleep matters too. Researchers have found that the brain uses sleep to strengthen what we learned during the day, so staying up all night to study is a bad idea. And if you're used to studying with your phone next to you, try putting it in another room: multitasking makes us slower and more likely to make mistakes.\n\nFinally, if you want to really understand something, try explaining it to someone else. Teaching forces you to organize your ideas and quickly shows you what you haven't understood yet. So if your partner is teaching you English every Saturday, why not teach him something back?",
+      "audio": null,
+      "questions": {
+        "id": "ex-5",
+        "type": "exercise",
+        "number": 5,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What did Ebbinghaus do in his experiments?",
+            "answers": [
+              "He memorized lists of nonsense syllables and tested how quickly he forgot them."
+            ],
+            "options": [],
+            "model": "He memorized lists of nonsense syllables and tested how quickly he forgot them."
+          },
+          {
+            "n": 2,
+            "prompt": "What is the \"forgetting curve\"?",
+            "answers": [
+              "The pattern showing that we forget new information very quickly unless we review it."
+            ],
+            "options": [],
+            "model": "The pattern showing that we forget new information very quickly unless we review it."
+          },
+          {
+            "n": 3,
+            "prompt": "How does spaced repetition work?",
+            "answers": [
+              "You review information just before you're about to forget it, with longer gaps each time."
+            ],
+            "options": [],
+            "model": "You review information just before you're about to forget it, with longer gaps each time."
+          },
+          {
+            "n": 4,
+            "prompt": "Why is retrieval practice better than rereading notes?",
+            "answers": [
+              "Because trying to remember forces the brain to work, and that effort makes memories stick."
+            ],
+            "options": [],
+            "model": "Because trying to remember forces the brain to work, and that effort makes memories stick."
+          },
+          {
+            "n": 5,
+            "prompt": "What two pieces of advice does the text give about sleep and phones?",
+            "answers": [
+              "Don't stay up all night to study (sleep strengthens memories) and put your phone in another room (multitasking makes you slower)."
+            ],
+            "options": [],
+            "model": "Don't stay up all night to study (sleep strengthens memories) and put your phone in another room (multitasking makes you slower)."
+          },
+          {
+            "n": 6,
+            "prompt": "Why is teaching someone else a good way to learn?",
+            "answers": [
+              "It forces you to organize your ideas and shows you what you haven't understood."
+            ],
+            "options": [],
+            "model": "It forces you to organize your ideas and shows you what you haven't understood."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Memory and learning (Session B)",
+      "body": "- What's your earliest memory? Do you remember your first day of school? What do you remember about our first English class?\n- What learning techniques work best for you? Which ones from the text will you try?\n- Chain memory game: I went to the market and I bought… (each of you adds an item and repeats the whole list).\n- Is there anything you regret not learning as a child? What do you want to remember to do this year?\n- A study plan for the end of B2: design your weekly plan together, using the techniques from the reading."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I tried signing up online",
+      "setting": "Valeria wants to take an evening course in graphic design at a community college in Toronto. She goes to the registration office.",
+      "lines": [
+        {
+          "speaker": "Clerk",
+          "text": "Hi! How can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi. I'd like to enrol in the evening course in graphic design. I tried to sign up online, but the website kept crashing."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Sorry about that — it's been a busy week. Did you try using a different browser?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I did, and I tried clearing the cookies, but nothing worked. So here I am!"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "No problem. Let me check… There are three places left in the Tuesday class."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. Do I need any previous experience?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "No, but you'll need to bring a laptop. And remember to install the software before the first class — it takes a while."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK, I'll remember to do that. What about the fee?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "It's $420. Oh, I forgot to mention that the materials fee isn't included — that's another $35."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's fine. I don't mean to be difficult, but could I pay in two instalments?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Sure, that's possible. I just need you to fill in this form and sign here."
+        }
+      ],
+      "notice": "**I tried to sign up** (I made an effort, but it didn't work) vs **Did you try using a different browser?** (as an experiment) · **Remember to install** (don't forget to do it) · **I forgot to mention** · **I don't mean to be difficult** (it's not my intention).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Signing up for a course",
+      "situation": "You want to take a 10-week photography course at a college in Boston. You go to the registration office on the last day of enrolment.",
+      "you": "A motivated student with a full-time job, so you can only study in the evenings.",
+      "goals": [
+        "Enrol in an evening class.",
+        "Find out what you need to bring and do before the first class.",
+        "Sort out any problem with the timetable or the payment."
+      ],
+      "moves": [
+        "I tried to… but…",
+        "Did you try…ing?",
+        "I'll remember to…",
+        "I didn't mean to…",
+        "Would it be possible to…?",
+        "Could I pay in instalments?"
+      ],
+      "swap": "You're the registration clerk. Your teacher wants to enrol.",
+      "secret": {
+        "them": "A friendly but overworked registration clerk.",
+        "twists": [
+          "The evening class is full. Offer the waiting list or a weekend class. She should ask about her chances and choose.",
+          "She needs a placement test or a portfolio that she didn't bring. She should ask whether she can send it later."
+        ],
+        "check": [
+          "Uses the verbs that change their meaning (*try, remember, forget, stop, mean*) correctly.",
+          "Finds a solution to the timetable problem.",
+          "Leaves knowing exactly what to bring and do next."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "An email with advice (200–220 words)",
+      "body": "Your cousin is going to start learning English and asks you for advice. Write her an informal email with your best tips (based on your experience and on the reading). Use at least 4 verbs from the unit (remember to, try -ing, stop -ing…).",
+      "model": "Hi Majo! I'm so happy you've decided to learn English! Here's what really helped me. First of all, try studying a little every day instead of a lot once a week. Ten minutes of flashcards on the bus is better than three hours on Sunday. I use Anki, and it's amazing how much I remember now. Second, stop translating everything in your head. At the beginning I tried to understand every single word in series and I got so frustrated. When I stopped doing that and focused on the general idea, everything got easier. Third, don't be afraid of making mistakes. I'll never forget saying \"I'm embarrassed\" when I wanted to say I was pregnant… I wasn't, by the way! Everybody laughed, including me, and I never made that mistake again. Finally, remember to sleep well before an exam: it really helps your memory. And find something you love in English — music, cooking videos, true crime podcasts — because if you enjoy it, you'll keep going. You can do it! Call me if you need help. Love, Vale"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- stop smoking (= quit) ≠ stop to smoke (= stop in order to smoke).\n- remember to (= don't forget) ≠ remember -ing (= have a memory of it).\n- try to (= make an effort) ≠ try -ing (= try it as a solution).\n- remind ≠ remember: Remind me to call her (= make me remember) · I remember her (= she's in my memory).\n- I didn't mean to = it wasn't my intention (very useful for apologising)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "gerund or infinitive change in meaning remember stop try",
+          "note": "The verbs that change their meaning, explained with examples."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "TED-Ed how memories form and how we lose them",
+          "note": "An animation about how memory works."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "forgetting curve spaced repetition explained",
+          "note": "The forgetting curve, and how to beat it."
+        },
+        {
+          "kind": "movie",
+          "title": "50 First Dates (2004)",
+          "note": "He has to make her fall in love with him every day, because she forgets everything each night. A romantic comedy."
+        },
+        {
+          "kind": "song",
+          "title": "Remember Me (Coco)",
+          "note": "Remember Coco from A1? Now listen to the song in English and understand it without subtitles."
+        },
+        {
+          "kind": "web",
+          "title": "Anki",
+          "url": null,
+          "note": "Flashcards with spaced repetition: language learners' favourite tool."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the email to your cousin.",
+        "Set up Anki (or your flashcard app) with 50 B2 words and review for 10 minutes a day.",
+        "Watch 50 First Dates with English subtitles (or without them!).",
+        "Prepare your current-affairs topic."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she knows the verbs that change meaning with to or -ing (remember, forget, stop, try, regret, go on, mean) and uses verbs of perception (I saw him cross / crossing).\n\n**Watch before class (for you)**\nYouTube: “verbs that change meaning gerund infinitive remember stop try” — Mimes and examples for each pair.\n\n**Before Saturday**\n- ☐ Prepare mimes for stop to / stop -ing and try to / try -ing.\n- ☐ Download 5 sounds for the perception practice (someone knocking, a dog barking, a baby crying…).\n- ☐ Have the TED-Ed video about memory ready.\n- ☐ Remember your most absent-minded moment for the anecdotes.\n\n**1 · The grammar, for you**\nSome verbs change their meaning with to or -ing. Here's a rule of thumb that works for most of them:\n\n- **-ing looks back:** a memory, or something already done or happening.\n  - I remember locking the door (I have the memory).\n  - I stopped smoking (I quit something I was doing).\n  - I regret saying it.\n- **to looks forward:** something still to do.\n  - Remember to lock the door (a task).\n  - We stopped to buy gas (in order to).\n  - We regret to inform you (about to say it).\n\nTry and mean need their own explanation:\n- try to = make an effort (it's difficult); try -ing = do it as an experiment.\n- mean to = intend; mean -ing = involve.\n\nVerbs of perception (see, hear, watch, notice, feel) + person + base verb (the complete action) or -ing (part of it, in progress):\n- I saw him cross = from start to finish.\n- I saw him crossing = while he was crossing.\n\nRemind / remember: Spanish \"recordar\" covers both.\n- remind = make someone remember: Remind me to call him.\n- remember = keep in your memory.\n\n**👂 WHY IT \"SOUNDS WRONG\"**\n- I stopped to smoke (to mean she quit) → I stopped smoking.\n- Remember me to call him ✗ → Remind me to call him.\n- I remember to see her at the party ✗ → I remember seeing her at the party.\n- I saw him to cross ✗ → I saw him cross.\n\n**2 · How to teach it (Session A, \"Change in meaning\" block, 30 min)**\n1. **Mime (3 min).** Walk, stop and pretend to light a cigarette: I stopped to smoke. Then throw the \"cigarette\" away dramatically: I stopped smoking! Let her explain the difference.\n2. **Board: the arrows.**\n   - ⬅️ -ing looks BACK (a memory, something already happening)\n   - ➡️ to looks FORWARD (something still to do)\n   - I remember locking the door. ⬅️ · Remember to lock the door! ➡️\n   - I stopped smoking. (= quit) · We stopped to buy gas. (= in order to)\n   - I tried to open it. (= effort) · Try drinking water. (= experiment)\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | I stopped smoking: do I smoke now? | No |\n   | I stopped to smoke: why did I stop? | In order to smoke |\n   | I remember locking the door: did I lock it? | Yes, I have the memory |\n   | Remember to lock the door: have I locked it? | Not yet; it's a task |\n\n3. **Ex. 1–2.** Ask questions from her life: What do you always forget to do? Do you remember meeting me?\n4. **Next block: verbs of perception with the sounds** (I can hear someone knocking). Then Ex. 3.\n\n**3 · Session B: what matters**\nThe study plan for the end of B2: design it together. It's useful content and great practice: Remember to review… Try watching…\n\nReal life Signing up for a course: the dialogue is full of tried to / tried -ing, remember to, forgot to mention, I don't mean to…\n\n**4 · If she asks…**\n- **Does the \"back / forward\" rule always work?** For remember, forget, stop and regret, yes. Try and mean have their own meanings.\n- **Remind or remember?** Remind = make someone remember: Remind me to call him. Remember = keep in your memory.\n- **I saw him cross or crossing?** Cross = the whole action; crossing = part of it, in progress.\n- **What about like to / like -ing?** Only a very small difference: I like swimming (I enjoy it) / I like to swim early (a habit I choose). Mostly interchangeable.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's your earliest memory? Do you have a good memory?"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the biography."
+          },
+          {
+            "min": 30,
+            "activity": "Change in meaning (0:20–0:50)",
+            "notes": "The table, with mime and examples from her life. Ex. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Verbs of perception (1:00–1:20)",
+            "notes": "Listen to sounds and describe them: I can hear someone… Ex. 3."
+          },
+          {
+            "min": 25,
+            "activity": "Vocabulary and idioms (1:20–1:45)",
+            "notes": "Ex. 4. Anecdotes: the most absent-minded thing you've ever done."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 15,
+            "activity": "Current affairs (0:00–0:15)",
+            "notes": "Presentation (5 min) + discussion (10 min)."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:15–0:40)",
+            "notes": "How to learn anything faster + Ex. 5."
+          },
+          {
+            "min": 15,
+            "activity": "Listening (0:40–0:55)",
+            "notes": "The TED-Ed video about memory."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:55–1:05)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Speaking (1:05–1:30)",
+            "notes": "Memories + the chain memory game + the study plan for the end of B2."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play Signing up for a course with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the email to her cousin."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- I stopped to smoke (meaning she quit) → I stopped smoking.\n- Remember me to call him → Remind me to call him.\n- I remember to see her at the party → I remember seeing her.\n- I saw him to cross → I saw him cross.\n\n**The study plan**\nUse the reading to adjust her routine: 10 minutes of Anki a day (spaced repetition), testing herself instead of rereading, one episode a week without subtitles, and \"teaching\" you something once a month (learning by teaching others).\n\n**Online version**\nNo writing allowed in the chain memory game: everything from memory.",
+    "keysText": "Exercise 1: 1 to buy · 2 going · 3 to have · 4 eating · 5 drinking · 6 to lift · 7 seeing · 8 telling\nExercise 2: 1. a) I stopped what I was doing in order to smoke. b) I quit smoking. · 2. a) She didn't forget to call him. b) She had a memory of calling him. · 3. a) I made an effort to call you (but I couldn't). b) I called you as an experiment, to see if it would work. · 4. a) Later, he started studying law. b) He continued studying law.\nExercise 3: 1 knock / knocking · 2 set · 3 waiting · 4 shake\nExercise 4: 1 on the tip of my tongue · 2 a memory like a sieve · 3 rings a bell · 4 jog your memory · 5 get the hang of · 6 absent-minded\nExercise 5: 1. He memorized lists of nonsense syllables and tested how quickly he forgot them. · 2. The pattern showing that we forget new information very quickly unless we review it. · 3. You review information just before you're about to forget it, with longer gaps each time. · 4. Because trying to remember forces the brain to work, and that effort makes memories stick. · 5. Don't stay up all night to study (sleep strengthens memories) and put your phone in another room (multitasking makes you slower). · 6. It forces you to organize your ideas and shows you what you haven't understood."
+  }
+}

@@ -1,0 +1,790 @@
+{
+  "id": "b2-08",
+  "course": "course1",
+  "level": "B2",
+  "number": 8,
+  "title": "The scientist whose idea changed everything",
+  "subtitle": "Science, technology and precise descriptions",
+  "language": "Advanced relative clauses (whose, whom, preposition + which / whom, which for a whole idea, most of which) · participle clauses",
+  "vocabulary": "Science and research · technology · scientific collocations",
+  "realLife": "\"It's the one that's been hurting\" · At the dentist's",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Give precise, elegant information with relative clauses.",
+    "Use which to comment on a whole idea.",
+    "Shorten sentences with participles (the woman sitting there).",
+    "Talk about science, technology and discoveries."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Science and research",
+      "items": [
+        {
+          "term": "carry out research",
+          "gloss": "do a scientific study",
+          "example": ""
+        },
+        {
+          "term": "researcher / scientist",
+          "gloss": "someone who investigates a subject / an expert in science",
+          "example": ""
+        },
+        {
+          "term": "experiment / laboratory",
+          "gloss": "a scientific test / a room for scientific work",
+          "example": ""
+        },
+        {
+          "term": "breakthrough",
+          "gloss": "an important discovery or development",
+          "example": ""
+        },
+        {
+          "term": "discovery / discover",
+          "gloss": "finding something new / find it",
+          "example": ""
+        },
+        {
+          "term": "findings / data",
+          "gloss": "the results of research / facts and numbers",
+          "example": ""
+        },
+        {
+          "term": "prove / disprove",
+          "gloss": "show that something is true / false",
+          "example": ""
+        },
+        {
+          "term": "theory / hypothesis",
+          "gloss": "an idea that explains something / an idea that still has to be tested",
+          "example": ""
+        },
+        {
+          "term": "treatment / cure / vaccine",
+          "gloss": "medical care / something that ends an illness / something that prevents a disease",
+          "example": ""
+        },
+        {
+          "term": "side effects",
+          "gloss": "unwanted effects of a medicine",
+          "example": ""
+        },
+        {
+          "term": "award / prize",
+          "gloss": "something given to recognise an achievement",
+          "example": ""
+        },
+        {
+          "term": "publish a paper",
+          "gloss": "make your research public in a scientific journal",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Technology",
+      "items": [
+        {
+          "term": "cutting-edge",
+          "gloss": "the most modern and advanced",
+          "example": ""
+        },
+        {
+          "term": "obsolete",
+          "gloss": "no longer used because it's out of date",
+          "example": ""
+        },
+        {
+          "term": "user-friendly",
+          "gloss": "easy to use",
+          "example": ""
+        },
+        {
+          "term": "algorithm",
+          "gloss": "a set of instructions a computer follows",
+          "example": ""
+        },
+        {
+          "term": "renewable energy",
+          "gloss": "energy from sources that don't run out (sun, wind, water)",
+          "example": ""
+        },
+        {
+          "term": "solar panel / wind turbine",
+          "gloss": "makes electricity from sunlight / from the wind",
+          "example": ""
+        },
+        {
+          "term": "space exploration",
+          "gloss": "investigating space with rockets and satellites",
+          "example": ""
+        },
+        {
+          "term": "satellite",
+          "gloss": "an object that goes around a planet",
+          "example": ""
+        },
+        {
+          "term": "patent",
+          "gloss": "the legal right to be the only one who makes an invention",
+          "example": ""
+        },
+        {
+          "term": "the ozone layer",
+          "gloss": "the layer of gas that protects the Earth from the sun's UV rays",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Advanced relative clauses",
+      "body": "| Structure | Example |\n|---|---|\n| whose — for people and things | The scientist whose research changed medicine… · a city whose streets are full of trees |\n| whom — object, formal | The person whom I interviewed… (informal: The person I interviewed…) |\n| preposition + whom / which (formal) | The lab in which she works… = The lab (that) she works in = The lab where she works |\n| which to comment on the whole sentence | He passed the exam, which surprised everyone. |\n| quantity + of whom / of which | I have two brothers, both of whom live in Canada. · She has 300 books, most of which are in English. |"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Participle clauses (reduced relative clauses)",
+      "body": "- -ing = active meaning: The woman sitting next to me was a doctor. (= who was sitting)\n- -ed / past participle = passive meaning: The vaccine developed by the team saved millions of lives. (= which was developed)\n- At the start of the sentence: Having finished the experiment, they published the results. (= after they had finished)\n\nThey make English more elegant and compact, especially in writing."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Stress in scientific words",
+      "body": "Watch the stress: re-SEARCH (noun and verb; you'll also hear RE-search), la-BOR-a-to-ry (US: LAB-ra-to-ry), hy-POTH-e-sis, a-NAL-y-sis, dis-COV-er-y, tech-NOL-o-gy."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with whose, whom, which or where.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Marie Curie, ___ research on radioactivity was revolutionary, won two Nobel Prizes.",
+          "answers": [
+            "whose"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "The man to ___ I spoke was very helpful.",
+          "answers": [
+            "whom"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "This is the lab ___ the vaccine was developed.",
+          "answers": [
+            "where",
+            "in which"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "She lost her job, ___ was a big shock for her family.",
+          "answers": [
+            "which"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "I met a scientist ___ brother works at NASA.",
+          "answers": [
+            "whose"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "The report, ___ was published yesterday, has caused a lot of debate.",
+          "answers": [
+            "which"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "The people with ___ she works are from twelve countries.",
+          "answers": [
+            "whom"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "It's a company ___ products are sold all over the world.",
+          "answers": [
+            "whose"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Join the sentences with which referring to the whole idea.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "She got the scholarship. Everyone was happy about it.",
+          "answers": [
+            "She got the scholarship, which made everyone happy."
+          ],
+          "options": [],
+          "model": "She got the scholarship, which made everyone happy."
+        },
+        {
+          "n": 2,
+          "prompt": "The experiment failed three times. That was frustrating.",
+          "answers": [
+            "The experiment failed three times, which was frustrating."
+          ],
+          "options": [],
+          "model": "The experiment failed three times, which was frustrating."
+        },
+        {
+          "n": 3,
+          "prompt": "He speaks five languages. That's amazing.",
+          "answers": [
+            "He speaks five languages, which is amazing."
+          ],
+          "options": [],
+          "model": "He speaks five languages, which is amazing."
+        },
+        {
+          "n": 4,
+          "prompt": "The train was delayed. It meant we missed the meeting.",
+          "answers": [
+            "The train was delayed, which meant we missed the meeting."
+          ],
+          "options": [],
+          "model": "The train was delayed, which meant we missed the meeting."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Reduce the relative clauses to participle clauses.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The woman who is sitting by the window is my boss.",
+          "answers": [
+            "The woman sitting by the window is my boss."
+          ],
+          "options": [],
+          "model": "The woman sitting by the window is my boss."
+        },
+        {
+          "n": 2,
+          "prompt": "The money that was stolen from the bank was never found.",
+          "answers": [
+            "The money stolen from the bank was never found."
+          ],
+          "options": [],
+          "model": "The money stolen from the bank was never found."
+        },
+        {
+          "n": 3,
+          "prompt": "Students who want to take the exam must register by Friday.",
+          "answers": [
+            "Students wanting to take the exam must register by Friday."
+          ],
+          "options": [],
+          "model": "Students wanting to take the exam must register by Friday."
+        },
+        {
+          "n": 4,
+          "prompt": "The bridge which was built in 1890 is still in use.",
+          "answers": [
+            "The bridge built in 1890 is still in use."
+          ],
+          "options": [],
+          "model": "The bridge built in 1890 is still in use."
+        },
+        {
+          "n": 5,
+          "prompt": "People who live near the airport complain about the noise.",
+          "answers": [
+            "People living near the airport complain about the noise."
+          ],
+          "options": [],
+          "model": "People living near the airport complain about the noise."
+        },
+        {
+          "n": 6,
+          "prompt": "The book that was written by my grandfather is out of print.",
+          "answers": [
+            "The book written by my grandfather is out of print."
+          ],
+          "options": [],
+          "model": "The book written by my grandfather is out of print."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with of whom or of which.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I have three cousins, all ___ are doctors.",
+          "answers": [
+            "of whom"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "They tested 50 samples, most ___ were negative.",
+          "answers": [
+            "of which"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She wrote ten novels, two ___ became movies.",
+          "answers": [
+            "of which"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "We interviewed 200 people, many ___ had never used the app.",
+          "answers": [
+            "of whom"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete with the science words.",
+      "bank": [
+        "breakthrough",
+        "carried out",
+        "side effects",
+        "published",
+        "findings",
+        "cutting-edge"
+      ],
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The team ___ the research over five years.",
+          "answers": [
+            "carried out"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Their ___ were surprising: the drug worked in 90 % of cases.",
+          "answers": [
+            "findings"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The new treatment has very few ___.",
+          "answers": [
+            "side effects"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "It's a ___ hospital with the latest technology.",
+          "answers": [
+            "cutting-edge"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "They ___ their results in a famous journal.",
+          "answers": [
+            "published"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "The discovery of penicillin was a huge ___ in medicine.",
+          "answers": [
+            "breakthrough"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The Mexican scientist who helped save the ozone layer",
+      "body": "When Mario Molina was a child in Mexico City, he turned one of the bathrooms in his family's house into a small laboratory, where he spent hours doing experiments with a toy chemistry set. Few people could have imagined that this curious boy, whose aunt was a chemist and encouraged his interest, would one day help to protect the whole planet.\n\nMolina studied chemical engineering at UNAM and later completed his doctorate at the University of California, Berkeley. In 1974, working with the American chemist F. Sherwood Rowland, he published a short paper in the journal Nature, which would become one of the most important scientific articles of the century. In it, the two scientists explained that chemicals called CFCs — used at the time in fridges, air conditioners and aerosol sprays — could rise into the atmosphere and destroy the ozone layer, the thin shield that protects life on Earth from the Sun's ultraviolet radiation.\n\nAt first, many companies that produced these chemicals rejected their conclusions. But the evidence kept growing, and in 1985 scientists working in Antarctica reported a huge \"hole\" in the ozone layer. Two years later, countries from around the world signed the Montreal Protocol, an international agreement to phase out CFCs, which is often described as one of the most successful environmental treaties in history.\n\nIn 1995, Molina, Rowland and the Dutch scientist Paul Crutzen received the Nobel Prize in Chemistry for their work on the atmosphere. Molina became the first Mexican-born scientist to win a Nobel Prize in a scientific field. For the rest of his life, until his death in 2020, he continued working on air pollution and climate change, often advising governments.\n\nToday, scientists say that the ozone layer is slowly recovering — a reminder that, when research is taken seriously, science can change the world.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What did Molina do in his family's bathroom as a child?",
+            "answers": [
+              "He turned it into a small laboratory to do experiments."
+            ],
+            "options": [],
+            "model": "He turned it into a small laboratory to do experiments."
+          },
+          {
+            "n": 2,
+            "prompt": "Where did he study?",
+            "answers": [
+              "Chemical engineering at UNAM and a doctorate at the University of California, Berkeley."
+            ],
+            "options": [],
+            "model": "Chemical engineering at UNAM and a doctorate at the University of California, Berkeley."
+          },
+          {
+            "n": 3,
+            "prompt": "What did the 1974 paper explain?",
+            "answers": [
+              "That CFCs could rise into the atmosphere and destroy the ozone layer."
+            ],
+            "options": [],
+            "model": "That CFCs could rise into the atmosphere and destroy the ozone layer."
+          },
+          {
+            "n": 4,
+            "prompt": "What happened in 1985?",
+            "answers": [
+              "Scientists in Antarctica reported a huge hole in the ozone layer."
+            ],
+            "options": [],
+            "model": "Scientists in Antarctica reported a huge hole in the ozone layer."
+          },
+          {
+            "n": 5,
+            "prompt": "What is the Montreal Protocol?",
+            "answers": [
+              "An international agreement (1987) to phase out CFCs."
+            ],
+            "options": [],
+            "model": "An international agreement (1987) to phase out CFCs."
+          },
+          {
+            "n": 6,
+            "prompt": "Why was his Nobel Prize historic for Mexico?",
+            "answers": [
+              "He was the first Mexican-born scientist to win a Nobel Prize in a scientific field."
+            ],
+            "options": [],
+            "model": "He was the first Mexican-born scientist to win a Nobel Prize in a scientific field."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Science and technology (Session B)",
+      "body": "- Presentation (3–4 min): a scientist, inventor or invention you admire. Use relative and participle clauses: She's the woman whose…, The invention, which…, Developed in…\n- Which scientific breakthrough would change the world the most? A cure for cancer, unlimited clean energy or AI that can do any job?\n- Should we spend money exploring space or fixing problems on Earth first?\n- Are you more excited or worried about technology? Give examples."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "It's the one that's been hurting",
+      "setting": "Valeria has an emergency appointment at a dental clinic in Seattle.",
+      "lines": [
+        {
+          "speaker": "Dentist",
+          "text": "Hi, Valeria. I'm Dr. Patel. What brings you in today?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi. I have a pain in one of my back teeth — the one on the lower right, which had a filling last year."
+        },
+        {
+          "speaker": "Dentist",
+          "text": "I see. When does it hurt?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Mostly when I drink something cold, which is a problem, because I love iced coffee!"
+        },
+        {
+          "note": "The dentist laughs and takes a look."
+        },
+        {
+          "speaker": "Dentist",
+          "text": "OK. The filling you had done last year has cracked, and there's a small cavity underneath it."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Is it serious?"
+        },
+        {
+          "speaker": "Dentist",
+          "text": "Not yet. I can replace the filling today. Is there anything you're allergic to, or any medication you're taking?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No, nothing. How much will it cost? I'm not sure what my insurance covers."
+        },
+        {
+          "speaker": "Dentist",
+          "text": "Our receptionist, whose job is to check that, can call your insurer before we start. A filling like this is usually around $250."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK. And will it hurt?"
+        },
+        {
+          "speaker": "Dentist",
+          "text": "You'll have a local anaesthetic, so you won't feel a thing. Just avoid eating for two hours afterwards."
+        }
+      ],
+      "notice": "Relative and participle clauses make descriptions precise: **the one on the lower right, which had a filling · the filling you had done last year · our receptionist, whose job is to…** *What brings you in today?* is how doctors and dentists usually start.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the dentist's",
+      "situation": "You're on holiday in Los Angeles and a piece of one of your teeth has broken off while you were eating. You call a dental clinic, then go to the appointment.",
+      "you": "A tourist in pain who needs treatment today — at a reasonable price.",
+      "goals": [
+        "Get an appointment for today.",
+        "Describe the problem precisely (which tooth, when it hurts, what happened).",
+        "Understand the treatment options and the cost before agreeing."
+      ],
+      "moves": [
+        "It's the tooth which…",
+        "the one at the back, whose…",
+        "It hurts when…",
+        "What would you recommend?",
+        "How much would that cost?",
+        "Is there a cheaper option?"
+      ],
+      "swap": "You're the dentist (or the receptionist). Your teacher is the patient.",
+      "secret": {
+        "them": "First, a receptionist who says the clinic is fully booked; then a friendly dentist who uses some technical words.",
+        "twists": [
+          "As the receptionist, say there are no appointments today. She should explain that it's urgent and ask about cancellations.",
+          "As the dentist, recommend a crown ($1,200) \"or a temporary filling for now\". She should ask about the difference and choose sensibly."
+        ],
+        "check": [
+          "Uses relative clauses (*which, whose, where*) and participles to describe things precisely.",
+          "Explains the urgency politely but firmly.",
+          "Asks about the options and the cost before deciding."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A biography for a website (220–250 words)",
+      "body": "Write a short biography of an inspiring person (a scientist, an artist, an athlete or someone in your family) for a website. Use at least 3 advanced relative clauses and 2 participle clauses.",
+      "model": "Frida Kahlo, whose face is now one of the most recognizable in the world, was born in Coyoacán in 1907. As a child, she suffered from polio, which left her with a weaker leg, but she was determined and full of energy. At eighteen, she was seriously injured in a bus accident, after which she had to spend months in bed. Bored and in pain, she started painting, using a special easel and a mirror placed above her bed. Many of her paintings, most of which are self-portraits, show her pain, her Mexican identity and her complicated marriage to the painter Diego Rivera, whom she married twice. Having traveled to the United States and France, she became known internationally, although she was often described only as \"Rivera's wife\" during her lifetime. Today, her house in Coyoacán, painted in a famous bright blue, is a museum visited by thousands of people every year. Frida inspires me because she turned pain into art, which is something not everyone can do. She never tried to look perfect, and that honesty is exactly what makes her work so powerful."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- whose works for things too: a city whose streets…\n- which after a comma comments on the whole idea: …, which surprised everyone.\n- Participles: -ing active (the man sitting) · -ed passive (the money stolen).\n- most of which / both of whom: never most of them which.\n- You carry out research or an experiment — you don't realize it (a false friend of realizar)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "relative clauses advanced whose whom which English",
+          "note": "Advanced relative clauses with clear examples."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "participle clauses English grammar",
+          "note": "How to shorten relative clauses."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Kurzgesagt In a Nutshell",
+          "note": "Spectacular science animations (fast English, ideal for B2). Start with a topic you like."
+        },
+        {
+          "kind": "movie",
+          "title": "The Martian (2015)",
+          "note": "An astronaut stranded on Mars uses science to survive. Funny and full of technical vocabulary."
+        },
+        {
+          "kind": "movie",
+          "title": "The Theory of Everything (2014)",
+          "note": "The life of Stephen Hawking: science, illness and love."
+        },
+        {
+          "kind": "series",
+          "title": "Cosmos: A Spacetime Odyssey (2014)",
+          "note": "Neil deGrasse Tyson explains the universe very clearly."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the biography.",
+        "Watch a Kurzgesagt video and explain the main idea with 5 relative clauses.",
+        "Prepare your presentation about a scientist or an invention.",
+        "Prepare your current-affairs topic."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she describes people, things and ideas precisely with advanced relative clauses (whose, most of which, …, which surprised everyone) and participle clauses (the man sitting…, the vaccine developed…).\n\n**Watch before class (for you)**\nYouTube: “participle clauses reduced relative clauses ESL” — How to make sentences shorter and more elegant.\n\n**Before Saturday**\n- ☐ Find 4 photos with several people in them for the man wearing… / the woman holding…\n- ☐ Look for a recent science news story to discuss together.\n- ☐ Choose a Kurzgesagt video from its official channel.\n- ☐ Read the unit's reading about Mario Molina beforehand: she'll present a scientist in Session B.\n\n**1 · The grammar, for you**\nwhose = possession, for people and things: the scientist whose research…, a city whose streets… It's Spanish \"cuyo\", but much more common in English.\n\nwhom = the formal object form. In conversation people use who or leave it out: the person (who) I interviewed.\n\nPreposition + which / whom is formal; the preposition at the end is informal:\n- formal: the lab in which she works\n- informal: the lab she works in or the lab where she works\n\nwhich to comment on the whole sentence: He passed the exam, which surprised everyone. It's Spanish \"lo cual / lo que\". Spanish speakers often say what surprised everyone ✗.\n\nQuantity + of which / of whom: She has 300 books, most of which are in English. I have two brothers, both of whom live in Canada. Not most of them which.\n\nParticiple clauses are short relative clauses:\n- -ing = active meaning: the woman sitting next to me (= who was sitting)\n- -ed / participle = passive meaning: the vaccine developed by the team (= which was developed)\n- at the start of a sentence: Having finished the experiment, they… (= after they had finished)\n\nThey make writing compact and elegant, which is great for B2 essays.\n\n**👂 Why it \"sounds wrong\"**\n- The scientist who his research… ✗ → whose research.\n- She has many books, most of them which… ✗ → most of which.\n- He passed, what surprised everyone ✗ → which surprised everyone.\n- The man sit by the window ✗ → the man sitting by the window.\n\n**2 · How to teach it (Session A, \"Advanced relative clauses\" block, 30 min)**\n1. **A famous scientist (3 min).** Show a photo of Marie Curie: She's the scientist whose discoveries changed physics. She won two Nobel Prizes, which nobody had done before.\n2. **Board.**\n   - whose = cuyo / de quien: the scientist whose research changed medicine\n   - , which = lo cual: He passed, which surprised everyone.\n   - most of which / both of whom: 300 books, most of which are in English\n   - formal: the lab in which she works · informal: the lab she works in\n   - participles: the woman sitting there · the vaccine developed in 2020\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | The scientist whose research changed medicine: whose research? | The scientist's |\n   | He passed, which surprised everyone: what surprised everyone? | That he passed (the whole idea) |\n   | The vaccine developed by the team: did the vaccine develop something? | No, it was developed (passive) |\n   | The woman sitting next to me: what was she doing? | Sitting (active) |\n\n3. **Ex. 1–2 and 4.**\n4. **Next block: participles with photos.** The man wearing a hat… The building painted blue… Then Ex. 3.\n\n**3 · Session B: what matters**\nHer presentation (4 min): a scientist or an invention she chooses. Ask follow-up questions that push for relative clauses (Who was the person who…?).\n\nReal life At the dentist's: describing symptoms precisely (the tooth which hurts…, the one at the back).\n\n**4 · If she asks…**\n- **Do people really use whom?** In writing and formal speech. In conversation, who or nothing: the person I met.\n- **Can whose be used for things?** Yes: a company whose profits…, a house whose roof…\n- **Is where always fine for places?** Yes, and it's the simplest option: the lab where she works.\n- **Why are participle clauses important?** They make writing shorter and more elegant: useful for essays, reports and exams.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What invention could you never live without?"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the article about the news."
+          },
+          {
+            "min": 30,
+            "activity": "Advanced relative clauses (0:20–0:50)",
+            "notes": "The table. Ex. 1–2 and 4."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Participles (1:00–1:25)",
+            "notes": "Describe people in photos with participles (the man wearing…, the house built…). Ex. 3."
+          },
+          {
+            "min": 20,
+            "activity": "Vocabulary (1:25–1:45)",
+            "notes": "Ex. 5. Recent science news (look for it together)."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 15,
+            "activity": "Current affairs (0:00–0:15)",
+            "notes": "Presentation (5 min) + discussion (10 min)."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:15–0:40)",
+            "notes": "The Mexican scientist who helped save the ozone layer + Ex. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Listening (0:40–0:55)",
+            "notes": "A Kurzgesagt video: main idea + 3 facts."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:55–1:05)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Speaking (1:05–1:30)",
+            "notes": "Her presentation (4 min + questions) + a short discussion about science and technology."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play At the dentist's with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the biography."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- The scientist who his research… → whose research.\n- She has many books, most of them which… → most of which.\n- The man sit by the window → sitting.\n- They realized an experiment → They carried out an experiment.\n\n**Presentations at B2**\nGive her feedback on 3 points: content (was it clear?), language (2 things she got right and 2 errors) and presence (eye contact, speed, pauses). Always start with the positive.\n\n**Online version**\nShe shares simple slides (images only — no long texts) during her presentation.",
+    "keysText": "Exercise 1: 1 whose · 2 whom · 3 where / in which · 4 which · 5 whose · 6 which · 7 whom · 8 whose\nExercise 2: 1. She got the scholarship, which made everyone happy. · 2. The experiment failed three times, which was frustrating. · 3. He speaks five languages, which is amazing. · 4. The train was delayed, which meant we missed the meeting.\nExercise 3: 1. The woman sitting by the window is my boss. · 2. The money stolen from the bank was never found. · 3. Students wanting to take the exam must register by Friday. · 4. The bridge built in 1890 is still in use. · 5. People living near the airport complain about the noise. · 6. The book written by my grandfather is out of print.\nExercise 4: 1 of whom · 2 of which · 3 of which · 4 of whom\nExercise 5: 1 carried out · 2 findings · 3 side effects · 4 cutting-edge · 5 published · 6 breakthrough\nExercise 6: 1. He turned it into a small laboratory to do experiments. · 2. Chemical engineering at UNAM and a doctorate at the University of California, Berkeley. · 3. That CFCs could rise into the atmosphere and destroy the ozone layer. · 4. Scientists in Antarctica reported a huge hole in the ozone layer. · 5. An international agreement (1987) to phase out CFCs. · 6. He was the first Mexican-born scientist to win a Nobel Prize in a scientific field."
+  }
+}

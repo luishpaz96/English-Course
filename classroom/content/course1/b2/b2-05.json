@@ -1,0 +1,775 @@
+{
+  "id": "b2-05",
+  "course": "course1",
+  "level": "B2",
+  "number": 5,
+  "title": "It must have been…",
+  "subtitle": "Deductions and criticism about the past",
+  "language": "Past modals of deduction (must / might / can't have) · should / ought to have · needn't have vs didn't need to",
+  "vocabulary": "Unsolved mysteries · certainty and doubt",
+  "realLife": "\"It must have been the battery\" · At the mechanic's",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Make deductions about what happened.",
+    "Criticise or regret past actions.",
+    "Distinguish needn't have and didn't need to.",
+    "Discuss mysteries, theories and evidence."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Mysteries",
+      "items": [
+        {
+          "term": "unsolved mystery",
+          "gloss": "a strange event that nobody has explained",
+          "example": ""
+        },
+        {
+          "term": "theory / conspiracy theory",
+          "gloss": "a possible explanation / a belief that powerful people secretly planned something",
+          "example": ""
+        },
+        {
+          "term": "evidence / proof",
+          "gloss": "information that suggests something is true / information that shows it is true",
+          "example": ""
+        },
+        {
+          "term": "explanation",
+          "gloss": "a reason that makes something clear",
+          "example": ""
+        },
+        {
+          "term": "vanish",
+          "gloss": "disappear suddenly and completely",
+          "example": ""
+        },
+        {
+          "term": "hoax",
+          "gloss": "a trick to make people believe something false",
+          "example": ""
+        },
+        {
+          "term": "myth / legend",
+          "gloss": "a traditional story, often untrue / an old story about famous people or events",
+          "example": ""
+        },
+        {
+          "term": "coincidence",
+          "gloss": "two things happening together by chance",
+          "example": ""
+        },
+        {
+          "term": "abandoned",
+          "gloss": "left empty, with nobody looking after it",
+          "example": ""
+        },
+        {
+          "term": "crew",
+          "gloss": "the people who work on a ship or a plane",
+          "example": ""
+        },
+        {
+          "term": "drift",
+          "gloss": "move slowly, carried by the water or the wind",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Certainty and doubt",
+      "items": [
+        {
+          "term": "There's no doubt that…",
+          "gloss": "it's certain that…",
+          "example": ""
+        },
+        {
+          "term": "I'm convinced that…",
+          "gloss": "I firmly believe that…",
+          "example": ""
+        },
+        {
+          "term": "It's highly likely that…",
+          "gloss": "it's very probable that…",
+          "example": ""
+        },
+        {
+          "term": "It's doubtful that…",
+          "gloss": "it's probably not true that…",
+          "example": ""
+        },
+        {
+          "term": "It's hard to believe that…",
+          "gloss": "it's surprising that…",
+          "example": ""
+        },
+        {
+          "term": "apparently",
+          "gloss": "according to what people say",
+          "example": ""
+        },
+        {
+          "term": "supposedly",
+          "gloss": "according to what people believe (but I'm not sure)",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Past deductions: MODAL + HAVE + past participle",
+      "body": "| Certainty | Structure | Example |\n|---|---|---|\n| 95% yes | must have + past participle | She must have forgotten: she never misses a meeting. |\n| possible | might / may / could have + past participle | They might have got lost. He could have taken the bus. |\n| 95% no | can't / couldn't have + past participle | He can't have seen me: it was completely dark. |\n\nIn progress: She must have been sleeping when I called.\n\nJust like in the present, the opposite of *must have* is *can't have*, not *mustn't have*."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Criticism, reproaches and \"it wasn't necessary\"",
+      "body": "- **should / ought to have** + past participle = the right thing would have been…: You should have told me. We ought to have booked earlier.\n- **shouldn't have** + past participle = it was a mistake: I shouldn't have eaten so much.\n- **could have** + past participle as a reproach: You could have called! I was worried.\n\n| needn't have + past participle | didn't need to + verb |\n|---|---|\n| I did it, but it wasn't necessary. | It wasn't necessary (and usually I didn't do it). |\n| I needn't have bought milk: there was some in the fridge. | I didn't need to buy milk, so I went straight home. |"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "MUST HAVE, CAN'T HAVE, SHOULD HAVE",
+      "body": "They're heavily reduced: must have ≈ \"must-uv\" · can't have ≈ \"cahnt-uv\" · should have ≈ \"shood-uv\".\n\nThat's why you sometimes see the mistakes *must of* / *should of*. Always write *have*."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with must have, might have or can't have + participle.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The streets are wet. It ___ (rain) last night.",
+          "answers": [
+            "must have rained"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "She ___ (see) the message: her phone has been off all day.",
+          "answers": [
+            "can't have seen"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I'm not sure where my keys are. I ___ (leave) them at the office.",
+          "answers": [
+            "might have left"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "He knows everything about the party. Someone ___ (tell) him.",
+          "answers": [
+            "must have told"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "They ___ (go) on vacation: their car is still outside and the lights are on.",
+          "answers": [
+            "can't have gone"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "She looks really happy. She ___ (get) good news.",
+          "answers": [
+            "must have got",
+            "must have gotten"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "The package isn't here yet. It ___ (be) delayed at customs.",
+          "answers": [
+            "might have been"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "You ___ (be) very tired after the marathon.",
+          "answers": [
+            "must have been"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Rewrite the sentences with a past modal of deduction.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I'm sure she forgot about the meeting.",
+          "answers": [
+            "She must have forgotten about the meeting."
+          ],
+          "options": [],
+          "model": "She must have forgotten about the meeting."
+        },
+        {
+          "n": 2,
+          "prompt": "Maybe they took the wrong road.",
+          "answers": [
+            "They might have taken the wrong road.",
+            "They may have taken the wrong road.",
+            "They could have taken the wrong road."
+          ],
+          "options": [],
+          "model": "They might have taken the wrong road."
+        },
+        {
+          "n": 3,
+          "prompt": "It's impossible that he wrote this: he doesn't speak French.",
+          "answers": [
+            "He can't have written this."
+          ],
+          "options": [],
+          "model": "He can't have written this."
+        },
+        {
+          "n": 4,
+          "prompt": "I'm sure the thief knew the code.",
+          "answers": [
+            "The thief must have known the code."
+          ],
+          "options": [],
+          "model": "The thief must have known the code."
+        },
+        {
+          "n": 5,
+          "prompt": "Perhaps she was sleeping when you called.",
+          "answers": [
+            "She might have been sleeping when you called."
+          ],
+          "options": [],
+          "model": "She might have been sleeping when you called."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with should have, shouldn't have or could have + participle.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "You ___ (tell) me it was your birthday! I would have bought you a cake.",
+          "answers": [
+            "should have told"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I ___ (eat) that third taco. I feel terrible.",
+          "answers": [
+            "shouldn't have eaten"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Why did you walk home alone at 2 a.m.? Something bad ___ (happen)!",
+          "answers": [
+            "could have happened"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "We ___ (leave) earlier. Now we're stuck in traffic.",
+          "answers": [
+            "should have left"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "He ___ (say) that to his boss. Now he's in trouble.",
+          "answers": [
+            "shouldn't have said"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Choose needn't have or didn't need to.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I ___ so much food: only three people came.",
+          "answers": [
+            "needn't have cooked"
+          ],
+          "options": [
+            "needn't have cooked",
+            "didn't need to cook"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "It was a holiday, so I ___ to work. I stayed in bed.",
+          "answers": [
+            "didn't need to go"
+          ],
+          "options": [
+            "needn't have gone",
+            "didn't need to go"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "We ___ umbrellas: it didn't rain at all!",
+          "answers": [
+            "needn't have taken"
+          ],
+          "options": [
+            "needn't have taken",
+            "didn't need to take"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "She already had a ticket, so she ___ one.",
+          "answers": [
+            "didn't need to buy"
+          ],
+          "options": [
+            "needn't have bought",
+            "didn't need to buy"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete with the words from the unit.",
+      "kind": "gap",
+      "bank": [
+        "hoax",
+        "evidence",
+        "vanished",
+        "coincidence",
+        "drift",
+        "crew"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "There's no ___ that aliens built the pyramids.",
+          "answers": [
+            "evidence"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "The photo of the \"monster\" turned out to be a ___.",
+          "answers": [
+            "hoax"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The plane ___ over the ocean and was never found.",
+          "answers": [
+            "vanished"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "We were both wearing the same shirt: what a ___!",
+          "answers": [
+            "coincidence"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "The boat had no engine, so it started to ___.",
+          "answers": [
+            "drift"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "The captain and the ___ abandoned the ship.",
+          "answers": [
+            "crew"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "The mystery of the Mary Celeste",
+      "body": "On December 4th, 1872, the crew of a British ship called the Dei Gratia saw something strange in the Atlantic Ocean, between the Azores and Portugal. Another ship, the Mary Celeste, was moving slowly and strangely, as if no one was steering it. When they got closer and climbed on board, they found something that has puzzled people for over 150 years: the ship was completely empty.\n\nThe Mary Celeste had left New York a month earlier, carrying more than 1,700 barrels of alcohol to Genoa, in Italy. On board were ten people: the captain, Benjamin Briggs, his wife Sarah, their two-year-old daughter Sophia and seven crew members. None of them were ever seen again.\n\nWhat makes the mystery so fascinating is what the sailors found — and didn't find. There was enough food and water for six months. The crew's personal belongings, including clothes and pipes, were still there. The ship was in good condition. But the lifeboat was missing, and nine of the barrels of alcohol were empty.\n\nSo, what could have happened? Pirates can't have attacked the ship: nothing valuable was stolen. Some people believe the crew must have mutinied, but Captain Briggs was known as a fair man, and there's no evidence of violence. A popular theory says that the alcohol might have leaked, creating dangerous fumes. Afraid that the ship was about to explode, the captain may have ordered everyone into the lifeboat — which then drifted away and was lost at sea.\n\nOver the years, writers made the story even more mysterious. A young Arthur Conan Doyle, who later created Sherlock Holmes, wrote a fictional story about the ship that many readers believed was true. Today, the truth is probably simpler… but we will never know for sure.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer with past modals when possible.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Where and when was the Mary Celeste found?",
+            "answers": [
+              "In the Atlantic Ocean, between the Azores and Portugal, on December 4th, 1872."
+            ],
+            "options": [],
+            "model": "In the Atlantic Ocean, between the Azores and Portugal, on December 4th, 1872."
+          },
+          {
+            "n": 2,
+            "prompt": "Who was on board when it left New York?",
+            "answers": [
+              "Ten people: the captain, his wife, their two-year-old daughter and seven crew members."
+            ],
+            "options": [],
+            "model": "Ten people: the captain, his wife, their two-year-old daughter and seven crew members."
+          },
+          {
+            "n": 3,
+            "prompt": "Why can't pirates have attacked the ship?",
+            "answers": [
+              "Because nothing valuable was stolen."
+            ],
+            "options": [],
+            "model": "Because nothing valuable was stolen."
+          },
+          {
+            "n": 4,
+            "prompt": "Why is the mutiny theory unlikely?",
+            "answers": [
+              "Because the captain was known as a fair man and there's no evidence of violence."
+            ],
+            "options": [],
+            "model": "Because the captain was known as a fair man and there's no evidence of violence."
+          },
+          {
+            "n": 5,
+            "prompt": "According to the popular theory, why might the crew have left the ship?",
+            "answers": [
+              "The alcohol might have leaked and created fumes; the captain may have thought the ship was going to explode."
+            ],
+            "options": [],
+            "model": "The alcohol might have leaked and created fumes; the captain may have thought the ship was going to explode."
+          },
+          {
+            "n": 6,
+            "prompt": "How did Arthur Conan Doyle contribute to the mystery?",
+            "answers": [
+              "He wrote a fictional story about the ship that many readers believed was true."
+            ],
+            "options": [],
+            "model": "He wrote a fictional story about the ship that many readers believed was true."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Mysteries (Session B)",
+      "body": "- Short cases: your teacher describes 3 mysterious situations (Your neighbor's car has been parked in the same place for two weeks and there's a lot of mail at the door…). Deduce what must have, might have or can't have happened.\n- What do you think happened to the Mary Celeste? Which theory is the most convincing?\n- Do you know any famous unsolved mysteries or legends from Mexico? (La Llorona, the Zone of Silence in Durango…) What might explain them?\n- Reproach role-play: You forgot our anniversary! — she complains with You should have… You could have… and you defend yourself. 😄"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "It must have been the battery",
+      "setting": "Valeria's car broke down on the way to work. Now she's talking to Gary, a mechanic in Calgary.",
+      "lines": [
+        {
+          "speaker": "Gary",
+          "text": "OK, we've had a look at your car. The good news is it's nothing serious."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "What a relief! What was wrong? It just wouldn't start this morning."
+        },
+        {
+          "speaker": "Gary",
+          "text": "The battery was completely dead. It must have been very old — when did you last replace it?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I've no idea. I bought the car second-hand two years ago."
+        },
+        {
+          "speaker": "Gary",
+          "text": "Then it might have been the original battery. They don't last much more than five or six years in this cold."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I see. I probably should have had it checked before the winter."
+        },
+        {
+          "speaker": "Gary",
+          "text": "That would have helped. Also, your oil change is overdue. You ought to have done it about three thousand kilometres ago."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Oops. How much would it be for both?"
+        },
+        {
+          "speaker": "Gary",
+          "text": "A new battery's $210, and the oil change is $85. I can do both today."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK, go ahead. I guess I needn't have called a tow truck — a jump-start might have worked!"
+        },
+        {
+          "speaker": "Gary",
+          "text": "Maybe, but with that battery you'd have been stuck again tomorrow."
+        }
+      ],
+      "notice": "**It must have been very old · It might have been the original battery** (deductions about the past) · **I should have had it checked · You ought to have done it** (criticism and regret) · **I needn't have called a tow truck** (I did, but it wasn't necessary).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the mechanic's",
+      "situation": "Your car started making a strange noise on the highway and a warning light came on. You've taken it to a garage in Texas. You need it for a road trip on Friday.",
+      "you": "A driver who knows very little about cars — but doesn't want to be overcharged.",
+      "goals": [
+        "Describe the problem and what you think might have caused it.",
+        "Understand what needs to be done and how much it will cost.",
+        "Make sure the car will be ready by Friday, at a fair price."
+      ],
+      "moves": [
+        "It started making a noise when…",
+        "It might have been…",
+        "Could it have been…?",
+        "What needs doing?",
+        "Is that absolutely necessary?",
+        "Could I have a written quote?"
+      ],
+      "swap": "You're the mechanic. Your teacher is the worried driver.",
+      "secret": {
+        "them": "A mechanic who is honest but busy, and uses some technical words.",
+        "twists": [
+          "Tell her the brakes are worn too, and \"you really should have replaced them months ago\". She should ask whether it's urgent or can wait.",
+          "Halfway through, the quote doubles because a part has to be ordered. She should ask why, and request a written quote before agreeing."
+        ],
+        "check": [
+          "Uses past modals for deduction (*must / might / can't have*) and criticism (*should have*).",
+          "Asks the right questions about urgency, cost and time.",
+          "Agrees to the work only after getting a clear, written quote."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "An opinion essay (230–250 words)",
+      "body": "\"Conspiracy theories are just harmless fun.\" Do you agree? Write an essay with an introduction, arguments for, arguments against and a conclusion with your opinion.",
+      "model": "Conspiracy theories are everywhere: from the idea that the Moon landing was filmed in a studio to stories about secret societies controlling the world. Some people think they are just harmless fun, but in my opinion this is only partly true. On the one hand, many conspiracy theories are entertaining. They make us ask questions, they inspire movies and series, and talking about them can be a fun way to spend an evening with friends. Some of them might even have helped people become more critical of governments and powerful companies. On the other hand, conspiracy theories can be dangerous. During health emergencies, false stories about vaccines and treatments may have stopped some people from protecting themselves. Others have led to people being harassed or attacked because they were wrongly accused. Moreover, when people believe that \"everything is a lie\", it becomes harder to trust real experts and journalists. To sum up, I believe that conspiracy theories are not always harmless. It is fine to enjoy a mystery, but we should always ask for evidence and check reliable sources before we share a story. The problem is not being curious; the problem is believing something without proof."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- must have (= I'm sure it happened) · can't have (= it's impossible that it happened).\n- should have = criticism · could have = reproach: You could have called me!\n- needn't have = I did it, but it wasn't necessary.\n- Write have, never of: must have, should have.\n- apparently (= according to what people say) · supposedly (= according to what people believe)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "modals of deduction past must have might have can't have",
+          "note": "Past deductions explained step by step."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "the mystery of the Mary Celeste",
+          "note": "Short documentaries about the famous ghost ship."
+        },
+        {
+          "kind": "movie",
+          "title": "Knives Out (2019)",
+          "note": "An eccentric detective investigates the death of a wealthy writer: past deductions from start to finish."
+        },
+        {
+          "kind": "movie",
+          "title": "Murder on the Orient Express (2017)",
+          "note": "Hercule Poirot solves a murder on a train: lots of accents and lots of deduction."
+        },
+        {
+          "kind": "song",
+          "title": "It Must Have Been Love — Roxette",
+          "note": "A past deduction in the title."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the opinion essay.",
+        "Research an unsolved mystery and get ready to tell it in 3 minutes using past modals.",
+        "Watch Knives Out with English subtitles.",
+        "Prepare your current-affairs topic for Session B."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she makes deductions about the past (must have, might have, can't have), criticises or regrets (should have, could have) and distinguishes needn't have from didn't need to.\n\n**Watch before class (for you)**\nYouTube: \"modals of deduction past must have might have how to teach\" — The same scale as in B1, moved to the past.\n\n**Before Saturday**\n- ☐ Prepare 6 everyday \"mysteries\": The fridge is empty and the dog looks happy. Who…?\n- ☐ Think of 3 of your own mistakes of the week: I shouldn't have…\n- ☐ Prepare the reproach role-play (for example, a friend who forgot your birthday).\n- ☐ Choose a short documentary on the Mary Celeste.\n\n**1 · The grammar, for you**\nPast deductions = modal + have + participle. It's the same scale as B1, Unit 10, moved to the past:\n- 95 % yes → must have\n- possible → might / may / could have\n- 95 % no → can't / couldn't have\n\nThe Spanish bridge:\n- \"Debe de haber olvidado\" = She must have forgotten.\n- \"No puede haberme visto\" = He can't have seen me.\n- \"A lo mejor se perdieron\" = They might have got lost.\n\nAs in the present, the opposite of *must have* is *can't have*, not *mustn't have*.\n\n**Criticism and regret:**\n- should / ought to have = the right thing would have been…: You should have told me.\n- shouldn't have = it was a mistake: I shouldn't have eaten so much.\n- could have = a reproach: You could have called!\n\n**Needn't have vs. didn't need to:**\n- needn't have + participle = you did it, but it wasn't necessary (wasted effort): I needn't have bought milk; there was some.\n- didn't need to + verb = it wasn't necessary, so usually you didn't do it.\n\n**👂 Why it \"sounds wrong\"**\n- She must forgot ✗ → She must have forgotten.\n- He mustn't have seen me ✗ → He can't have seen me.\n- I should of known ✗ → I should have known.\n- I didn't need to buy milk (when she DID buy it) → I needn't have bought milk.\n\n**2 · How to teach it (Session A, \"Past deductions\" block, 25 min)**\n1. **A mystery (2 min).** I came home, the fridge was empty… and the dog looked very happy. She deduces: The dog must have eaten everything!\n2. **Board.**\n\n   **ON THE BOARD**\n   - Present: She must be at work. → Past: She must have forgotten.\n   - ✅ 95 % must have + participle (debe de haber…)\n   - 🤔 50 % might / may / could have + participle (a lo mejor…)\n   - ❌ 95 % can't have + participle (no puede haber…)\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | She must have forgotten: do I know for sure? | No, but I'm almost sure |\n   | Is it about now or the past? | The past |\n   | He can't have seen me: did he see me? | Almost certainly not |\n   | ¿He mustn't have seen me? | No: can't have |\n\n3. **Your 6 mysteries (8 min).** She gives two or three possible explanations for each, with different certainty.\n4. **Ex. 1–2.** Next block: your mistakes of the week (I shouldn't have…) and needn't have vs. didn't need to, with the milk example drawn on the board.\n\n**3 · Session B: what matters**\nThe Mary Celeste: before reading, she imagines what happened, using past modals. Then she checks her theories against the text.\n\nReal life *At the mechanic's*: the mechanic makes deductions (It must have been the battery). She has to ask questions about them.\n\n**4 · If she asks…**\n- **Could have or might have?** For possibility, the same. *Could have* also means \"it was possible, but it didn't happen\": You could have died!\n- **Is ought to have common?** It's more formal. *Should have* is the normal one.\n- **Why can't have and not mustn't have?** Same as in the present: *mustn't* is for prohibitions.\n- **Do Americans say needn't have?** Not often; it sounds British. Americans usually say *I didn't need to* or *I didn't have to* and add context. She should understand it; using it is optional.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's the most mysterious thing that has ever happened to you?"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the news story."
+          },
+          {
+            "min": 25,
+            "activity": "Past deductions (0:20–0:45)",
+            "notes": "Everyday situations (The fridge is empty. Who…?). Ex. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Criticism and needn't have (0:55–1:20)",
+            "notes": "Ex. 3–4. Your mistakes of the week: I shouldn't have…"
+          },
+          {
+            "min": 25,
+            "activity": "Vocabulary (1:20–1:45)",
+            "notes": "Ex. 5. Expressions of certainty and doubt in a mini-discussion."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 15,
+            "activity": "Current affairs (0:00–0:15)",
+            "notes": "Presentation (5 min) + discussion (10 min)."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:15–0:40)",
+            "notes": "The mystery of the Mary Celeste: before reading, she imagines what happened. Ex. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Listening (0:40–0:55)",
+            "notes": "A short documentary about the Mary Celeste, or the mystery she researched."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:55–1:05)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Speaking (1:05–1:30)",
+            "notes": "Short cases + Mexican legends + the reproach role-play."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play At the mechanic's with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "The structure of the opinion essay (4 paragraphs and linkers)."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- She must forgot → She must have forgotten.\n- He mustn't have seen me → He can't have seen me.\n- I should of known → I should have known.\n- I didn't need to buy milk (when she did buy it) → I needn't have bought milk.\n\n**The structure of a B2 essay**\n1. Introduction: present the topic and the question.\n2. Arguments on one side (On the one hand… Firstly… Moreover…).\n3. Arguments on the other side (On the other hand… However…).\n4. Conclusion with her opinion (To sum up… In my opinion…).\n\nThis structure works for any official exam.\n\n**Online version**\nShare a map of the Atlantic while you read the story of the Mary Celeste.",
+    "keysText": "Exercise 1: 1 must have rained · 2 can't have seen · 3 might have left · 4 must have told · 5 can't have gone · 6 must have got(ten) · 7 might have been · 8 must have been\nExercise 2: 1. She must have forgotten about the meeting. · 2. They might / may / could have taken the wrong road. · 3. He can't have written this. · 4. The thief must have known the code. · 5. She might have been sleeping when you called.\nExercise 3: 1 should have told · 2 shouldn't have eaten · 3 could have happened · 4 should have left · 5 shouldn't have said\nExercise 4: 1 needn't have cooked · 2 didn't need to go · 3 needn't have taken · 4 didn't need to buy\nExercise 5: 1 evidence · 2 hoax · 3 vanished · 4 coincidence · 5 drift · 6 crew\nExercise 6: 1. In the Atlantic Ocean, between the Azores and Portugal, on December 4th, 1872. · 2. Ten people: the captain, his wife, their two-year-old daughter and seven crew members. · 3. Because nothing valuable was stolen. · 4. Because the captain was known as a fair man and there's no evidence of violence. · 5. The alcohol might have leaked and created fumes; the captain may have thought the ship was going to explode. · 6. He wrote a fictional story about the ship that many readers believed was true."
+  }
+}

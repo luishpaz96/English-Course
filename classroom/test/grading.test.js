@@ -102,3 +102,18 @@ test('multiple-choice cloze and lettered options', () => {
   assert.equal(grade(['B known'], 'B knows', { kind: 'cloze' }, { options: ['B knows', 'B known'] }), 'wrong', 'never "close"');
   assert.equal(grade(['C demand'], 'C demand', { kind: 'choice' }, { options }), 'correct');
 });
+
+test('repeating the words around the gap is "close", with a hint', () => {
+  const check = (prompt, answers, value) => gradeItem({ prompt, answers }, value, { kind: 'gap' });
+  const hint = { status: 'close', note: 'Write only the missing words' };
+  const future = "By 2030, I ___ (finish) paying the loan.";
+  assert.deepEqual(check(future, ["'ll have finished"], "I'll have finished"), hint);
+  assert.deepEqual(check(future, ["'ll have finished"], 'by 2030 I will have finished paying'), hint);
+  assert.deepEqual(check('I ___ Sofía.', ['am'], "I'm"), hint);
+  assert.deepEqual(check('She ___ a teacher.', ['is'], 'is a teacher'), hint);
+  assert.equal(check('I ___ Sofía.', ['am'], 'am').status, 'correct');
+  assert.equal(check('I ___ Sofía.', ['am'], 'I is').status, 'wrong');
+  assert.equal(check('I ___ Sofía.', ['am'], 'you am').status, 'wrong');
+  assert.equal(check('I ___ Sofía.', ['am'], 'I').status, 'wrong');
+  assert.deepEqual(check('A ___ B ___ C', ['one | two'], ['A one', 'two']), { ...hint, gaps: ['close', 'correct'] });
+});

@@ -1,0 +1,813 @@
+{
+  "id": "b2-10",
+  "course": "course1",
+  "level": "B2",
+  "number": 10,
+  "title": "Although it's difficult…",
+  "subtitle": "Connectors, argument and the environment",
+  "language": "Contrast connectors (although, even though, despite, in spite of, however, whereas, nevertheless) · purpose (so that, in order to, so as not to) · cause and result",
+  "vocabulary": "The environment and global issues · essay language",
+  "realLife": "\"Can I say something?\" · Speaking up at a residents' meeting",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Connect complex ideas precisely.",
+    "Use despite / in spite of with the correct structure.",
+    "Write a well-organised opinion essay.",
+    "Debate global issues with solid arguments."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "The environment",
+      "items": [
+        {
+          "term": "climate change / global warming",
+          "gloss": "the long-term rise in the Earth's temperature and the changes it causes",
+          "example": ""
+        },
+        {
+          "term": "biodiversity",
+          "gloss": "the variety of plants and animals in a place",
+          "example": ""
+        },
+        {
+          "term": "carbon footprint",
+          "gloss": "the amount of CO₂ that your activities produce",
+          "example": ""
+        },
+        {
+          "term": "sustainable",
+          "gloss": "that can continue without damaging the environment",
+          "example": ""
+        },
+        {
+          "term": "greenhouse gases / emissions",
+          "gloss": "gases that trap heat in the atmosphere / gases released into the air",
+          "example": ""
+        },
+        {
+          "term": "single-use plastic",
+          "gloss": "plastic that you use once and throw away",
+          "example": ""
+        },
+        {
+          "term": "fossil fuels",
+          "gloss": "coal, oil and gas",
+          "example": ""
+        },
+        {
+          "term": "landfill",
+          "gloss": "a place where rubbish is buried",
+          "example": ""
+        },
+        {
+          "term": "renewable energy",
+          "gloss": "energy from the sun, wind or water, which doesn't run out",
+          "example": ""
+        },
+        {
+          "term": "water shortage",
+          "gloss": "not having enough water",
+          "example": ""
+        },
+        {
+          "term": "deforestation",
+          "gloss": "cutting down forests",
+          "example": ""
+        },
+        {
+          "term": "raise awareness",
+          "gloss": "make people know more about a problem",
+          "example": ""
+        },
+        {
+          "term": "endangered species",
+          "gloss": "animals or plants that could disappear completely",
+          "example": ""
+        },
+        {
+          "term": "take action",
+          "gloss": "do something to solve a problem",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Essay language",
+      "items": [
+        {
+          "term": "Firstly / Secondly / Finally",
+          "gloss": "to put your points in order",
+          "example": ""
+        },
+        {
+          "term": "In addition / Furthermore / Moreover",
+          "gloss": "to add another point (= also)",
+          "example": ""
+        },
+        {
+          "term": "On the one hand… on the other hand…",
+          "gloss": "to compare two sides of an argument",
+          "example": ""
+        },
+        {
+          "term": "It could be argued that…",
+          "gloss": "to present an idea (that you may not agree with)",
+          "example": ""
+        },
+        {
+          "term": "From my point of view…",
+          "gloss": "to give your opinion",
+          "example": ""
+        },
+        {
+          "term": "As a result / Therefore",
+          "gloss": "to introduce a result (= so)",
+          "example": ""
+        },
+        {
+          "term": "To sum up / In conclusion",
+          "gloss": "to start your conclusion",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Contrast connectors",
+      "body": "| Connector | Structure | Example |\n|---|---|---|\n| although / even though | + clause | Although it was expensive, we bought it. (even though is stronger) |\n| despite / in spite of | + noun / -ing | Despite the rain, we went out. In spite of being tired, she kept working. |\n| despite the fact that | + clause | Despite the fact that it rained, we had fun. |\n| however / nevertheless | starts a new sentence, followed by a comma | The plan is good. However, it's too expensive. |\n| whereas / while | compares two facts | I love the beach, whereas my sister prefers the mountains. |\n\nNever despite of: despite ✓ · in spite of ✓ · despite of ✗"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Purpose, cause and result",
+      "body": "| Idea | Connectors | Example |\n|---|---|---|\n| Purpose | to, in order to, so as to | We took a taxi in order to arrive on time. |\n| Negative purpose | so as not to, in order not to | We left early so as not to miss the train. |\n| Purpose with a subject | so that + can / could / would | I left early so that I wouldn't miss the train. |\n| Cause | because, as, since + clause · because of, due to + noun | The flight was canceled due to the storm. |\n| Result | so, therefore, as a result, consequently | Prices went up. As a result, people bought less. |"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "The rhythm of formal English",
+      "body": "When you read an essay aloud, pause briefly after the connectors: However, | … · As a result, | … · On the other hand, | … The pause makes your argument clearer and gives it authority."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Choose the correct connector.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "___ it was raining, we went for a walk.",
+          "answers": [
+            "Although"
+          ],
+          "options": [
+            "Although",
+            "Despite"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "___ the traffic, we arrived on time.",
+          "answers": [
+            "Despite"
+          ],
+          "options": [
+            "Despite",
+            "Although"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The hotel was beautiful. ___, it was very expensive.",
+          "answers": [
+            "However"
+          ],
+          "options": [
+            "However",
+            "Although"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "I'm a morning person, ___ my husband is a night owl.",
+          "answers": [
+            "whereas"
+          ],
+          "options": [
+            "whereas",
+            "despite"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "She got the job ___ her lack of experience.",
+          "answers": [
+            "in spite of"
+          ],
+          "options": [
+            "in spite of",
+            "even though"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "___ he studied a lot, he failed the exam.",
+          "answers": [
+            "Even though"
+          ],
+          "options": [
+            "Even though",
+            "In spite of"
+          ],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "Solar energy is clean. ___, it can be expensive to install.",
+          "answers": [
+            "Nevertheless"
+          ],
+          "options": [
+            "Nevertheless",
+            "Whereas"
+          ],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "___ being tired, she finished the report.",
+          "answers": [
+            "Despite"
+          ],
+          "options": [
+            "Despite",
+            "In spite"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Rewrite with the word in brackets.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Although it was cold, we swam in the lake. (despite)",
+          "answers": [
+            "Despite the cold, we swam in the lake.",
+            "Despite it being cold, we swam in the lake."
+          ],
+          "options": [],
+          "model": "Despite the cold, we swam in the lake."
+        },
+        {
+          "n": 2,
+          "prompt": "Although she was sick, she went to work. (in spite of)",
+          "answers": [
+            "In spite of being sick, she went to work."
+          ],
+          "options": [],
+          "model": "In spite of being sick, she went to work."
+        },
+        {
+          "n": 3,
+          "prompt": "Despite the high price, they bought the house. (although)",
+          "answers": [
+            "Although the price was high, they bought the house."
+          ],
+          "options": [],
+          "model": "Although the price was high, they bought the house."
+        },
+        {
+          "n": 4,
+          "prompt": "He's very rich, but he's not happy. (even though)",
+          "answers": [
+            "Even though he's very rich, he's not happy."
+          ],
+          "options": [],
+          "model": "Even though he's very rich, he's not happy."
+        },
+        {
+          "n": 5,
+          "prompt": "Although we recycle, we produce a lot of waste. (despite the fact that)",
+          "answers": [
+            "Despite the fact that we recycle, we produce a lot of waste."
+          ],
+          "options": [],
+          "model": "Despite the fact that we recycle, we produce a lot of waste."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with to, so that or so as not to.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I set two alarms ___ be late for my flight.",
+          "answers": [
+            "so as not to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "We turned off the lights ___ save energy.",
+          "answers": [
+            "to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She whispered ___ the baby wouldn't wake up.",
+          "answers": [
+            "so that"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "I wrote it down ___ forget.",
+          "answers": [
+            "so as not to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "They moved closer to work ___ they could walk there.",
+          "answers": [
+            "so that"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with because, because of, due to, therefore or as a result.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The flight was delayed ___ bad weather.",
+          "answers": [
+            "due to",
+            "because of"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "We couldn't go to the beach ___ it was raining.",
+          "answers": [
+            "because"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Plastic takes hundreds of years to decompose. ___, it's a huge problem for the oceans.",
+          "answers": [
+            "Therefore",
+            "As a result"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Many species are endangered ___ deforestation.",
+          "answers": [
+            "because of",
+            "due to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "The company reduced its emissions by 40 %. ___, it won an environmental award.",
+          "answers": [
+            "As a result",
+            "Therefore"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete with words from the unit.",
+      "bank": [
+        "carbon footprint",
+        "renewable",
+        "endangered",
+        "landfill",
+        "shortage",
+        "raise awareness"
+      ],
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Flying is one of the biggest parts of many people's ___.",
+          "answers": [
+            "carbon footprint"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Wind and solar are ___ sources of energy.",
+          "answers": [
+            "renewable"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The axolotl is an ___ species that lives in Xochimilco.",
+          "answers": [
+            "endangered"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Most of our trash ends up in a ___.",
+          "answers": [
+            "landfill"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "In 2022, Monterrey suffered a serious water ___.",
+          "answers": [
+            "shortage"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "The campaign aims to ___ about plastic in the ocean.",
+          "answers": [
+            "raise awareness"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Model essay: Should single-use plastics be banned?",
+      "body": "Every year, millions of tons of plastic end up in the oceans, harming fish, birds and turtles. Much of this waste comes from single-use items such as bags, straws and food containers. Some governments have already acted: Mexico City, for example, banned single-use plastic bags in 2020. But should all single-use plastics be banned?\n\nOn the one hand, there are strong arguments in favor of a ban. Firstly, plastic can take hundreds of years to break down, so the problem keeps growing. Secondly, many alternatives already exist: reusable bags, metal straws and paper packaging. Moreover, bans can change people's habits very quickly. Although many people complained at first in Mexico City, most shoppers now bring their own bags without thinking about it.\n\nOn the other hand, it could be argued that bans are not always the best solution. Some single-use plastics are essential, especially in hospitals, where hygiene is a priority. In addition, some alternatives have their own environmental costs: producing a cotton bag, for instance, requires a lot of water and energy, so it has to be reused many times to be truly better. Furthermore, a ban without good recycling systems and public education may simply move the problem somewhere else.\n\nFrom my point of view, single-use plastics should be banned whenever a practical alternative exists, while essential uses such as medical equipment should be allowed. However, bans alone are not enough. Governments need to invest in recycling, companies should be responsible for the packaging they produce, and consumers must change their habits.\n\nIn conclusion, despite the difficulties, reducing single-use plastic is a necessary step towards a cleaner planet. The question is not whether we should act, but how quickly we can do it.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read the model essay and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What is the purpose of the first paragraph?",
+            "answers": [
+              "To introduce the topic (the problem of plastic) and ask the question."
+            ],
+            "options": [],
+            "model": "To introduce the topic (the problem of plastic) and ask the question."
+          },
+          {
+            "n": 2,
+            "prompt": "Give two arguments in favor of the ban.",
+            "answers": [
+              "Plastic takes hundreds of years to break down; alternatives exist; bans change habits quickly."
+            ],
+            "options": [],
+            "model": "Plastic takes hundreds of years to break down; alternatives exist; bans change habits quickly."
+          },
+          {
+            "n": 3,
+            "prompt": "Give two arguments against it.",
+            "answers": [
+              "Some plastics are essential (hospitals); some alternatives have environmental costs; bans without recycling and education may move the problem."
+            ],
+            "options": [],
+            "model": "Some plastics are essential (hospitals); some alternatives have environmental costs; bans without recycling and education may move the problem."
+          },
+          {
+            "n": 4,
+            "prompt": "What is the writer's opinion?",
+            "answers": [
+              "Ban them when there's a practical alternative, allow essential uses, and also invest in recycling, company responsibility and changing habits."
+            ],
+            "options": [],
+            "model": "Ban them when there's a practical alternative, allow essential uses, and also invest in recycling, company responsibility and changing habits."
+          },
+          {
+            "n": 5,
+            "prompt": "Find four connectors that introduce new arguments.",
+            "answers": [
+              "Firstly, Secondly, Moreover, In addition, Furthermore."
+            ],
+            "options": [],
+            "model": "Firstly, Secondly, Moreover, In addition, Furthermore."
+          },
+          {
+            "n": 6,
+            "prompt": "Why does the writer mention cotton bags?",
+            "answers": [
+              "To show that some alternatives also have environmental costs."
+            ],
+            "options": [],
+            "model": "To show that some alternatives also have environmental costs."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Global issues (Session B)",
+      "body": "- Formal debate (timed): \"Individual actions are more important than government action to protect the environment.\" Each of you has 2 minutes for your arguments, 1 to respond and 1 to conclude. Then swap sides.\n- What do you do to reduce your carbon footprint? What would you be willing to give up? What wouldn't you give up?\n- A local problem: choose an environmental problem in your city (water, traffic, rubbish, heat) and suggest 3 solutions using connectors."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Can I say something?",
+      "setting": "Valeria lives in an apartment building in Vancouver. At the monthly residents' meeting, the building manager proposes installing solar panels on the roof — which would mean higher monthly fees.",
+      "lines": [
+        {
+          "speaker": "Manager",
+          "text": "OK, everyone, next item: the solar panels. Although the installation is expensive, we'd save about 30% on electricity for the common areas."
+        },
+        {
+          "speaker": "Mrs. Lee",
+          "text": "That sounds great in theory. However, the fees would go up by $25 a month, and not everyone can afford that."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Can I say something? I understand the concern. But despite the initial cost, the panels would pay for themselves in about six years."
+        },
+        {
+          "speaker": "Mrs. Lee",
+          "text": "Six years is a long time, though. Some of us are renting, so we might not even be here."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's a fair point. What if we applied for the city's green energy grant in order to reduce the cost? As far as I know, it covers up to 40%."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Good idea. We'd have to hurry, though — the deadline is next month due to the new budget."
+        },
+        {
+          "speaker": "Mrs. Lee",
+          "text": "Well, if the grant covers part of it, I could support it, as long as the increase is smaller."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "So, to sum up: we apply for the grant first, and then we vote, so that nobody has to decide without the real numbers."
+        },
+        {
+          "speaker": "Manager",
+          "text": "All in favour? … Great. As a result, the vote is postponed until the next meeting."
+        }
+      ],
+      "notice": "**Although / Despite** to accept part of the other side · **However** to disagree politely · **That's a fair point** · **What if we…?** to propose a solution · **in order to / so that** for purpose · **To sum up** to close.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Speaking up at a residents' meeting",
+      "situation": "At your building's residents' meeting, the committee proposes turning the small shared garden into four parking spaces. You use the garden every weekend.",
+      "you": "A resident who doesn't have a car and loves the garden — but wants to be reasonable.",
+      "goals": [
+        "Explain your position with at least two clear arguments.",
+        "Acknowledge the other side before you disagree.",
+        "Propose a compromise that the meeting can vote on."
+      ],
+      "moves": [
+        "Can I say something?",
+        "Although I understand…, …",
+        "Despite…, …",
+        "However, …",
+        "That's a fair point, but…",
+        "What if we…?",
+        "in order to / so that",
+        "To sum up, …"
+      ],
+      "swap": "You're the committee chair who proposed the parking spaces. Your teacher defends the garden.",
+      "secret": {
+        "them": "The committee chair. Residents have complained about parking for years, and you want this solved today.",
+        "twists": [
+          "Interrupt her and say, \"We've already discussed this.\" She should politely ask to finish (*Sorry, could I just finish?*).",
+          "Reveal that renting the spaces would bring the building $6,000 a year. She should adjust her compromise."
+        ],
+        "check": [
+          "Uses at least four connectors correctly (*although, despite, however, so that…*).",
+          "Disagrees politely and acknowledges the other side.",
+          "Ends with a concrete proposal (half garden, half parking; a trial period; a vote)."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "An opinion essay (230–260 words)",
+      "body": "\"Governments, not individuals, should be responsible for protecting the environment.\" Write an essay with the same structure as the model: introduction, arguments for, arguments against, your opinion and a conclusion.",
+      "model": "Climate change is one of the biggest challenges of our time, and a common debate is who should be responsible for solving it: governments or individuals. In my opinion, both have an important role, although governments have more power to make real changes. On the one hand, governments can act on a much larger scale. They can invest in renewable energy, improve public transportation and create laws that force companies to reduce their emissions. For example, a single law banning plastic bags can change the habits of millions of people almost overnight. Moreover, many environmental problems, such as air pollution, cannot be solved by one person alone. On the other hand, it could be argued that governments only act when citizens demand it. Individuals decide what to buy, how to travel and who to vote for. Furthermore, small daily actions, like reducing meat consumption or using public transport, add up when millions of people do them. Despite their limited impact, these choices also send a clear message to companies and politicians. From my point of view, it is unfair to place all the responsibility on individuals, whereas governments and large companies produce most of the damage. Nevertheless, citizens should not wait for others to act. To sum up, governments should lead the change with ambitious laws and investment, while individuals should support that change with their habits and their votes. Only by working together will we be able to protect the planet."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- Never despite of: despite the rain ✓ / in spite of the rain ✓\n- despite / in spite of + noun or -ing; although + clause.\n- However starts the sentence and is followed by a comma; but joins two ideas in the same sentence.\n- so as not to = in order not to: I wrote it down so as not to forget.\n- due to + noun: due to the storm (not due to it rained)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "although despite in spite of however English grammar",
+          "note": "Contrast connectors, with examples."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "how to write an opinion essay B2",
+          "note": "Structure and language for exam essays."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "6 Minute English plastic pollution BBC",
+          "note": "Environment vocabulary."
+        },
+        {
+          "kind": "series",
+          "title": "Our Planet (2019)",
+          "note": "A documentary narrated by David Attenborough: nature, biodiversity and climate change. Clear, calm narration — perfect for B2."
+        },
+        {
+          "kind": "movie",
+          "title": "Before the Flood (2016)",
+          "note": "A documentary about climate change presented by Leonardo DiCaprio."
+        },
+        {
+          "kind": "song",
+          "title": "Ironic — Alanis Morissette",
+          "note": "A song about \"ironic\" situations (many people say not all of them are 😄): good for talking about contrast."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the opinion essay.",
+        "Read an authentic article about the environment (BBC, The Guardian) and underline all the connectors.",
+        "Watch an episode of Our Planet.",
+        "Prepare your current-affairs topic."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she connects complex ideas precisely (although, despite, however, whereas, so that, due to, as a result…) and writes and debates with a clear structure.\n\n**Watch before class (for you)**\nYouTube: “although despite in spite of however difference how to teach” — What comes after each connector.\n\n**Before Saturday**\n- ☐ Find 2–3 recent environmental news stories from Mexico (water, air quality, heat).\n- ☐ Read the model essay and analyse its structure yourself: what does each paragraph do?\n- ☐ Prepare a card with debate phrases and a timer for Session B.\n\n**1 · The grammar, for you**\nThe key isn't the meaning, it's what comes after each connector:\n- clause (subject + verb): although, even though, whereas, because, so that\n- noun or -ing: despite, in spite of, because of, due to\n- new sentence + comma: However, Nevertheless, Therefore, As a result,\n\nThe Spanish \"que\" trick:\n- \"A pesar de que llovió\" (has \"que\") → clause → Although it rained.\n- \"A pesar de la lluvia\" (no \"que\") → noun → Despite the rain.\n- Likewise: \"debido a que\" → because; \"debido a\" → due to / because of.\n\nIf the Spanish has \"que\", use the clause connector.\n\nNever despite of. Despite or in spite of, never mixed.\n\n**Purpose:**\n- to / in order to / so as to → same subject\n- so as not to → negative purpose\n- so that + subject + can / could / would\n\n**Result:**\n- so → informal, inside one sentence\n- therefore / as a result → formal, starting a new sentence\n\n**However vs. but:** but joins two ideas in the same sentence. However starts a new one, followed by a comma.\n\n**👂 Why it \"sounds wrong\"**\n- Despite of the rain ✗ → Despite the rain.\n- Although of being tired ✗ → Although she was tired or Despite being tired.\n- Due to it rained ✗ → Due to the rain or Because it rained.\n- However we went. → However, we went. (comma)\n- In the other hand ✗ → On the other hand.\n\n**2 · How to teach it (Session A, \"Contrast\" block, 30 min)**\n1. **One situation, four ways.** Write It rained. We went to the beach. and combine the two ideas together, step by step.\n2. **Board.**\n   - It rained. We went to the beach.\n   - → Although it rained, we went. (a pesar de que + clause)\n   - → Despite the rain, we went. (a pesar de + noun)\n   - → In spite of feeling tired, we went. (+ -ing)\n   - → It rained. However, we went. (new sentence + comma)\n   - 🇲🇽 \"que\" → clause connector · no \"que\" → despite / due to + noun\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | Despite (it rained / the rain)? | The rain (a noun) |\n   | ¿Despite of? | No, never |\n   | Although + noun or + clause? | Clause: although it rained |\n   | Where does the comma go with however at the start? | Right after it: However, |\n\n3. **Ex. 1–2.** She combines 5 pairs of sentences from her own week in two different ways.\n4. **Next block: purpose, cause and result (Ex. 3–4).**\n\n**3 · Session B: what matters**\nThe model essay: analyse it paragraph by paragraph (introduction, for, against, opinion, conclusion), and underline every connector. That structure is what she'll copy.\n\nThe debate: in a debate she can be direct. In the Real life residents' meeting she must keep a good relationship with her neighbours. Point out the difference in register afterwards.\n\n**4 · If she asks…**\n- **Although or even though?** Same structure; even though is stronger (more surprising).\n- **Can however go in the middle of a sentence?** Yes, between commas: The plan, however, is expensive. Formal and elegant.\n- **Whereas or while?** The same for comparing two facts. While can also mean \"during\".\n- **Is so informal?** It's fine in speech and in most writing. In formal essays, therefore or as a result sound better.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's the biggest environmental problem in your city?"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the advice email."
+          },
+          {
+            "min": 30,
+            "activity": "Contrast (0:20–0:50)",
+            "notes": "The table. Ex. 1–2. Watch out for despite of."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Purpose, cause and result (1:00–1:25)",
+            "notes": "Ex. 3–4."
+          },
+          {
+            "min": 20,
+            "activity": "Vocabulary (1:25–1:45)",
+            "notes": "Ex. 5. Recent environmental news from Mexico."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 15,
+            "activity": "Current affairs (0:00–0:15)",
+            "notes": "Presentation (5 min) + discussion (10 min)."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:15–0:40)",
+            "notes": "Model essay + Ex. 6: analyse the structure paragraph by paragraph."
+          },
+          {
+            "min": 10,
+            "activity": "Listening (0:40–0:50)",
+            "notes": "A clip from Our Planet (10 min)."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Speaking (1:00–1:30)",
+            "notes": "Timed formal debate (20 min) + a local problem and its solutions (10 min)."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play Speaking up at a residents' meeting with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the essay with the structure of the model."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- Despite of the rain → Despite the rain.\n- Although of being tired → Although she was tired / Despite being tired.\n- Due to it rained → Due to the rain / Because it rained.\n- In the other hand → On the other hand.\n\n**The formal debate**\nUse a timer: 2 minutes of arguments, 1 minute to respond and 1 minute to conclude, for each of you. Write some debate phrases on a card: I see your point, but… · That's not entirely true… · Let me finish… · What evidence do you have? At the end, swap sides and defend the opposite view: it's a great exercise in mental flexibility.\n\n**The residents' meeting**\nThe debate and the role-play use the same language, but the register is different: in the debate she can be direct; at the meeting she has to keep a good relationship with her neighbours. Point out the difference afterwards.\n\n**Online version**\nShare a timer on screen so you can both see the time.",
+    "keysText": "Exercise 1: 1 Although · 2 Despite · 3 However · 4 whereas · 5 in spite of · 6 Even though · 7 Nevertheless · 8 Despite\nExercise 2: 1. Despite the cold, we swam in the lake. / Despite it being cold, we swam in the lake. · 2. In spite of being sick, she went to work. · 3. Although the price was high, they bought the house. · 4. Even though he's very rich, he's not happy. · 5. Despite the fact that we recycle, we produce a lot of waste.\nExercise 3: 1 so as not to · 2 to · 3 so that · 4 so as not to · 5 so that\nExercise 4: 1 due to / because of · 2 because · 3 Therefore / As a result · 4 because of / due to · 5 As a result / Therefore\nExercise 5: 1 carbon footprint · 2 renewable · 3 endangered · 4 landfill · 5 shortage · 6 raise awareness\nExercise 6: 1. To introduce the topic (the problem of plastic) and ask the question. · 2. Plastic takes hundreds of years to break down; alternatives exist; bans change habits quickly. · 3. Some plastics are essential (hospitals); some alternatives have environmental costs; bans without recycling and education may move the problem. · 4. Ban them when there's a practical alternative, allow essential uses, and also invest in recycling, company responsibility and changing habits. · 5. Firstly, Secondly, Moreover, In addition, Furthermore. · 6. To show that some alternatives also have environmental costs."
+  }
+}

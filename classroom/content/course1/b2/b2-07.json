@@ -1,0 +1,740 @@
+{
+  "id": "b2-07",
+  "course": "course1",
+  "level": "B2",
+  "number": 7,
+  "title": "She persuaded me to…",
+  "subtitle": "Reporting verbs, the media and opinions",
+  "language": "Reporting verbs and their patterns (advise, suggest, warn, refuse, deny, admit, accuse, apologize, insist…)",
+  "vocabulary": "The media and journalism · disinformation · expressions for giving opinions",
+  "realLife": "\"Your salesperson promised me…\" · A misleading offer",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Report with precise verbs instead of just say and tell.",
+    "Use the right grammatical pattern for each verb.",
+    "Talk about the media, journalism, social media and disinformation.",
+    "Express and qualify opinions in a discussion."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "The media",
+      "items": [
+        {
+          "term": "the press / the media",
+          "gloss": "all the newspapers and journalists / all the news channels: TV, radio, internet",
+          "example": ""
+        },
+        {
+          "term": "journalist / reporter / editor",
+          "gloss": "writes the news / reports events on the spot / decides what is published",
+          "example": ""
+        },
+        {
+          "term": "headline / article / column",
+          "gloss": "the title of a story / a written piece / a regular opinion piece",
+          "example": ""
+        },
+        {
+          "term": "coverage",
+          "gloss": "how much attention the media gives to an event",
+          "example": ""
+        },
+        {
+          "term": "bias / biased",
+          "gloss": "unfair support for one side / showing that kind of support",
+          "example": ""
+        },
+        {
+          "term": "a reliable source",
+          "gloss": "information you can trust",
+          "example": ""
+        },
+        {
+          "term": "clickbait",
+          "gloss": "a headline designed to make you click",
+          "example": ""
+        },
+        {
+          "term": "misinformation",
+          "gloss": "false information shared by mistake",
+          "example": ""
+        },
+        {
+          "term": "disinformation",
+          "gloss": "false information shared on purpose",
+          "example": ""
+        },
+        {
+          "term": "fact-check",
+          "gloss": "check that information is true",
+          "example": ""
+        },
+        {
+          "term": "sponsored content",
+          "gloss": "advertising that looks like an article",
+          "example": ""
+        },
+        {
+          "term": "censorship",
+          "gloss": "stopping people from publishing or saying certain things",
+          "example": ""
+        },
+        {
+          "term": "freedom of speech",
+          "gloss": "the right to say what you think",
+          "example": ""
+        },
+        {
+          "term": "privacy",
+          "gloss": "the right to keep your personal life to yourself",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Giving opinions",
+      "items": [
+        {
+          "term": "As far as I'm concerned…",
+          "gloss": "in my opinion…",
+          "example": ""
+        },
+        {
+          "term": "I couldn't agree more",
+          "gloss": "I completely agree.",
+          "example": ""
+        },
+        {
+          "term": "To be honest…",
+          "gloss": "to say what I really think…",
+          "example": ""
+        },
+        {
+          "term": "I see it differently.",
+          "gloss": "a polite way to disagree",
+          "example": ""
+        },
+        {
+          "term": "I'm not convinced that…",
+          "gloss": "I doubt that…",
+          "example": ""
+        },
+        {
+          "term": "It depends on…",
+          "gloss": "the answer changes according to…",
+          "example": ""
+        },
+        {
+          "term": "That's a good point, but…",
+          "gloss": "to partly agree before disagreeing",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Reporting verbs: the patterns",
+      "body": "| Pattern | Verbs | Example |\n|---|---|---|\n| verb + to + verb | agree, offer, promise, refuse, threaten | He refused to answer. She promised to call. |\n| verb + person + to + verb | advise, ask, encourage, invite, persuade, remind, tell, warn | She advised me to rest. He warned us not to go. |\n| verb + -ing | admit, deny, recommend, suggest | He denied stealing the money. She suggested going out. |\n| verb + preposition + -ing | apologize for, insist on, accuse sb of, blame sb for, congratulate sb on | He apologized for being late. She accused him of lying. |\n| verb + that | admit, agree, deny, explain, insist, promise, suggest | She suggested that we leave early. |\n\nThe most common mistake: He suggested me to go ✗ → He suggested that I go / suggested going ✓"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "From the sentence to the reporting verb",
+      "body": "| What they said | Report |\n|---|---|\n| \"I'll definitely help you.\" | She promised to help me. |\n| \"I didn't take the money!\" | He denied taking the money. |\n| \"OK, it was me. I broke it.\" | She admitted breaking it. |\n| \"Don't touch the oven. It's hot!\" | Mom warned me not to touch the oven. |\n| \"You should see a doctor.\" | He advised me to see a doctor. |\n| \"Why don't we go to the beach?\" | She suggested going to the beach. |\n| \"You lied to me!\" | She accused him of lying to her. |\n| \"I'm sorry I'm late.\" | He apologized for being late. |"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Stress in long words",
+      "body": "Many reporting verbs are stressed on the second syllable: ad-VISE, de-NY, ad-MIT, ac-CUSE, a-POL-o-gize, per-SUADE, in-SIST. If you stress them as in Spanish (\"AD-mit\"), people find it hard to understand you."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Report the sentences with the verb in brackets.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "\"I'll definitely call you tomorrow.\" (promise)",
+          "answers": [
+            "She promised to call me the next day."
+          ],
+          "options": [],
+          "model": "She promised to call me the next day."
+        },
+        {
+          "n": 2,
+          "prompt": "\"I didn't eat the last piece of cake!\" (deny)",
+          "answers": [
+            "He denied eating the last piece of cake."
+          ],
+          "options": [],
+          "model": "He denied eating the last piece of cake."
+        },
+        {
+          "n": 3,
+          "prompt": "\"You should take a break.\" (advise)",
+          "answers": [
+            "She advised me to take a break."
+          ],
+          "options": [],
+          "model": "She advised me to take a break."
+        },
+        {
+          "n": 4,
+          "prompt": "\"Don't swim here. It's dangerous.\" (warn)",
+          "answers": [
+            "He warned us not to swim there."
+          ],
+          "options": [],
+          "model": "He warned us not to swim there."
+        },
+        {
+          "n": 5,
+          "prompt": "\"Why don't we order sushi?\" (suggest)",
+          "answers": [
+            "She suggested ordering sushi."
+          ],
+          "options": [],
+          "model": "She suggested ordering sushi."
+        },
+        {
+          "n": 6,
+          "prompt": "\"I'm sorry I forgot your birthday.\" (apologize)",
+          "answers": [
+            "He apologized for forgetting my birthday."
+          ],
+          "options": [],
+          "model": "He apologized for forgetting my birthday."
+        },
+        {
+          "n": 7,
+          "prompt": "\"No, I won't sign the contract.\" (refuse)",
+          "answers": [
+            "She refused to sign the contract."
+          ],
+          "options": [],
+          "model": "She refused to sign the contract."
+        },
+        {
+          "n": 8,
+          "prompt": "\"You cheated in the game!\" (accuse)",
+          "answers": [
+            "He accused me of cheating in the game."
+          ],
+          "options": [],
+          "model": "He accused me of cheating in the game."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Correct the mistakes.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "My friend suggested me to buy a new phone.",
+          "answers": [
+            "My friend suggested that I buy a new phone.",
+            "My friend suggested I buy a new phone.",
+            "My friend suggested buying a new phone."
+          ],
+          "options": [],
+          "model": "My friend suggested that I buy a new phone."
+        },
+        {
+          "n": 2,
+          "prompt": "He denied to take the money.",
+          "answers": [
+            "He denied taking the money."
+          ],
+          "options": [],
+          "model": "He denied taking the money."
+        },
+        {
+          "n": 3,
+          "prompt": "She apologized to be late.",
+          "answers": [
+            "She apologized for being late."
+          ],
+          "options": [],
+          "model": "She apologized for being late."
+        },
+        {
+          "n": 4,
+          "prompt": "They insisted to pay for dinner.",
+          "answers": [
+            "They insisted on paying for dinner."
+          ],
+          "options": [],
+          "model": "They insisted on paying for dinner."
+        },
+        {
+          "n": 5,
+          "prompt": "The doctor advised to me to rest.",
+          "answers": [
+            "The doctor advised me to rest."
+          ],
+          "options": [],
+          "model": "The doctor advised me to rest."
+        },
+        {
+          "n": 6,
+          "prompt": "He admitted to have lied.",
+          "answers": [
+            "He admitted lying.",
+            "He admitted having lied.",
+            "He admitted that he had lied."
+          ],
+          "options": [],
+          "model": "He admitted lying."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with words from the unit.",
+      "bank": [
+        "biased",
+        "clickbait",
+        "fact-check",
+        "source",
+        "coverage",
+        "sponsored"
+      ],
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The headline said \"You won't believe what happened next!\" — typical ___.",
+          "answers": [
+            "clickbait"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "That newspaper only shows one side of the story. It's very ___.",
+          "answers": [
+            "biased"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Before you share a story, ___ it on a reliable website.",
+          "answers": [
+            "fact-check"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "The influencer didn't say that the post was ___ content.",
+          "answers": [
+            "sponsored"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "The ___ of the election was excellent: they had reporters everywhere.",
+          "answers": [
+            "coverage"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Journalists should never reveal a confidential ___.",
+          "answers": [
+            "source"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete the discussion with the opinion phrases.",
+      "bank": [
+        "As far as I'm concerned",
+        "I couldn't agree more",
+        "That's a good point, but",
+        "I'm not convinced"
+      ],
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "A: Social media should be banned for kids under 14. B: ___. My nephew is on his phone all day.",
+          "answers": [
+            "I couldn't agree more"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "C: ___ that a ban would work. Kids always find a way.",
+          "answers": [
+            "I'm not convinced"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "A: ___ parents can't control everything.",
+          "answers": [
+            "That's a good point, but"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "D: ___, the companies should be responsible, not the parents.",
+          "answers": [
+            "As far as I'm concerned"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Why lies travel faster than the truth",
+      "body": "In 2018, a group of researchers at the Massachusetts Institute of Technology published one of the largest studies ever done on how news spreads online. They analyzed more than ten years of stories shared on Twitter, and their conclusion surprised even them: false stories spread further, faster and more widely than true ones.\n\nWhy? It isn't mainly because of bots, the researchers explained. The real reason seems to be us. False stories tend to be more surprising and emotional, and people love sharing things that are new, shocking or outrageous. A boring truth simply can't compete with an exciting lie.\n\nSo what can ordinary readers do? Fact-checkers advise asking yourself a few questions before you share anything. Who wrote this? Is it a reliable source, or a website you've never heard of? When was it published? Do other serious media report the same thing? Does the headline make you feel very angry or very excited? If so, experts warn, that's exactly when you should slow down.\n\nImages deserve special attention. Many viral photos are real, but they're old or from a different country. A quick reverse image search can tell you where a picture first appeared. And with artificial intelligence, creating realistic fake images, audio and videos has become easier than ever, so it's worth being careful even with things that \"look real\".\n\nNone of this means we should stop trusting the news. Most professional journalists work hard to check their facts, and many newspapers publish corrections when they make mistakes. As one editor put it, the problem isn't that people believe too much; it's that they believe without checking. In a world full of information, the most useful skill might be the simplest one: pausing for ten seconds before you press \"share\".",
+      "audio": null,
+      "questions": {
+        "id": "ex-5",
+        "type": "exercise",
+        "number": 5,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What did the MIT study find in 2018?",
+            "answers": [
+              "That false stories spread further, faster and more widely than true ones on Twitter."
+            ],
+            "options": [],
+            "model": "That false stories spread further, faster and more widely than true ones on Twitter."
+          },
+          {
+            "n": 2,
+            "prompt": "According to the researchers, what's the main reason?",
+            "answers": [
+              "People: false stories are more surprising and emotional, and people love sharing new, shocking things."
+            ],
+            "options": [],
+            "model": "People: false stories are more surprising and emotional, and people love sharing new, shocking things."
+          },
+          {
+            "n": 3,
+            "prompt": "What questions do fact-checkers advise asking before sharing?",
+            "answers": [
+              "Who wrote it, if it's a reliable source, when it was published, if other serious media report it, and how the headline makes you feel."
+            ],
+            "options": [],
+            "model": "Who wrote it, if it's a reliable source, when it was published, if other serious media report it, and how the headline makes you feel."
+          },
+          {
+            "n": 4,
+            "prompt": "Why should we be careful with viral photos?",
+            "answers": [
+              "They can be real but old or from another place; and AI makes fake images easier."
+            ],
+            "options": [],
+            "model": "They can be real but old or from another place; and AI makes fake images easier."
+          },
+          {
+            "n": 5,
+            "prompt": "Does the writer think we should stop trusting the news? Explain.",
+            "answers": [
+              "No. Most journalists check their facts; the problem is believing without checking."
+            ],
+            "options": [],
+            "model": "No. Most journalists check their facts; the problem is believing without checking."
+          },
+          {
+            "n": 6,
+            "prompt": "What's the \"simplest skill\" mentioned at the end?",
+            "answers": [
+              "Pausing for ten seconds before sharing."
+            ],
+            "options": [],
+            "model": "Pausing for ten seconds before sharing."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Media and opinions (Session B)",
+      "body": "- Present a real news story from this week and report what the people involved said, with reporting verbs (The minister denied…, The company promised…, Experts warned…).\n- Press conference: she's the CEO of a company in the middle of a scandal; you're a journalist. Then she reports everything: The journalist accused me of… I refused to… I promised to…\n- Debate: Should social media companies be responsible for fake news? Should influencers be regulated like advertisers?\n- Which news sources do you trust? Have you ever believed a fake story?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Your salesperson promised me…",
+      "setting": "Valeria calls her mobile phone company about her first bill, which is much higher than she expected.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "text": "Thank you for calling BrightMobile. This is Kevin. How can I help?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi, Kevin. I've just received my first bill, and it's $40 more than I agreed to pay."
+        },
+        {
+          "speaker": "Agent",
+          "text": "I'm sorry about that. Let me take a look… I can see the plan is $65 a month, plus the phone instalment."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's the problem. When I signed up in the store, the salesperson promised me that the phone was included in the $65. He even insisted on showing me the calculation."
+        },
+        {
+          "speaker": "Agent",
+          "text": "I understand. Unfortunately, our records show a separate phone payment."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "With respect, I was clearly told something different. The salesperson assured me there would be no extra charges."
+        },
+        {
+          "speaker": "Agent",
+          "text": "I see. I can't change the contract, but I can offer you a $20 monthly credit for the next twelve months."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I appreciate that, but it doesn't solve the problem. I'd like to cancel the phone payment or return the phone."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Let me transfer you to our customer retention team. They can look at a return."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you. Could you also add a note to my account saying that I complained about the sales information today?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Of course. I've added it — your reference is BM-30418."
+        }
+      ],
+      "notice": "Reporting verbs make a complaint precise and strong: **promised me that… · insisted on showing me · assured me there would be…** *With respect, …* and *I appreciate that, but…* let you disagree politely.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "A misleading offer",
+      "situation": "You signed up for an internet and TV bundle in Chicago. The salesperson told you the price was \"$59 a month, forever\". Your second bill is $89. You call the company.",
+      "you": "An unhappy customer who wants the price she was promised.",
+      "goals": [
+        "Explain exactly what you were told, using reporting verbs.",
+        "Turn down a weak solution politely.",
+        "Get a fair solution — the promised price, a refund or cancellation without a penalty — and a reference number."
+      ],
+      "moves": [
+        "The salesperson promised / assured me that…",
+        "He insisted that…",
+        "I was told that…",
+        "With respect, …",
+        "I appreciate that, but…",
+        "Could I have a reference number?"
+      ],
+      "swap": "You're the agent, defending the company. Your teacher is the angry customer.",
+      "secret": {
+        "them": "A customer service agent who follows the company line but has some flexibility.",
+        "twists": [
+          "Deny it: \"Our salespeople would never say 'forever'.\" She should report the conversation in detail and stay calm.",
+          "Offer a $10 discount for three months. She should refuse politely and ask for a supervisor, or for cancellation without a penalty."
+        ],
+        "check": [
+          "Uses at least four reporting verbs with the right patterns.",
+          "Disagrees firmly but politely.",
+          "Ends with a concrete solution and a reference number."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "An article: Can we trust the news? (220–250 words)",
+      "body": "Write an article for the online magazine of your workplace or school. Give advice on how to recognise false information and your opinion about the role of social media. Use at least 5 reporting verbs.",
+      "model": "Can we trust the news?\n\nLast month, a friend sent me a photo of a \"giant crocodile\" swimming in a lake in Guadalajara. It was shared thousands of times before a journalist proved that the picture had been taken in Australia years ago. Stories like this are everywhere, so how can we protect ourselves? First, check the source. Experts advise looking for the name of the author and the date, and comparing the story with at least two reliable media. Second, be careful with emotions. Researchers warn that false stories spread faster precisely because they make us angry or excited. If a headline makes your heart beat faster, slow down. Third, don't trust images blindly. A reverse image search takes seconds and can save you a lot of embarrassment. Some people blame social media companies for the problem, and I partly agree: they should be more responsible for what they promote. However, I'm not convinced that they can solve it alone. As far as I'm concerned, we all play a part. When my friend found out the truth about the crocodile, she apologized for sharing it and promised to check next time. That's exactly the attitude we need: curious, but careful."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- suggest never takes person + to: He suggested going / suggested that I go ✓\n- apologize for, insist on, accuse of + -ing.\n- deny / admit + -ing: He denied lying.\n- misinformation (a mistake) vs disinformation (a deliberate lie).\n- It depends on (never depends of)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "reporting verbs English advanced",
+          "note": "The patterns of reporting verbs."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "TED-Ed how false news can spread",
+          "note": "A clear animation about how disinformation spreads."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "6 Minute English fake news BBC",
+          "note": "News and fact-checking vocabulary."
+        },
+        {
+          "kind": "movie",
+          "title": "Spotlight (2015)",
+          "note": "Journalists at a Boston newspaper investigate a huge scandal: real journalism, full of reporting verbs."
+        },
+        {
+          "kind": "movie",
+          "title": "Don't Look Up (2021)",
+          "note": "Two scientists try to warn the world about a disaster… and the media don't take them seriously. A media satire."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the article.",
+        "Choose a viral news story and check it (source, date, other media). Get ready to report what you found.",
+        "Watch Spotlight with English subtitles.",
+        "Prepare your current-affairs topic for Session B."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she reports what people said with precise reporting verbs (promised, denied, admitted, warned, suggested…), each with the right pattern after it.\n\n**Watch before class (for you)**\nYouTube: “reporting verbs patterns how to teach ESL” — The five patterns with clear examples.\n\n**Before Saturday**\n- ☐ Write 10 \"dramatic sentences\" for her to report: \"I didn't take the money!\" · \"OK, it was me. I broke it.\" · \"Don't touch the oven!\"\n- ☐ Find 3 real headlines (including some clickbait) for the media vocabulary.\n- ☐ Prepare your role for the press conference in Session B: a politician or a celebrity with a small scandal.\n- ☐ Make a card with the five patterns that she can keep on the table.\n\n**1 · The grammar, for you**\nReporting verbs summarise both what someone said and their intention. They're more precise than say / tell: She promised. He denied it. She admitted it.\n\nThe difficulty isn't the meaning; it's the pattern that comes after each verb:\n\n| Pattern | Verbs |\n|---|---|\n| + to + verb | agree, offer, promise, refuse, threaten |\n| + person + to + verb | advise, ask, encourage, invite, persuade, remind, tell, warn |\n| + -ing | admit, deny, recommend, suggest |\n| + preposition + -ing | apologize for, insist on, accuse sb of, blame sb for |\n| + that | admit, agree, deny, explain, insist, promise, suggest |\n\nTHE classic error: He suggested me to go ✗. Suggest never takes \"person + to\". Use He suggested going or He suggested that I go. The Spanish \"me sugirió que fuera\" is what causes it.\n\nHow to learn them: each verb together with its pattern, as one block: deny + -ing, warn sb + to, apologize for + -ing.\n\n**👂 Why it \"sounds wrong\"**\n- He suggested me to go ✗ → He suggested going / that I go.\n- She denied to do it ✗ → She denied doing it.\n- He apologized to be late ✗ → He apologized for being late.\n- He insisted to pay ✗ → He insisted on paying.\n- She explained me the problem ✗ → She explained the problem to me.\n\n**2 · How to teach it (Session A, \"Reporting verbs\" block, 30 min)**\n1. **Act it out (3 min).** Say your dramatic sentences with feeling: \"I didn't take the money!\" Then elicit the report: You denied taking the money.\n2. **Board: the patterns.**\n   - promise / refuse / offer + to: She promised to call.\n   - advise / warn / persuade + PERSON + to: He warned us not to go.\n   - admit / deny / suggest + -ing: He denied taking it.\n   - apologize for / insist on / accuse sb of + -ing\n   - ⚠️ suggested me to ✗ → suggested going / suggested that I go\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | \"OK, it was me\": did she say she did it? | Yes: she admitted it |\n   | \"I didn't do it!\": which verb? | deny: He denied doing it |\n   | She suggested me to rest? | No: She suggested that I rest / suggested resting |\n   | He warned me not to go: was it a good idea to go? | No, he thought it was dangerous |\n\n3. **Ex. 1–2.**\n4. **Next block: media vocabulary.** Analyse the 3 headlines: are they clickbait? Are they biased?\n\n**3 · Session B: what matters**\nThe press conference: you answer her questions in your scandal role. Afterwards she reports what you said: You denied…, You promised…, You refused to…\n\nReal life A misleading offer: sit back to back. Complaining about what an agent promised uses reporting verbs naturally (Your colleague promised me that…).\n\n**4 · If she asks…**\n- **Why can't I say suggested me to?** Suggest doesn't take a person + to. Use -ing or that: He suggested that I (should) go.\n- **Is explain me wrong?** Yes: explain something to someone. Can you explain it to me? It's a very common error.\n- **Is that optional?** Usually, yes: He admitted (that) he was wrong.\n- **Does recommend work like suggest?** Yes: recommend going / recommend that you go. In informal American English you'll also hear I recommend you go.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Where do you usually get your news? Do you trust it?"
+          },
+          {
+            "min": 10,
+            "activity": "Progress test results (0:10–0:20)",
+            "notes": "Go through the B2 progress test together."
+          },
+          {
+            "min": 30,
+            "activity": "Reporting verbs (0:20–0:50)",
+            "notes": "The table of patterns. You say dramatic sentences and she reports them. Ex. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Media vocabulary (1:00–1:25)",
+            "notes": "Ex. 3. Analyse 3 real headlines: are they clickbait? Are they biased?"
+          },
+          {
+            "min": 20,
+            "activity": "Giving opinions (1:25–1:45)",
+            "notes": "Ex. 4. A mini-discussion with the opinion phrases."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 15,
+            "activity": "Current affairs (0:00–0:15)",
+            "notes": "Presentation with reporting verbs (5 min) + discussion (10 min)."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:15–0:40)",
+            "notes": "Why lies travel faster than the truth + Ex. 5."
+          },
+          {
+            "min": 10,
+            "activity": "Listening (0:40–0:50)",
+            "notes": "The TED-Ed video on fake news."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Speaking (1:00–1:30)",
+            "notes": "Press conference (18 min) + social media debate (12 min)."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play A misleading offer (back to back, like a real call), with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the article."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- He suggested me to… → He suggested that I… / suggested + -ing.\n- She denied to do it → denied doing it.\n- He apologized to be late → apologized for being late.\n- It depends of → It depends on.\n\n**The press conference**\nPrepare 6 awkward journalist's questions. She answers as the CEO (she can deny, admit, promise or refuse to answer). Then, without looking at notes, she reports the press conference using at least 6 different verbs. It's excellent practice for fluency and accuracy.\n\n**Online version**\nThe press conference works very well over video call — it looks like a real TV news interview!",
+    "keysText": "Exercise 1: 1. She promised to call me the next day. · 2. He denied eating the last piece of cake. · 3. She advised me to take a break. · 4. He warned us not to swim there. · 5. She suggested ordering sushi. · 6. He apologized for forgetting my birthday. · 7. She refused to sign the contract. · 8. He accused me of cheating in the game.\nExercise 2: 1. My friend suggested (that) I buy a new phone. / suggested buying a new phone. · 2. He denied taking the money. · 3. She apologized for being late. · 4. They insisted on paying for dinner. · 5. The doctor advised me to rest. · 6. He admitted lying / admitted having lied / admitted that he had lied.\nExercise 3: 1 clickbait · 2 biased · 3 fact-check · 4 sponsored · 5 coverage · 6 source\nExercise 4: 1 I couldn't agree more · 2 I'm not convinced · 3 That's a good point, but · 4 As far as I'm concerned\nExercise 5: 1. That false stories spread further, faster and more widely than true ones on Twitter. · 2. People: false stories are more surprising and emotional, and people love sharing new, shocking things. · 3. Who wrote it, if it's a reliable source, when it was published, if other serious media report it, and how the headline makes you feel. · 4. They can be real but old or from another place; and AI makes fake images easier. · 5. No. Most journalists check their facts; the problem is believing without checking. · 6. Pausing for ten seconds before sharing."
+  }
+}

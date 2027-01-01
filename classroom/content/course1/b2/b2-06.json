@@ -1,0 +1,747 @@
+{
+  "id": "b2-06",
+  "course": "course1",
+  "level": "B2",
+  "number": 6,
+  "title": "I wish I had…",
+  "subtitle": "Wishes, regrets and mixed conditionals",
+  "language": "wish / if only (present, past, would, could) · mixed conditionals · I'd rather · It's time",
+  "vocabulary": "Dreams and life choices · idioms",
+  "realLife": "\"I wish I'd bought the flexible fare\" · Changing a booking",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Express wishes about the present and regrets about the past.",
+    "Complain about what other people do with I wish you would…",
+    "Combine the past and the present with mixed conditionals.",
+    "Express preferences with I'd rather and urgency with It's time."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Dreams and life choices",
+      "items": [
+        {
+          "term": "a dream come true",
+          "gloss": "something you wanted very much that finally happens",
+          "example": ""
+        },
+        {
+          "term": "fulfill a dream",
+          "gloss": "achieve something you've always wanted",
+          "example": ""
+        },
+        {
+          "term": "have second thoughts",
+          "gloss": "start to doubt a decision",
+          "example": ""
+        },
+        {
+          "term": "make the most of",
+          "gloss": "use an opportunity as well as you can",
+          "example": ""
+        },
+        {
+          "term": "miss out on",
+          "gloss": "lose the chance to enjoy something good",
+          "example": ""
+        },
+        {
+          "term": "settle for",
+          "gloss": "accept something less than you wanted",
+          "example": ""
+        },
+        {
+          "term": "take something for granted",
+          "gloss": "not appreciate something because it's always there",
+          "example": ""
+        },
+        {
+          "term": "look back on",
+          "gloss": "think about something in your past",
+          "example": ""
+        },
+        {
+          "term": "follow your heart",
+          "gloss": "do what you really want, not what's expected",
+          "example": ""
+        },
+        {
+          "term": "it's never too late",
+          "gloss": "you can still do it, at any age",
+          "example": ""
+        },
+        {
+          "term": "grateful / content",
+          "gloss": "thankful / happy with what you have",
+          "example": ""
+        },
+        {
+          "term": "frustrated / disappointed",
+          "gloss": "annoyed because you can't change something / sad because it wasn't as good as you hoped",
+          "example": ""
+        },
+        {
+          "term": "the grass is always greener (on the other side)",
+          "gloss": "other people's situations always seem better than yours",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "WISH and IF ONLY",
+      "body": "| Structure | Use | Example |\n|---|---|---|\n| wish + past simple | a wish about the present | I wish I had more time. I wish I were taller. |\n| wish + past perfect | a regret about the past | I wish I had studied medicine. |\n| wish + would | a complaint: you want someone (or something) to change | I wish you would stop interrupting me. I wish it would stop raining. |\n| wish + could | an ability you'd like to have | I wish I could speak Japanese. |\n\n- *If only* is stronger: If only I had listened to you!\n- Don't say *I wish I would…* about yourself: use *I wish I could…* or *I wish I were…*\n- For hopes about the future, use *hope*, not *wish*: I hope it doesn't rain tomorrow (Spanish *ojalá* covers both!)."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Mixed conditionals, I'D RATHER and IT'S TIME",
+      "body": "| Condition | Result | Example |\n|---|---|---|\n| Past (had + past participle) | present (would + verb) | If I had studied medicine, I would be a doctor now. |\n| Present (past simple) | past (would have + past participle) | If I weren't so shy, I would have talked to her at the party. |\n\n- *I'd rather* + base verb = I prefer to: I'd rather stay home tonight. (no *to*)\n- *I'd rather you* + past = I'd prefer you to…: I'd rather you didn't smoke here.\n- *It's (about) time* + past = it's the moment to do it (and it's late already): It's time we went home. It's about time you cleaned your room!"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "WISH + contractions",
+      "body": "I wish I'd known ≈ \"I-wish-ide-known\". I'd rather ≈ \"ide-rather\". Practise the difference: I wish I knew (present) / I wish I'd known (past): the \"'d\" is tiny, but it changes everything."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the correct form of the verb.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I wish I ___ (have) a bigger apartment.",
+          "answers": [
+            "had"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I wish I ___ (not / eat) so much last night.",
+          "answers": [
+            "hadn't eaten"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I wish you ___ (stop) leaving your clothes on the floor!",
+          "answers": [
+            "would stop"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "If only I ___ (know) the answer! I could help you.",
+          "answers": [
+            "knew"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "She wishes she ___ (can) sing.",
+          "answers": [
+            "could"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I wish I ___ (be) on a beach right now.",
+          "answers": [
+            "were"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "If only we ___ (buy) the tickets when they were cheap!",
+          "answers": [
+            "had bought"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "I wish it ___ (stop) raining. I want to go out.",
+          "answers": [
+            "would stop"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Write a sentence with I wish… for each situation.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I don't have a car.",
+          "answers": [
+            "I wish I had a car."
+          ],
+          "options": [],
+          "model": "I wish I had a car."
+        },
+        {
+          "n": 2,
+          "prompt": "I didn't go to the concert.",
+          "answers": [
+            "I wish I had gone to the concert."
+          ],
+          "options": [],
+          "model": "I wish I had gone to the concert."
+        },
+        {
+          "n": 3,
+          "prompt": "My neighbor plays loud music every night.",
+          "answers": [
+            "I wish my neighbor would stop playing loud music every night."
+          ],
+          "options": [],
+          "model": "I wish my neighbor would stop playing loud music every night."
+        },
+        {
+          "n": 4,
+          "prompt": "I can't swim.",
+          "answers": [
+            "I wish I could swim."
+          ],
+          "options": [],
+          "model": "I wish I could swim."
+        },
+        {
+          "n": 5,
+          "prompt": "I told her my secret.",
+          "answers": [
+            "I wish I hadn't told her my secret."
+          ],
+          "options": [],
+          "model": "I wish I hadn't told her my secret."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Write mixed conditional sentences.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I didn't learn English as a child. I'm not bilingual now.",
+          "answers": [
+            "If I had learned English as a child, I would be bilingual now."
+          ],
+          "options": [],
+          "model": "If I had learned English as a child, I would be bilingual now."
+        },
+        {
+          "n": 2,
+          "prompt": "We missed the flight. We aren't in Cancún now.",
+          "answers": [
+            "If we hadn't missed the flight, we would be in Cancún now."
+          ],
+          "options": [],
+          "model": "If we hadn't missed the flight, we would be in Cancún now."
+        },
+        {
+          "n": 3,
+          "prompt": "I'm not brave. I didn't ask for a raise.",
+          "answers": [
+            "If I were braver, I would have asked for a raise."
+          ],
+          "options": [],
+          "model": "If I were braver, I would have asked for a raise."
+        },
+        {
+          "n": 4,
+          "prompt": "She didn't take the job in Madrid. She doesn't live in Spain now.",
+          "answers": [
+            "If she had taken the job in Madrid, she would live in Spain now."
+          ],
+          "options": [],
+          "model": "If she had taken the job in Madrid, she would live in Spain now."
+        },
+        {
+          "n": 5,
+          "prompt": "He doesn't like dogs. He didn't adopt the puppy.",
+          "answers": [
+            "If he liked dogs, he would have adopted the puppy."
+          ],
+          "options": [],
+          "model": "If he liked dogs, he would have adopted the puppy."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with I'd rather or It's time and the correct verb form.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I'm tired. ___ (stay) at home tonight.",
+          "answers": [
+            "I'd rather stay"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "It's midnight! ___ we ___ (go) to bed.",
+          "answers": [
+            "It's time | went"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "___ you ___ (not / tell) anyone about this.",
+          "answers": [
+            "I'd rather | didn't tell"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "You're 30! ___ you ___ (learn) to cook.",
+          "answers": [
+            "It's time | learned",
+            "It's about time | learned"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Match the idioms with the meanings.",
+      "kind": "match",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "make the most of",
+          "answers": [
+            "use an opportunity as well as possible"
+          ],
+          "options": [
+            "start to doubt a decision",
+            "accept something that isn't exactly what you wanted",
+            "use an opportunity as well as possible",
+            "lose the chance to enjoy something good",
+            "not value something because you always have it"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "take something for granted",
+          "answers": [
+            "not value something because you always have it"
+          ],
+          "options": [
+            "start to doubt a decision",
+            "accept something that isn't exactly what you wanted",
+            "use an opportunity as well as possible",
+            "lose the chance to enjoy something good",
+            "not value something because you always have it"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "have second thoughts",
+          "answers": [
+            "start to doubt a decision"
+          ],
+          "options": [
+            "start to doubt a decision",
+            "accept something that isn't exactly what you wanted",
+            "use an opportunity as well as possible",
+            "lose the chance to enjoy something good",
+            "not value something because you always have it"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "miss out on",
+          "answers": [
+            "lose the chance to enjoy something good"
+          ],
+          "options": [
+            "start to doubt a decision",
+            "accept something that isn't exactly what you wanted",
+            "use an opportunity as well as possible",
+            "lose the chance to enjoy something good",
+            "not value something because you always have it"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "settle for",
+          "answers": [
+            "accept something that isn't exactly what you wanted"
+          ],
+          "options": [
+            "start to doubt a decision",
+            "accept something that isn't exactly what you wanted",
+            "use an opportunity as well as possible",
+            "lose the chance to enjoy something good",
+            "not value something because you always have it"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "What people regret most at the end of their lives",
+      "body": "For several years, an Australian nurse named Bronnie Ware worked with patients who were in the last weeks of their lives. She listened to their stories, and she noticed that the same regrets came up again and again. She wrote about them in a blog post that went viral and later became a best-selling book. Her conclusions, which are summarized here in our own words, are worth thinking about.\n\nThe most common regret was about authenticity. Many people wished they had lived the life they really wanted, instead of the life other people expected of them. They had followed their parents' plans, chosen \"safe\" careers and left their own dreams for \"later\" — and later never came.\n\nThe second was about work. Many of her patients, especially men of an older generation, wished they hadn't spent so much of their lives at the office. They had missed out on their children's childhood and on time with their partners.\n\nOthers wished they had found the courage to express their feelings — to say \"I love you\", \"I'm sorry\" or \"I'm angry\" — instead of keeping quiet to avoid conflict. Some wished they had stayed in touch with old friends, who they only remembered when it was too late to call them.\n\nFinally, many people realized that happiness had been, at least partly, a choice. They wished they had allowed themselves to laugh more, to be silly and to take more risks, instead of worrying so much about what other people thought.\n\nThe good news? None of these regrets is about money or possessions. And for those of us who are still writing our stories, it's not too late. The question is: what would you wish you had done, if you looked back on your life today?",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Who was Bronnie Ware and how did she learn about people's regrets?",
+            "answers": [
+              "An Australian nurse who worked with patients in the last weeks of their lives and listened to their stories."
+            ],
+            "options": [],
+            "model": "An Australian nurse who worked with patients in the last weeks of their lives and listened to their stories."
+          },
+          {
+            "n": 2,
+            "prompt": "What was the most common regret?",
+            "answers": [
+              "Not living the life they really wanted, but the one others expected."
+            ],
+            "options": [],
+            "model": "Not living the life they really wanted, but the one others expected."
+          },
+          {
+            "n": 3,
+            "prompt": "What did many people miss out on because of work?",
+            "answers": [
+              "Their children's childhood and time with their partners."
+            ],
+            "options": [],
+            "model": "Their children's childhood and time with their partners."
+          },
+          {
+            "n": 4,
+            "prompt": "What feelings did people wish they had expressed?",
+            "answers": [
+              "Love, apologies, anger (\"I love you\", \"I'm sorry\", \"I'm angry\")."
+            ],
+            "options": [],
+            "model": "Love, apologies, anger (\"I love you\", \"I'm sorry\", \"I'm angry\")."
+          },
+          {
+            "n": 5,
+            "prompt": "What did people realize about happiness?",
+            "answers": [
+              "That it was, at least partly, a choice."
+            ],
+            "options": [],
+            "model": "That it was, at least partly, a choice."
+          },
+          {
+            "n": 6,
+            "prompt": "What does the writer mean by \"for those of us who are still writing our stories\"?",
+            "answers": [
+              "People who are still alive and can still change their lives."
+            ],
+            "options": [],
+            "model": "People who are still alive and can still change their lives."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Wishes and regrets (Session B)",
+      "body": "- Wish round: 3 wishes about the present (I wish I had…), 3 regrets about the past (I wish I had / hadn't…) and 3 playful complaints about your teacher (I wish you would…). Then he does the same. 😄\n- Which of the five regrets do you think is the most common in Mexico? How can we avoid them?\n- A chain of mixed conditionals about real decisions: If I had studied…, I would be… now.\n- Would you rather live in the city or in the countryside? Travel to the past or to the future? Why?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I wish I'd bought the flexible fare",
+      "setting": "Valeria needs to change her flight from Mexico City to New York because of a family emergency. She calls the airline.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "text": "Thank you for holding. How can I help you today?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi. I need to change my flight to New York on the 14th. My grandmother's in hospital, and I'd rather stay here for another week."
+        },
+        {
+          "speaker": "Agent",
+          "text": "I'm sorry to hear that. Let me look at your booking… I'm afraid this is a basic economy fare, so changes aren't normally allowed."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Oh no. I wish I'd bought the flexible fare! Is there really nothing you can do?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Well, given the circumstances, I can offer you a change for a fee of $150, plus the difference in fare."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "How much would that be in total?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "For the 21st, the difference is $95, so $245 altogether."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's a lot. If I'd known, I would have chosen a different ticket — and I wouldn't be in this situation now."
+        },
+        {
+          "speaker": "Agent",
+          "text": "I understand. Another option is to cancel and keep the value as a travel credit, valid for a year, minus a $100 fee."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hmm. I think it's time I accepted the change — I really need to be in New York on the 21st. Could you waive the fee if I send a letter from the hospital?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "I can't promise anything, but you can send it to our customer relations team. I'll make a note on your booking."
+        }
+      ],
+      "notice": "**I wish I'd bought…** (a past regret) · **If I'd known, I would have chosen…** (third conditional) · **I wouldn't be in this situation now** (a mixed conditional: past → present) · **I'd rather stay · It's time I accepted** (preference and urgency). *Could you waive the fee?* = could you cancel the charge?",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Changing a booking",
+      "situation": "You booked a non-refundable hotel in Vancouver for next weekend, but your boss has just asked you to attend an important meeting that Saturday. You call the hotel.",
+      "you": "A guest who needs to change the dates — and doesn't want to lose the money.",
+      "goals": [
+        "Explain the situation and ask to move the booking.",
+        "Express your regret naturally (*I wish I'd booked the flexible rate…*).",
+        "Negotiate the best solution: new dates, a credit or a partial refund."
+      ],
+      "moves": [
+        "I wish I had…",
+        "If I'd known…, I would have…",
+        "I'd rather…",
+        "Is there any flexibility?",
+        "Would it be possible to…?",
+        "Could you make an exception?"
+      ],
+      "swap": "You're the hotel reservations agent. Your teacher wants to change the booking.",
+      "secret": {
+        "them": "A reservations agent who is sympathetic but has to follow the rules on non-refundable rates.",
+        "twists": [
+          "The only alternative dates are in high season, at a higher price. She should negotiate (pay the difference, another room type, another weekend).",
+          "Offer a credit \"valid for three months only\". She should ask for longer — or for a partial refund."
+        ],
+        "check": [
+          "Uses *wish / if only* and mixed conditionals naturally.",
+          "Stays polite and keeps negotiating instead of accepting the first \"no\".",
+          "Confirms the final agreement and asks for it by email."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "An essay (230–250 words)",
+      "body": "\"It's better to regret something you did than something you didn't do.\" Do you agree? Write an essay with examples and your conclusion. Use wish, mixed conditionals and essay linkers.",
+      "model": "Most of us have heard the saying that it's better to regret what you did than what you didn't do. I mostly agree with it, although I think it depends on the situation. On the one hand, the things we don't do often stay with us for a long time. When we try something and fail, we learn a lesson and move on. But when we never try, we keep asking \"what if?\". For example, a friend of mine had the chance to study in Canada but decided to stay in Mexico because she was afraid. Ten years later, she still wishes she had gone. If she had accepted that scholarship, she might be living a completely different life now. On the other hand, some actions cause regrets that are much harder to fix. If you say something cruel to someone you love, or if you drive after drinking, the consequences can be serious and permanent. In those cases, it would obviously have been better not to act. To sum up, I believe that we should be braver with our dreams and more careful with our words. Taking risks to grow is worth it; hurting other people is not. Personally, I'd rather fail trying than spend my life wondering what would have happened."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- I wish I were (present) · I wish I had + past participle (past) · I wish you would (complaint).\n- Don't say I wish I would: use I wish I could.\n- Hopes for the future = I hope: I hope you get the job.\n- I'd rather + verb without to: I'd rather stay.\n- It's time we went (a past form, even though you're talking about now!)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "wish if only English grammar",
+          "note": "All the uses of wish in one video."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "mixed conditionals English",
+          "note": "How to combine the past and the present."
+        },
+        {
+          "kind": "song",
+          "title": "Wish You Were Here — Pink Floyd",
+          "note": "An impossible wish in the title."
+        },
+        {
+          "kind": "song",
+          "title": "If I Could Turn Back Time — Cher",
+          "note": "What if you could turn back time?"
+        },
+        {
+          "kind": "movie",
+          "title": "Big (1988)",
+          "note": "A boy makes a wish… and wakes up in an adult's body."
+        },
+        {
+          "kind": "movie",
+          "title": "13 Going on 30 (2004)",
+          "note": "A 13-year-old girl wishes she were an adult and wakes up at 30: the perfect romantic comedy for wish."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the essay.",
+        "Write a list of 5 things you don't want to regret in 10 years (I don't want to wish I had…).",
+        "Watch 13 Going on 30 or Big with English subtitles.",
+        "Review B2 units 1–6: next Saturday is review + the progress test!"
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she expresses wishes and regrets with wish / if only, uses mixed conditionals, and I'd rather and It's time. She also stops translating \"ojalá\" as wish for the future.\n\n**Watch before class (for you)**\nYouTube: \"wish if only how to teach ESL\" — Wishes about the present, the past and other people.\n\n**Before Saturday**\n- ☐ Write 3 real wishes about the present, 2 regrets about the past and 2 playful complaints with would (I wish you would stop stealing my fries!).\n- ☐ Draw the timeline of one of her real decisions for the mixed conditional.\n- ☐ Prepare 10 Would you rather…? questions.\n\n**1 · The grammar, for you**\nWish says that you want reality to be different. The verb goes one step back, like in the second and third conditionals:\n\n| Wish about… | Structure | Example |\n|---|---|---|\n| the present | wish + past | I wish I had more time. |\n| the past (regret) | wish + past perfect | I wish I had studied. |\n| someone else's behaviour (a complaint) | wish + would | I wish you would stop. |\n| an ability | wish + could | I wish I could sing. |\n\nThe Spanish bridge:\n- \"Ojalá tuviera más tiempo\" = I wish I had more time.\n- \"Ojalá hubiera estudiado\" = I wish I had studied.\n\n**THE trap:** \"ojalá\" also works for real hopes about the future. In English that's *hope* + present: \"Ojalá no llueva mañana\" = I hope it doesn't rain tomorrow. One Spanish word, two English verbs.\n\nAbout yourself, not *I wish I would*: use *I wish I could…* or *I wish I were…*\n\n**Mixed conditionals:**\n- past condition → present result: If I had studied medicine, I would be a doctor now.\n- present condition → past result: If I weren't so shy, I would have talked to her.\n\n**I'd rather / It's time:**\n- I'd rather + base verb (no *to*): I'd rather stay.\n- I'd rather you + past: I'd rather you didn't smoke.\n- It's time + past: It's time we went home. (It's already a bit late.)\n\n**👂 Why it \"sounds wrong\"**\n- I wish I would have more time ✗ → I wish I had more time.\n- I wish you come ✗ → I wish you would come or I hope you come.\n- I wish it doesn't rain tomorrow ✗ → I hope it doesn't rain tomorrow.\n- If I would have studied, I would be… ✗ → If I had studied, I would be…\n- I'd rather to stay ✗ → I'd rather stay.\n\n**2 · How to teach it (Session A, \"Wish / if only\" block, 30 min)**\n1. **Your wishes (3 min).** I wish I had more free time. I wish I had learned the guitar as a kid. And I wish you would stop stealing my fries! 😄\n2. **Board with the Spanish bridge.**\n\n   **ON THE BOARD**\n   - 🇲🇽 Ojalá tuviera… → I wish I had… (present → past)\n   - 🇲🇽 Ojalá hubiera… → I wish I had studied… (past → past perfect)\n   - 😤 I wish you would stop… (a complaint about someone)\n   - 🙏 Ojalá no llueva mañana → I hope it doesn't rain. (future → hope)\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | I wish I had more time: do I have enough time? | No |\n   | Is it about the past? | No, the present |\n   | I wish I had studied medicine: did I study medicine? | No |\n   | ¿I wish it doesn't rain tomorrow? | No: I hope… |\n\n3. **Her wishes (8 min).** 3 present wishes, 2 regrets and 1 playful complaint about you.\n4. **Ex. 1–2.** Next block: the timeline of her real decision → If I hadn't…, I wouldn't be… now (mixed conditional), then Ex. 3.\n\n**3 · Session B: what matters**\nRegrets reading: a reflective topic. Share yours too; it makes the conversation real.\n\nReal life *Changing a booking*: a phone call with *I'd rather…* (I'd rather change it to Friday, if that's possible).\n\nRemind her about the B2 progress test.\n\n**4 · If she asks…**\n- **I wish I were or I wish I was?** Both are used. *Were* is more formal and standard.\n- **What's the difference between wish and hope?** Wish = something unreal or impossible, or a regret. Hope = a real possibility, often in the future.\n- **Is If only more emotional?** Yes, it's stronger: If only I had listened to you!\n- **I'd rather or I prefer?** *I'd rather* + verb for a specific moment (I'd rather stay home tonight). *I prefer* + -ing / noun for general preferences (I prefer staying home).",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "If you had three wishes, what would they be?"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the conspiracy-theory essay."
+          },
+          {
+            "min": 30,
+            "activity": "Wish / if only (0:20–0:50)",
+            "notes": "The table. Ex. 1–2. Real wishes and playful complaints."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Mixed conditionals (1:00–1:25)",
+            "notes": "Timelines with her real decisions. Ex. 3."
+          },
+          {
+            "min": 20,
+            "activity": "I'd rather / It's time + idioms (1:25–1:45)",
+            "notes": "Ex. 4–5."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 15,
+            "activity": "Current affairs (0:00–0:15)",
+            "notes": "Presentation (5 min) + discussion (10 min)."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:15–0:40)",
+            "notes": "What people regret most… + Ex. 6. Which regret worries the two of you most?"
+          },
+          {
+            "min": 10,
+            "activity": "Listening (0:40–0:50)",
+            "notes": "Wish You Were Here, or a scene from 13 Going on 30."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Speaking (1:00–1:30)",
+            "notes": "Wish round + discussion of regrets + Would you rather…?"
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play Changing a booking (back to back, like a real call), with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the essay; remind her about the B2 progress test."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- I wish I would have more time → I wish I had more time.\n- I wish you come → I wish you would come / I hope you come.\n- If I would have studied, I would be… → If I had studied, I would be…\n- I'd rather to stay → I'd rather stay.\n\n**A deep conversation**\nThe reading in this unit can open up important conversations about life and family. Give them space. The best B2 classes are the ones that feel like a real conversation.\n\n**The B2 progress test**\nNext Saturday: 40 minutes of review, 60 minutes for the B2 progress test and 20 minutes to go through it together.",
+    "keysText": "Exercise 1: 1 had · 2 hadn't eaten · 3 would stop · 4 knew · 5 could · 6 were · 7 had bought · 8 would stop\nExercise 2: 1. I wish I had a car. · 2. I wish I had gone to the concert. · 3. I wish my neighbor would stop playing loud music every night. · 4. I wish I could swim. · 5. I wish I hadn't told her my secret.\nExercise 3: 1. If I had learned English as a child, I would be bilingual now. · 2. If we hadn't missed the flight, we would be in Cancún now. · 3. If I were braver, I would have asked for a raise. · 4. If she had taken the job in Madrid, she would live in Spain now. · 5. If he liked dogs, he would have adopted the puppy.\nExercise 4: 1. I'd rather stay · 2. It's time / went · 3. I'd rather / didn't tell · 4. It's (about) time / learned\nExercise 5: 1c · 2e · 3a · 4d · 5b\nExercise 6: 1. An Australian nurse who worked with patients in the last weeks of their lives and listened to their stories. · 2. Not living the life they really wanted, but the one others expected. · 3. Their children's childhood and time with their partners. · 4. Love, apologies, anger (\"I love you\", \"I'm sorry\", \"I'm angry\"). · 5. That it was, at least partly, a choice. · 6. People who are still alive and can still change their lives."
+  }
+}

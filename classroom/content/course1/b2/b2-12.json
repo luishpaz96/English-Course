@@ -1,0 +1,759 @@
+{
+  "id": "b2-12",
+  "course": "course1",
+  "level": "B2",
+  "number": 12,
+  "title": "The more you practice, the better",
+  "subtitle": "Advanced comparatives, emphasis, formal register and the end of the course",
+  "language": "Advanced comparatives (the more… the better, far / slightly, not nearly as, twice as) · emphasis (do / did, cleft sentences) · formal and informal register",
+  "vocabulary": "Formal vs. informal English · presentations · celebrating achievements",
+  "realLife": "\"I'm calling to enquire about…\" · A formal enquiry by phone",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Make comparisons precisely and with nuance.",
+    "Add emphasis with advanced structures.",
+    "Switch between formal and informal register depending on the situation.",
+    "Give a 5-minute presentation and get ready for an official exam."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Formal vs. informal",
+      "items": [
+        {
+          "term": "ask for → request",
+          "gloss": "say that you want something",
+          "example": ""
+        },
+        {
+          "term": "find out → discover",
+          "gloss": "learn a fact or a piece of information",
+          "example": ""
+        },
+        {
+          "term": "get → receive / obtain",
+          "gloss": "be given something / manage to get something",
+          "example": ""
+        },
+        {
+          "term": "tell → inform",
+          "gloss": "give someone information",
+          "example": ""
+        },
+        {
+          "term": "need → require",
+          "gloss": "must have",
+          "example": ""
+        },
+        {
+          "term": "say sorry → apologize",
+          "gloss": "say that you are sorry",
+          "example": ""
+        },
+        {
+          "term": "help → assist",
+          "gloss": "make something easier for someone",
+          "example": ""
+        },
+        {
+          "term": "think about → consider",
+          "gloss": "think carefully before deciding",
+          "example": ""
+        },
+        {
+          "term": "buy → purchase",
+          "gloss": "pay money for something",
+          "example": ""
+        },
+        {
+          "term": "put off → postpone",
+          "gloss": "move something to a later time",
+          "example": ""
+        },
+        {
+          "term": "start → commence",
+          "gloss": "begin (commence is very formal)",
+          "example": ""
+        },
+        {
+          "term": "Hi / Thanks / Bye → Dear / Thank you / Kind regards",
+          "gloss": "how to open, thank and close an email",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Presentations",
+      "items": [
+        {
+          "term": "Today I'd like to talk about…",
+          "gloss": "to introduce your topic",
+          "example": ""
+        },
+        {
+          "term": "Let me start by…",
+          "gloss": "to begin your first point",
+          "example": ""
+        },
+        {
+          "term": "Moving on to…",
+          "gloss": "to change to the next point",
+          "example": ""
+        },
+        {
+          "term": "As you can see…",
+          "gloss": "to refer to a slide, a chart or a picture",
+          "example": ""
+        },
+        {
+          "term": "This brings me to…",
+          "gloss": "to connect one point to the next",
+          "example": ""
+        },
+        {
+          "term": "To sum up…",
+          "gloss": "to summarise your main points",
+          "example": ""
+        },
+        {
+          "term": "Thank you for listening. Any questions?",
+          "gloss": "to finish and invite questions",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Advanced comparatives",
+      "body": "| Structure | Example |\n|---|---|\n| the + comparative, the + comparative | The more you practice, the better you get. The sooner, the better. |\n| a big difference: far / much / a lot / considerably | Monterrey is far hotter than Toluca. |\n| a small difference: slightly / a bit / a little | This one is slightly cheaper. |\n| not nearly as / nowhere near as … as | The exam wasn't nearly as hard as I expected. |\n| twice / three times as … as | Rent here is twice as expensive as in my hometown. |\n| by far + superlative | It's by far the best taco place in the city. |"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Emphasis",
+      "body": "- do / does / did in positive sentences, to emphasise or to contradict: I do like your cooking! · She did call you, I promise.\n- Cleft sentences: What I love about English is the music. · It was my teacher who encouraged me.\n- so / such (review): It was such an amazing year!\n- Register: formal English uses verbs of Latin origin (require, assist, inform), full forms without contractions and fixed phrases (I am writing to…, I would be grateful if…, I look forward to hearing from you.)."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Emphatic DO",
+      "body": "In I DO like it, the do is strongly stressed. That small change means \"really!\" or \"of course I do!\".\n\nPractise: I DID study! · You DO look tired. · She DOES care about you."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the + comparative … the + comparative.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The more you read, ___ (good) your vocabulary gets.",
+          "answers": [
+            "the better"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "___ (early) we leave, ___ (soon) we'll arrive.",
+          "answers": [
+            "The earlier | the sooner"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The more I know him, ___ (much) I like him.",
+          "answers": [
+            "the more"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "___ (hot) it gets, ___ (much) water you should drink.",
+          "answers": [
+            "The hotter | the more"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "___ (old) I get, ___ (wise) I become… I hope!",
+          "answers": [
+            "The older | the wiser"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Rewrite using the words in brackets.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The exam was much easier than I expected. (not nearly as)",
+          "answers": [
+            "The exam wasn't nearly as hard as I expected.",
+            "The exam wasn't nearly as difficult as I expected."
+          ],
+          "options": [],
+          "model": "The exam wasn't nearly as hard as I expected."
+        },
+        {
+          "n": 2,
+          "prompt": "My new apartment costs double what my old one cost. (twice as)",
+          "answers": [
+            "My new apartment is twice as expensive as my old one."
+          ],
+          "options": [],
+          "model": "My new apartment is twice as expensive as my old one."
+        },
+        {
+          "n": 3,
+          "prompt": "This hotel is a little better than the other one. (slightly)",
+          "answers": [
+            "This hotel is slightly better than the other one."
+          ],
+          "options": [],
+          "model": "This hotel is slightly better than the other one."
+        },
+        {
+          "n": 4,
+          "prompt": "She's the best singer in the band, no comparison. (by far)",
+          "answers": [
+            "She's by far the best singer in the band."
+          ],
+          "options": [],
+          "model": "She's by far the best singer in the band."
+        },
+        {
+          "n": 5,
+          "prompt": "Living in Mexico City is much more expensive than in Puebla. (far)",
+          "answers": [
+            "Living in Mexico City is far more expensive than in Puebla."
+          ],
+          "options": [],
+          "model": "Living in Mexico City is far more expensive than in Puebla."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Rewrite to add emphasis.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I like your new haircut! (use do)",
+          "answers": [
+            "I do like your new haircut!"
+          ],
+          "options": [],
+          "model": "I do like your new haircut!"
+        },
+        {
+          "n": 2,
+          "prompt": "She called you. I saw her. (use did)",
+          "answers": [
+            "She did call you. I saw her."
+          ],
+          "options": [],
+          "model": "She did call you. I saw her."
+        },
+        {
+          "n": 3,
+          "prompt": "I love the music in English. (What I love…)",
+          "answers": [
+            "What I love about English is the music."
+          ],
+          "options": [],
+          "model": "What I love about English is the music."
+        },
+        {
+          "n": 4,
+          "prompt": "My grandma taught me to cook. (It was…)",
+          "answers": [
+            "It was my grandma who taught me to cook."
+          ],
+          "options": [],
+          "model": "It was my grandma who taught me to cook."
+        },
+        {
+          "n": 5,
+          "prompt": "I need a long vacation. (What I need…)",
+          "answers": [
+            "What I need is a long vacation."
+          ],
+          "options": [],
+          "model": "What I need is a long vacation."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Rewrite the informal sentences in a formal style.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I want to ask for some info about your courses.",
+          "answers": [
+            "I am writing to request some information about your courses."
+          ],
+          "options": [],
+          "model": "I am writing to request some information about your courses."
+        },
+        {
+          "n": 2,
+          "prompt": "Sorry for the late reply.",
+          "answers": [
+            "I apologize for the delay in responding."
+          ],
+          "options": [],
+          "model": "I apologize for the delay in responding."
+        },
+        {
+          "n": 3,
+          "prompt": "Can you tell me the price?",
+          "answers": [
+            "I would be grateful if you could inform me of the price."
+          ],
+          "options": [],
+          "model": "I would be grateful if you could inform me of the price."
+        },
+        {
+          "n": 4,
+          "prompt": "We need to put off the meeting.",
+          "answers": [
+            "We need to postpone the meeting."
+          ],
+          "options": [],
+          "model": "We need to postpone the meeting."
+        },
+        {
+          "n": 5,
+          "prompt": "Thanks a lot for your help.",
+          "answers": [
+            "Thank you very much for your assistance."
+          ],
+          "options": [],
+          "model": "Thank you very much for your assistance."
+        },
+        {
+          "n": 6,
+          "prompt": "Write back soon!",
+          "answers": [
+            "I look forward to hearing from you."
+          ],
+          "options": [],
+          "model": "I look forward to hearing from you."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete the presentation with the phrases.",
+      "bank": [
+        "Today I'd like to talk about",
+        "Moving on to",
+        "As you can see",
+        "To sum up",
+        "Any questions"
+      ],
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Good morning, everyone. ___ my experience learning English.",
+          "answers": [
+            "Today I'd like to talk about"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "___ in this photo, my first class was a disaster!",
+          "answers": [
+            "As you can see"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "___ the second part, I'll tell you about the techniques that helped me.",
+          "answers": [
+            "Moving on to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "___, learning a language takes time, patience and a great teacher.",
+          "answers": [
+            "To sum up"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Thank you for listening. ___?",
+          "answers": [
+            "Any questions"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "From zero to B2: what happens now?",
+      "body": "If you're reading this text without a dictionary, take a moment to celebrate. A couple of years ago, \"Good evening\" and \"Good night\" were a mystery. Today you can follow a series, argue about the environment and write a formal email. That's not a small achievement: Cambridge English estimates that it takes around 500 to 600 hours of guided learning to reach B2 from zero.\n\nSo, what's next? The first thing to know is that languages don't stay still: the less you use them, the faster they fade. The good news is that keeping your English alive is far easier than learning it was. The secret is to make English part of your normal life, not a subject you study.\n\nWatch at least some of your series without subtitles, or with English subtitles only. Change the language of your phone, your apps and your social media. Read things you actually enjoy — novels, recipes, gossip, the news — in English. Listen to podcasts while you drive or cook. The more English you hear and read, the more natural it will become.\n\nSpeaking is the skill that disappears fastest, so find regular conversation: a language exchange, an online conversation class, a club, or simply keeping your Saturday tradition alive. And if English is important for your career, consider taking an official exam such as Cambridge B2 First, TOEFL or IELTS. A certificate won't make your English better, but preparing for one gives you a clear goal, and it does open doors.\n\nFinally, think about C1. The jump from B2 to C1 is slower and less dramatic: it's about precision, nuance and confidence in more complex situations. Some people never feel \"finished\" — and that's fine. What really matters is not reaching a perfect level, but being able to live, love, work and laugh in another language. And you already can.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "According to Cambridge English, how long does it take to reach B2 from zero?",
+            "answers": [
+              "Around 500 to 600 hours of guided learning."
+            ],
+            "options": [],
+            "model": "Around 500 to 600 hours of guided learning."
+          },
+          {
+            "n": 2,
+            "prompt": "What happens to a language if you don't use it?",
+            "answers": [
+              "It fades: the less you use it, the faster it fades."
+            ],
+            "options": [],
+            "model": "It fades: the less you use it, the faster it fades."
+          },
+          {
+            "n": 3,
+            "prompt": "Give three ways to make English part of your normal life.",
+            "answers": [
+              "Watch series without (or with English) subtitles, change the language of your phone and apps, read things you enjoy, listen to podcasts."
+            ],
+            "options": [],
+            "model": "Watch series without (or with English) subtitles, change the language of your phone and apps, read things you enjoy, listen to podcasts."
+          },
+          {
+            "n": 4,
+            "prompt": "Which skill disappears fastest? How can you keep it?",
+            "answers": [
+              "Speaking; with regular conversation (language exchange, classes, clubs, the Saturday tradition)."
+            ],
+            "options": [],
+            "model": "Speaking; with regular conversation (language exchange, classes, clubs, the Saturday tradition)."
+          },
+          {
+            "n": 5,
+            "prompt": "Why might an official exam be useful, according to the text?",
+            "answers": [
+              "Preparing for it gives you a clear goal and a certificate opens doors."
+            ],
+            "options": [],
+            "model": "Preparing for it gives you a clear goal and a certificate opens doors."
+          },
+          {
+            "n": 6,
+            "prompt": "What does the writer say really matters?",
+            "answers": [
+              "Being able to live, love, work and laugh in another language."
+            ],
+            "options": [],
+            "model": "Being able to live, love, work and laugh in another language."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Final presentation and mock exam (Session B)",
+      "body": "- Final presentation (5 min): My English journey (or a topic of your choice), using the presentation phrases, advanced comparatives and emphasis. At the end, answer your teacher's questions.\n- B2 exam-style speaking: compare two photos for 1 minute (Both photos show… whereas… I'd rather…) and then discuss a topic together for 4 minutes.\n- Before and after: listen to the recording you made in Unit 1 of A1. What has changed? How do you feel when you hear it?\n- What's next for you? Will you go for C1 or an official exam? How will you keep your English alive?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I'm calling to enquire about…",
+      "setting": "Valeria would like to work in Canada one day. She calls the admissions office of a university in Vancouver to ask about a one-year postgraduate certificate in nursing.",
+      "lines": [
+        {
+          "speaker": "Officer",
+          "text": "Good morning, Graduate Admissions, Mark speaking. How may I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Good morning. I'm calling to enquire about the Postgraduate Certificate in Critical Care Nursing. I'd like to find out whether international applicants need an English certificate."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Yes, they do. We require an IELTS score of 6.5, or an equivalent qualification."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I see. Would a B2 First certificate be accepted?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "Let me check… Yes, it would, as long as your overall score is 176 or above."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Perfect. And could you tell me when the application deadline is?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "It's March 31st, but I'd recommend applying as soon as possible. Places are limited, so the sooner, the better."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Understood. I did send an email last week, but I haven't received a reply yet."
+        },
+        {
+          "speaker": "Officer",
+          "text": "I do apologise. We've had far more enquiries than usual this month. Could I take your name?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Certainly. It's Valeria López — that's L-O-P-E-Z."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Thank you, Ms. López. I'll make sure someone gets back to you by Friday."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'd be very grateful. Thank you for your help."
+        }
+      ],
+      "notice": "Formal phone language: **I'm calling to enquire about…** · **I'd like to find out whether…** · **Would… be accepted?** · **Certainly.** · **I'd be very grateful.** And the grammar of the unit: **the sooner, the better** · **I did send an email** (emphasis) · **far more enquiries**.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "A formal enquiry by phone",
+      "situation": "You'd like to study abroad for a few months (an intensive course, a diploma or a master's degree). You call the university's admissions office to ask about the requirements, the fees and the deadlines.",
+      "you": "A future applicant who wants to sound professional and get precise information.",
+      "goals": [
+        "Open the call formally and explain why you're calling.",
+        "Ask about the requirements, the deadline and the fees, using formal language.",
+        "Confirm the next steps and close the call politely."
+      ],
+      "moves": [
+        "Good morning. I'm calling to enquire about…",
+        "I'd like to find out whether…",
+        "Could you tell me…?",
+        "Would it be possible to…?",
+        "I would be grateful if you could…",
+        "Certainly.",
+        "Thank you for your help."
+      ],
+      "swap": "You're the admissions officer. Your teacher is the applicant.",
+      "secret": {
+        "them": "A polite, very formal admissions officer.",
+        "twists": [
+          "Say that the deadline was yesterday. She should ask, formally, about late applications or the next intake.",
+          "Ask her to spell her name and email address and to give you her date of birth. She should spell everything clearly — a skill from A1, now at B2 speed!"
+        ],
+        "check": [
+          "Keeps a formal register throughout (no *yeah, wanna, gonna*).",
+          "Uses at least three formal words or phrases from the unit (*require, assist, I would be grateful…*).",
+          "Confirms the next steps before hanging up."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A formal email of complaint (220–250 words)",
+      "body": "You bought an online course that didn't deliver what it promised. Write a formal email to the company: explain the problem in detail, say what you were promised and what you actually received, and say what solution you expect.",
+      "model": "Dear Customer Service Team, I am writing to complain about the \"Advanced Business English\" online course which I purchased from your website on March 3rd (order number 45821). According to your website, the course included twelve live classes with a native-speaking teacher, personalized feedback on writing tasks and a certificate at the end of the program. However, the course has fallen far short of these promises. Firstly, only five of the twelve live classes have taken place, and three of them were canceled less than one hour before they were due to start. Secondly, I have submitted four writing assignments, none of which has received any feedback. Finally, when I contacted your support team on two occasions to ask about these problems, I did not receive a reply. As you can imagine, this has been extremely frustrating, especially because I chose your course in order to prepare for an important job interview. I had paid considerably more than for other courses precisely because of the live classes and the feedback. I would therefore be grateful if you could either provide the remaining classes and the missing feedback within the next two weeks, or refund the full amount of the course. I have attached a copy of my receipt and of the messages I sent to your support team. I look forward to hearing from you at your earliest convenience. Yours faithfully, Valeria López"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- The more…, the better: with the in both parts.\n- far / much = a lot more · slightly / a bit = a little more.\n- I DO like it = I really like it!\n- Formal English: no contractions, longer verbs (require, assist, inform) and fixed phrases.\n- Dear Sir or Madam → Yours faithfully · Dear Ms. Pérez → Yours sincerely (formal British English); in the US, Sincerely is enough."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "the more the better comparatives English grammar",
+          "note": "Advanced comparatives, with examples."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "formal vs informal English emails",
+          "note": "How to change register when you write."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Cambridge B2 First speaking test example",
+          "note": "What the B2 First speaking test looks like (in case you decide to get certified)."
+        },
+        {
+          "kind": "movie",
+          "title": "The King's Speech (2010)",
+          "note": "A king with a stammer prepares the most important speech of his life: inspiration for your final presentation."
+        },
+        {
+          "kind": "song",
+          "title": "Don't Stop Me Now — Queen",
+          "note": "To celebrate reaching B2… and the fact that nothing can stop you now!"
+        },
+        {
+          "kind": "web",
+          "title": "Cambridge English Qualifications",
+          "url": null,
+          "note": "Official information and practice materials, if you want to take an exam."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the formal email of complaint.",
+        "Prepare your final presentation (5 minutes) and rehearse it twice.",
+        "Watch a whole film without subtitles and write a 150-word review.",
+        "Do the B2 self-check in your book and write your plan to keep your English alive."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she compares precisely (the more…, the better; far / slightly; twice as…), adds emphasis (I DO like it; What I love is…) and switches between formal and informal register. It's the end of the course: celebrate it!\n\n**Watch before class (for you)**\nYouTube: “the more the better comparatives ESL” — The double comparative and other advanced forms.\n\n**Before Saturday**\n- ☐ Find the audio she recorded in Unit 1 of A1 (it's on your phone!). It's the big moment of Session B.\n- ☐ Prepare 2 pairs of photos for the exam-style speaking (city vs. countryside; working from home vs. the office).\n- ☐ Prepare a short informal email and its formal version, for comparison.\n- ☐ Make the certificate and plan the celebration.\n\n**1 · The grammar, for you**\nThe + comparative, the + comparative links two changes: \"Cuanto más practicas, mejor hablas\" = The more you practice, the better you speak. Both parts need the.\n\nModifiers:\n- a big difference → far / much / a lot / considerably + comparative\n- a small difference → slightly / a bit\n\nVery bigger ✗ → much bigger.\n\nMore precise comparisons:\n- not nearly as… as = much less\n- twice as expensive as (not two times more expensive)\n- by far the best\n\n**Emphasis:**\n- Emphatic do: strongly stressed, to insist or to contradict: I DO like it! She DID call you.\n- Cleft sentences: \"Lo que me encanta es…\" = What I love is… That's the perfect bridge from Spanish. Also: It was my teacher who…\n\n**Register:** formal English uses:\n- verbs of Latin origin (require, assist, inform);\n- no contractions;\n- fixed phrases (I am writing to…).\n\nPhrasal verbs are informal, so formal English replaces them: find out → discover, put off → postpone.\n\n**👂 WHY IT \"SOUNDS WRONG\"**\n- More you practice, more you learn ✗ → The more you practice, the more you learn.\n- It's two times more expensive → It's twice as expensive.\n- Very bigger ✗ → much bigger.\n- I do liked it ✗ → I did like it.\n- I'm writing to complain… in a formal email → I am writing… (no contractions).\n\n**2 · How to teach it (Session A, \"Advanced comparatives\" block, 25 min)**\n1. **Her then and now (3 min):** Two years ago you were much more nervous. Now you're far more confident. The more you practiced, the better you got!\n2. **Board.**\n   - 🇲🇽 Cuanto más practicas, mejor hablas.\n   - → The more you practice, the better you speak.\n   - far / much / a lot bigger (big difference) · slightly / a bit cheaper (small)\n   - twice as expensive as · not nearly as hard as · by far the best\n   - 🇲🇽 Lo que me encanta es… → What I love is…\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | ¿More you practice, more you learn? | No: you need the in both parts |\n   | This one is slightly cheaper: is the difference big? | No, small |\n   | It's twice as expensive: if mine costs 100, how much is it? | 200 |\n   | It wasn't nearly as hard as I expected: was it hard? | Much less than I thought |\n\n3. **Ex. 1–2.** She compares her English before and now with 5 sentences.\n4. **Next blocks:** emphasis (What I loved most about the course was…) and formal register, with the two emails side by side. Then Real life A formal enquiry by phone: formal register in action.\n\n**3 · Session B: what matters**\nBefore and after: listen together to her A1 recording. Let it be emotional, and celebrate how far she's come.\n\nFinal presentation: record both versions. Your feedback in the middle should be specific: 2 things that were great and 2 to improve.\n\n**4 · If she asks…**\n- **Practice or practise?** In American English, practice is both the noun and the verb (the course uses this). In British English the verb is practise. Pick one and be consistent.\n- **Is What I love is… the same as The thing I love is…?** Yes; both put the emphasis on what comes after is.\n- **When should I use formal register?** In emails to companies and universities, complaints, job applications and official calls. With friends and colleagues she knows, informal is fine.\n- **What comes after B2?** The Advanced course (C1–C2), an official exam, or weekly conversation classes. The important thing is to keep the weekly rhythm.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "How is your English different from two years ago?"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the catching-up email."
+          },
+          {
+            "min": 25,
+            "activity": "Advanced comparatives (0:20–0:45)",
+            "notes": "Compare her life before and now (far more confident, twice as fast…). Ex. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Emphasis (0:55–1:15)",
+            "notes": "Ex. 3. Sentences \"with feeling\" about the course: What I loved most was…"
+          },
+          {
+            "min": 20,
+            "activity": "Formal register (1:15–1:35)",
+            "notes": "Ex. 4–5. Compare an informal and a formal email."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:35–1:50)",
+            "notes": "Dialogue + role-play A formal enquiry by phone with your twists: it's formal register in action."
+          },
+          {
+            "min": 10,
+            "activity": "Wrap-up (1:50–2:00)",
+            "notes": "The final Error on the board. Homework: prepare the presentation."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 15,
+            "activity": "Before and after (0:00–0:15)",
+            "notes": "Listen together to her recording from Unit 1 of A1 and talk about it."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:15–0:40)",
+            "notes": "From zero to B2: what happens now? + Ex. 6."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:40–0:50)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Final presentation (0:50–1:20)",
+            "notes": "Her presentation (5 min) + your questions (5 min) + feedback (10 min) + she gives it again, improved (10 min). Record both versions!"
+          },
+          {
+            "min": 25,
+            "activity": "Exam-style speaking (1:20–1:45)",
+            "notes": "Photo comparison (1 min) + discussion (4 min), twice. Then her plan to keep her English alive."
+          },
+          {
+            "min": 15,
+            "activity": "Writing + wrap-up (1:45–2:00)",
+            "notes": "Plan the formal email. Announce the date of the B2 final exam and the celebration."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- More you practice, more you learn → The more you practice, the more you learn.\n- It's two times more expensive → It's twice as expensive.\n- Contractions in formal emails (I'm writing…) → I am writing…\n- I do liked it → I did like it.\n\n**The end of the course**\nAfter the B2 final exam, plan a celebration worthy of the occasion: a certificate made by you (with the date and your signature), a special dinner where everything is in English and, if you can, a short trip to a place where she has to use the language. And reread Our story (B1, Unit 11) and the A2 promise contract together.\n\n**What's next?**\nOptions: (1) keep going with Saturday conversation classes on topics she chooses; (2) prepare for an official exam (B2 First, TOEFL, IELTS) with practice books; (3) continue with the Advanced course (C1–C2), which starts exactly where this one ends. Whatever you choose, the most important thing is not to lose the weekly rhythm.\n\n**Online version**\nRecord the final presentation on video: it will be a wonderful memento of the journey you've made together.",
+    "keysText": "Exercise 1: 1 the better · 2 The earlier / the sooner · 3 the more · 4 The hotter / the more · 5 The older / the wiser\nExercise 2: 1. The exam wasn't nearly as hard / difficult as I expected. · 2. My new apartment is twice as expensive as my old one. · 3. This hotel is slightly better than the other one. · 4. She's by far the best singer in the band. · 5. Living in Mexico City is far more expensive than in Puebla.\nExercise 3: 1. I do like your new haircut! · 2. She did call you. I saw her. · 3. What I love about English is the music. · 4. It was my grandma who taught me to cook. · 5. What I need is a long vacation.\nExercise 4: 1. I am writing to request some information about your courses. · 2. I apologize for the delay in responding. · 3. I would be grateful if you could inform me of the price. · 4. We need to postpone the meeting. · 5. Thank you very much for your assistance. · 6. I look forward to hearing from you.\nExercise 5: 1 Today I'd like to talk about · 2 As you can see · 3 Moving on to · 4 To sum up · 5 Any questions\nExercise 6: 1. Around 500 to 600 hours of guided learning. · 2. It fades: the less you use it, the faster it fades. · 3. Watch series without (or with English) subtitles, change the language of your phone and apps, read things you enjoy, listen to podcasts. · 4. Speaking; with regular conversation (language exchange, classes, clubs, the Saturday tradition). · 5. Preparing for it gives you a clear goal and a certificate opens doors. · 6. Being able to live, love, work and laugh in another language."
+  }
+}

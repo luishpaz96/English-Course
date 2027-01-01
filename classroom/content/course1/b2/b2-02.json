@@ -1,0 +1,781 @@
+{
+  "id": "b2-02",
+  "course": "course1",
+  "level": "B2",
+  "number": 2,
+  "title": "By 2030, I'll have…",
+  "subtitle": "Goals, careers and the future perfect",
+  "language": "Future perfect (simple and continuous) · be about to / be due to / be on the verge of / be set to",
+  "vocabulary": "Careers and ambitions · work collocations · wellbeing at work",
+  "realLife": "\"Where do you see yourself next year?\" · Your performance review",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Talk about what you'll have achieved by a point in the future.",
+    "Use expressions for the immediate or scheduled future.",
+    "Talk about your ambitions and career plans precisely.",
+    "Answer difficult interview questions (the STAR method)."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Career",
+      "items": [
+        {
+          "term": "career path",
+          "gloss": "the jobs and progress that make up your working life",
+          "example": ""
+        },
+        {
+          "term": "climb the career ladder",
+          "gloss": "move up to more senior positions",
+          "example": ""
+        },
+        {
+          "term": "get a raise / be promoted",
+          "gloss": "get more money / get a higher position",
+          "example": ""
+        },
+        {
+          "term": "take on responsibility",
+          "gloss": "accept more duties",
+          "example": ""
+        },
+        {
+          "term": "meet a deadline",
+          "gloss": "finish something by the agreed date",
+          "example": ""
+        },
+        {
+          "term": "work under pressure",
+          "gloss": "work well when there's stress or little time",
+          "example": ""
+        },
+        {
+          "term": "be laid off",
+          "gloss": "lose your job because the company is cutting costs",
+          "example": ""
+        },
+        {
+          "term": "retrain",
+          "gloss": "learn the skills for a different job",
+          "example": ""
+        },
+        {
+          "term": "gain experience",
+          "gloss": "learn by doing a job",
+          "example": ""
+        },
+        {
+          "term": "a steep learning curve",
+          "gloss": "a lot to learn in a short time",
+          "example": ""
+        },
+        {
+          "term": "job security",
+          "gloss": "knowing you won't lose your job",
+          "example": ""
+        },
+        {
+          "term": "work-life balance",
+          "gloss": "a healthy mix of work and personal time",
+          "example": ""
+        },
+        {
+          "term": "burnout",
+          "gloss": "complete physical and mental exhaustion caused by work",
+          "example": ""
+        },
+        {
+          "term": "long-term / short-term goals",
+          "gloss": "aims for the distant / near future",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "The immediate and scheduled future",
+      "items": [
+        {
+          "term": "be about to",
+          "gloss": "be going to do something very soon",
+          "example": ""
+        },
+        {
+          "term": "be on the verge of",
+          "gloss": "be very close to (a big change)",
+          "example": ""
+        },
+        {
+          "term": "be due to",
+          "gloss": "be expected or scheduled to",
+          "example": ""
+        },
+        {
+          "term": "be set to",
+          "gloss": "be likely or planned to happen",
+          "example": ""
+        },
+        {
+          "term": "be bound to",
+          "gloss": "be certain to",
+          "example": ""
+        },
+        {
+          "term": "in the near future",
+          "gloss": "soon",
+          "example": ""
+        },
+        {
+          "term": "in the long run",
+          "gloss": "over a long period of time",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Future perfect: WILL HAVE + past participle",
+      "body": "For something that will be finished before a point in the future:\n\n- By 2030, I'll have paid off my car. (it will be paid off before 2030)\n- By the time you arrive, we'll have finished dinner.\n- Will you have finished the report by Friday? — Yes, I will. / No, I won't.\n\nFuture perfect continuous (the duration up to that point): By June, I'll have been working here for ten years.\n\nKey words: by (= not later than) · by the time (= when, at the latest) · in (= after a period): in two years' time.\n\n| Future continuous | Future perfect |\n|---|---|\n| At 8 p.m. I'll be having dinner. (in progress) | By 8 p.m. I'll have had dinner. (already finished) |"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Future expressions",
+      "body": "- be about to + verb: Hurry! The movie is about to start.\n- be due to + verb: The flight is due to land at 6:45. · The baby is due in May.\n- be on the verge of + noun / -ing: The company is on the verge of closing.\n- be set to + verb: Prices are set to rise next year.\n- be bound to + verb: You're bound to find a job: you're so talented."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "I'LL HAVE and WILL HAVE BEEN",
+      "body": "In speech, they're heavily reduced: I'll have finished ≈ \"aisle-uv finished\" · will have been ≈ \"will-uv-bin\". If you hear \"-uv\" after I'll, it's the future perfect."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the future perfect.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "By 2030, I ___ (finish) paying for my apartment.",
+          "answers": [
+            "'ll have finished",
+            "will have finished"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "By the time you get here, the movie ___ (start).",
+          "answers": [
+            "will have started"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "___ you ___ (read) the report by Monday?",
+          "answers": [
+            "Will | have read"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "In five years' time, we ___ (save) enough for a house.",
+          "answers": [
+            "'ll have saved",
+            "will have saved"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "By the end of this course, she ___ (learn) more than 3,000 words.",
+          "answers": [
+            "'ll have learned",
+            "will have learned"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "By December, I ___ (work) here for ten years. (continuous)",
+          "answers": [
+            "'ll have been working",
+            "will have been working"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Future continuous or future perfect? Choose.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "This time tomorrow I ___ to Cancún.",
+          "answers": [
+            "will be flying"
+          ],
+          "options": [
+            "will be flying",
+            "will have flown"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "By 10 p.m. the kids ___… finally!",
+          "answers": [
+            "will be sleeping"
+          ],
+          "options": [
+            "will be sleeping",
+            "will have slept"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Don't call at 3. I ___ a meeting.",
+          "answers": [
+            "will be having"
+          ],
+          "options": [
+            "will be having",
+            "will have had"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "By Friday, I ___ the project.",
+          "answers": [
+            "will have finished"
+          ],
+          "options": [
+            "will be finishing",
+            "will have finished"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "By the time we arrive, the restaurant ___.",
+          "answers": [
+            "will have closed"
+          ],
+          "options": [
+            "will be closing",
+            "will have closed"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "In ten years, robots ___ most of the housework.",
+          "answers": [
+            "will be doing"
+          ],
+          "options": [
+            "will be doing",
+            "will have done"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with about to, due to, on the verge of, set to or bound to.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Turn off your phone! The concert is ___ start.",
+          "answers": [
+            "about to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "The new airport is ___ open next spring.",
+          "answers": [
+            "due to",
+            "set to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "After months of problems, the company is ___ closing.",
+          "answers": [
+            "on the verge of"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "She's so talented — she's ___ get the job.",
+          "answers": [
+            "bound to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Prices are ___ rise again in January.",
+          "answers": [
+            "set to",
+            "bound to"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with the career collocations in the correct form.",
+      "kind": "gap",
+      "bank": [
+        "meet",
+        "climb",
+        "take on",
+        "gain",
+        "work under",
+        "get",
+        "laid off",
+        "work-life"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "She's very ambitious: she wants to ___ the career ladder quickly.",
+          "answers": [
+            "climb"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I asked my boss if I could ___ a raise.",
+          "answers": [
+            "get"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Nurses often have to ___ pressure.",
+          "answers": [
+            "work under"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "We worked all weekend to ___ the deadline.",
+          "answers": [
+            "meet"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "200 workers were ___ when the factory closed.",
+          "answers": [
+            "laid off"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I want to ___ more responsibility next year.",
+          "answers": [
+            "take on"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "An internship is a good way to ___ experience.",
+          "answers": [
+            "gain"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "Since I started working from home, I have a better ___ balance.",
+          "answers": [
+            "work-life"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Write four predictions about yourself. What will you have done by 2030?",
+      "kind": "open",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Write four predictions about yourself. What will you have done by 2030?",
+          "answers": [],
+          "options": [],
+          "model": "By 2030, I'll have reached C1 in English. I'll have visited at least three new countries. I'll probably have changed jobs, and I'll have been living in my own house for a couple of years."
+        }
+      ],
+      "grading": "teacher"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Burnout: when work takes over your life",
+      "body": "You wake up tired, even after eight hours of sleep. Your inbox makes you anxious, you can't concentrate, and things that used to excite you now feel pointless. If this sounds familiar, you might be experiencing burnout.\n\nIn 2019, the World Health Organization included burnout in its international classification of diseases as an \"occupational phenomenon\": not a medical condition, but a problem caused by chronic stress at work that hasn't been successfully managed. It's usually described with three signs: feeling exhausted, feeling negative or distant about your job, and being less effective at work.\n\nBurnout doesn't happen overnight. It builds up slowly, often in people who care a lot about their work: nurses, teachers, entrepreneurs, people who never say no. Long hours make it worse, and according to the OECD, people in Mexico work some of the longest hours among its member countries.\n\nSo, what can be done? Experts say there are two sides to the solution. Companies need to set realistic deadlines, respect people's time off and train managers to notice the signs. Individuals, on the other hand, can learn to set boundaries: switching off notifications after work, taking real breaks and talking about the problem before it's too late.\n\nThe good news is that more companies are taking burnout seriously. Some are experimenting with shorter weeks, others with \"no-meeting days\". In a few years' time, many workplaces will have changed the way they think about productivity. The question is: will they have changed fast enough?",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What are some signs of burnout mentioned in the first paragraph?",
+            "answers": [
+              "Waking up tired, feeling anxious about your inbox, not being able to concentrate, things that used to excite you feel pointless."
+            ],
+            "options": [],
+            "model": "Waking up tired, feeling anxious about your inbox, not being able to concentrate, things that used to excite you feel pointless."
+          },
+          {
+            "n": 2,
+            "prompt": "How did the WHO classify burnout in 2019?",
+            "answers": [
+              "As an occupational phenomenon (not a medical condition) caused by chronic, unmanaged stress at work."
+            ],
+            "options": [],
+            "model": "As an occupational phenomenon (not a medical condition) caused by chronic, unmanaged stress at work."
+          },
+          {
+            "n": 3,
+            "prompt": "What are the three signs usually used to describe it?",
+            "answers": [
+              "Exhaustion, feeling negative or distant about your job, and being less effective at work."
+            ],
+            "options": [],
+            "model": "Exhaustion, feeling negative or distant about your job, and being less effective at work."
+          },
+          {
+            "n": 4,
+            "prompt": "Who often suffers from burnout?",
+            "answers": [
+              "People who care a lot about their work: nurses, teachers, entrepreneurs, people who never say no."
+            ],
+            "options": [],
+            "model": "People who care a lot about their work: nurses, teachers, entrepreneurs, people who never say no."
+          },
+          {
+            "n": 5,
+            "prompt": "What can companies do? And individuals?",
+            "answers": [
+              "Companies: realistic deadlines, respect time off, train managers. Individuals: set boundaries (switch off notifications, take real breaks, talk about it)."
+            ],
+            "options": [],
+            "model": "Companies: realistic deadlines, respect time off, train managers. Individuals: set boundaries (switch off notifications, take real breaks, talk about it)."
+          },
+          {
+            "n": 6,
+            "prompt": "What does \"set boundaries\" mean?",
+            "answers": [
+              "To put limits on what you accept (for example, not answering work messages at night)."
+            ],
+            "options": [],
+            "model": "To put limits on what you accept (for example, not answering work messages at night)."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Careers and goals (Session B)",
+      "body": "- Interview with the STAR method (Situation, Task, Action, Result): answer Tell me about a time when you worked under pressure / solved a problem / made a mistake / disagreed with your boss.\n- What will you have achieved in five years? Where will you be working?\n- Would you accept a higher salary for longer hours? What's more important to you: job security or a job you love?\n- Have you ever felt close to burnout? What helps you switch off?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Where do you see yourself next year?",
+      "setting": "Valeria has her annual performance review with her manager, Rachel, at a design agency in Vancouver.",
+      "lines": [
+        {
+          "speaker": "Rachel",
+          "text": "So, Valeria, it's been a great year. How do you feel it's gone?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Really well, I think. By the end of this month, I'll have completed six major projects, and two of them were for new clients."
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Absolutely. The client feedback has been excellent. What are your goals for next year?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'd like to take on more responsibility. Ideally, I'd like to lead a small team."
+        },
+        {
+          "speaker": "Rachel",
+          "text": "That's interesting. A team-lead position is due to open in the spring."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That's great news. By then, I'll have been working here for three years, and I'll have finished my project-management course."
+        },
+        {
+          "speaker": "Rachel",
+          "text": "That would definitely help. Is there anything you need from us?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Well, I'd like to talk about my salary. Given my results this year, I was hoping for a raise."
+        },
+        {
+          "speaker": "Rachel",
+          "text": "I hear you. Budgets are set to be approved in January, so I can't promise anything yet — but I'll make the case for you."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you. Could we put the team-lead goal in writing in my development plan?"
+        },
+        {
+          "speaker": "Rachel",
+          "text": "Of course. Let's do that now."
+        }
+      ],
+      "notice": "**By the end of this month, I'll have completed…** (finished before a future point) · **By then, I'll have been working here for three years** (duration up to then) · **is due to open · are set to be approved** (scheduled future). *Given my results…* is a strong way to justify a request.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Your performance review",
+      "situation": "It's your annual review at work. You've had a good year, and you want a raise or a promotion.",
+      "you": "An employee who is ambitious but realistic.",
+      "goals": [
+        "Summarise your achievements with numbers and the future perfect (*By December, I'll have…*).",
+        "Explain your goals for next year.",
+        "Get a concrete commitment — a raise, a path to promotion or training — in writing."
+      ],
+      "moves": [
+        "By the end of…, I'll have…",
+        "I'd like to take on…",
+        "Given my results…",
+        "I was hoping for…",
+        "Could we put that in writing?"
+      ],
+      "swap": "You're the manager, with a tight budget. Your teacher is the employee.",
+      "secret": {
+        "them": "A manager who appreciates her work but has a very tight budget.",
+        "twists": [
+          "Say there's no budget for raises this year. She should negotiate something else (training, a new title, extra days off, a review in six months).",
+          "Bring up a project that went badly (\"What about the Henderson account?\"). She should answer with the STAR method, without getting defensive."
+        ],
+        "check": [
+          "Uses the future perfect (simple and continuous) correctly.",
+          "Gives evidence (numbers, results) to support her requests.",
+          "Leaves with a concrete next step, in writing."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A report (220–250 words)",
+      "body": "Your company has asked you for a report with recommendations for improving employees' work-life balance. Use headings — Introduction · Current situation · Recommendations · Conclusion — and a formal register.",
+      "model": "Introduction — The aim of this report is to describe the current situation regarding work-life balance in our office and to suggest some practical improvements. Current situation — According to an anonymous survey completed by 45 employees, 70 % regularly answer emails after 8 p.m. and more than half feel that deadlines are unrealistic. Several employees mentioned that they had cancelled their vacations last year because of workload. As a result, stress levels are high and two experienced colleagues have recently left the company. Recommendations — Firstly, I would recommend introducing a \"no emails after 7 p.m.\" policy, except in emergencies. Secondly, managers should be trained to plan projects with realistic deadlines and to notice signs of burnout in their teams. Thirdly, it might be worth trying one \"no-meeting day\" per week so that people can focus on their work. Finally, employees should be encouraged to take all their vacation days. Conclusion — If these measures are implemented, I believe that by the end of next year we will have reduced stress significantly and improved productivity. Happier employees are bound to stay longer, which will save the company time and money."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- by + a point in time = not later than: by Friday, by 2030, by the time you arrive.\n- I'll have finished = it will be done · I'll be finishing = I'll be in the middle of it.\n- be about to = be going to happen very soon.\n- laid off (job cuts) ≠ fired (because of something you did).\n- Your career is your working life · what you study at university is a degree."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "future perfect and future continuous English",
+          "note": "The difference between \"I'll be doing\" and \"I'll have done\"."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "STAR method interview answers examples",
+          "note": "How to answer behavioural questions in interviews."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "6 Minute English burnout BBC",
+          "note": "An episode about stress and burnout at work."
+        },
+        {
+          "kind": "series",
+          "title": "Ted Lasso (S1)",
+          "note": "An American coach manages an English football team: leadership, optimism and lots of British accents."
+        },
+        {
+          "kind": "movie",
+          "title": "Hidden Figures (2016)",
+          "note": "Three African-American mathematicians at NASA in the 1960s: ambition, obstacles and huge achievements."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the report (final version after correction).",
+        "Prepare 3 STAR answers about your real experience.",
+        "Watch 2 episodes of Ted Lasso with English subtitles.",
+        "Prepare your current-affairs topic (5 minutes) for Session B."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she talks about goals with the future perfect (By 2030, I'll have…) and the future perfect continuous, and uses future expressions such as be about to, be due to, be set to.\n\n**Watch before class (for you)**\nYouTube: \"future perfect how to teach ESL timeline\" — \"Looking back from the future.\"\n\n**Before Saturday**\n- ☐ Draw your goal timeline: By 2028, I'll have…; by 2030, I'll have…\n- ☐ Invent 5 news headlines with is set to / is due to / is on the verge of.\n- ☐ Prepare 6 STAR interview questions (Tell me about a time when…).\n- ☐ Have the 6 Minute English episode on burnout ready.\n\n**1 · The grammar, for you**\nFuture perfect = will have + participle. Something will be finished before a point in the future. Picture yourself in the future, looking back.\n\nThe key word is *by* (= no later than): By 2030, I'll have paid off my car.\n\nThe Spanish bridge: \"Para 2030 habré pagado el carro\" = By 2030 I'll have paid…\n- \"para\" (a deadline) → *by*. Not *for*, and not *until*!\n- \"hasta\" → *until* (something continues up to that moment).\n\n**Future perfect continuous:** the duration up to a future point, typical for anniversaries: By June, I'll have been working here for ten years.\n\n**Future continuous vs. future perfect:**\n- At 8, I'll be having dinner → in progress.\n- By 8, I'll have had dinner → already finished.\n\n**Future expressions:**\n- be about to = in the next few minutes\n- be due to = scheduled\n- be on the verge of + noun / -ing = very close to something big\n- be set to = expected (very common in the news)\n- be bound to = certain\n\n**👂 Why it \"sounds wrong\"**\n- Until 2030 I will have… ✗ → By 2030…: *until* is for something that continues.\n- I will have finish ✗ → I will have finished.\n- I'm about to go to Europe next year ✗ → *about to* means \"very soon\". Say I'm going to Europe next year.\n- The company is on the verge to close ✗ → on the verge of closing.\n\n**2 · How to teach it (Session A, \"Future perfect\" block, 25 min)**\n1. **Your timeline (3 min).** By the end of this year, I'll have finished the kitchen. By 2028, we'll have paid off the car.\n2. **Board.**\n\n   **ON THE BOARD**\n   - NOW ━━━━━━━━━━━━━━ ✓ ━━━━━ | 2030\n   - I'll have paid off my car by 2030. (finished before 2030)\n   - 🇲🇽 \"Para 2030 habré…\" → By 2030 I'll have… · \"hasta\" → until\n   - By June, I'll have been working here for 10 years.\n   - At 8 → I'll be having dinner. · By 8 → I'll have had dinner.\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | By 2030 I'll have paid off my car: will I still be paying in 2031? | No |\n   | When exactly will I finish? | We don't know: some time before 2030 |\n   | At 8 I'll be having dinner vs. By 8 I'll have had dinner: in which one is my plate empty at 8? | The second one |\n   | \"Hasta 2030\": by or until? | Until (it continues) |\n\n3. **Her timeline (8 min).** She draws hers and writes 4 sentences (Ex. 5).\n4. **Ex. 1–2.** Next block: invented headlines with the future expressions (Ex. 3).\n\n**3 · Session B: what matters**\nThe STAR interview: STAR is a method for answering \"Tell me about a time when…\": Situation, Task, Action, Result. Give her one example answer of yours first; then interview her, give feedback and repeat one question.\n\nReal life *Your performance review*: listen for the future perfect: By December, I'll have trained three new nurses.\n\n**4 · If she asks…**\n- **Is the future perfect common in conversation?** Less than other futures, but it's very natural with *by* and *in* work contexts: I'll have finished it by Friday.\n- **Can *will have* be used for assumptions?** Yes: He'll have arrived by now = he has probably arrived. It's advanced, but common in British English.\n- **In two years or within two years?** In two years = after two years. Within two years = before two years have passed.\n- **Be about to or be going to?** About to = immediately. Going to = a plan, at any time.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Where do you see yourself in five years?"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the competition text with the correction code."
+          },
+          {
+            "min": 25,
+            "activity": "Future perfect (0:20–0:45)",
+            "notes": "A timeline of her goals. Ex. 1–2 and 5."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Future expressions (0:55–1:15)",
+            "notes": "Ex. 3. Invented news with is set to / is due to / is on the verge of."
+          },
+          {
+            "min": 30,
+            "activity": "Career vocabulary (1:15–1:45)",
+            "notes": "Ex. 4. Conversation about her career path and yours."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 15,
+            "activity": "Current affairs (0:00–0:15)",
+            "notes": "She presents her topic (5 min) and you discuss it (10 min)."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:15–0:40)",
+            "notes": "Burnout: when work takes over your life + Ex. 6."
+          },
+          {
+            "min": 10,
+            "activity": "Listening (0:40–0:50)",
+            "notes": "6 Minute English on burnout: 5 details."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:50–1:00)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Speaking (1:00–1:30)",
+            "notes": "STAR interview (20 min, with feedback) + discussion about work and wellbeing (10 min)."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play Your performance review with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "The structure of the report and formal language; she finishes it at home."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- Until 2030 I will have… → By 2030… (*until* is for actions that continue up to that moment).\n- I will finish it by Friday → correct, but to stress that it will be done: I'll have finished it by Friday.\n- I'm about to go to Europe next year → *about to* is immediate; better I'm going to / I'm planning to.\n\n**The STAR method**\nDraw 4 boxes: Situation (brief context) · Task (what you had to achieve) · Action (what you did, with past verbs) · Result (the outcome, ideally with numbers). It's useful for real interviews in English — and in Spanish.\n\n**Online version**\nAn interview over video call is exactly the format of many real interviews: make the most of it. The performance review works the same way.",
+    "keysText": "Exercise 1: 1. 'll have finished / will have finished · 2. 'll have started / will have started · 3. Will / have read · 4. 'll have saved / will have saved · 5. 'll have learned / will have learned · 6. 'll have been working / will have been working\nExercise 2: 1 will be flying · 2 will be sleeping · 3 will be having · 4 will have finished · 5 will have closed · 6 will be doing\nExercise 3: 1 about to · 2 due to / set to · 3 on the verge of · 4 bound to · 5 set to / bound to\nExercise 4: 1 climb · 2 get · 3 work under · 4 meet · 5 laid off · 6 take on · 7 gain · 8 work-life\nExercise 5: Model: By 2030, I'll have reached C1 in English. I'll have visited at least three new countries. I'll probably have changed jobs, and I'll have been living in my own house for a couple of years.\nExercise 6: 1. Waking up tired, feeling anxious about your inbox, not being able to concentrate, things that used to excite you feel pointless. · 2. As an occupational phenomenon (not a medical condition) caused by chronic, unmanaged stress at work. · 3. Exhaustion, feeling negative or distant about your job, and being less effective at work. · 4. People who care a lot about their work: nurses, teachers, entrepreneurs, people who never say no. · 5. Companies: realistic deadlines, respect time off, train managers. Individuals: set boundaries (switch off notifications, take real breaks, talk about it). · 6. To put limits on what you accept (for example, not answering work messages at night)."
+  }
+}

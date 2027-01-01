@@ -1,0 +1,789 @@
+{
+  "id": "b2-04",
+  "course": "course1",
+  "level": "B2",
+  "number": 4,
+  "title": "It is said that…",
+  "subtitle": "Advanced passives, the news, crime and justice",
+  "language": "Impersonal passive (It is said that… / He is believed to…) · have / get something done · passive gerunds and infinitives",
+  "vocabulary": "Crime and justice · the news · scams and fraud",
+  "realLife": "\"I had my bike stolen\" · Reporting a theft",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Report rumours and beliefs with the impersonal passive.",
+    "Talk about services that someone does for you (I had my hair cut).",
+    "Understand and write news stories in journalistic language.",
+    "Discuss crime, justice and online safety."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Crime and justice",
+      "items": [
+        {
+          "term": "commit a crime",
+          "gloss": "do something illegal",
+          "example": ""
+        },
+        {
+          "term": "accuse someone of",
+          "gloss": "say that someone did something wrong",
+          "example": ""
+        },
+        {
+          "term": "arrest / charge with",
+          "gloss": "take someone to the police station / formally accuse someone of a crime",
+          "example": ""
+        },
+        {
+          "term": "trial",
+          "gloss": "the process in court that decides whether someone is guilty",
+          "example": ""
+        },
+        {
+          "term": "judge / jury",
+          "gloss": "the person in charge of the court / the citizens who decide the verdict",
+          "example": ""
+        },
+        {
+          "term": "lawyer",
+          "gloss": "a person whose job is to give legal advice and represent people",
+          "example": ""
+        },
+        {
+          "term": "plead guilty / not guilty",
+          "gloss": "say in court that you did / didn't do it",
+          "example": ""
+        },
+        {
+          "term": "be sentenced to",
+          "gloss": "be given a punishment by a judge",
+          "example": ""
+        },
+        {
+          "term": "a prison sentence / a fine",
+          "gloss": "time in prison / money you pay as a punishment",
+          "example": ""
+        },
+        {
+          "term": "be released",
+          "gloss": "be allowed to leave prison",
+          "example": ""
+        },
+        {
+          "term": "fraud",
+          "gloss": "tricking people to get money illegally",
+          "example": ""
+        },
+        {
+          "term": "scam / scammer",
+          "gloss": "a trick to steal money / the person who does it",
+          "example": ""
+        },
+        {
+          "term": "identity theft",
+          "gloss": "using someone else's personal details illegally",
+          "example": ""
+        },
+        {
+          "term": "cybercrime",
+          "gloss": "crime committed online",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "The news",
+      "items": [
+        {
+          "term": "headline",
+          "gloss": "the title of a news story",
+          "example": ""
+        },
+        {
+          "term": "breaking news",
+          "gloss": "news that is happening right now",
+          "example": ""
+        },
+        {
+          "term": "allegedly",
+          "gloss": "according to what people say (but not proven)",
+          "example": ""
+        },
+        {
+          "term": "according to",
+          "gloss": "as said or reported by",
+          "example": ""
+        },
+        {
+          "term": "an investigation",
+          "gloss": "an official process to find out the facts",
+          "example": ""
+        },
+        {
+          "term": "a spokesperson",
+          "gloss": "someone who speaks officially for an organisation",
+          "example": ""
+        },
+        {
+          "term": "a source",
+          "gloss": "a person or document that gives information",
+          "example": ""
+        },
+        {
+          "term": "victim",
+          "gloss": "a person who suffers because of a crime",
+          "example": ""
+        },
+        {
+          "term": "suspect",
+          "gloss": "a person the police think may be guilty",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "The impersonal passive (the language of the news)",
+      "body": "Two ways of saying the same thing when we don't know — or it doesn't matter — who says it:\n\n| It + is said / believed / thought / reported / known + that… | Sujeto + is said / believed / thought + to… |\n|---|---|\n| It is believed that the thief escaped to Guatemala. | The thief is believed to have escaped to Guatemala. |\n| It is said that she is the richest woman in the country. | She is said to be the richest woman in the country. |\n| It is thought that the fire started in the kitchen. | The fire is thought to have started in the kitchen. |\n\nFor something in the present: to be / to be + -ing · for something in the past: to have + past participle."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "HAVE / GET SOMETHING DONE (causative)",
+      "body": "When someone else does something for you (usually a service):\n\n- I had my car repaired. I'm going to get my hair cut. She's having her house painted.\n- At the hairdresser's: I had / got my hair cut. (I cut my hair = I did it myself.)\n- Also for bad experiences: He had his wallet stolen on the subway.\n\nPassive gerunds and infinitives: I hate being interrupted. · The report needs to be finished by Friday. · Nobody likes being lied to."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Weak forms in the passive",
+      "body": "*is believed to have* ≈ \"iz-bi-leevd-ta-hav\" is said quickly, with the stress on the main verb: The thief is believed to have es-CAPED. Practise reading headlines aloud like a newsreader."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Rewrite the sentences in two ways.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "People say that he is a millionaire.",
+          "answers": [
+            "It is said that he is a millionaire.",
+            "He is said to be a millionaire."
+          ],
+          "options": [],
+          "model": "It is said that he is a millionaire. / He is said to be a millionaire."
+        },
+        {
+          "n": 2,
+          "prompt": "People believe that the painting is fake.",
+          "answers": [
+            "It is believed that the painting is fake.",
+            "The painting is believed to be fake."
+          ],
+          "options": [],
+          "model": "It is believed that the painting is fake. / The painting is believed to be fake."
+        },
+        {
+          "n": 3,
+          "prompt": "Police think that the suspect left the country.",
+          "answers": [
+            "It is thought that the suspect left the country.",
+            "The suspect is thought to have left the country."
+          ],
+          "options": [],
+          "model": "It is thought that the suspect left the country. / The suspect is thought to have left the country."
+        },
+        {
+          "n": 4,
+          "prompt": "Experts report that prices are rising.",
+          "answers": [
+            "It is reported that prices are rising.",
+            "Prices are reported to be rising."
+          ],
+          "options": [],
+          "model": "It is reported that prices are rising. / Prices are reported to be rising."
+        },
+        {
+          "n": 5,
+          "prompt": "People know that the company lost millions.",
+          "answers": [
+            "It is known that the company lost millions.",
+            "The company is known to have lost millions."
+          ],
+          "options": [],
+          "model": "It is known that the company lost millions. / The company is known to have lost millions."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "What did they have / get done? Write sentences.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Mariana / her nails / do / yesterday",
+          "answers": [
+            "Mariana had her nails done yesterday.",
+            "Mariana got her nails done yesterday."
+          ],
+          "options": [],
+          "model": "Mariana had her nails done yesterday."
+        },
+        {
+          "n": 2,
+          "prompt": "We / our kitchen / paint / next week",
+          "answers": [
+            "We're having our kitchen painted next week.",
+            "We're getting our kitchen painted next week."
+          ],
+          "options": [],
+          "model": "We're having our kitchen painted next week."
+        },
+        {
+          "n": 3,
+          "prompt": "I / my eyes / test / last month",
+          "answers": [
+            "I had my eyes tested last month."
+          ],
+          "options": [],
+          "model": "I had my eyes tested last month."
+        },
+        {
+          "n": 4,
+          "prompt": "He / his phone / steal / on the bus",
+          "answers": [
+            "He had his phone stolen on the bus."
+          ],
+          "options": [],
+          "model": "He had his phone stolen on the bus."
+        },
+        {
+          "n": 5,
+          "prompt": "You should / your car / check / before the trip",
+          "answers": [
+            "You should have your car checked before the trip.",
+            "You should get your car checked before the trip."
+          ],
+          "options": [],
+          "model": "You should have your car checked before the trip."
+        },
+        {
+          "n": 6,
+          "prompt": "She / her wedding dress / make / in Oaxaca",
+          "answers": [
+            "She had her wedding dress made in Oaxaca."
+          ],
+          "options": [],
+          "model": "She had her wedding dress made in Oaxaca."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with the passive gerund (being + participle) or passive infinitive (to be + participle).",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I hate ___ (interrupt) when I'm speaking.",
+          "answers": [
+            "being interrupted"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "The report needs ___ (send) before 5 p.m.",
+          "answers": [
+            "to be sent"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Nobody enjoys ___ (criticize) in public.",
+          "answers": [
+            "being criticized"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "She expects ___ (promote) next year.",
+          "answers": [
+            "to be promoted"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete the news story with words from the unit.",
+      "kind": "gap",
+      "bank": [
+        "arrested",
+        "charged",
+        "trial",
+        "allegedly",
+        "victims",
+        "scam",
+        "pleaded",
+        "sentenced"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Police have ___ a 34-year-old man in Monterrey.",
+          "answers": [
+            "arrested"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "He ___ ran a fake online store that sold cheap electronics.",
+          "answers": [
+            "allegedly"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "More than 2,000 ___ paid for products that never arrived.",
+          "answers": [
+            "victims"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "The man has been ___ with fraud.",
+          "answers": [
+            "charged"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Police say the ___ made more than 15 million pesos.",
+          "answers": [
+            "scam"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "His ___ will begin next month.",
+          "answers": [
+            "trial"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "Yesterday he ___ not guilty.",
+          "answers": [
+            "pleaded"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "If found guilty, he could be ___ to up to ten years in prison.",
+          "answers": [
+            "sentenced"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Correct the mistakes.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I cut my hair yesterday at the salon.",
+          "answers": [
+            "I had my hair cut yesterday at the salon.",
+            "I got my hair cut yesterday at the salon."
+          ],
+          "options": [],
+          "model": "I had my hair cut yesterday at the salon."
+        },
+        {
+          "n": 2,
+          "prompt": "The president is said to visit Japan last year.",
+          "answers": [
+            "The president is said to have visited Japan last year."
+          ],
+          "options": [],
+          "model": "The president is said to have visited Japan last year."
+        },
+        {
+          "n": 3,
+          "prompt": "It is believed the suspect to be armed.",
+          "answers": [
+            "It is believed that the suspect is armed.",
+            "The suspect is believed to be armed."
+          ],
+          "options": [],
+          "model": "It is believed that the suspect is armed. / The suspect is believed to be armed."
+        },
+        {
+          "n": 4,
+          "prompt": "I don't like be told what to do.",
+          "answers": [
+            "I don't like being told what to do."
+          ],
+          "options": [],
+          "model": "I don't like being told what to do."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Fake store, real losses",
+      "body": "*(A fictional news story)*\n\nMONTERREY — Police have arrested a man who is believed to have run one of the biggest online shopping scams in northern Mexico. The 34-year-old suspect, whose name has not been released, allegedly created a fake online store that offered phones, laptops and TVs at prices up to 60 % lower than in official shops.\n\nAccording to investigators, more than 2,000 people paid for products that never arrived. The scam is thought to have made over 15 million pesos in less than a year. \"The website looked completely professional,\" said one of the victims, a teacher who had lost 18,000 pesos. \"It had reviews, a customer service chat, everything. I even had my order confirmed by email.\"\n\nThe store is said to have used social media ads to attract customers, especially during sales seasons. When people complained, they were told that their orders had been delayed by \"problems at customs\". By the time most victims realized what was happening, the website had disappeared.\n\nThe man has been charged with fraud and is expected to appear in court next month. Police are also looking for two other people who are thought to have helped him.\n\nExperts warn that online scams are becoming more sophisticated. Their advice: be suspicious of prices that seem too good to be true, check reviews on independent websites, pay with methods that protect buyers, and never transfer money directly to a stranger's bank account. \"If you have any doubts,\" a police spokesperson said, \"don't buy. It's better to pay a little more than to have your money stolen.\"",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What is the suspect believed to have done?",
+            "answers": [
+              "To have run one of the biggest online shopping scams in northern Mexico."
+            ],
+            "options": [],
+            "model": "To have run one of the biggest online shopping scams in northern Mexico."
+          },
+          {
+            "n": 2,
+            "prompt": "Why did so many people trust the store?",
+            "answers": [
+              "Because the website looked professional: reviews, a customer service chat, email confirmations; and the prices were very low."
+            ],
+            "options": [],
+            "model": "Because the website looked professional: reviews, a customer service chat, email confirmations; and the prices were very low."
+          },
+          {
+            "n": 3,
+            "prompt": "How is the store said to have attracted customers?",
+            "answers": [
+              "With social media ads, especially during sales seasons."
+            ],
+            "options": [],
+            "model": "With social media ads, especially during sales seasons."
+          },
+          {
+            "n": 4,
+            "prompt": "What were people told when they complained?",
+            "answers": [
+              "That their orders had been delayed by problems at customs."
+            ],
+            "options": [],
+            "model": "That their orders had been delayed by problems at customs."
+          },
+          {
+            "n": 5,
+            "prompt": "What has the man been charged with?",
+            "answers": [
+              "Fraud."
+            ],
+            "options": [],
+            "model": "Fraud."
+          },
+          {
+            "n": 6,
+            "prompt": "Give two pieces of advice from the experts.",
+            "answers": [
+              "Be suspicious of prices that are too good to be true; check reviews on independent websites; pay with methods that protect buyers; never transfer money directly to a stranger."
+            ],
+            "options": [],
+            "model": "Be suspicious of prices that are too good to be true; check reviews on independent websites; pay with methods that protect buyers; never transfer money directly to a stranger."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Crime and safety (Session B)",
+      "body": "- Have you or someone you know ever been scammed or had something stolen? What happened?\n- How do you protect yourself online? What scams are common in Mexico?\n- Debate: Is prison the best way to deal with crime? / Should hackers who find security problems be punished or hired?\n- Role-play: you witnessed a robbery; your teacher is the police officer. Describe what you saw (the person, their clothes, the time, the place).\n- What things do you have done instead of doing them yourself?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I had my bike stolen",
+      "setting": "Valeria goes to a police station in Toronto to report that her bike was stolen.",
+      "lines": [
+        {
+          "speaker": "Officer",
+          "text": "Good afternoon. What can I do for you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi. I'd like to report a theft. I had my bike stolen last night, outside my apartment building."
+        },
+        {
+          "speaker": "Officer",
+          "text": "I'm sorry to hear that. When did you last see it?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "At about nine p.m. It was locked to the railing. This morning, the lock had been cut and the bike was gone."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Do you have the serial number?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes — I had it registered when I bought it. Here's the receipt with the number."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Excellent, that helps a lot. Is there a security camera nearby?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "There's one at the entrance. The building manager says the footage is being checked today."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Good. Stolen bikes are thought to be sold online within days, so we'll keep an eye on resale sites. Here's your report number for the insurance."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you. Is it likely to be found?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "I won't lie to you — it's difficult. But with a serial number, the chances are much better."
+        }
+      ],
+      "notice": "**I had my bike stolen** (something bad that happened to you) · **I had it registered** (a service) · **the footage is being checked** · **Stolen bikes are thought to be sold online** (the impersonal passive, typical of the news and the police).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Reporting a theft",
+      "situation": "Your backpack was stolen from your table at a café in San Francisco. You go to the police station to report it — you need a report number for your travel insurance.",
+      "you": "The victim: upset, but you need to give precise information.",
+      "goals": [
+        "Explain what happened, when and where, in order.",
+        "Describe the stolen items and the suspect, if you saw him or her.",
+        "Get a report number and find out what happens next."
+      ],
+      "moves": [
+        "I had my… stolen.",
+        "It was taken from…",
+        "I didn't see… but…",
+        "It is thought that…",
+        "What happens next?",
+        "Could I have a report number?"
+      ],
+      "swap": "You're the police officer filling in the form. Your teacher reports the theft.",
+      "secret": {
+        "them": "A police officer who is polite but very methodical: name, address, time, place, description — in that order.",
+        "twists": [
+          "Ask very precise questions she may not expect: the brand and colour of the backpack, the value of each item, the exact time.",
+          "Tell her the report has to be filed online. She should insist, politely, that she needs a report number today for her insurance."
+        ],
+        "check": [
+          "Uses *had something stolen* and passive structures naturally.",
+          "Gives clear, ordered, detailed information.",
+          "Leaves with a report number and the next steps."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A news article (200–230 words)",
+      "body": "Write an (invented) news story about an event in your city: a strange theft, a rescue, a discovery or something unusual. Use a headline, the impersonal passive and at least 6 words from the unit.",
+      "model": "DOG RETURNS STOLEN WALLET TO OWNER — GUADALAJARA. A wallet that had been stolen from a tourist in the city center was returned to its owner on Tuesday — by a dog. The tourist, a 45-year-old woman from Canada, had her wallet stolen while she was having breakfast at a café on Avenida Chapultepec. According to witnesses, a young man allegedly took the wallet from her bag and ran towards a nearby park. It is believed that the thief dropped the wallet when he jumped over a fence. A street dog, known to the locals as \"Chato\", is said to have picked it up and carried it back to the café, where he is usually given food by the staff. \"We couldn't believe it,\" said the café owner. \"Chato walked in with the wallet in his mouth and sat down next to the lady.\" Nothing was missing from the wallet. The suspect has not been found yet, but police are reported to be checking security cameras in the area. Meanwhile, the tourist has decided to adopt Chato. \"He's going to be the most famous dog in Canada,\" she said."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- allegedly = said to have happened, but not proven (very common in the news).\n- I had my hair cut = someone cut it for me (at the hairdresser's).\n- is believed to have + past participle for something that happened earlier.\n- scam = a trick to steal money · fraud = the crime of deceiving people for money.\n- sentence = the punishment · trial = the court process · judgement = the court's decision, or an opinion."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "passive reporting verbs it is said that English",
+          "note": "The passive of the news."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "have something done causative English",
+          "note": "The causative, with lots of examples."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "6 Minute English online scams BBC",
+          "note": "How online scams work."
+        },
+        {
+          "kind": "series",
+          "title": "Brooklyn Nine-Nine (S5, ep. 14 \"The Box\")",
+          "note": "A whole interrogation in a single room: a brilliant duel of deductions."
+        },
+        {
+          "kind": "movie",
+          "title": "Catch Me If You Can (2002)",
+          "note": "A young con artist poses as a pilot, a doctor and a lawyer. Based on a famous story."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write your news story.",
+        "Read 3 real headlines from an English-language news site (BBC, Reuters, AP) and rewrite them as full sentences.",
+        "Watch Catch Me If You Can with English subtitles.",
+        "Prepare your current-affairs topic for Session B."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she uses the impersonal passive of the news (It is said that… / He is believed to…), says what she has done by others (I had my hair cut) and uses passive gerunds and infinitives.\n\n**Watch before class (for you)**\nYouTube: \"have something done causative how to teach ESL\" — The \"hairdresser\" explanation.\n\n**Before Saturday**\n- ☐ Invent 5 celebrity rumours to transform: People say that… → She is said to…\n- ☐ List services she has done regularly (hair, nails, car serviced, eyes tested) for the causative.\n- ☐ Check the differences between arrest / charge / sentence (they're in the vocabulary).\n- ☐ Find a real news story with is believed to / is thought to (BBC).\n\n**1 · The grammar, for you**\nThe impersonal passive is the language of the news. It reports beliefs and rumours without saying who believes them. Two patterns:\n- It is said / believed / thought that…\n- She is said / believed / thought to…\n\nIn the second pattern, watch the time:\n- for the present → to be: She is said to be rich.\n- for the past → to have + participle: The fire is thought to have started in the kitchen.\n\nThe past form is the difficult one.\n\nThe Spanish bridge: \"Se dice que…\", \"Se cree que…\" = It is said that…, It is believed that…\n\nThe causative (have / get something done) is for when someone else does it for you, usually a service.\n\n**The \"aha\" moment:** in Spanish we say \"me corté el pelo\" even if the hairdresser did it. In English, *I cut my hair* means you did it yourself! At the hairdresser's: I had my hair cut.\n\nThe causative also works for bad experiences: He had his wallet stolen.\n\n**Passive gerund / infinitive:**\n- being + participle: I hate being interrupted.\n- to be + participle: It needs to be finished.\n\n**👂 Why it \"sounds wrong\"**\n- I cut my hair (at the hairdresser's) → I had my hair cut.\n- He is said to visit Japan last year ✗ → to have visited.\n- I don't like be told ✗ → being told.\n- They stole me my phone ✗ → I had my phone stolen or My phone was stolen.\n\n**2 · How to teach it (Session A, \"The impersonal passive\" block, 25 min)**\n1. **Gossip (3 min).** People say that a famous singer is moving to Guadalajara… Then rewrite it like a newsreader: It is said that… / He is said to be moving…\n2. **Board.**\n\n   **ON THE BOARD**\n   - People say she is rich.\n   - → It is said that she is rich.\n   - → She is said to be rich. (present → to be)\n   - People think the fire started in the kitchen.\n   - → The fire is thought to have started in the kitchen. (past → to have + participle)\n   - 🇲🇽 \"Se dice que… / Se cree que…\"\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | She is said to be rich: do we know who says it? | No: people, the news |\n   | Is it a fact? | No, it's what people say |\n   | He is believed to have escaped: did the escape happen in the past? | Yes (to have escaped) |\n   | Al salir de la estética: I cut my hair or I had my hair cut? | I had my hair cut |\n\n3. **Ex. 1 and 5.**\n4. **Next block (causative).** What do you have done? (nails, hair, car, house). Then Ex. 2–3.\n\n**3 · Session B: what matters**\nThe news story (writing): she plans it like a journalist: headline, what, who, where, when, and quotes. Encourage the impersonal passive.\n\nReal life *Reporting a theft*: she reports the theft with *I had my backpack stolen*. Listen for it.\n\n**4 · If she asks…**\n- **Is get something done the same as have something done?** Yes; *get* is a little more informal.\n- **Who uses It is said that…?** The news, formal reports and essays. In conversation people say *People say…* or *Apparently…*\n- **He is reported to… or It is reported that he…?** Same meaning. The personal form is shorter and very common in headlines.\n- **Can I say I got stolen my phone?** No: I had / got my phone stolen.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's the most interesting news story you've read this week?"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the blog post for foreigners."
+          },
+          {
+            "min": 25,
+            "activity": "The impersonal passive (0:20–0:45)",
+            "notes": "Invented celebrity rumours (He is said to…). Ex. 1 and 5."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Causative + passive -ing / to (0:55–1:20)",
+            "notes": "What do you have done? (nails, hair, car, house). Ex. 2–3."
+          },
+          {
+            "min": 25,
+            "activity": "Crime vocabulary (1:20–1:45)",
+            "notes": "Ex. 4. Explain the differences: arrest / charge / sentence."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 15,
+            "activity": "Current affairs (0:00–0:15)",
+            "notes": "Presentation (5 min) + discussion (10 min)."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:15–0:40)",
+            "notes": "Fake store, real losses + Ex. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Listening (0:40–0:55)",
+            "notes": "6 Minute English on scams, or a scene from Brooklyn Nine-Nine."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:55–1:05)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Speaking (1:05–1:30)",
+            "notes": "Experiences and online safety + the debate."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play Reporting a theft with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the news story: headline and structure (what, who, where, when, quotes)."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- I cut my hair (at the hairdresser's) → I had my hair cut.\n- He is said to visit Japan last year → to have visited.\n- I don't like be told → being told.\n- They stole me my phone → I had my phone stolen / They stole my phone.\n\n**Reading real news**\nFrom B2 on, spend 5 minutes of every Session B on a real headline from BBC News or AP. She reads it aloud and explains the story in her own words.\n\n**Online version**\nFor the witness role-play in Speaking, show her a photo of a \"crime scene\" (any photo of a street with people) for 30 seconds; then take it away and let her describe what she remembers.",
+    "keysText": "Exercise 1: 1. It is said that he is a millionaire. / He is said to be a millionaire. · 2. It is believed that the painting is fake. / The painting is believed to be fake. · 3. It is thought that the suspect left the country. / The suspect is thought to have left the country. · 4. It is reported that prices are rising. / Prices are reported to be rising. · 5. It is known that the company lost millions. / The company is known to have lost millions.\nExercise 2: 1. Mariana had / got her nails done yesterday. · 2. We're having / getting our kitchen painted next week. · 3. I had my eyes tested last month. · 4. He had his phone stolen on the bus. · 5. You should have / get your car checked before the trip. · 6. She had her wedding dress made in Oaxaca.\nExercise 3: 1 being interrupted · 2 to be sent · 3 being criticized · 4 to be promoted\nExercise 4: 1 arrested · 2 allegedly · 3 victims · 4 charged · 5 scam · 6 trial · 7 pleaded · 8 sentenced\nExercise 5: 1. I had / got my hair cut yesterday at the salon. · 2. The president is said to have visited Japan last year. · 3. It is believed that the suspect is armed. / The suspect is believed to be armed. · 4. I don't like being told what to do.\nExercise 6: 1. To have run one of the biggest online shopping scams in northern Mexico. · 2. Because the website looked professional: reviews, a customer service chat, email confirmations; and the prices were very low. · 3. With social media ads, especially during sales seasons. · 4. That their orders had been delayed by problems at customs. · 5. Fraud. · 6. Be suspicious of prices that are too good to be true; check reviews on independent websites; pay with methods that protect buyers; never transfer money directly to a stranger."
+  }
+}

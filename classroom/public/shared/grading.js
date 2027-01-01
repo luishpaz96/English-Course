@@ -120,6 +120,28 @@ export function compareAnswer(given, expected) {
   return 'wrong';
 }
 
+const plainWords = (s) => normalize(s).replace(/[,.;:!?]/g, '').split(' ').filter(Boolean);
+
+/**
+ * Did they type the right answer plus words already printed next to the gap?
+ * "I ___ (finish)" with key "'ll have finished": "I'll have finished".
+ */
+function repeatsPrompt(given, key, before = '', after = '') {
+  const [pre, post] = [before, after].map((s) => plainWords(s.replace(/\([^()]*\)/g, ' ')));
+  const typed = plainWords(given).join(' ');
+  for (let i = 0; i <= pre.length; i++) {
+    for (let j = 0; j <= post.length; j++) {
+      if (!i && !j) continue;
+      let whole = pre.slice(pre.length - i).join(' ');
+      // "I" + "'ll" is one word.
+      whole += (/^('|n't)/.test(key) || !whole ? '' : ' ') + plainWords(key).join(' ');
+      whole = [whole, ...post.slice(0, j)].join(' ');
+      if (compareAnswer(typed, whole) === 'correct') return true;
+    }
+  }
+  return false;
+}
+
 const alternatives = (s) => String(s).split(/\s+\/\s+/).map((x) => x.trim()).filter(Boolean);
 const best = (statuses) => statuses.reduce((a, b) => (RANK[b] < RANK[a] ? b : a), 'wrong');
 const worst = (statuses) => statuses.reduce((a, b) => (RANK[b] > RANK[a] ? b : a), 'correct');
@@ -177,18 +199,28 @@ export function gradeItem(item, value, { kind = 'gap', grading = 'auto' } = {}) 
   }
 
   const count = kind === 'order' ? 1 : gapCount(item);
+  const around = kind === 'gap' ? String(item.prompt ?? '').split(/_{3,}/) : [];
+  const extraWords = (typed, keys, i) => around.length > i + 1
+    && keys.some((k) => optionalForms(k).some((form) => repeatsPrompt(typed, form, around[i], around[i + 1])));
+  const NOTE = 'Write only the missing words';
   if (count === 1) {
     const given = Array.isArray(value) ? value.join(' ') : value;
     const keys = answers.flatMap((a) => (kind === 'order' ? [a] : alternatives(a)));
-    return { status: best(keys.map((k) => compareAnswer(given, k))) };
+    const status = best(keys.map((k) => compareAnswer(given, k)));
+    return status === 'wrong' && extraWords(given, keys, 0) ? { status: 'close', note: NOTE } : { status };
   }
 
   const values = Array.isArray(value) ? value : String(value).split('|');
+  let repeated = false;
   const gaps = Array.from({ length: count }, (_, i) => {
     const keys = answers.flatMap((a) => alternatives(String(a).split('|')[i] ?? ''));
-    return keys.length ? best(keys.map((k) => compareAnswer(values[i] ?? '', k))) : 'pending';
+    if (!keys.length) return 'pending';
+    const status = best(keys.map((k) => compareAnswer(values[i] ?? '', k)));
+    if (status !== 'wrong' || !extraWords(values[i] ?? '', keys, i)) return status;
+    repeated = true;
+    return 'close';
   });
-  return { status: worst(gaps), gaps };
+  return { status: worst(gaps), gaps, ...(repeated ? { note: NOTE } : {}) };
 }
 
 /** Grade several items of an exercise. `answers` is { n: value }. */

@@ -1,0 +1,820 @@
+{
+  "id": "b2-03",
+  "course": "course1",
+  "level": "B2",
+  "number": 3,
+  "title": "I'm getting used to it",
+  "subtitle": "Habits, customs and adapting to something new",
+  "language": "used to / would (past habits) · be used to / get used to + -ing · tend to",
+  "vocabulary": "Living abroad · culture shock · customs and etiquette",
+  "realLife": "\"I'm used to working from home\" · Getting connected",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Contrast used to and would to talk about the past.",
+    "Talk about what's familiar to you and how you adapt to something new.",
+    "Talk about customs and cultural differences without stereotypes.",
+    "Express tendencies with tend to."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Living abroad",
+      "items": [
+        {
+          "term": "move abroad",
+          "gloss": "go to live in another country",
+          "example": ""
+        },
+        {
+          "term": "settle in",
+          "gloss": "start to feel at home in a new place",
+          "example": ""
+        },
+        {
+          "term": "culture shock",
+          "gloss": "confusion and stress caused by living in a new culture",
+          "example": ""
+        },
+        {
+          "term": "homesick",
+          "gloss": "sad because you miss your home and family",
+          "example": ""
+        },
+        {
+          "term": "adjust to / adapt to",
+          "gloss": "change to suit a new situation",
+          "example": ""
+        },
+        {
+          "term": "fit in",
+          "gloss": "feel accepted by a group",
+          "example": ""
+        },
+        {
+          "term": "stand out",
+          "gloss": "be very noticeable or different",
+          "example": ""
+        },
+        {
+          "term": "expat",
+          "gloss": "someone who lives outside their own country",
+          "example": ""
+        },
+        {
+          "term": "the locals",
+          "gloss": "the people who live in a place",
+          "example": ""
+        },
+        {
+          "term": "stereotype",
+          "gloss": "a fixed, oversimplified idea about a group",
+          "example": ""
+        },
+        {
+          "term": "personal space",
+          "gloss": "the distance people like to keep from others",
+          "example": ""
+        },
+        {
+          "term": "punctual",
+          "gloss": "arriving exactly on time",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Customs and etiquette",
+      "items": [
+        {
+          "term": "customs / traditions",
+          "gloss": "things people in a culture usually do",
+          "example": ""
+        },
+        {
+          "term": "etiquette",
+          "gloss": "the rules of polite behaviour",
+          "example": ""
+        },
+        {
+          "term": "polite / rude",
+          "gloss": "with good manners / with bad manners",
+          "example": ""
+        },
+        {
+          "term": "greet someone",
+          "gloss": "say hello to someone",
+          "example": ""
+        },
+        {
+          "term": "shake hands",
+          "gloss": "hold someone's hand when you meet",
+          "example": ""
+        },
+        {
+          "term": "a kiss on the cheek",
+          "gloss": "a common greeting in many countries",
+          "example": ""
+        },
+        {
+          "term": "a hug",
+          "gloss": "putting your arms around someone",
+          "example": ""
+        },
+        {
+          "term": "tipping",
+          "gloss": "leaving extra money for good service",
+          "example": ""
+        },
+        {
+          "term": "small talk",
+          "gloss": "light, polite conversation about everyday topics",
+          "example": ""
+        },
+        {
+          "term": "bring a gift",
+          "gloss": "take a present when you visit someone",
+          "example": ""
+        },
+        {
+          "term": "take your shoes off",
+          "gloss": "remove your shoes (for example, when you enter a home)",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "USED TO and WOULD (past habits)",
+      "body": "| | used to | would |\n|---|---|---|\n| Repeated actions | We used to go to the beach every summer. ✓ | We would go to the beach every summer. ✓ |\n| States (be, have, live, like, know) | I used to have long hair. ✓ | I would have long hair. ✗ |\n\n*would* is very common when telling memories, once the context is set: When I was a kid, my grandma would wake us up with hot chocolate."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "BE USED TO and GET USED TO",
+      "body": "| Structure | Meaning | Example |\n|---|---|---|\n| used to + base verb | a past habit or state | I used to live in Puebla. |\n| be used to + -ing / noun | it's normal for you | I'm used to getting up early. I'm used to the cold. |\n| get used to + -ing / noun | it's becoming normal (a process) | I'm getting used to driving on the left. I'll never get used to dinner at 6 p.m.! |\n\nWatch out! With be / get used to, *to* is a preposition, so it's followed by -ing: I'm used to work ✗ → I'm used to working ✓\n\ntend to + verb = usually do, generally: Mexicans tend to greet with a kiss on the cheek."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "USED: two pronunciations",
+      "body": "*used to* (past habit / accustomed) ≈ \"yoos-ta\", with a soft s.\n*used* (= utilised) ≈ \"yoozd\": I used my phone."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Choose used to, would or both.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I ___ have a dog called Max.",
+          "answers": [
+            "used to"
+          ],
+          "options": [
+            "used to",
+            "would"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Every summer we ___ visit my grandparents in Veracruz.",
+          "answers": [
+            "used to",
+            "would"
+          ],
+          "options": [
+            "used to",
+            "would"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "My dad ___ be very strict.",
+          "answers": [
+            "used to"
+          ],
+          "options": [
+            "used to",
+            "would"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "On Sundays my mom ___ make pozole.",
+          "answers": [
+            "used to",
+            "would"
+          ],
+          "options": [
+            "used to",
+            "would"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "We ___ live in a small apartment.",
+          "answers": [
+            "used to"
+          ],
+          "options": [
+            "used to",
+            "would"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "When I was a teenager, I ___ know all the songs of the radio by heart.",
+          "answers": [
+            "used to"
+          ],
+          "options": [
+            "used to",
+            "would"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Choose the correct option.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I've lived in Monterrey for years, so I'm used to ___.",
+          "answers": [
+            "the heat"
+          ],
+          "options": [
+            "the heat",
+            "heat it"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "She ___ work at a bank, but now she's a teacher.",
+          "answers": [
+            "used to"
+          ],
+          "options": [
+            "used to",
+            "is used to"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I can't ___ waking up at 5 a.m.",
+          "answers": [
+            "get used to"
+          ],
+          "options": [
+            "get used to",
+            "used to"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "He's American, so he isn't used to ___ spicy food.",
+          "answers": [
+            "eating"
+          ],
+          "options": [
+            "eat",
+            "eating"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "We're slowly ___ to the new house.",
+          "answers": [
+            "getting used"
+          ],
+          "options": [
+            "getting used",
+            "used"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Did you ___ play any sports?",
+          "answers": [
+            "use to"
+          ],
+          "options": [
+            "use to",
+            "used to"
+          ],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "Don't worry, you'll ___ to it.",
+          "answers": [
+            "get used"
+          ],
+          "options": [
+            "be used",
+            "get used"
+          ],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "I'm used to ___ in heavy traffic.",
+          "answers": [
+            "driving"
+          ],
+          "options": [
+            "drive",
+            "driving"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Complete with the correct form of be used to or get used to + the verb.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I ___ (speak) English at work now. It's normal for me.",
+          "answers": [
+            "'m used to speaking",
+            "am used to speaking"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "It took me months to ___ (live) alone.",
+          "answers": [
+            "get used to living"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "My grandparents ___ (not / use) smartphones. They're still learning.",
+          "answers": [
+            "aren't used to using"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Are you ___ (work) from home yet?",
+          "answers": [
+            "getting used to working"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "She ___ (wear) a uniform, so she doesn't mind it.",
+          "answers": [
+            "'s used to wearing",
+            "is used to wearing"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I'll never ___ (have) dinner at 6 p.m.!",
+          "answers": [
+            "get used to having"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Complete with the words from the unit.",
+      "kind": "gap",
+      "bank": [
+        "homesick",
+        "fit in",
+        "tipping",
+        "culture shock",
+        "personal space",
+        "stand out"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "When I first arrived in Japan, I experienced a big ___.",
+          "answers": [
+            "culture shock"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "In the US, ___ is very important: waiters depend on it.",
+          "answers": [
+            "tipping"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "After two months abroad, she felt very ___ and called her mom every day.",
+          "answers": [
+            "homesick"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "With my bright pink coat, I really ___ in Stockholm!",
+          "answers": [
+            "stand out"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "In some countries, people need more ___ when they talk to you.",
+          "answers": [
+            "personal space"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "It took him a while to ___ at his new school.",
+          "answers": [
+            "fit in"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "You've just moved to a new city. Write 4 sentences about what you're used to, what you're getting used to and what you'll never get used to.",
+      "kind": "open",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "You've just moved to a new city. Write 4 sentences about what you're used to, what you're getting used to and what you'll never get used to.",
+          "answers": [],
+          "options": [],
+          "model": "I'm used to living in a big city, so the traffic doesn't bother me. I'm getting used to the cold weather, slowly. I'm still getting used to having dinner so early. I don't think I'll ever get used to people not saying \"provecho\"!"
+        }
+      ],
+      "grading": "teacher"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Notes from Toronto: my first winter as a Mexican expat",
+      "body": "When I moved to Toronto last year, everyone warned me about the cold. \"You'll never get used to it,\" they said. They were wrong: after a few months, I got used to wearing three layers and checking the temperature every morning. What I wasn't prepared for were the little things.\n\nThe first surprise was punctuality. In Mexico, if a party starts at eight, nobody arrives at eight. In Canada, people do! The first time I was invited to a dinner, I arrived forty minutes late, as I would have done back home. Everyone had already eaten.\n\nThe second was greetings. I used to kiss everyone on the cheek, even people I had just met. Here, people tend to shake hands or simply say hello. For weeks I would lean in for a kiss and people would freeze, not sure what to do. Now I'm used to keeping my distance… although I still hug my Latino friends like crazy.\n\nThen there's food. Canadians tend to have dinner at six. Six! I'm still getting used to that. And nobody says buen provecho when they walk past your table, which made me feel a bit sad at first.\n\nBut not everything has been difficult. People are incredibly polite: they say \"sorry\" even when you step on their foot. I've gotten used to apologizing all the time, too — sorry! And I've learned to enjoy the small talk about the weather, which, honestly, is never boring here.\n\nDo I get homesick? Of course. I miss tacos at midnight and my mom's voice. But I'm settling in, and I'm learning that you don't have to lose your culture to fit in. You just have to make room for a new one.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What did people warn the writer about? Were they right?",
+            "answers": [
+              "The cold. No: she got used to it after a few months."
+            ],
+            "options": [],
+            "model": "The cold. No: she got used to it after a few months."
+          },
+          {
+            "n": 2,
+            "prompt": "What happened at her first dinner invitation?",
+            "answers": [
+              "She arrived forty minutes late and everyone had already eaten."
+            ],
+            "options": [],
+            "model": "She arrived forty minutes late and everyone had already eaten."
+          },
+          {
+            "n": 3,
+            "prompt": "How did people react when she tried to kiss them on the cheek?",
+            "answers": [
+              "They would freeze, not sure what to do."
+            ],
+            "options": [],
+            "model": "They would freeze, not sure what to do."
+          },
+          {
+            "n": 4,
+            "prompt": "What is she still getting used to?",
+            "answers": [
+              "Having dinner at six."
+            ],
+            "options": [],
+            "model": "Having dinner at six."
+          },
+          {
+            "n": 5,
+            "prompt": "What new habit has she picked up?",
+            "answers": [
+              "Apologizing / saying \"sorry\" all the time."
+            ],
+            "options": [],
+            "model": "Apologizing / saying \"sorry\" all the time."
+          },
+          {
+            "n": 6,
+            "prompt": "What does she mean by \"make room for a new one\"?",
+            "answers": [
+              "That you can keep your own culture and also accept the new culture."
+            ],
+            "options": [],
+            "model": "That you can keep your own culture and also accept the new culture."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Cultures (Session B)",
+      "body": "- If a Canadian moved to Mexico, what would they need to get used to? (meal times, spicy food, ahorita, punctuality, kisses on the cheek, provecho, the traffic…)\n- Would you like to live abroad? Where? What would you find hardest to get used to?\n- What did you use to do every summer as a child? What would your family do at Christmas?\n- Are stereotypes ever useful? What stereotypes about Mexicans do you think are unfair?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I'm used to working from home",
+      "setting": "Valeria has just moved into a new apartment in Toronto. She calls an internet provider to set up a connection.",
+      "lines": [
+        {
+          "speaker": "Agent",
+          "text": "Thank you for calling Maple Telecom. My name's Josh. How can I help you today?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi, Josh. I've just moved into a new apartment and I'd like to set up home internet as soon as possible."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Congratulations on the move! Let me check your address… Yes, we cover your building. When were you hoping to have it installed?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "This week, ideally. I work from home, so I'm used to having a fast, reliable connection."
+        },
+        {
+          "speaker": "Agent",
+          "text": "I understand. The earliest installation date is next Tuesday, between 8 a.m. and noon."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Next Tuesday? That's a long time without internet. Is there anything you could do in the meantime?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "We could send you a mobile hotspot. It's free for two weeks."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That would help a lot. And what are the contract options?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Our 500-megabit plan is $75 a month on a two-year contract, or $90 month to month."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'd rather go month to month — I'm still getting used to the city, and I might move again."
+        },
+        {
+          "speaker": "Agent",
+          "text": "No problem. I'll book the technician for Tuesday and send the hotspot today."
+        }
+      ],
+      "notice": "**I'm used to having** (= it's normal for me) · **I'm still getting used to the city** (= it's becoming normal) — after *be / get used to*, use *-ing* or a noun. *I'd rather…* is a polite way to state a preference.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Getting connected",
+      "situation": "You've just moved to Chicago for work. You call an internet company to set up home internet.",
+      "you": "A newcomer who works from home and needs a good connection quickly — without a long contract.",
+      "goals": [
+        "Explain your situation and what you need (speed, start date).",
+        "Compare the options and avoid a long contract.",
+        "Get a temporary solution until the installation."
+      ],
+      "moves": [
+        "I've just moved to…",
+        "I'm used to…",
+        "I'm still getting used to…",
+        "I'd rather…",
+        "Is there anything you could do in the meantime?"
+      ],
+      "swap": "You're the agent, reading from a sales script. Your teacher is the customer.",
+      "secret": {
+        "them": "A friendly phone agent who follows a sales script and keeps offering TV-and-phone bundles.",
+        "twists": [
+          "The earliest installation date is in three weeks. She should push for an earlier date or a temporary solution.",
+          "The monthly price you offer only applies \"for the first six months\". She should ask what it will be after that."
+        ],
+        "check": [
+          "Uses *be used to / get used to* (+ *-ing*) and *used to* correctly.",
+          "Asks about the real total cost and the length of the contract.",
+          "Gets a clear solution (dates, price, temporary connection) before hanging up."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "A blog post: Tips for foreigners in Mexico (220–250 words)",
+      "body": "Write a post for an English-language travel blog: 4 or 5 Mexican customs that foreigners have to get used to, with explanations and humour. Use subheadings.",
+      "model": "Moving to Mexico? Five things you'll need to get used to.\n\n1. Lunch at 3 p.m. — In Mexico, the main meal of the day is \"la comida\", and it tends to be between 2 and 4 p.m. Don't be surprised if your colleagues disappear for an hour and a half!\n\n2. \"Ahorita\" — This little word can mean \"right now\", \"in a while\" or \"maybe never\". You'll get used to understanding it from the context… eventually.\n\n3. Kisses and hugs — Mexicans tend to greet with a kiss on the cheek, even people they've just met. If you're used to handshakes, it might feel strange at first, but it's a sign of warmth.\n\n4. Spicy food — Everything can come with salsa, including fruit and candy. Start with \"poquito\" and build up slowly.\n\n5. \"Provecho\" — When someone passes your table, they'll often say \"buen provecho\". It's polite to smile and say \"gracias\".\n\nDon't worry if you feel a bit lost during your first weeks. Mexicans are famously friendly and patient with foreigners, and most people will love that you're trying. Before you know it, you'll be the one saying \"ahorita\"!"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- used to + base verb (the past) ≠ be / get used to + -ing (being / becoming accustomed).\n- would doesn't work for states: I used to live in Puebla ✓ — I would live in Puebla ✗\n- homesick = missing your home or your country.\n- tend to = usually, in general: I tend to sleep late on weekends.\n- Be careful with stereotypes: use tend to / many people / often instead of all Mexicans / all Americans."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "used to would be used to get used to difference",
+          "note": "The four structures compared."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "culture shock moving to Mexico foreigners",
+          "note": "Foreigners talk about what surprised them in Mexico: funny and revealing."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "6 Minute English culture shock BBC",
+          "note": "An episode about adapting to another country."
+        },
+        {
+          "kind": "movie",
+          "title": "The Terminal (2004)",
+          "note": "A man gets stuck in a New York airport and has to adapt to everything… starting with the language."
+        },
+        {
+          "kind": "movie",
+          "title": "Lost in Translation (2003)",
+          "note": "Two Americans in Tokyo: culture shock, loneliness and friendship."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write the blog post with tips for foreigners.",
+        "Watch a video of foreigners in Mexico and note down 5 things they found hard to get used to.",
+        "Watch The Terminal with English subtitles.",
+        "Prepare your current-affairs topic for Session B."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she tells memories with used to / would, talks about what's normal for her (be used to) and what she's adapting to (get used to), and makes generalisations with tend to.\n\n**Watch before class (for you)**\nYouTube: \"used to be used to get used to difference how to teach\" — Three structures that look alike.\n\n**Before Saturday**\n- ☐ Prepare 3 childhood memories told with would: Every Sunday, my grandma would make tamales…\n- ☐ Think of 3 things you had to get used to (a job, a city, a habit).\n- ☐ Find a video of foreigners talking about life in Mexico for Session B.\n\n**1 · The grammar, for you**\nThree structures that look alike:\n\n| Structure | Meaning | Spanish |\n|---|---|---|\n| used to + base verb | a past habit or state that's over | \"solía\", \"antes…\" |\n| be used to + -ing / noun | it's normal for you | \"estar acostumbrada a\" |\n| get used to + -ing / noun | it's becoming normal (a process) | \"acostumbrarse a\" |\n\n**The trap:** in be / get used to, *to* is a preposition, so it's followed by -ing: I'm used to working. It's the same rule as *look forward to seeing you*.\n\n**Would for past habits:**\n- It works only for repeated actions, never for states (be, have, live, like, know): I would live in Puebla ✗.\n- It's typical of nostalgic storytelling. Set the scene with *used to*, then continue with *would*.\n\n**Tend to** + verb = generally do something. It's great for generalising without sounding absolute: Mexicans tend to greet with a kiss.\n\n**👂 Why it \"sounds wrong\"**\n- I'm used to work ✗ → I'm used to working.\n- I use to go to the gym (a present habit) ✗ → I usually go to the gym.\n- I would live in Puebla (a state) ✗ → I used to live in Puebla.\n- I can't get used to live here ✗ → I can't get used to living here.\n\n**2 · How to teach it (Session A, \"Be / get used to\" block, 30 min)**\n1. **A real story (3 min).** When I started working nights, it was hard. I wasn't used to sleeping during the day. It took me a month to get used to it. Now I'm used to it.\n2. **Board with the Spanish map.**\n\n   **ON THE BOARD**\n   - used to + verb → I used to live in Puebla. (solía / antes)\n   - be used to + -ing → I'm used to getting up early. (estoy acostumbrada)\n   - get used to + -ing → I'm getting used to driving here. (me estoy acostumbrando)\n   - ⚠️ In be / get used to, *to* is a preposition → -ing!\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | I used to live in Puebla: do I live there now? | No |\n   | I'm used to living in Puebla: do I live there now? | Yes. Is it strange for me? → No |\n   | I'm getting used to the cold: is it still a bit hard? | Yes, it's a process |\n   | ¿I'm used to work? | No: I'm used to working |\n\n3. **Ex. 2–3 and 5.**\n4. **First block (used to / would):** tell your memories with *would* and let her notice the pattern before you explain it.\n\n**3 · Session B: what matters**\n\"What would a Canadian have to get used to in Mexico?\" This brings out *get used to* naturally. Push for 5 examples.\n\nReal life *Getting connected*: sit back to back. Phone calls with technicians are hard even for natives. Praise her strategies (Could you repeat the last part?).\n\n**4 · If she asks…**\n- **Used to or would for memories?** Start with *used to* to set the scene, then continue with *would*. Native speakers do this in stories.\n- **Why -ing after be used to?** Because *to* is a preposition there (like in *look forward to*), and after prepositions always -ing.\n- **Can I say I'm not used to it?** Yes, very common: I'm not used to this heat!\n- **Is tend to formal?** Neutral. It's very useful to generalise without sounding absolute.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's something you had to get used to recently? (a job, a home, an app)"
+          },
+          {
+            "min": 10,
+            "activity": "Homework (0:10–0:20)",
+            "notes": "Go over the report."
+          },
+          {
+            "min": 25,
+            "activity": "Used to / would (0:20–0:45)",
+            "notes": "Childhood memories, yours and hers, with would. Ex. 1."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 30,
+            "activity": "Be / get used to (0:55–1:25)",
+            "notes": "The table of the three structures. Ex. 2–3 and 5."
+          },
+          {
+            "min": 20,
+            "activity": "Vocabulary (1:25–1:45)",
+            "notes": "Ex. 4. Customs in Mexico vs other countries you know."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 15,
+            "activity": "Current affairs (0:00–0:15)",
+            "notes": "Presentation (5 min) + discussion (10 min)."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:15–0:40)",
+            "notes": "Notes from Toronto + Ex. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Listening (0:40–0:55)",
+            "notes": "A video of foreigners in Mexico: what surprises them?"
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:55–1:05)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Speaking (1:05–1:30)",
+            "notes": "What would a Canadian have to get used to in Mexico? + living abroad + stereotypes."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play Getting connected (back to back, like a real call), with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Brainstorm the blog post for foreigners."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errors you will hear**\n- I'm used to work → I'm used to working.\n- I use to go (present habit) → I usually go.\n- I would live in Puebla (a state) → I used to live in Puebla.\n- Did you used to…? → Did you use to…?\n\n**Talking about cultures respectfully**\nThis is a good moment to teach her how to qualify statements: tend to, many people, in my experience, generally speaking. That's how you talk about cultural differences without falling into stereotypes.\n\n**Online version**\nShe shares her screen with the video of foreigners in Mexico, and you comment on it, pausing as you go.",
+    "keysText": "Exercise 1: 1 used to · 2 both · 3 used to · 4 both · 5 used to · 6 used to\nExercise 2: 1 the heat · 2 used to · 3 get used to · 4 eating · 5 getting used · 6 use to · 7 get used · 8 driving\nExercise 3: 1. 'm used to speaking / am used to speaking · 2. get used to living · 3. aren't used to using · 4. getting used to working · 5. 's used to wearing / is used to wearing · 6. get used to having\nExercise 4: 1 culture shock · 2 tipping · 3 homesick · 4 stand out · 5 personal space · 6 fit in\nExercise 5: Model: I'm used to living in a big city, so the traffic doesn't bother me. I'm getting used to the cold weather, slowly. I'm still getting used to having dinner so early. I don't think I'll ever get used to people not saying \"provecho\"!\nExercise 6: 1. The cold. No: she got used to it after a few months. · 2. She arrived forty minutes late and everyone had already eaten. · 3. They would freeze, not sure what to do. · 4. Having dinner at six. · 5. Apologizing / saying \"sorry\" all the time. · 6. That you can keep your own culture and also accept the new culture."
+  }
+}

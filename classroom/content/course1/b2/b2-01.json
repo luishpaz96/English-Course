@@ -1,0 +1,849 @@
+{
+  "id": "b2-01",
+  "course": "course1",
+  "level": "B2",
+  "number": 1,
+  "title": "You're new here, aren't you?",
+  "subtitle": "Question tags, indirect questions and personality",
+  "language": "Question tags · indirect questions (Could you tell me…?) · tag intonation · social conversation",
+  "vocabulary": "Personality idioms · conversation fillers",
+  "realLife": "I was wondering if you could help me · Finding out politely",
+  "duration": "2 Saturdays × 120 min",
+  "goals": [
+    "Use question tags to check information or invite someone to talk.",
+    "Ask indirect questions, which are more polite and natural.",
+    "Describe personality with idioms and natural expressions.",
+    "Keep a social conversation flowing, with smooth transitions."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Personality idioms",
+      "items": [
+        {
+          "term": "a people person",
+          "gloss": "someone who loves being with other people",
+          "example": ""
+        },
+        {
+          "term": "a night owl / an early bird",
+          "gloss": "someone who stays up late / someone who gets up early",
+          "example": ""
+        },
+        {
+          "term": "a couch potato",
+          "gloss": "someone who spends hours sitting and watching TV",
+          "example": ""
+        },
+        {
+          "term": "a know-it-all",
+          "gloss": "someone who thinks they know everything",
+          "example": ""
+        },
+        {
+          "term": "have a heart of gold",
+          "gloss": "be very kind and generous",
+          "example": ""
+        },
+        {
+          "term": "be full of yourself",
+          "gloss": "think you're very important",
+          "example": ""
+        },
+        {
+          "term": "be the life of the party",
+          "gloss": "be the most fun person at a social event",
+          "example": ""
+        },
+        {
+          "term": "keep yourself to yourself",
+          "gloss": "be private; not share much with others",
+          "example": ""
+        },
+        {
+          "term": "get on someone's nerves",
+          "gloss": "annoy someone",
+          "example": ""
+        },
+        {
+          "term": "open up",
+          "gloss": "start talking about your feelings",
+          "example": ""
+        },
+        {
+          "term": "two-faced",
+          "gloss": "nice to your face but unkind behind your back",
+          "example": ""
+        },
+        {
+          "term": "level-headed",
+          "gloss": "calm and sensible",
+          "example": ""
+        },
+        {
+          "term": "laid-back",
+          "gloss": "relaxed and easy-going",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Conversation fillers",
+      "items": [
+        {
+          "term": "By the way…",
+          "gloss": "to introduce a new topic",
+          "example": ""
+        },
+        {
+          "term": "Speaking of…",
+          "gloss": "to connect with something just mentioned",
+          "example": ""
+        },
+        {
+          "term": "Anyway…",
+          "gloss": "to go back to the main point, or to end a topic",
+          "example": ""
+        },
+        {
+          "term": "That reminds me…",
+          "gloss": "to mention something you've just remembered",
+          "example": ""
+        },
+        {
+          "term": "What do you mean?",
+          "gloss": "to ask for clarification",
+          "example": ""
+        },
+        {
+          "term": "I see what you mean.",
+          "gloss": "to show you understand",
+          "example": ""
+        },
+        {
+          "term": "You know what I mean?",
+          "gloss": "to check that the other person understands",
+          "example": ""
+        },
+        {
+          "term": "Fair enough.",
+          "gloss": "that's reasonable; I accept that",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Question tags",
+      "body": "An auxiliary + a pronoun at the end of the sentence. Positive sentence → negative tag; negative sentence → positive tag.\n\n| Sentence | Tag |\n|---|---|\n| You're new here, | aren't you? |\n| She doesn't eat meat, | does she? |\n| You went to the party, | didn't you? |\n| They've been there before, | haven't they? |\n| He can swim, | can't he? |\n| It won't rain, | will it? |\n\nSpecial cases: I'm late, aren't I? · Let's go, shall we? · Close the door, will you? · Everybody's here, aren't they? · Nothing happened, did it? (nothing, never, nobody are already negative).\n\nIntonation: voice going down ↘ = you're sure and expect agreement · voice going up ↗ = it's a real question."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Indirect questions",
+      "body": "More polite. After the introduction, use normal word order (subject + verb) and no do / does / did.\n\n| Direct | Indirect |\n|---|---|\n| Where is the station? | Could you tell me where the station is? |\n| What time does the store open? | Do you know what time the store opens? |\n| Did she call? | I wonder if / whether she called. |\n| How much is it? | I'd like to know how much it is. |\n\nUseful introductions: Could you tell me… · Do you know… · I was wondering… · Would you mind telling me… · Do you have any idea…"
+    },
+    {
+      "id": "grammar-3",
+      "type": "grammar",
+      "title": "Tag intonation",
+      "body": "Practise the same sentence with two melodies: You're coming tonight, aren't you?↘ (I'm sure) · You're coming tonight, aren't you?↗ (I'm not sure). The difference completely changes the message."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Complete with the correct question tag.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "You're from Guadalajara, ___?",
+          "answers": [
+            "aren't you"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "She doesn't like coffee, ___?",
+          "answers": [
+            "does she"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "They went to the concert, ___?",
+          "answers": [
+            "didn't they"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "He's been to Japan, ___?",
+          "answers": [
+            "hasn't he"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "You can drive, ___?",
+          "answers": [
+            "can't you"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "It won't take long, ___?",
+          "answers": [
+            "will it"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "I'm right, ___?",
+          "answers": [
+            "aren't I"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "Let's order pizza, ___?",
+          "answers": [
+            "shall we"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 9,
+          "prompt": "Nobody called, ___?",
+          "answers": [
+            "did they"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 10,
+          "prompt": "Pass me the salt, ___?",
+          "answers": [
+            "will you"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Make the questions indirect. Start with the words given.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Where is the nearest pharmacy? (Could you tell me…)",
+          "answers": [
+            "Could you tell me where the nearest pharmacy is?"
+          ],
+          "options": [],
+          "model": "Could you tell me where the nearest pharmacy is?"
+        },
+        {
+          "n": 2,
+          "prompt": "What time does the museum close? (Do you know…)",
+          "answers": [
+            "Do you know what time the museum closes?"
+          ],
+          "options": [],
+          "model": "Do you know what time the museum closes?"
+        },
+        {
+          "n": 3,
+          "prompt": "Did they receive my email? (I was wondering…)",
+          "answers": [
+            "I was wondering if they received my email.",
+            "I was wondering whether they received my email."
+          ],
+          "options": [],
+          "model": "I was wondering if they received my email."
+        },
+        {
+          "n": 4,
+          "prompt": "How much does this course cost? (I'd like to know…)",
+          "answers": [
+            "I'd like to know how much this course costs."
+          ],
+          "options": [],
+          "model": "I'd like to know how much this course costs."
+        },
+        {
+          "n": 5,
+          "prompt": "Why did she leave the company? (Do you have any idea…)",
+          "answers": [
+            "Do you have any idea why she left the company?"
+          ],
+          "options": [],
+          "model": "Do you have any idea why she left the company?"
+        },
+        {
+          "n": 6,
+          "prompt": "Is the restaurant open on Mondays? (Would you mind telling me…)",
+          "answers": [
+            "Would you mind telling me if the restaurant is open on Mondays?",
+            "Would you mind telling me whether the restaurant is open on Mondays?"
+          ],
+          "options": [],
+          "model": "Would you mind telling me if the restaurant is open on Mondays?"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Match the idioms with their meanings.",
+      "kind": "match",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a night owl",
+          "answers": [
+            "someone who likes staying up late"
+          ],
+          "options": [
+            "someone who thinks they know everything",
+            "very kind and generous",
+            "to annoy someone a lot",
+            "someone who likes staying up late",
+            "arrogant, too proud",
+            "the most fun person at a social event"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "a know-it-all",
+          "answers": [
+            "someone who thinks they know everything"
+          ],
+          "options": [
+            "someone who thinks they know everything",
+            "very kind and generous",
+            "to annoy someone a lot",
+            "someone who likes staying up late",
+            "arrogant, too proud",
+            "the most fun person at a social event"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "the life of the party",
+          "answers": [
+            "the most fun person at a social event"
+          ],
+          "options": [
+            "someone who thinks they know everything",
+            "very kind and generous",
+            "to annoy someone a lot",
+            "someone who likes staying up late",
+            "arrogant, too proud",
+            "the most fun person at a social event"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "a heart of gold",
+          "answers": [
+            "very kind and generous"
+          ],
+          "options": [
+            "someone who thinks they know everything",
+            "very kind and generous",
+            "to annoy someone a lot",
+            "someone who likes staying up late",
+            "arrogant, too proud",
+            "the most fun person at a social event"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "full of yourself",
+          "answers": [
+            "arrogant, too proud"
+          ],
+          "options": [
+            "someone who thinks they know everything",
+            "very kind and generous",
+            "to annoy someone a lot",
+            "someone who likes staying up late",
+            "arrogant, too proud",
+            "the most fun person at a social event"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "get on someone's nerves",
+          "answers": [
+            "to annoy someone a lot"
+          ],
+          "options": [
+            "someone who thinks they know everything",
+            "very kind and generous",
+            "to annoy someone a lot",
+            "someone who likes staying up late",
+            "arrogant, too proud",
+            "the most fun person at a social event"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Correct the mistakes.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Could you tell me where is the bathroom?",
+          "answers": [
+            "Could you tell me where the bathroom is?"
+          ],
+          "options": [],
+          "model": "Could you tell me where the bathroom is?"
+        },
+        {
+          "n": 2,
+          "prompt": "You're coming, isn't it?",
+          "answers": [
+            "You're coming, aren't you?"
+          ],
+          "options": [],
+          "model": "You're coming, aren't you?"
+        },
+        {
+          "n": 3,
+          "prompt": "Do you know what time does the train leave?",
+          "answers": [
+            "Do you know what time the train leaves?"
+          ],
+          "options": [],
+          "model": "Do you know what time the train leaves?"
+        },
+        {
+          "n": 4,
+          "prompt": "I'm invited, amn't I?",
+          "answers": [
+            "I'm invited, aren't I?"
+          ],
+          "options": [],
+          "model": "I'm invited, aren't I?"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete the conversation with the expressions.",
+      "kind": "gap",
+      "bank": [
+        "By the way",
+        "Speaking of",
+        "That reminds me",
+        "Fair enough",
+        "What do you mean"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "A: This coffee is amazing. ___ coffee, have you tried the new café downtown?",
+          "answers": [
+            "Speaking of"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "B: Not yet. ___, are you coming to Ana's party on Saturday?",
+          "answers": [
+            "By the way"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "A: I'm not sure. Her parties are a bit… you know. — B: ___? They're fun!",
+          "answers": [
+            "What do you mean"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "A: Well, last time we left at 4 a.m.! — B: ___, but this time it's a dinner party.",
+          "answers": [
+            "Fair enough"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "A: Oh, ___: I have to buy her a gift!",
+          "answers": [
+            "That reminds me"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Introvert, extrovert… or somewhere in between?",
+      "body": "Are you the kind of person who loves big parties and feels energized after a night out with friends? Or would you rather spend Saturday night at home with a book and recover from a busy week? The words \"introvert\" and \"extrovert\" were made popular by the Swiss psychiatrist Carl Jung in the 1920s, and today they're part of everyday conversation.\n\nIn simple terms, extroverts get their energy from being around other people. They tend to think out loud, enjoy meeting strangers and often feel bored when they're alone for too long. Introverts, on the other hand, recharge their batteries alone. That doesn't mean they're shy or antisocial: many introverts are excellent speakers and great friends. They just prefer deep conversations to small talk, and after a long social event they need some quiet time.\n\nHowever, most psychologists today see personality as a spectrum, not as two boxes. Most of us are somewhere in the middle — sometimes called \"ambiverts\". You might be the life of the party with your close friends, but keep yourself to yourself at a work event where you don't know anyone. Why does it matter? Because understanding your own personality can help you make better choices: the kind of job that suits you, how you plan your weekends or even how you study. An extrovert might learn English faster in a conversation club, while an introvert might prefer reading, podcasts and one-to-one classes… like Saturday classes with the right teacher.\n\nThe most important lesson? Neither type is better. Teams, families and couples often work best when they combine both.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Who made the words \"introvert\" and \"extrovert\" popular?",
+            "answers": [
+              "The Swiss psychiatrist Carl Jung, in the 1920s."
+            ],
+            "options": [],
+            "model": "The Swiss psychiatrist Carl Jung, in the 1920s."
+          },
+          {
+            "n": 2,
+            "prompt": "Where do extroverts get their energy?",
+            "answers": [
+              "From being around other people."
+            ],
+            "options": [],
+            "model": "From being around other people."
+          },
+          {
+            "n": 3,
+            "prompt": "Are introverts always shy? Explain.",
+            "answers": [
+              "No. They just recharge alone and prefer deep conversations to small talk; many are great speakers and friends."
+            ],
+            "options": [],
+            "model": "No. They just recharge alone and prefer deep conversations to small talk; many are great speakers and friends."
+          },
+          {
+            "n": 4,
+            "prompt": "What is an \"ambivert\"?",
+            "answers": [
+              "Someone in the middle of the spectrum, with features of both types."
+            ],
+            "options": [],
+            "model": "Someone in the middle of the spectrum, with features of both types."
+          },
+          {
+            "n": 5,
+            "prompt": "According to the text, how might the two types learn English differently?",
+            "answers": [
+              "Extroverts might prefer conversation clubs; introverts might prefer reading, podcasts and one-to-one classes."
+            ],
+            "options": [],
+            "model": "Extroverts might prefer conversation clubs; introverts might prefer reading, podcasts and one-to-one classes."
+          },
+          {
+            "n": 6,
+            "prompt": "What does \"recharge their batteries\" mean in the text?",
+            "answers": [
+              "To recover their energy."
+            ],
+            "options": [],
+            "model": "To recover their energy."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "Social English (Session B)",
+      "body": "- Are you an introvert, an extrovert or an ambivert? Give examples. And your partner? 😄\n- Party simulation: your teacher is a guest you don't know. Keep a 5-minute conversation going with question tags, indirect questions and transitions (By the way… Speaking of…).\n- Role-play at a hotel reception or a customer service desk: ask 6 polite, indirect questions.\n- Which idiom describes you best? And your best friend? Your boss?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I was wondering if you could help me",
+      "setting": "Valeria walks into a co-working space in Austin, Texas, to ask about membership.",
+      "lines": [
+        {
+          "speaker": "Host",
+          "text": "Hi there! Welcome to The Hive. You're not a member yet, are you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "No, not yet — I was wondering if you could tell me a bit about the memberships."
+        },
+        {
+          "speaker": "Host",
+          "text": "Of course. We have a hot-desk plan and a dedicated-desk plan. Do you know how often you'd come in?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Probably three or four days a week. Could you tell me what the difference is between the two?"
+        },
+        {
+          "speaker": "Host",
+          "text": "Sure. With hot-desking, you sit wherever there's space. With a dedicated desk, it's always yours, and you can leave your things overnight."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I see. And do you know whether the meeting rooms are included?"
+        },
+        {
+          "speaker": "Host",
+          "text": "Four hours a month are included; after that, it's $15 an hour."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Fair enough. Would you mind telling me what the cancellation policy is?"
+        },
+        {
+          "speaker": "Host",
+          "text": "It's month to month — you just give us thirty days' notice."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Perfect. It's pretty quiet in here, isn't it?"
+        },
+        {
+          "speaker": "Host",
+          "text": "It is! Mornings are busier, though. Would you like a free day pass to try it out?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That would be great, thanks."
+        }
+      ],
+      "notice": "Indirect questions keep normal word order: **Could you tell me what the difference is?** (not *what is the difference*) · **Do you know whether the meeting rooms are included?** Question tags invite agreement: **You're not a member yet, are you? · It's pretty quiet, isn't it?**",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Finding out politely",
+      "situation": "You've just moved to Boston and you want to join a language-exchange club that meets at the public library. You go to the front desk.",
+      "you": "A newcomer who wants clear information — and asks for it politely.",
+      "goals": [
+        "Find out when and where the club meets, how much it costs and how to sign up.",
+        "Ask every question indirectly.",
+        "Keep the small talk going with at least two question tags."
+      ],
+      "moves": [
+        "Could you tell me…?",
+        "Do you know if…?",
+        "I was wondering whether…",
+        "Would you mind telling me…?",
+        "…, isn't it? / …, don't they?"
+      ],
+      "swap": "You're the librarian, who is a bit distracted. Your teacher asks the questions.",
+      "secret": {
+        "them": "A friendly but very busy librarian who keeps getting interrupted by the phone.",
+        "twists": [
+          "Answer the phone in the middle of her question; when you come back, say \"Sorry, what were you saying?\" She should rephrase the question politely.",
+          "The club is full this month and there's a waiting list. She should ask about alternatives (another club, an online group, next month)."
+        ],
+        "check": [
+          "Uses indirect questions with the correct word order.",
+          "Uses question tags with the right auxiliary and intonation.",
+          "Handles the interruptions and the waiting list politely."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "The most interesting person I know (200–230 words)",
+      "body": "A magazine is running a writing competition: \"The most interesting person I know\". Describe that person: what they're like, what makes them special and an anecdote that shows it. Use idioms from the unit.",
+      "model": "The most interesting person I know is my aunt Lucía, who is seventy-two and still the life of the party at every family event. She's a real people person: she can start a conversation with anyone, from a taxi driver to a famous politician — and she has done both! But what makes her truly special is that she has a heart of gold. When I was nineteen and had just failed my first university exam, she didn't give me a lecture. Instead, she took me to the market, bought me a mango with chili and told me about all the times she had failed in her life. \"Failing is just learning with a bad haircut,\" she said. I laughed so much that I forgot to cry. Lucía has never been full of herself, even though she was the first woman in our family to run her own business. She's a night owl who reads until three in the morning and an early bird who still opens her shop at eight. I honestly don't know when she sleeps. If I'm half as interesting as she is when I'm her age, I'll be very happy."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Tips · Common mistakes",
+      "body": "- I'm…, aren't I? (never amn't I).\n- Indirect questions use normal word order: Could you tell me where the station is? ✓\n- Intonation changes the meaning of a tag: ↘ you're confirming, ↗ you're asking.\n- laid-back = relaxed, calm (very common for people and places).\n- Fair enough = OK, that's reasonable (very natural in speech)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "question tags intonation English",
+          "note": "How and when to use question tags (with the right intonation)."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "indirect questions polite English",
+          "note": "Indirect questions to sound more polite."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Susan Cain the power of introverts TED",
+          "note": "A famous TED talk about the value of introverts."
+        },
+        {
+          "kind": "series",
+          "title": "The Office (US) (S2)",
+          "note": "Extreme personalities in an office, with the most awkward boss on TV. English subtitles."
+        },
+        {
+          "kind": "movie",
+          "title": "The Holiday (2006)",
+          "note": "Two women swap homes between Los Angeles and a little English village: opposite personalities and lots of social conversation."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Write The most interesting person I know.",
+        "Watch Susan Cain's TED talk and write a 5-sentence summary.",
+        "Start your B2 vocabulary notebook (collocations + an example of your own).",
+        "Choose the current-affairs topic you'll present in Session B of the next unit."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**In one sentence:** she uses question tags with the right auxiliary and intonation, and asks polite indirect questions with normal word order (Could you tell me where the station is?).\n\n**Watch before class (for you)**\nYouTube: \"question tags intonation how to teach ESL\" — The recipe and the two melodies.\n\n**Before Saturday**\n- ☐ Write 10 statements about her life so she can add tags quickly: You work in a hospital… You didn't sleep well…\n- ☐ Plan your \"grumpy receptionist\" character for the indirect questions game.\n- ☐ Have an 8–10-minute extract of Susan Cain's TED talk ready.\n- ☐ Go over the B1 final test and start her fossilised errors list (3 errors at most).\n\n**1 · The grammar, for you**\nQuestion tags check information or invite agreement. The recipe:\n1. Find the auxiliary in the sentence (be, have, can, will…). If there isn't one (present or past simple), use do / does / did.\n2. Flip it: positive → negative; negative → positive.\n3. Repeat the subject as a pronoun.\n\nWhy she'll say *isn't it?* for everything: Spanish has one tag for every sentence (\"¿verdad?\", \"¿no?\"). In English, the tag must match the verb and the subject.\n\n**Special cases:**\n- I'm late, aren't I? (amn't doesn't exist)\n- Let's go, shall we?\n- Close the door, will you?\n- Everybody's here, aren't they?\n- Nothing happened, did it? (nothing, never, nobody are already negative)\n\n**Intonation changes the meaning:**\n- ↘ (falling) = I'm sure; agree with me (small talk).\n- ↗ (rising) = a real question.\n\nIndirect questions are more polite. After the introduction (Could you tell me… / Do you know… / I was wondering…), use normal order and no do / does / did. The logic: the question is now inside a polite frame, so it isn't a question anymore.\n\n**👂 Why it \"sounds wrong\"**\n- You're coming, isn't it? ✗ → aren't you?: the tag must match.\n- Could you tell me where is the bathroom? ✗ → where the bathroom is?\n- Do you know what time does it open? ✗ → what time it opens?\n- I'm right, amn't I? ✗ → aren't I?\n\n**2 · How to teach it (Session A, \"Question tags\" block, 25 min)**\n1. **Small talk with tags (2 min).** You're tired today, aren't you? You didn't sleep well, did you? Use the ↘ melody.\n2. **Board: the recipe.**\n\n   **ON THE BOARD**\n   - You're new here, aren't you? (+ → –)\n   - She doesn't eat meat, does she? (– → +)\n   - You went to the party, didn't you? (no auxiliary → did)\n   - 🔁 find the auxiliary → flip it → add the pronoun\n   - ↘ = I'm sure (agree with me) · ↗ = I really don't know\n\n   **CONCEPT-CHECK QUESTIONS**\n\n   | Check question | Answer |\n   |---|---|\n   | You're Mexican, aren't you? ↘: am I sure? | Yes, I expect \"yes\" |\n   | You're Mexican, aren't you? ↗: am I sure? | No, it's a real question |\n   | She works here, ___? | doesn't she? |\n   | Can I use *isn't it?* for everything? | No, it must match the verb |\n\n3. **Fast drill (5 min).** You read your 10 statements; she adds the tags without stopping. Then practise both melodies with the same sentence.\n4. **Ex. 1 and 4.** Next block: indirect questions with the grumpy receptionist (she can only ask polite, indirect questions).\n\n**3 · Session B: what matters**\nThe party simulation: she has to keep conversations going with tags and indirect questions. Play several \"guests.\"\nReal life *Finding out politely*: every question must be indirect. Your twist with the phone interruption is perfect practice for *Sorry, what were you saying?*\n\n**4 · If she asks…**\n- **Native speakers often say …, right? Can I use that?** Yes, it's very common, especially in the US: You're coming, right? It's the easy option, but she should understand and use real tags too.\n- **Why aren't I if amn't doesn't exist?** It's an irregular exception. Just learn it.\n- **Do indirect questions always end with a question mark?** Only if the introduction is a question (Could you tell me…?). I wonder where she is. ends with a full stop.\n- **Is I was wondering if… in the past?** No, it's just extra-polite. It refers to now.",
+    "plans": [
+      {
+        "title": "Session A (grammar & vocabulary · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Free conversation: What's been happening in your life? Note down fossilised errors."
+          },
+          {
+            "min": 10,
+            "activity": "Welcome to B2 (0:10–0:20)",
+            "notes": "Results of the B1 final test, the goals of B2, the vocabulary notebook and the list of fossilised errors. From now on, even the vocabulary is in English."
+          },
+          {
+            "min": 25,
+            "activity": "Question tags (0:20–0:45)",
+            "notes": "The table and the special cases. Practise the ↘ / ↗ intonation. Ex. 1 and 4."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Indirect questions (0:55–1:20)",
+            "notes": "Ex. 2. Game: you're a grumpy receptionist; she can only ask indirect, polite questions."
+          },
+          {
+            "min": 25,
+            "activity": "Idioms + conversation (1:20–1:45)",
+            "notes": "Ex. 3 and 5. Describe 5 people you know with the idioms."
+          },
+          {
+            "min": 15,
+            "activity": "Wrap-up (1:45–2:00)",
+            "notes": "Error on the board, focusing on fossilised errors. Homework."
+          }
+        ]
+      },
+      {
+        "title": "Session B (skills · 120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Introvert or extrovert? A short oral quiz."
+          },
+          {
+            "min": 25,
+            "activity": "Reading (0:10–0:35)",
+            "notes": "Introvert, extrovert… or somewhere in between? + Ex. 6."
+          },
+          {
+            "min": 20,
+            "activity": "Listening (0:35–0:55)",
+            "notes": "An 8–10-minute extract from Susan Cain's TED talk: main idea + 3 arguments."
+          },
+          {
+            "min": 10,
+            "activity": "Break (0:55–1:05)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Speaking (1:05–1:30)",
+            "notes": "The party simulation (15 min) + discussion (10 min)."
+          },
+          {
+            "min": 15,
+            "activity": "Real life (1:30–1:45)",
+            "notes": "Dialogue + role-play Finding out politely with your twists."
+          },
+          {
+            "min": 15,
+            "activity": "Writing (1:45–2:00)",
+            "notes": "Plan the competition text: choose the person, the anecdote and the idioms."
+          }
+        ]
+      }
+    ],
+    "notes": "**Fossilised errors: the B2 plan**\nChoose the 3 errors she repeats most and write them on a card that's visible in every class. Every time she gets one right, celebrate; every time she gets it wrong, just point to the card. When an error has disappeared for 3 classes in a row, replace it with another one.\n\n**Errors you will hear**\n- You're coming, isn't it? → aren't you? (the all-purpose *isn't it?* comes from Spanish ¿verdad?).\n- Could you tell me where is the bathroom? → where the bathroom is?\n- Do you know what time does it open? → what time it opens?\n\n**Online version**\nThe party simulation works well on camera: put on a hat or change your background to \"be someone else\". 😄",
+    "keysText": "Exercise 1: 1 aren't you · 2 does she · 3 didn't they · 4 hasn't he · 5 can't you · 6 will it · 7 aren't I · 8 shall we · 9 did they · 10 will you\nExercise 2: 1. Could you tell me where the nearest pharmacy is? · 2. Do you know what time the museum closes? · 3. I was wondering if / whether they received my email. · 4. I'd like to know how much this course costs. · 5. Do you have any idea why she left the company? · 6. Would you mind telling me if the restaurant is open on Mondays?\nExercise 3: 1d · 2a · 3f · 4b · 5e · 6c\nExercise 4: 1. Could you tell me where the bathroom is? · 2. You're coming, aren't you? · 3. Do you know what time the train leaves? · 4. I'm invited, aren't I?\nExercise 5: 1 Speaking of · 2 By the way · 3 What do you mean · 4 Fair enough · 5 That reminds me\nExercise 6: 1. The Swiss psychiatrist Carl Jung, in the 1920s. · 2. From being around other people. · 3. No. They just recharge alone and prefer deep conversations to small talk; many are great speakers and friends. · 4. Someone in the middle of the spectrum, with features of both types. · 5. Extroverts might prefer conversation clubs; introverts might prefer reading, podcasts and one-to-one classes. · 6. To recover their energy."
+  }
+}
