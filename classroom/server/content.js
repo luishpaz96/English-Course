@@ -88,7 +88,7 @@ export class ContentStore {
       const cues = this.read(`${base}.cues.json`);
       if (cues) target.cues = cues;
     };
-    if (content.type === 'exam') content.parts.forEach((part, i) => { if (part.script) attach(part, `part-${i + 1}`); });
+    if (content.type === 'exam') content.parts.forEach((part) => { if (part.script) attach(part, part.id); });
     else for (const s of content.sections) if (['dialogue', 'listening', 'reading'].includes(s.type)) attach(s, s.id);
     return content;
   }
@@ -106,7 +106,9 @@ export class ContentStore {
       const course = courses.find((c) => c.id === data.course) || courses[0];
       let level = course.levels.find((l) => l.level === data.level);
       if (!level) course.levels.push((level = { level: data.level, units: [] }));
-      level.units.push({ ref, id: data.id, number: data.number, title: data.sample ? `Sample unit` : data.title, subtitle: data.subtitle || '' });
+      level.units.push({ ref, id: data.id, number: data.number, title: data.sample ? `Sample unit` : data.title,
+        // A unit that only has its "real life" pages so far is recognised by its dialogue.
+        subtitle: data.subtitle || data.sections.find((s) => s.type === 'dialogue')?.title || '' });
     }
     const order = (l) => LEVELS.indexOf(l);
     for (const c of courses) {
@@ -189,7 +191,8 @@ function normalizeExam(ref, data) {
       }
       fixSection(s, `p${p + 1}-s${i + 1}`, used);
     });
-    return { ...part, sections };
+    const partId = /^[\w-]+$/.test(part.id || '') ? part.id : `part-${p + 1}`;
+    return { ...part, id: partId, sections };
   });
   const id = data.id || ref.split('/').pop();
   const level = data.level || id.slice(0, 2).toUpperCase();

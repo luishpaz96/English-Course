@@ -1,0 +1,884 @@
+{
+  "id": "a1-12",
+  "course": "course1",
+  "level": "A1",
+  "number": 12,
+  "title": "Last weekend",
+  "subtitle": "Fechas, cumpleaños y el pasado",
+  "language": "was / were · pasado simple: regulares y 10 irregulares clave · yesterday, last, ago",
+  "vocabulary": "Meses · números ordinales · fechas · expresiones de pasado",
+  "realLife": "How was your weekend? · Monday morning",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Decir fechas y tu cumpleaños.",
+    "Usar was / were para hablar del pasado.",
+    "Contar qué hiciste el fin de semana con verbos regulares e irregulares básicos.",
+    "Usar yesterday, last… y …ago."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Los meses · Months",
+      "items": [
+        {
+          "term": "January",
+          "gloss": "enero",
+          "pron": "yániueri",
+          "example": ""
+        },
+        {
+          "term": "February",
+          "gloss": "febrero",
+          "pron": "fébrueri",
+          "example": ""
+        },
+        {
+          "term": "March",
+          "gloss": "marzo",
+          "pron": "march",
+          "example": ""
+        },
+        {
+          "term": "April",
+          "gloss": "abril",
+          "pron": "éipril",
+          "example": ""
+        },
+        {
+          "term": "May",
+          "gloss": "mayo",
+          "pron": "méi",
+          "example": ""
+        },
+        {
+          "term": "June",
+          "gloss": "junio",
+          "pron": "yun",
+          "example": ""
+        },
+        {
+          "term": "July",
+          "gloss": "julio",
+          "pron": "yulái",
+          "example": ""
+        },
+        {
+          "term": "August",
+          "gloss": "agosto",
+          "pron": "ógost",
+          "example": ""
+        },
+        {
+          "term": "September",
+          "gloss": "septiembre",
+          "pron": "septémber",
+          "example": ""
+        },
+        {
+          "term": "October",
+          "gloss": "octubre",
+          "pron": "aktóuber",
+          "example": ""
+        },
+        {
+          "term": "November",
+          "gloss": "noviembre",
+          "pron": "novémber",
+          "example": ""
+        },
+        {
+          "term": "December",
+          "gloss": "diciembre",
+          "pron": "disémber",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Ordinales y fechas · Ordinal numbers",
+      "items": [
+        {
+          "term": "1st · first",
+          "gloss": "primero",
+          "pron": "ferst",
+          "example": ""
+        },
+        {
+          "term": "2nd · second",
+          "gloss": "segundo",
+          "pron": "sékond",
+          "example": ""
+        },
+        {
+          "term": "3rd · third",
+          "gloss": "tercero",
+          "pron": "θerd",
+          "example": ""
+        },
+        {
+          "term": "4th · fourth",
+          "gloss": "cuarto",
+          "pron": "forθ",
+          "example": ""
+        },
+        {
+          "term": "5th · fifth",
+          "gloss": "quinto",
+          "pron": "fifθ",
+          "example": ""
+        },
+        {
+          "term": "12th · twelfth",
+          "gloss": "doce",
+          "pron": "tuelfθ",
+          "example": ""
+        },
+        {
+          "term": "20th · twentieth",
+          "gloss": "veinte",
+          "pron": "tuénieθ",
+          "example": ""
+        },
+        {
+          "term": "21st · twenty-first",
+          "gloss": "veintiuno",
+          "pron": "tuéni ferst",
+          "example": ""
+        },
+        {
+          "term": "31st · thirty-first",
+          "gloss": "treinta y uno",
+          "pron": "θérri ferst",
+          "example": ""
+        },
+        {
+          "term": "When's your birthday?",
+          "gloss": "¿Cuándo es tu cumpleaños?",
+          "pron": "uéns iór bérθdei",
+          "example": ""
+        },
+        {
+          "term": "It's on May 5th.",
+          "gloss": "Es el 5 de mayo.",
+          "pron": "its an méi fifθ",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "Expresiones de pasado · Past time expressions",
+      "items": [
+        {
+          "term": "yesterday",
+          "gloss": "ayer",
+          "pron": "iésterdei",
+          "example": ""
+        },
+        {
+          "term": "last night",
+          "gloss": "anoche",
+          "pron": "last náit",
+          "example": ""
+        },
+        {
+          "term": "last weekend",
+          "gloss": "el fin de semana",
+          "pron": "last uíkend",
+          "example": ""
+        },
+        {
+          "term": "last week",
+          "gloss": "la semana pasada",
+          "pron": "last uík",
+          "example": ""
+        },
+        {
+          "term": "last month",
+          "gloss": "el mes pasado",
+          "pron": "last manθ",
+          "example": ""
+        },
+        {
+          "term": "last year",
+          "gloss": "el año pasado",
+          "pron": "last iír",
+          "example": ""
+        },
+        {
+          "term": "two days ago",
+          "gloss": "hace dos días",
+          "pron": "tú déis agóu",
+          "example": ""
+        },
+        {
+          "term": "I was born in…",
+          "gloss": "Nací en…",
+          "pron": "ái uás born in",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "WAS / WERE (pasado de TO BE)",
+      "body": "| | Afirmativo | Negativo | Pregunta |\n|---|---|---|---|\n| I / he / she / it | was | wasn't | Was she at home? — Yes, she was. / No, she wasn't. |\n| you / we / they | were | weren't | Were you tired? — Yes, I was. / No, I wasn't. |\n\n- Where were you yesterday? — I was at work.\n- Nacer = be born: I was born in Guadalajara in 1998. (nunca I born)\n- Fechas en EE. UU.: se dicen May fifth y se escriben mes/día/año: 03/04/2027 = 4 de marzo.\n- Años: 1998 = nineteen ninety-eight · 2026 = twenty twenty-six · 2008 = two thousand eight."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Pasado simple: el primer paso",
+      "body": "Es igual para todas las personas: I worked, she worked, they worked.\n\n| Regulares (+ed) | Ejemplos |\n|---|---|\n| + ed | work → worked, play → played, watch → watched |\n| + d (terminan en e) | dance → danced, live → lived |\n| consonante + y → ied | study → studied |\n| se dobla la consonante | stop → stopped |\n\n**10 irregulares que vas a usar siempre**\n\n| | | | | |\n|---|---|---|---|---|\n| go → went | have → had | do → did | see → saw | eat → ate |\n| get → got | make → made | buy → bought | come → came | drink → drank |\n\n- Negativo: didn't + verbo base → I didn't go out. (nunca didn't went)\n- Pregunta: Did you have fun? — Yes, I did. / No, I didn't. · What did you do last weekend?\n- La lista completa de irregulares está en el apéndice. En A2 lo practicamos a fondo."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Las 3 terminaciones de -ED",
+      "body": "- /t/ después de sonidos sordos: worked \"uerkt\", watched \"uácht\", cooked \"kukt\".\n- /d/ después de sonidos con voz: played \"pléid\", lived \"livd\", cleaned \"klínd\".\n- /id/ (sílaba extra) sólo después de t o d: wanted \"uánid\", needed \"nídid\", visited \"vísirid\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Escribe las fechas en inglés (como se dicen en EE. UU.).",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "1 de enero",
+          "answers": [
+            "January first"
+          ],
+          "options": [],
+          "model": "January first"
+        },
+        {
+          "n": 2,
+          "prompt": "14 de febrero",
+          "answers": [
+            "February fourteenth"
+          ],
+          "options": [],
+          "model": "February fourteenth"
+        },
+        {
+          "n": 3,
+          "prompt": "16 de septiembre",
+          "answers": [
+            "September sixteenth"
+          ],
+          "options": [],
+          "model": "September sixteenth"
+        },
+        {
+          "n": 4,
+          "prompt": "2 de noviembre",
+          "answers": [
+            "November second"
+          ],
+          "options": [],
+          "model": "November second"
+        },
+        {
+          "n": 5,
+          "prompt": "25 de diciembre",
+          "answers": [
+            "December twenty-fifth"
+          ],
+          "options": [],
+          "model": "December twenty-fifth"
+        },
+        {
+          "n": 6,
+          "prompt": "22 de agosto",
+          "answers": [
+            "August twenty-second"
+          ],
+          "options": [],
+          "model": "August twenty-second"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Completa con was, were, wasn't o weren't.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I ___ at home last night. (+)",
+          "answers": [
+            "was"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "We ___ very tired yesterday. (+)",
+          "answers": [
+            "were"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The movie ___ good. It was terrible! (–)",
+          "answers": [
+            "wasn't"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "___ you at the party? — Yes, I was.",
+          "answers": [
+            "Were"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "My parents ___ born in Mexico City. (+)",
+          "answers": [
+            "were"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "It ___ cold yesterday; it was hot. (–)",
+          "answers": [
+            "wasn't"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Escribe el pasado.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "work → ___",
+          "answers": [
+            "worked"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "dance → ___",
+          "answers": [
+            "danced"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "study → ___",
+          "answers": [
+            "studied"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "stop → ___",
+          "answers": [
+            "stopped"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "go → ___",
+          "answers": [
+            "went"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "have → ___",
+          "answers": [
+            "had"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "see → ___",
+          "answers": [
+            "saw"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "buy → ___",
+          "answers": [
+            "bought"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Completa con el pasado del verbo.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Last weekend I ___ (go) to the beach.",
+          "answers": [
+            "went"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "We ___ (eat) tacos for dinner.",
+          "answers": [
+            "ate"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She ___ (watch) a movie last night.",
+          "answers": [
+            "watched"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "They ___ (buy) a new car last month.",
+          "answers": [
+            "bought"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "I ___ (not go) out yesterday.",
+          "answers": [
+            "didn't go"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "___ you ___ (have) a good weekend?",
+          "answers": [
+            "Did | have"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "¿Cómo suena la -ed? Escribe t, d o id.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "worked",
+          "answers": [
+            "t"
+          ],
+          "options": [
+            "t",
+            "d",
+            "id"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "played",
+          "answers": [
+            "d"
+          ],
+          "options": [
+            "t",
+            "d",
+            "id"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "wanted",
+          "answers": [
+            "id"
+          ],
+          "options": [
+            "t",
+            "d",
+            "id"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "cooked",
+          "answers": [
+            "t"
+          ],
+          "options": [
+            "t",
+            "d",
+            "id"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "lived",
+          "answers": [
+            "d"
+          ],
+          "options": [
+            "t",
+            "d",
+            "id"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "needed",
+          "answers": [
+            "id"
+          ],
+          "options": [
+            "t",
+            "d",
+            "id"
+          ],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "watched",
+          "answers": [
+            "t"
+          ],
+          "options": [
+            "t",
+            "d",
+            "id"
+          ],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "visited",
+          "answers": [
+            "id"
+          ],
+          "options": [
+            "t",
+            "d",
+            "id"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "My birthday weekend",
+      "body": "Last weekend was my birthday! I was born on November 8th, 1998, so I'm 28 now. On Saturday morning I had breakfast in bed — my boyfriend made pancakes! In the afternoon we went to the movies and we saw a comedy. It was very funny. In the evening my family came to our house. We ate tacos, we drank some wine and we danced a lot. On Sunday I was very tired, so I stayed at home and watched TV all day. It was a perfect weekend!",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Lee y contesta.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "When was she born?",
+            "answers": [
+              "On November 8th, 1998."
+            ],
+            "options": [],
+            "model": "On November 8th, 1998."
+          },
+          {
+            "n": 2,
+            "prompt": "What did her boyfriend make?",
+            "answers": [
+              "He made pancakes."
+            ],
+            "options": [],
+            "model": "He made pancakes."
+          },
+          {
+            "n": 3,
+            "prompt": "Was the movie funny?",
+            "answers": [
+              "Yes, it was (very funny)."
+            ],
+            "options": [],
+            "model": "Yes, it was (very funny)."
+          },
+          {
+            "n": 4,
+            "prompt": "Who came to her house in the evening?",
+            "answers": [
+              "Her family."
+            ],
+            "options": [],
+            "model": "Her family."
+          },
+          {
+            "n": 5,
+            "prompt": "What did she do on Sunday?",
+            "answers": [
+              "She stayed at home and watched TV all day."
+            ],
+            "options": [],
+            "model": "She stayed at home and watched TV all day."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Tu pasado reciente",
+      "body": "- When's your birthday? When and where were you born?\n- What did you do last weekend? Cuéntalo en 5 frases con first, then, after that, finally.\n- Fechas importantes: di 5 fechas especiales para ti y explica por qué (February 14th is…).\n- Juego del detective: Where were you yesterday at 8 p.m.? Who were you with? What did you eat?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "How was your weekend?",
+      "setting": "Valeria hace un intercambio en un hospital de Dallas. Es lunes y su compañera Jen le pregunta por el fin de semana.",
+      "lines": [
+        {
+          "speaker": "Jen",
+          "text": "Hi, Valeria! How was your weekend?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "It was great, thanks! On Saturday I went to a concert."
+        },
+        {
+          "speaker": "Jen",
+          "text": "Oh, cool! Who did you see?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "A Mexican band. It was amazing! And you?"
+        },
+        {
+          "speaker": "Jen",
+          "text": "It was quiet. I stayed at home and watched movies."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "That sounds nice. Did you go out on Sunday?"
+        },
+        {
+          "speaker": "Jen",
+          "text": "Yes, I had lunch with my parents."
+        }
+      ],
+      "notice": "**How was your weekend?** (se contesta con *It was…*) · **I went / I stayed / I watched** · **Did you…?** · **That sounds nice!** para reaccionar.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Monday morning",
+      "situation": "Es lunes y llegas al trabajo (o a la escuela). Un compañero te pregunta por tu fin de semana.",
+      "you": "Tú, con tu fin de semana real (o uno inventado, más emocionante 😄).",
+      "goals": [
+        "Cuenta 3 cosas que hiciste el fin de semana.",
+        "Pregunta por el fin de semana de tu compañero.",
+        "Reacciona con interés."
+      ],
+      "moves": [
+        "How was your weekend?",
+        "It was great / OK / quiet.",
+        "I went… / I had… / I watched…",
+        "Did you…?",
+        "Really?",
+        "That sounds nice / fun!"
+      ],
+      "swap": "Ahora tú preguntas primero.",
+      "secret": {
+        "them": "Compañero/a de trabajo simpático. Su fin de semana: fue a la playa, comió mariscos y vio un partido.",
+        "twists": [],
+        "check": [
+          "Usa el pasado de regulares (*watched*) e irregulares (*went, had, ate*).",
+          "Pregunta con *Did you…?* + el verbo en forma base.",
+          "Reacciona (*Really? That sounds fun!*)."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "My last weekend (60–80 palabras)",
+      "body": "Cuenta tu fin de semana pasado: dónde estuviste, qué hiciste, qué comiste y cómo estuvo.",
+      "model": "Last weekend was great. On Saturday morning I had English class with Daniel. In the afternoon we went to a café and I had a big piece of chocolate cake. In the evening we watched a movie at home. On Sunday I visited my parents. We ate pozole and we talked a lot. I was very happy, but on Sunday night I was tired, so I went to bed early."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- Meses con mayúscula: May, June.\n- Fechas en EE. UU.: mes/día/año. 03/04 = 4 de marzo, no 3 de abril.\n- \"Nací\" = I was born. Nunca I born.\n- -ed no es sílaba extra: worked = \"uerkt\". Sólo suena \"id\" después de t / d.\n- Con didn't, verbo base: I didn't go ✓ — I didn't went ✗"
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "months of the year and ordinal numbers English",
+          "url": null,
+          "note": "Meses y ordinales para decir fechas."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "past simple regular verbs ed pronunciation",
+          "url": null,
+          "note": "Las 3 formas de pronunciar -ed."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "what did you do last weekend English conversation",
+          "url": null,
+          "note": "Conversaciones reales sobre el fin de semana."
+        },
+        {
+          "kind": "song",
+          "title": "September — Earth, Wind & Fire",
+          "url": null,
+          "note": "¡Una fecha en la canción! Escucha qué noche de septiembre recuerda y practica decir fechas."
+        },
+        {
+          "kind": "song",
+          "title": "Yesterday — The Beatles",
+          "url": null,
+          "note": "Lenta, clara y llena de verbos en pasado."
+        },
+        {
+          "kind": "movie",
+          "title": "Up (2009)",
+          "note": "Los primeros 10 minutos cuentan la vida de una pareja casi sin palabras. Velos y cuéntalos en pasado."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe en inglés los cumpleaños de 5 personas importantes para ti.",
+        "Escribe un mini diario de 3 días (5 frases por día) en pasado.",
+        "Ve el inicio de Up y escribe 5 frases en pasado.",
+        "Haz la autoevaluación A1 del libro: ¡el examen final A1 se acerca!"
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella dice fechas y cumpleaños, usa was / were (I was born in…) y cuenta su fin de semana en pasado con regulares y 10 irregulares clave.\n\n**Mira antes de la clase (para ti):** YouTube: “how to teach past simple ESL beginners”. Ideas para presentar el pasado contando una historia.\n\n**Antes del sábado**\n- Haz tarjetas con los 10 irregulares: verbo base de un lado, pasado del otro (go/went, have/had, do/did, see/saw, eat/ate, get/got, make/made, buy/bought, come/came, drink/drank).\n- Piensa 5 frases sobre tu fin de semana pasado para el modelo.\n- Ten el calendario del celular abierto en fechas importantes (cumpleaños de su familia, aniversario…).\n\n**1 · La gramática, para ti**\nWas / were: el pasado de to be.\n- was va con I, he, she, it.\n- were va con you, we, they.\n\nFunciona igual que en presente: wasn't / weren't, y en las preguntas salta adelante: Were you tired?\n\nNacer = be born: I was born in 1998. El español usa un verbo activo (\"nací\"); el inglés lo ve como algo que te pasó. I born ✗ es un error muy típico.\n\nPasado simple:\n- La buena noticia: es igual para todas las personas; no hay -s que olvidar.\n- Los regulares terminan en -ed.\n- Los irregulares hay que memorizarlos.\n\nNegativo y pregunta con did: did es el pasado del ayudante do. El pasado se marca una sola vez, en did, así que el verbo vuelve a su forma base:\n- I didn't go.\n- Did you go?\n\nEs la misma lógica de does en la Unidad 6.\n\nExpresiones de tiempo:\n- yesterday\n- last night / last week / last year: sin the.\n- two days ago: ago va después del tiempo (al revés que \"hace dos días\").\n\n**Fechas**\n- EE. UU.: May fifth, escrito mes/día/año.\n- Reino Unido: the fifth of May, escrito día/mes/año.\n- ¡03/04 es 4 de marzo en EE. UU.!\n\n**Pronunciación de -ed:** solo suma una sílaba después de t o d (want-ed, need-ed). Los hispanohablantes tienden a decir \"uork-ed\"; es workt.\n\n**Por qué \"suena raro\"**\n- I born in 1998 ✗ → I was born.\n- Yesterday I go ✗ → Yesterday I went.\n- I didn't went ✗ → I didn't go: el pasado ya está en did.\n- The last week (para \"la semana pasada\") → last week, sin the.\n- Ago two days ✗ → two days ago.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Pasado simple\", 25 min)**\n1. **Tu historia (3 min).** Last weekend I went to the market. I bought fruit. I watched a movie. I didn't go out at night. Pregúntale: What did I buy? Did I go out at night?\n2. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - + I watched a movie. · I went to the market.\n   - – I didn't watch TV. · I didn't go out. (¡go, no went!)\n   - ? Did you go out? → Yes, I did. / No, I didn't.\n   - ? Where did you go?\n\n3. **Que ella lo note.** \"¿Dónde está el pasado en la frase negativa?\" Respuesta: en didn't. \"Entonces, ¿went o go?\" Respuesta: go.\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - I watched a movie: ¿ahora o ya terminó? → Ya terminó (pasado)\n   - ¿I didn't went? → No: I didn't go\n   - ¿Cómo preguntas a dónde fue? → Where did you go?\n   - I was born in Guadalajara: ¿por qué was? → Porque \"nacer\" en inglés es be born\n\n4. **Verb ping-pong (5 min).** Tú dices el verbo base (go!) y ella el pasado (went!), cada vez más rápido. Luego al revés.\n5. **Las 3 -ed (5 min).** Tres columnas en el pizarrón: /t/ worked, /d/ played, /id/ wanted. Ella clasifica 9 verbos. Lo que importa: la sílaba extra solo va después de t o d.\n\n**3 · Si te pregunta…**\n- **— ¿Hay una regla para los irregulares?** No, hay que memorizarlos. La buena noticia: unos 30 verbos cubren casi todo lo que se dice a diario, y ya conoce 10.\n- **— ¿Last week o the last week?** Last week = la semana pasada. The last week = los últimos 7 días. Son cosas distintas.\n- **— ¿Por qué was born si en español es \"nací\"?** En inglés se ve como algo que te pasó (te dieron a luz). Siempre: I was born, she was born.\n- **— ¿Cómo leo los años?** De dos en dos: 1998 = nineteen ninety-eight. Desde 2010 se dice twenty ten, twenty twenty-six. 2008 = two thousand eight.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's the date today? Pregunta los cumpleaños de su familia."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa sus fotos con presente continuo."
+          },
+          {
+            "min": 25,
+            "activity": "Meses, ordinales y was/were (0:20–0:45)",
+            "notes": "Usen el calendario del celular: fechas importantes. I was born in… Ej. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Pasado simple (0:55–1:20)",
+            "notes": "Regulares (-ed y su pronunciación) + 10 irregulares con tarjetas. Ej. 3–5."
+          },
+          {
+            "min": 25,
+            "activity": "Real life + lectura (1:20–1:45)",
+            "notes": "Diálogo How was your weekend? y role-play Monday morning con su fin de semana real (12 min). Juego del detective (5 min). Lectura + Ej. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Explica las próximas sesiones: repaso general A1 (con la autoevaluación) y examen final."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- I born in… → I was born in…\n- Yesterday I go → Yesterday I went.\n- I didn't went → I didn't go.\n- Pronunciar worked como \"uer-ked\".\n\n**Juego del detective** 🕵️\n\"Anoche a las 9:00 alguien se comió el último pedazo de pastel.\" Ella es la sospechosa: tú preguntas Where were you at 9? Who were you with? What did you do? Luego cambien. Es pura práctica de was/were y pasado simple… y muy divertido.\n\n**Sobre el pasado en A1**\nAquí basta con que entienda y conteste What did you do? y use los 10 irregulares clave. Las preguntas y negativos con did se trabajan a fondo en A2 Unidad 1.",
+    "keysText": "Ejercicio 1: 1 January first · 2 February fourteenth · 3 September sixteenth · 4 November second · 5 December twenty-fifth · 6 August twenty-second\nEjercicio 2: 1 was · 2 were · 3 wasn't · 4 Were · 5 were · 6 wasn't\nEjercicio 3: 1 worked · 2 danced · 3 studied · 4 stopped · 5 went · 6 had · 7 saw · 8 bought\nEjercicio 4: 1 went · 2 ate · 3 watched · 4 bought · 5 didn't go · 6 Did / have\nEjercicio 5: 1 t · 2 d · 3 id · 4 t · 5 d · 6 id · 7 t · 8 id\nEjercicio 6: 1. On November 8th, 1998. 2. He made pancakes. 3. Yes, it was (very funny). 4. Her family. 5. She stayed at home and watched TV all day."
+  }
+}

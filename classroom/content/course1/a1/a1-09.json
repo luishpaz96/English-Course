@@ -1,0 +1,880 @@
+{
+  "id": "a1-09",
+  "course": "course1",
+  "level": "A1",
+  "number": 9,
+  "title": "Home sweet home",
+  "subtitle": "Tu casa, tu ciudad y cómo llegar",
+  "language": "there is / there are · preposiciones de lugar · imperativos para dar direcciones",
+  "vocabulary": "La casa y los muebles · lugares de la ciudad · direcciones",
+  "realLife": "Excuse me, is there a pharmacy near here? · Asking for directions",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Describir tu casa o departamento.",
+    "Usar there is / there are en afirmativo, negativo y preguntas.",
+    "Decir dónde están las cosas (in, on, under, next to…).",
+    "Preguntar y dar direcciones sencillas."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "La casa · The house",
+      "items": [
+        {
+          "term": "house",
+          "gloss": "casa",
+          "pron": "jáus",
+          "example": ""
+        },
+        {
+          "term": "apartment",
+          "gloss": "departamento",
+          "pron": "apártment",
+          "example": ""
+        },
+        {
+          "term": "living room",
+          "gloss": "sala",
+          "pron": "líving rum",
+          "example": ""
+        },
+        {
+          "term": "kitchen",
+          "gloss": "cocina",
+          "pron": "kíchen",
+          "example": ""
+        },
+        {
+          "term": "bedroom",
+          "gloss": "recámara",
+          "pron": "bédrum",
+          "example": ""
+        },
+        {
+          "term": "bathroom",
+          "gloss": "baño",
+          "pron": "báθrum",
+          "example": ""
+        },
+        {
+          "term": "dining room",
+          "gloss": "comedor",
+          "pron": "dáining rum",
+          "example": ""
+        },
+        {
+          "term": "yard",
+          "gloss": "patio",
+          "pron": "iárd",
+          "example": ""
+        },
+        {
+          "term": "garden",
+          "gloss": "jardín",
+          "pron": "gárden",
+          "example": ""
+        },
+        {
+          "term": "garage",
+          "gloss": "cochera",
+          "pron": "garásh",
+          "example": ""
+        },
+        {
+          "term": "stairs",
+          "gloss": "escaleras",
+          "pron": "sters",
+          "example": ""
+        },
+        {
+          "term": "sofa / couch",
+          "gloss": "sofá",
+          "pron": "sóufa / káuch",
+          "example": ""
+        },
+        {
+          "term": "bed",
+          "gloss": "cama",
+          "pron": "bed",
+          "example": ""
+        },
+        {
+          "term": "closet",
+          "gloss": "clóset",
+          "pron": "klázet",
+          "example": ""
+        },
+        {
+          "term": "fridge",
+          "gloss": "refri",
+          "pron": "frich",
+          "example": ""
+        },
+        {
+          "term": "stove",
+          "gloss": "estufa",
+          "pron": "stóuv",
+          "example": ""
+        },
+        {
+          "term": "shower",
+          "gloss": "regadera",
+          "pron": "sháuer",
+          "example": ""
+        },
+        {
+          "term": "mirror",
+          "gloss": "espejo",
+          "pron": "mírer",
+          "example": ""
+        },
+        {
+          "term": "lamp",
+          "gloss": "lámpara",
+          "pron": "lamp",
+          "example": ""
+        },
+        {
+          "term": "balcony",
+          "gloss": "balcón",
+          "pron": "bálkoni",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "La ciudad · Places in town",
+      "items": [
+        {
+          "term": "bank",
+          "gloss": "banco",
+          "pron": "bank",
+          "example": ""
+        },
+        {
+          "term": "supermarket",
+          "gloss": "supermercado",
+          "pron": "súpermarket",
+          "example": ""
+        },
+        {
+          "term": "pharmacy / drugstore",
+          "gloss": "farmacia",
+          "pron": "fármasi / drágstor",
+          "example": ""
+        },
+        {
+          "term": "gas station",
+          "gloss": "gasolinera",
+          "pron": "gas stéishon",
+          "example": ""
+        },
+        {
+          "term": "park",
+          "gloss": "parque",
+          "pron": "park",
+          "example": ""
+        },
+        {
+          "term": "bus stop",
+          "gloss": "parada de autobús",
+          "pron": "bas stap",
+          "example": ""
+        },
+        {
+          "term": "subway station",
+          "gloss": "estación de metro",
+          "pron": "sábuei stéishon",
+          "example": ""
+        },
+        {
+          "term": "mall",
+          "gloss": "centro comercial",
+          "pron": "mol",
+          "example": ""
+        },
+        {
+          "term": "gym",
+          "gloss": "gimnasio",
+          "pron": "yim",
+          "example": ""
+        },
+        {
+          "term": "movie theater",
+          "gloss": "cine",
+          "pron": "múvi θíerer",
+          "example": ""
+        },
+        {
+          "term": "coffee shop",
+          "gloss": "cafetería",
+          "pron": "káfi shap",
+          "example": ""
+        },
+        {
+          "term": "post office",
+          "gloss": "oficina de correos",
+          "pron": "póust áfis",
+          "example": ""
+        },
+        {
+          "term": "neighborhood",
+          "gloss": "colonia, barrio",
+          "pron": "néiborjud",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "Direcciones · Directions",
+      "items": [
+        {
+          "term": "Excuse me, where's…?",
+          "gloss": "Disculpe, ¿dónde está…?",
+          "pron": "ekskiús mi, uérs",
+          "example": ""
+        },
+        {
+          "term": "Is there a … near here?",
+          "gloss": "¿Hay un … cerca de aquí?",
+          "pron": "is ðer a … nir jír",
+          "example": ""
+        },
+        {
+          "term": "turn left",
+          "gloss": "da vuelta a la izquierda",
+          "pron": "tern left",
+          "example": ""
+        },
+        {
+          "term": "turn right",
+          "gloss": "da vuelta a la derecha",
+          "pron": "tern ráit",
+          "example": ""
+        },
+        {
+          "term": "go straight",
+          "gloss": "sigue derecho",
+          "pron": "góu stréit",
+          "example": ""
+        },
+        {
+          "term": "cross the street",
+          "gloss": "cruza la calle",
+          "pron": "kras ðə strít",
+          "example": ""
+        },
+        {
+          "term": "for two blocks",
+          "gloss": "dos cuadras",
+          "pron": "for tú blaks",
+          "example": ""
+        },
+        {
+          "term": "on the corner",
+          "gloss": "en la esquina",
+          "pron": "an ðə kórner",
+          "example": ""
+        },
+        {
+          "term": "at the traffic light",
+          "gloss": "en el semáforo",
+          "pron": "at ðə tráfik láit",
+          "example": ""
+        },
+        {
+          "term": "It's near.",
+          "gloss": "Está cerca.",
+          "pron": "its nir",
+          "example": ""
+        },
+        {
+          "term": "It's far.",
+          "gloss": "Está lejos.",
+          "pron": "its far",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "THERE IS / THERE ARE (hay)",
+      "body": "| | Singular | Plural |\n|---|---|---|\n| + | There's a sofa in the living room. | There are two bedrooms. |\n| – | There isn't a garden. | There aren't any chairs. |\n| ? | Is there a bank near here? — Yes, there is. / No, there isn't. | Are there any parks? — Yes, there are. / No, there aren't. |\n\n- \"Hay\" nunca es have: In my house have three bedrooms ✗ → There are three bedrooms in my house ✓\n- Con incontables: There's some milk in the fridge.\n- Para preguntar cantidad: How many bedrooms are there?"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Preposiciones de lugar e imperativos",
+      "body": "| Preposición | Significa | Ejemplo |\n|---|---|---|\n| in | dentro de | The milk is in the fridge. |\n| on | sobre, encima | Your keys are on the table. |\n| under | debajo de | The cat is under the bed. |\n| next to | al lado de | The bank is next to the pharmacy. |\n| between | entre | The café is between the bank and the gym. |\n| in front of | delante de | There's a tree in front of my house. |\n| behind | detrás de | The garage is behind the house. |\n| across from / opposite | enfrente (al otro lado) | The park is across from my building. |\n\nImperativos (para dar instrucciones): verbo solo, sin sujeto. Turn left. Go straight. Cross the street. · Negativo: Don't turn here."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "THERE'S y THERE ARE",
+      "body": "La th de there vibra (ð), como en the. There's suena \"ðers\" y se junta con lo que sigue: There's a bank ≈ \"ðersa bánk\". Is there a…? ≈ \"isðera\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Completa con there's, there are, there isn't o there aren't.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "___ a big sofa in my living room. (+)",
+          "answers": [
+            "There's"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "___ two bathrooms in our house. (+)",
+          "answers": [
+            "There are"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "___ a garden, but there's a balcony. (–)",
+          "answers": [
+            "There isn't"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "___ any chairs in the kitchen. (–)",
+          "answers": [
+            "There aren't"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "___ some milk in the fridge. (+)",
+          "answers": [
+            "There's"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "___ three supermarkets near my house. (+)",
+          "answers": [
+            "There are"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Escribe la pregunta y la respuesta corta (✓ / ✗).",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a gym / near your house? (✓)",
+          "answers": [
+            "Is there a gym near your house? Yes, there is."
+          ],
+          "options": [],
+          "model": "Is there a gym near your house? Yes, there is."
+        },
+        {
+          "n": 2,
+          "prompt": "any parks / in your neighborhood? (✗)",
+          "answers": [
+            "Are there any parks in your neighborhood? No, there aren't."
+          ],
+          "options": [],
+          "model": "Are there any parks in your neighborhood? No, there aren't."
+        },
+        {
+          "n": 3,
+          "prompt": "a TV / in your bedroom? (✗)",
+          "answers": [
+            "Is there a TV in your bedroom? No, there isn't."
+          ],
+          "options": [],
+          "model": "Is there a TV in your bedroom? No, there isn't."
+        },
+        {
+          "n": 4,
+          "prompt": "how many / bedrooms / in your house?",
+          "answers": [
+            "How many bedrooms are there in your house?"
+          ],
+          "options": [],
+          "model": "How many bedrooms are there in your house?"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Completa con la preposición.",
+      "kind": "gap",
+      "bank": [
+        "in",
+        "on",
+        "under",
+        "next to",
+        "between",
+        "across from"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The cat is ___ the bed. (debajo)",
+          "answers": [
+            "under"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "My phone is ___ the table. (encima)",
+          "answers": [
+            "on"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "The milk is ___ the fridge. (dentro)",
+          "answers": [
+            "in"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "The pharmacy is ___ the bank. (al lado)",
+          "answers": [
+            "next to"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "The café is ___ the gym and the bank. (entre)",
+          "answers": [
+            "between"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "The park is ___ my building. (al otro lado de la calle)",
+          "answers": [
+            "across from"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "¿En qué cuarto?",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "You sleep in the ___ .",
+          "answers": [
+            "bedroom"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "You cook in the ___ .",
+          "answers": [
+            "kitchen"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "You take a shower in the ___ .",
+          "answers": [
+            "bathroom"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "You watch TV in the ___ .",
+          "answers": [
+            "living room"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "You park the car in the ___ .",
+          "answers": [
+            "garage"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Traduce las direcciones.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Da vuelta a la derecha.",
+          "answers": [
+            "Turn right."
+          ],
+          "options": [],
+          "model": "Turn right."
+        },
+        {
+          "n": 2,
+          "prompt": "Sigue derecho dos cuadras.",
+          "answers": [
+            "Go straight for two blocks."
+          ],
+          "options": [],
+          "model": "Go straight for two blocks."
+        },
+        {
+          "n": 3,
+          "prompt": "Está en la esquina.",
+          "answers": [
+            "It's on the corner."
+          ],
+          "options": [],
+          "model": "It's on the corner."
+        },
+        {
+          "n": 4,
+          "prompt": "Cruza la calle en el semáforo.",
+          "answers": [
+            "Cross the street at the traffic light."
+          ],
+          "options": [],
+          "model": "Cross the street at the traffic light."
+        },
+        {
+          "n": 5,
+          "prompt": "No des vuelta aquí.",
+          "answers": [
+            "Don't turn here."
+          ],
+          "options": [],
+          "model": "Don't turn here."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "My new apartment",
+      "body": "Hi Sam!\n\nI love my new apartment! It's small, but it's very nice. There's a living room with a big window and a gray sofa. There's a kitchen, but it's very small: there isn't a dishwasher. There are two bedrooms — one for me and one for my office. The best part? There's a balcony with a lot of plants! The neighborhood is great too: there's a supermarket on the corner and there are two coffee shops near my building. There isn't a gym, but there's a big park across from my building, so I go running there. Come and visit soon!\n\nLove, Paula",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Lee y contesta.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Is the apartment big?",
+            "answers": [
+              "No, it isn't. It's small, but very nice."
+            ],
+            "options": [],
+            "model": "No, it isn't. It's small, but very nice."
+          },
+          {
+            "n": 2,
+            "prompt": "How many bedrooms are there?",
+            "answers": [
+              "There are two."
+            ],
+            "options": [],
+            "model": "There are two."
+          },
+          {
+            "n": 3,
+            "prompt": "Is there a dishwasher?",
+            "answers": [
+              "No, there isn't."
+            ],
+            "options": [],
+            "model": "No, there isn't."
+          },
+          {
+            "n": 4,
+            "prompt": "What's on the balcony?",
+            "answers": [
+              "A lot of plants."
+            ],
+            "options": [],
+            "model": "A lot of plants."
+          },
+          {
+            "n": 5,
+            "prompt": "Where's the park?",
+            "answers": [
+              "Across from her building."
+            ],
+            "options": [],
+            "model": "Across from her building."
+          },
+          {
+            "n": 6,
+            "prompt": "Is there a gym?",
+            "answers": [
+              "No, there isn't."
+            ],
+            "options": [],
+            "model": "No, there isn't."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Tu casa y tu colonia",
+      "body": "- Describe tu casa: There are… rooms. There's… My favorite room is… because…\n- Dibuja el plano de tu casa ideal y preséntalo.\n- What's near your house? Is there a…? Are there any…?\n- Role-play: eres turista en tu ciudad. Pregunta cómo llegar a 3 lugares; tu profesor te guía con Google Maps."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Excuse me, is there a pharmacy near here?",
+      "setting": "Valeria está en el centro de San Diego y necesita una farmacia. Le pregunta a un señor en la calle.",
+      "lines": [
+        {
+          "speaker": "Valeria",
+          "text": "Excuse me! Is there a pharmacy near here?"
+        },
+        {
+          "speaker": "Man",
+          "text": "Yes, there is. Go straight on this street."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK."
+        },
+        {
+          "speaker": "Man",
+          "text": "Then turn left at the bank. The pharmacy is next to a café."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Straight, then left at the bank. Is it far?"
+        },
+        {
+          "speaker": "Man",
+          "text": "No, it's about five minutes on foot."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you so much!"
+        },
+        {
+          "speaker": "Man",
+          "text": "You're welcome."
+        }
+      ],
+      "notice": "**Excuse me!** para llamar la atención · **Is there a… near here?** · **Go straight / Turn left at…** · **next to** (al lado de) · Repite las instrucciones para confirmar: *Straight, then left?*",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Asking for directions",
+      "situation": "Estás en el centro de una ciudad que no conoces (usen el mapa del libro o Google Maps). Necesitas un cajero automático (*ATM*), una farmacia y una parada de autobús.",
+      "you": "Una turista perdida, pero muy educada.",
+      "goals": [
+        "Pregunta si hay cada lugar cerca.",
+        "Repite las instrucciones para confirmar.",
+        "Pregunta si está lejos y da las gracias."
+      ],
+      "moves": [
+        "Excuse me!",
+        "Is there a… near here?",
+        "Where's the…?",
+        "Sorry, can you repeat that?",
+        "Is it far?",
+        "Thank you so much!"
+      ],
+      "swap": "Ahora tú das las direcciones y tu profesor pregunta.",
+      "secret": {
+        "them": "Una persona local con el mapa. Da instrucciones de 2–3 pasos con *go straight, turn left / right, next to, across from*.",
+        "twists": [],
+        "check": [
+          "Pregunta con *Is there a…?* (no *There is…?*).",
+          "Confirma repitiendo las instrucciones.",
+          "Entiende *left / right* sin dudar (¡que señale con la mano!)."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Mi colonia (50–70 palabras)",
+      "body": "Describe tu casa o tu colonia: qué hay, qué no hay y dónde están las cosas.",
+      "model": "I live in a small house in Zapopan. There are two bedrooms, a living room and a kitchen. There isn't a garden, but there's a nice balcony. My neighborhood is quiet. There's a supermarket on the corner and there's a pharmacy next to it. There aren't any movie theaters near my house, but there's a big mall ten minutes away."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- \"Hay\" = there is / there are, nunca have.\n- at home, at work (sin the) · in the kitchen · on the table.\n- \"Enfrente\" tiene dos versiones: in front of (delante, del mismo lado) y across from / opposite (del otro lado de la calle).\n- Block = cuadra: Go straight for two blocks.\n- EE. UU. vs. R. U.: apartment / flat, elevator / lift, first floor (planta baja en EE. UU.) / ground floor."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "there is there are English grammar beginners",
+          "url": null,
+          "note": "There is / there are con ejemplos de la casa."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "prepositions of place in on under next to",
+          "url": null,
+          "note": "Preposiciones de lugar con imágenes."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "asking for directions in English conversation",
+          "url": null,
+          "note": "Diálogos para pedir y dar direcciones."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "apartment tour in English",
+          "url": null,
+          "note": "Recorridos reales de departamentos en inglés: escucha cuántos cuartos hay."
+        },
+        {
+          "kind": "movie",
+          "title": "Up (2009)",
+          "note": "Un señor, su casa… ¡y miles de globos! Vocabulario de la casa y de lugares."
+        },
+        {
+          "kind": "song",
+          "title": "Don't Worry Be Happy — Bobby McFerrin",
+          "url": null,
+          "note": "Una canción llena de imperativos y del famoso Don't…"
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Graba un house tour de 1–2 minutos de tu casa, en inglés.",
+        "Escribe cómo llegar de tu casa al súper y a otro lugar que visites seguido.",
+        "Ve una película de la lista con subtítulos.",
+        "Repaso diario de vocabulario."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella describe su casa y su colonia con there is / there are, dice dónde están las cosas (on, under, next to…) y da y sigue direcciones sencillas.\n\n**Mira antes de la clase (para ti):** YouTube: “there is there are prepositions of place how to teach ESL”. Ideas con objetos y planos.\n\n**Antes del sábado**\n- Antes de que llegue, esconde un objeto para el Hide and seek del warm-up.\n- Abre en Google Maps la colonia de ella y piensa una ruta de 3–4 instrucciones (de su casa a la tienda, por ejemplo).\n- Ten una pluma y una taza o caja para enseñar las preposiciones.\n\n**1 · La gramática, para ti**\nThere is / there are = hay. \"Hay\" nunca cambia en español; en inglés cambia con el número: There's a sofa (uno) · There are two chairs (dos o más).\n\nLas preguntas y negativos funcionan como to be: Is there…? There isn't… Are there any…? There aren't any…\n\n\"Hay\" nunca es have. Have es posesión (\"tener\"), no existencia. In my house have three bedrooms es traducción directa de \"en mi casa hay / tiene\" y suena muy mal.\n\nPreposiciones:\n- on = encima de una superficie: on the table.\n- in = dentro: in the drawer.\n\nEl español usa \"en\" para las dos; el inglés no.\n\n\"Enfrente\" es ambiguo en español; el inglés distingue:\n- in front of = delante, del mismo lado: There's a tree in front of my house.\n- across from / opposite = del otro lado de la calle: The park is across from my building.\n\nImperativos: el verbo solo, sin sujeto: Turn left. Go straight. Cross the street. Negativo: Don't turn here. Para direcciones no son groseros; son lo normal.\n\nDirecciones útiles: go straight (ahead), turn left / right, take the second street on the left, cross the street, at the corner, it's on your right.\n\n**Por qué \"suena raro\"**\n- In my house have three bedrooms ✗ → There are three bedrooms in my house.\n- There is two bedrooms ✗: con plural, there are.\n- In the table ✗ → on the table: sobre una superficie es on.\n- In front of the park cuando está del otro lado de la calle → across from the park.\n\n**2 · Cómo enseñarla, paso a paso (bloques \"Casa + there is/are\", 25 min, y \"Preposiciones\", 20 min)**\n1. **Recorrido (5 min).** Caminen por la casa (o muestra fotos): There's a sofa. There are two chairs. There isn't a TV in the bedroom. A la mitad, ella toma el control y es la guía.\n2. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - There's a sofa. (1)\n   - There are two chairs. (2+)\n   - Is there a garden? → Yes, there is. / No, there isn't.\n   - Are there any plants? → Yes, there are. / No, there aren't.\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - ¿There is o there are three bedrooms? → There are (plural)\n   - ¿Puedo decir In my house have…? → No: There is / There are\n   - ¿Cómo pregunto si hay un banco cerca? → Is there a bank near here?\n\n3. **Preposiciones con una pluma y una taza.** Pon la pluma in, on, under, next to la taza y pregunta Where's the pen?; ella contesta. Luego ella mueve la pluma y tú contestas, a veces mal a propósito, para que te corrija.\n4. **Direcciones en Google Maps (bloque final).** Tú das las instrucciones y ella sigue el camino con el dedo. Después ella te guía a ti a un lugar secreto, y tú adivinas a dónde llegaste.\n\n**3 · Pronunciación**\nThere's a… se junta: \"ðersa\". Is there a…? ≈ \"isðera\". La th vibra, como en the.\n\n**4 · Si te pregunta…**\n- **— Oigo a nativos decir there's two… ¿Está mal?** Al hablar rápido es muy común, pero lo correcto (y lo que se espera en un examen) es there are.\n- **— ¿At home o in home?** At home, sin the: I'm at home. Y \"voy a casa\" es I'm going home, sin to.\n- **— ¿Los imperativos son groseros?** Para direcciones e instrucciones, no; son lo normal. Para pedir un favor, mejor Can you…? (Unidad 10).\n- **— ¿Block o street?** Go two blocks = camina dos cuadras. Street es la calle misma.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Hide and seek: antes de que llegue, esconde un objeto. Ella pregunta Is it on the table? Is it under the sofa? hasta encontrarlo."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa su lista del súper."
+          },
+          {
+            "min": 25,
+            "activity": "Casa + there is/are (0:20–0:45)",
+            "notes": "Presencial: recorran la casa nombrando cuartos y muebles (There's a lamp. There are two chairs.). Ej. 1–2 y 4."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Preposiciones (0:55–1:15)",
+            "notes": "Con objetos reales: pon una pluma on, under, next to, between… Ella dice dónde está. Ej. 3."
+          },
+          {
+            "min": 30,
+            "activity": "Ciudad + Real life (1:15–1:45)",
+            "notes": "Diálogo Excuse me, is there a pharmacy near here? (5 min). Role-play con Google Maps de su colonia: tú das direcciones y ella sigue el camino con el dedo; luego al revés. Ej. 5. Lectura + Ej. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Speaking: plano de su casa ideal. Tarea del house tour."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- In my house have… → There are…\n- There is two bedrooms → There are two bedrooms.\n- In the home → at home. In the table → on the table.\n- Olvidar any en negativo: There aren't chairs → mejor There aren't any chairs.\n\n**Versión en línea**\nGoogle Maps con Street View es perfecto: \"caminen\" juntos por una calle real (Go straight… now turn left… what's on the corner?).",
+    "keysText": "Ejercicio 1: 1 There's · 2 There are · 3 There isn't · 4 There aren't · 5 There's · 6 There are\nEjercicio 2: 1. Is there a gym near your house? Yes, there is. 2. Are there any parks in your neighborhood? No, there aren't. 3. Is there a TV in your bedroom? No, there isn't. 4. How many bedrooms are there in your house?\nEjercicio 3: 1 under · 2 on · 3 in · 4 next to · 5 between · 6 across from\nEjercicio 4: 1 bedroom · 2 kitchen · 3 bathroom · 4 living room · 5 garage\nEjercicio 5: 1. Turn right. 2. Go straight for two blocks. 3. It's on the corner. 4. Cross the street at the traffic light. 5. Don't turn here.\nEjercicio 6: 1. No, it isn't. It's small, but very nice. 2. There are two. 3. No, there isn't. 4. A lot of plants. 5. Across from her building. 6. No, there isn't."
+  }
+}

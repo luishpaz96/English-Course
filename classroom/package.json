@@ -1,8 +1,8 @@
 {
   "name": "saturday-english-classroom",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
-  "description": "Saturday English · Live Classroom — local-first virtual classroom",
+  "description": "Saturday English \u00b7 Live Classroom \u2014 local-first virtual classroom",
   "type": "module",
   "engines": {
     "node": ">=20"
@@ -11,7 +11,8 @@
     "start": "node server/index.js",
     "test": "node --test --test-concurrency=1",
     "content:index": "node server/content.js --write-index",
-    "postinstall": "node server/vendor.js"
+    "postinstall": "node server/vendor.js",
+    "package": "node tools/package/build.js"
   },
   "dependencies": {
     "express": "^5.3.0",
@@ -19,5 +20,9 @@
     "qrcode": "^1.5.4",
     "selfsigned": "^5.5.0",
     "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "postject": "^1.0.0-alpha.6"
   }
 }

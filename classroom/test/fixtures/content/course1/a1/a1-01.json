@@ -1,7 +1,7 @@
 {
   "id": "a1-01", "course": "course1", "level": "A1", "number": 1, "title": "Fixture unit", "goals": ["Test the app."],
   "sections": [
-    { "id": "ex-1", "type": "exercise", "number": 1, "title": "Complete with am or is.", "kind": "gap",
+    { "id": "ex-1", "type": "exercise", "number": 1, "title": "Complete with am or is.", "kind": "gap", "text": "**The López family** are at home.",
       "items": [{ "n": 1, "prompt": "I ___ Ana.", "answers": ["am"] }, { "n": 2, "prompt": "She ___ here.", "answers": ["is"] }], "grading": "auto" },
     { "id": "reading-1", "type": "reading", "title": "A note", "body": "Ana is from Spain.", "audio": null,
       "questions": { "kind": "truefalse", "title": "True or false?", "items": [{ "n": 1, "prompt": "Ana is Spanish.", "answers": ["T"] }] } },

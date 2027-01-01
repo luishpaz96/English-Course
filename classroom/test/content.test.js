@@ -14,7 +14,8 @@ test('index lists courses, levels, units and exams', () => {
   assert.deepEqual(index.courses[0].levels[0].units.map((u) => [u.ref, u.title]), [
     ['course1/a1/a1-01', 'Fixture unit'], ['course1/a1/a1-02', 'Unit 2'],
   ]);
-  assert.deepEqual(index.exams.map((e) => e.ref), ['exams/a1-progress']);
+  assert.deepEqual(index.exams.map((e) => e.ref), ['exams/a1-progress', 'exams/b1-progress']);
+  assert.deepEqual(store.get('exams/b1-progress').parts.map((p) => p.id), ['part-1', 'part-2', 'part-3', 'part-4', 'part-5', 'part-6']);
 });
 
 test('real-life sections are merged into the unit, or used alone', () => {

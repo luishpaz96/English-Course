@@ -53,3 +53,8 @@ export const setLevel = (level) => { document.body.dataset.level = level || ''; 
 export const allUnits = (index) => index.courses.flatMap((c) => c.levels.flatMap((l) => l.units.map((u) => ({ ...u, level: l.level, course: c.title }))));
 
 export const unitLabel = (u) => (u.title === `Unit ${u.number}` ? `${u.level} · Unit ${u.number}` : `${u.level} · ${u.number}. ${u.title}`);
+
+/** The key to fetch recordings, as a cookie so that <audio> sends it. */
+export const setMediaToken = (name, token) => {
+  document.cookie = token ? `${name}=${token}; path=/; SameSite=Lax` : `${name}=; path=/; Max-Age=0`;
+};

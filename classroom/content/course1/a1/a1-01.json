@@ -21,20 +21,90 @@
       "type": "vocab",
       "title": "Saludos y despedidas · Greetings",
       "items": [
-        { "term": "Hello / Hi", "gloss": "Hola", "pron": "jelóu / jái", "example": "" },
-        { "term": "Good morning", "gloss": "Buenos días", "pron": "gud mórning", "example": "" },
-        { "term": "Good afternoon", "gloss": "Buenas tardes", "pron": "gud afternún", "example": "" },
-        { "term": "Good evening", "gloss": "Buenas noches (al llegar)", "pron": "gud ívning", "example": "" },
-        { "term": "Good night", "gloss": "Buenas noches (al irte o dormir)", "pron": "gud náit", "example": "" },
-        { "term": "Goodbye / Bye", "gloss": "Adiós", "pron": "gudbái / bái", "example": "" },
-        { "term": "See you later", "gloss": "Nos vemos luego", "pron": "sí iu léirer", "example": "" },
-        { "term": "See you tomorrow", "gloss": "Nos vemos mañana", "pron": "sí iu tumórou", "example": "" },
-        { "term": "How are you?", "gloss": "¿Cómo estás?", "pron": "jáu ar iú", "example": "" },
-        { "term": "I'm fine, thanks.", "gloss": "Estoy bien, gracias.", "pron": "áim fáin, θénks", "example": "" },
-        { "term": "And you?", "gloss": "¿Y tú?", "pron": "and iú", "example": "" },
-        { "term": "Nice to meet you.", "gloss": "Mucho gusto.", "pron": "náis tu mít iu", "example": "" },
-        { "term": "What's your name?", "gloss": "¿Cómo te llamas?", "pron": "uáts iór néim", "example": "" },
-        { "term": "My name is… / I'm…", "gloss": "Me llamo… / Soy…", "pron": "mái néim is / áim", "example": "" }
+        {
+          "term": "Hello / Hi",
+          "gloss": "Hola",
+          "pron": "jelóu / jái",
+          "example": ""
+        },
+        {
+          "term": "Good morning",
+          "gloss": "Buenos días",
+          "pron": "gud mórning",
+          "example": ""
+        },
+        {
+          "term": "Good afternoon",
+          "gloss": "Buenas tardes",
+          "pron": "gud afternún",
+          "example": ""
+        },
+        {
+          "term": "Good evening",
+          "gloss": "Buenas noches (al llegar)",
+          "pron": "gud ívning",
+          "example": ""
+        },
+        {
+          "term": "Good night",
+          "gloss": "Buenas noches (al irte o dormir)",
+          "pron": "gud náit",
+          "example": ""
+        },
+        {
+          "term": "Goodbye / Bye",
+          "gloss": "Adiós",
+          "pron": "gudbái / bái",
+          "example": ""
+        },
+        {
+          "term": "See you later",
+          "gloss": "Nos vemos luego",
+          "pron": "sí iu léirer",
+          "example": ""
+        },
+        {
+          "term": "See you tomorrow",
+          "gloss": "Nos vemos mañana",
+          "pron": "sí iu tumórou",
+          "example": ""
+        },
+        {
+          "term": "How are you?",
+          "gloss": "¿Cómo estás?",
+          "pron": "jáu ar iú",
+          "example": ""
+        },
+        {
+          "term": "I'm fine, thanks.",
+          "gloss": "Estoy bien, gracias.",
+          "pron": "áim fáin, θénks",
+          "example": ""
+        },
+        {
+          "term": "And you?",
+          "gloss": "¿Y tú?",
+          "pron": "and iú",
+          "example": ""
+        },
+        {
+          "term": "Nice to meet you.",
+          "gloss": "Mucho gusto.",
+          "pron": "náis tu mít iu",
+          "example": ""
+        },
+        {
+          "term": "What's your name?",
+          "gloss": "¿Cómo te llamas?",
+          "pron": "uáts iór néim",
+          "example": ""
+        },
+        {
+          "term": "My name is… / I'm…",
+          "gloss": "Me llamo… / Soy…",
+          "pron": "mái néim is / áim",
+          "example": ""
+        }
       ]
     },
     {
@@ -42,12 +112,42 @@
       "type": "vocab",
       "title": "Frases para la clase · Classroom English",
       "items": [
-        { "term": "Repeat, please.", "gloss": "Repite, por favor.", "pron": "ripít, plís", "example": "" },
-        { "term": "Can you repeat that?", "gloss": "¿Puedes repetir eso?", "pron": "kan iu ripít ðat", "example": "" },
-        { "term": "How do you say … in English?", "gloss": "¿Cómo se dice … en inglés?", "pron": "jáu du iu séi … in ínglish", "example": "" },
-        { "term": "How do you spell it?", "gloss": "¿Cómo se escribe?", "pron": "jáu du iu spél it", "example": "" },
-        { "term": "I don't understand.", "gloss": "No entiendo.", "pron": "ái dóunt anderstánd", "example": "" },
-        { "term": "Slowly, please.", "gloss": "Más despacio, por favor.", "pron": "slóuli, plís", "example": "" }
+        {
+          "term": "Repeat, please.",
+          "gloss": "Repite, por favor.",
+          "pron": "ripít, plís",
+          "example": ""
+        },
+        {
+          "term": "Can you repeat that?",
+          "gloss": "¿Puedes repetir eso?",
+          "pron": "kan iu ripít ðat",
+          "example": ""
+        },
+        {
+          "term": "How do you say … in English?",
+          "gloss": "¿Cómo se dice … en inglés?",
+          "pron": "jáu du iu séi … in ínglish",
+          "example": ""
+        },
+        {
+          "term": "How do you spell it?",
+          "gloss": "¿Cómo se escribe?",
+          "pron": "jáu du iu spél it",
+          "example": ""
+        },
+        {
+          "term": "I don't understand.",
+          "gloss": "No entiendo.",
+          "pron": "ái dóunt anderstánd",
+          "example": ""
+        },
+        {
+          "term": "Slowly, please.",
+          "gloss": "Más despacio, por favor.",
+          "pron": "slóuli, plís",
+          "example": ""
+        }
       ]
     },
     {
@@ -55,27 +155,132 @@
       "type": "vocab",
       "title": "Números 0–20 · Numbers",
       "items": [
-        { "term": "0 · zero", "gloss": "cero", "pron": "zírou", "example": "" },
-        { "term": "1 · one", "gloss": "uno", "pron": "uán", "example": "" },
-        { "term": "2 · two", "gloss": "dos", "pron": "tú", "example": "" },
-        { "term": "3 · three", "gloss": "tres", "pron": "θrí", "example": "" },
-        { "term": "4 · four", "gloss": "cuatro", "pron": "fór", "example": "" },
-        { "term": "5 · five", "gloss": "cinco", "pron": "fáiv", "example": "" },
-        { "term": "6 · six", "gloss": "seis", "pron": "síks", "example": "" },
-        { "term": "7 · seven", "gloss": "siete", "pron": "séven", "example": "" },
-        { "term": "8 · eight", "gloss": "ocho", "pron": "éit", "example": "" },
-        { "term": "9 · nine", "gloss": "nueve", "pron": "náin", "example": "" },
-        { "term": "10 · ten", "gloss": "diez", "pron": "tén", "example": "" },
-        { "term": "11 · eleven", "gloss": "once", "pron": "iléven", "example": "" },
-        { "term": "12 · twelve", "gloss": "doce", "pron": "tuélv", "example": "" },
-        { "term": "13 · thirteen", "gloss": "trece", "pron": "θertín", "example": "" },
-        { "term": "14 · fourteen", "gloss": "catorce", "pron": "fortín", "example": "" },
-        { "term": "15 · fifteen", "gloss": "quince", "pron": "fiftín", "example": "" },
-        { "term": "16 · sixteen", "gloss": "dieciséis", "pron": "sikstín", "example": "" },
-        { "term": "17 · seventeen", "gloss": "diecisiete", "pron": "seventín", "example": "" },
-        { "term": "18 · eighteen", "gloss": "dieciocho", "pron": "eitín", "example": "" },
-        { "term": "19 · nineteen", "gloss": "diecinueve", "pron": "naintín", "example": "" },
-        { "term": "20 · twenty", "gloss": "veinte", "pron": "tuénti", "example": "" }
+        {
+          "term": "0 · zero",
+          "gloss": "cero",
+          "pron": "zírou",
+          "example": ""
+        },
+        {
+          "term": "1 · one",
+          "gloss": "uno",
+          "pron": "uán",
+          "example": ""
+        },
+        {
+          "term": "2 · two",
+          "gloss": "dos",
+          "pron": "tú",
+          "example": ""
+        },
+        {
+          "term": "3 · three",
+          "gloss": "tres",
+          "pron": "θrí",
+          "example": ""
+        },
+        {
+          "term": "4 · four",
+          "gloss": "cuatro",
+          "pron": "fór",
+          "example": ""
+        },
+        {
+          "term": "5 · five",
+          "gloss": "cinco",
+          "pron": "fáiv",
+          "example": ""
+        },
+        {
+          "term": "6 · six",
+          "gloss": "seis",
+          "pron": "síks",
+          "example": ""
+        },
+        {
+          "term": "7 · seven",
+          "gloss": "siete",
+          "pron": "séven",
+          "example": ""
+        },
+        {
+          "term": "8 · eight",
+          "gloss": "ocho",
+          "pron": "éit",
+          "example": ""
+        },
+        {
+          "term": "9 · nine",
+          "gloss": "nueve",
+          "pron": "náin",
+          "example": ""
+        },
+        {
+          "term": "10 · ten",
+          "gloss": "diez",
+          "pron": "tén",
+          "example": ""
+        },
+        {
+          "term": "11 · eleven",
+          "gloss": "once",
+          "pron": "iléven",
+          "example": ""
+        },
+        {
+          "term": "12 · twelve",
+          "gloss": "doce",
+          "pron": "tuélv",
+          "example": ""
+        },
+        {
+          "term": "13 · thirteen",
+          "gloss": "trece",
+          "pron": "θertín",
+          "example": ""
+        },
+        {
+          "term": "14 · fourteen",
+          "gloss": "catorce",
+          "pron": "fortín",
+          "example": ""
+        },
+        {
+          "term": "15 · fifteen",
+          "gloss": "quince",
+          "pron": "fiftín",
+          "example": ""
+        },
+        {
+          "term": "16 · sixteen",
+          "gloss": "dieciséis",
+          "pron": "sikstín",
+          "example": ""
+        },
+        {
+          "term": "17 · seventeen",
+          "gloss": "diecisiete",
+          "pron": "seventín",
+          "example": ""
+        },
+        {
+          "term": "18 · eighteen",
+          "gloss": "dieciocho",
+          "pron": "eitín",
+          "example": ""
+        },
+        {
+          "term": "19 · nineteen",
+          "gloss": "diecinueve",
+          "pron": "naintín",
+          "example": ""
+        },
+        {
+          "term": "20 · twenty",
+          "gloss": "veinte",
+          "pron": "tuénti",
+          "example": ""
+        }
       ]
     },
     {
@@ -102,16 +307,84 @@
       "number": 1,
       "title": "Completa con am, is o are.",
       "kind": "gap",
-      "bank": ["am", "is", "are"],
+      "bank": [
+        "am",
+        "is",
+        "are"
+      ],
       "items": [
-        { "n": 1, "prompt": "I ___ Sofía.", "answers": ["am"], "options": [], "model": "" },
-        { "n": 2, "prompt": "You ___ my friend.", "answers": ["are"], "options": [], "model": "" },
-        { "n": 3, "prompt": "She ___ a teacher.", "answers": ["is"], "options": [], "model": "" },
-        { "n": 4, "prompt": "We ___ in class.", "answers": ["are"], "options": [], "model": "" },
-        { "n": 5, "prompt": "He ___ from Puebla.", "answers": ["is"], "options": [], "model": "" },
-        { "n": 6, "prompt": "It ___ a pen.", "answers": ["is"], "options": [], "model": "" },
-        { "n": 7, "prompt": "They ___ happy.", "answers": ["are"], "options": [], "model": "" },
-        { "n": 8, "prompt": "I ___ 28 years old.", "answers": ["am"], "options": [], "model": "" }
+        {
+          "n": 1,
+          "prompt": "I ___ Sofía.",
+          "answers": [
+            "am"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "You ___ my friend.",
+          "answers": [
+            "are"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "She ___ a teacher.",
+          "answers": [
+            "is"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "We ___ in class.",
+          "answers": [
+            "are"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "He ___ from Puebla.",
+          "answers": [
+            "is"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "It ___ a pen.",
+          "answers": [
+            "is"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "They ___ happy.",
+          "answers": [
+            "are"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "I ___ 28 years old.",
+          "answers": [
+            "am"
+          ],
+          "options": [],
+          "model": ""
+        }
       ],
       "grading": "auto"
     },
@@ -122,14 +395,78 @@
       "title": "Escribe la contracción.",
       "kind": "gap",
       "items": [
-        { "n": 1, "prompt": "I am → ___", "answers": ["I'm"], "options": [], "model": "" },
-        { "n": 2, "prompt": "you are → ___", "answers": ["you're"], "options": [], "model": "" },
-        { "n": 3, "prompt": "he is → ___", "answers": ["he's"], "options": [], "model": "" },
-        { "n": 4, "prompt": "she is → ___", "answers": ["she's"], "options": [], "model": "" },
-        { "n": 5, "prompt": "it is → ___", "answers": ["it's"], "options": [], "model": "" },
-        { "n": 6, "prompt": "we are → ___", "answers": ["we're"], "options": [], "model": "" },
-        { "n": 7, "prompt": "they are → ___", "answers": ["they're"], "options": [], "model": "" },
-        { "n": 8, "prompt": "I am not → ___", "answers": ["I'm not"], "options": [], "model": "" }
+        {
+          "n": 1,
+          "prompt": "I am → ___",
+          "answers": [
+            "I'm"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "you are → ___",
+          "answers": [
+            "you're"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "he is → ___",
+          "answers": [
+            "he's"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "she is → ___",
+          "answers": [
+            "she's"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "it is → ___",
+          "answers": [
+            "it's"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "we are → ___",
+          "answers": [
+            "we're"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "they are → ___",
+          "answers": [
+            "they're"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "I am not → ___",
+          "answers": [
+            "I'm not"
+          ],
+          "options": [],
+          "model": ""
+        }
       ],
       "grading": "auto"
     },
@@ -140,11 +477,81 @@
       "title": "Une cada frase con su respuesta.",
       "kind": "match",
       "items": [
-        { "n": 1, "prompt": "How are you?", "answers": ["I'm fine, thanks. And you?"], "options": ["Nice to meet you, too.", "Good night! See you tomorrow.", "I'm fine, thanks. And you?", "My name is Laura.", "L-A-U-R-A."], "model": "" },
-        { "n": 2, "prompt": "Nice to meet you.", "answers": ["Nice to meet you, too."], "options": ["Nice to meet you, too.", "Good night! See you tomorrow.", "I'm fine, thanks. And you?", "My name is Laura.", "L-A-U-R-A."], "model": "" },
-        { "n": 3, "prompt": "What's your name?", "answers": ["My name is Laura."], "options": ["Nice to meet you, too.", "Good night! See you tomorrow.", "I'm fine, thanks. And you?", "My name is Laura.", "L-A-U-R-A."], "model": "" },
-        { "n": 4, "prompt": "Good night!", "answers": ["Good night! See you tomorrow."], "options": ["Nice to meet you, too.", "Good night! See you tomorrow.", "I'm fine, thanks. And you?", "My name is Laura.", "L-A-U-R-A."], "model": "" },
-        { "n": 5, "prompt": "How do you spell it?", "answers": ["L-A-U-R-A."], "options": ["Nice to meet you, too.", "Good night! See you tomorrow.", "I'm fine, thanks. And you?", "My name is Laura.", "L-A-U-R-A."], "model": "" }
+        {
+          "n": 1,
+          "prompt": "How are you?",
+          "answers": [
+            "I'm fine, thanks. And you?"
+          ],
+          "options": [
+            "Nice to meet you, too.",
+            "Good night! See you tomorrow.",
+            "I'm fine, thanks. And you?",
+            "My name is Laura.",
+            "L-A-U-R-A."
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Nice to meet you.",
+          "answers": [
+            "Nice to meet you, too."
+          ],
+          "options": [
+            "Nice to meet you, too.",
+            "Good night! See you tomorrow.",
+            "I'm fine, thanks. And you?",
+            "My name is Laura.",
+            "L-A-U-R-A."
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "What's your name?",
+          "answers": [
+            "My name is Laura."
+          ],
+          "options": [
+            "Nice to meet you, too.",
+            "Good night! See you tomorrow.",
+            "I'm fine, thanks. And you?",
+            "My name is Laura.",
+            "L-A-U-R-A."
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Good night!",
+          "answers": [
+            "Good night! See you tomorrow."
+          ],
+          "options": [
+            "Nice to meet you, too.",
+            "Good night! See you tomorrow.",
+            "I'm fine, thanks. And you?",
+            "My name is Laura.",
+            "L-A-U-R-A."
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "How do you spell it?",
+          "answers": [
+            "L-A-U-R-A."
+          ],
+          "options": [
+            "Nice to meet you, too.",
+            "Good night! See you tomorrow.",
+            "I'm fine, thanks. And you?",
+            "My name is Laura.",
+            "L-A-U-R-A."
+          ],
+          "model": ""
+        }
       ],
       "grading": "auto"
     },
@@ -155,11 +562,51 @@
       "title": "¿Qué saludo usas? Completa con morning, afternoon, evening o night.",
       "kind": "gap",
       "items": [
-        { "n": 1, "prompt": "8:00 a.m., llegas a la oficina: Good ___!", "answers": ["morning"], "options": [], "model": "" },
-        { "n": 2, "prompt": "3:00 p.m., llamas a un cliente: Good ___!", "answers": ["afternoon"], "options": [], "model": "" },
-        { "n": 3, "prompt": "8:00 p.m., llegas a una cena: Good ___!", "answers": ["evening"], "options": [], "model": "" },
-        { "n": 4, "prompt": "11:00 p.m., te vas a dormir: Good ___!", "answers": ["night"], "options": [], "model": "" },
-        { "n": 5, "prompt": "10:00 a.m., entras a una tienda: Good ___!", "answers": ["morning"], "options": [], "model": "" }
+        {
+          "n": 1,
+          "prompt": "8:00 a.m., llegas a la oficina: Good ___!",
+          "answers": [
+            "morning"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "3:00 p.m., llamas a un cliente: Good ___!",
+          "answers": [
+            "afternoon"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "8:00 p.m., llegas a una cena: Good ___!",
+          "answers": [
+            "evening"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "11:00 p.m., te vas a dormir: Good ___!",
+          "answers": [
+            "night"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "10:00 a.m., entras a una tienda: Good ___!",
+          "answers": [
+            "morning"
+          ],
+          "options": [],
+          "model": ""
+        }
       ],
       "grading": "auto"
     },
@@ -170,14 +617,78 @@
       "title": "Escribe los números con letra.",
       "kind": "gap",
       "items": [
-        { "n": 1, "prompt": "3 → ___", "answers": ["three"], "options": [], "model": "" },
-        { "n": 2, "prompt": "7 → ___", "answers": ["seven"], "options": [], "model": "" },
-        { "n": 3, "prompt": "11 → ___", "answers": ["eleven"], "options": [], "model": "" },
-        { "n": 4, "prompt": "12 → ___", "answers": ["twelve"], "options": [], "model": "" },
-        { "n": 5, "prompt": "13 → ___", "answers": ["thirteen"], "options": [], "model": "" },
-        { "n": 6, "prompt": "15 → ___", "answers": ["fifteen"], "options": [], "model": "" },
-        { "n": 7, "prompt": "18 → ___", "answers": ["eighteen"], "options": [], "model": "" },
-        { "n": 8, "prompt": "20 → ___", "answers": ["twenty"], "options": [], "model": "" }
+        {
+          "n": 1,
+          "prompt": "3 → ___",
+          "answers": [
+            "three"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "7 → ___",
+          "answers": [
+            "seven"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "11 → ___",
+          "answers": [
+            "eleven"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "12 → ___",
+          "answers": [
+            "twelve"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "13 → ___",
+          "answers": [
+            "thirteen"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "15 → ___",
+          "answers": [
+            "fifteen"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "18 → ___",
+          "answers": [
+            "eighteen"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "20 → ___",
+          "answers": [
+            "twenty"
+          ],
+          "options": [],
+          "model": ""
+        }
       ],
       "grading": "auto"
     },
@@ -194,11 +705,51 @@
         "title": "Lee el texto. ¿Verdadero (True) o falso (False)?",
         "kind": "truefalse",
         "items": [
-          { "n": 1, "prompt": "Valeria is from Mexico.", "answers": ["T"], "options": [], "model": "" },
-          { "n": 2, "prompt": "She is 72.", "answers": ["F"], "options": [], "model": "She's 27." },
-          { "n": 3, "prompt": "Today is Sunday.", "answers": ["F"], "options": [], "model": "It's Saturday." },
-          { "n": 4, "prompt": "Daniel is the teacher.", "answers": ["T"], "options": [], "model": "" },
-          { "n": 5, "prompt": "Valeria is nervous and happy.", "answers": ["T"], "options": [], "model": "" }
+          {
+            "n": 1,
+            "prompt": "Valeria is from Mexico.",
+            "answers": [
+              "T"
+            ],
+            "options": [],
+            "model": ""
+          },
+          {
+            "n": 2,
+            "prompt": "She is 72.",
+            "answers": [
+              "F"
+            ],
+            "options": [],
+            "model": "She's 27."
+          },
+          {
+            "n": 3,
+            "prompt": "Today is Sunday.",
+            "answers": [
+              "F"
+            ],
+            "options": [],
+            "model": "It's Saturday."
+          },
+          {
+            "n": 4,
+            "prompt": "Daniel is the teacher.",
+            "answers": [
+              "T"
+            ],
+            "options": [],
+            "model": ""
+          },
+          {
+            "n": 5,
+            "prompt": "Valeria is nervous and happy.",
+            "answers": [
+              "T"
+            ],
+            "options": [],
+            "model": ""
+          }
         ],
         "grading": "auto"
       }
@@ -210,12 +761,60 @@
       "title": "Completa el diálogo.",
       "kind": "gap",
       "items": [
-        { "n": 1, "prompt": "A: Hi! I'm Tom. What's ___ name?", "answers": ["your"], "options": [], "model": "" },
-        { "n": 2, "prompt": "B: ___ name is Ana.", "answers": ["My"], "options": [], "model": "" },
-        { "n": 3, "prompt": "A: Nice to ___ you, Ana.", "answers": ["meet"], "options": [], "model": "" },
-        { "n": 4, "prompt": "B: Nice to meet you, ___.", "answers": ["too"], "options": [], "model": "" },
-        { "n": 5, "prompt": "A: How ___ you?", "answers": ["are"], "options": [], "model": "" },
-        { "n": 6, "prompt": "B: I'm ___, thanks. And you?", "answers": ["fine"], "options": [], "model": "" }
+        {
+          "n": 1,
+          "prompt": "A: Hi! I'm Tom. What's ___ name?",
+          "answers": [
+            "your"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "B: ___ name is Ana.",
+          "answers": [
+            "My"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "A: Nice to ___ you, Ana.",
+          "answers": [
+            "meet"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "B: Nice to meet you, ___.",
+          "answers": [
+            "too"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "A: How ___ you?",
+          "answers": [
+            "are"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "B: I'm ___, thanks. And you?",
+          "answers": [
+            "fine"
+          ],
+          "options": [],
+          "model": ""
+        }
       ],
       "grading": "auto"
     },
@@ -224,6 +823,75 @@
       "type": "speaking",
       "title": "¡A hablar! · Practica con tu profesor",
       "body": "- Saluda según la hora real del día y pregunta How are you?\n- Preséntate: tu nombre y cómo estás.\n- Deletrea tu nombre y tu apellido. Luego pregunta: How do you spell your name?\n- Tu profesor dice un número del 0 al 20 y tú escribes; luego cambien.\n- Usa una frase de clase: Can you repeat that? / Slowly, please."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Checking in",
+      "setting": "Valeria llega a un hotel en San Antonio, Texas. La recepcionista le pide su nombre… ¡y que lo deletree!",
+      "lines": [
+        {
+          "speaker": "Receptionist",
+          "text": "Good evening! Welcome to the River Hotel."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi! I have a reservation. My name is Valeria López."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Can you spell your last name, please?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Sure. L-O-P-E-Z."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Thank you. You're in room 214. Here's your key."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thank you very much!"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "You're welcome. Have a nice evening!"
+        }
+      ],
+      "notice": "**Can you spell…?** (¿puede deletrear…?) · **last name** (apellido) · **Here's your key** (aquí tiene su llave) · **You're welcome** (de nada) · El cuarto 214 se dice *two one four* o *two fourteen*.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Check-in at a hotel",
+      "situation": "Llegas a un hotel en Nueva York. Tienes una reservación.",
+      "you": "Una turista amable (¡con tu nombre real!).",
+      "goals": [
+        "Saluda según la hora y di que tienes una reservación.",
+        "Di y deletrea tu nombre y tu apellido.",
+        "Da las gracias y despídete."
+      ],
+      "moves": [
+        "Good morning / Good evening!",
+        "I have a reservation.",
+        "My name is…",
+        "It's L-O-P-E-Z.",
+        "Thank you!",
+        "Have a nice day!"
+      ],
+      "swap": "Ahora tú eres la recepcionista y tu profesor es el turista.",
+      "secret": {
+        "them": "Recepcionista muy amable. Pide el nombre, pide que lo deletree y da el número de cuarto y la llave.",
+        "twists": [],
+        "check": [
+          "Saluda y se despide de forma adecuada a la hora (*Good evening*).",
+          "Deletrea sin confundir la E con la I, ni la G con la J.",
+          "Dice siempre el sujeto (*I have…, My name is…*)."
+        ]
+      }
     },
     {
       "id": "writing-1",
@@ -242,11 +910,39 @@
       "id": "media-1",
       "type": "media",
       "items": [
-        { "kind": "yt", "title": "", "query": "Rachel's English alphabet pronunciation", "url": null, "note": "El alfabeto con pronunciación americana clara. Repite cada letra en voz alta." },
-        { "kind": "yt", "title": "", "query": "how to introduce yourself in English for beginners", "url": null, "note": "Elige un video de menos de 10 minutos y repite las frases." },
-        { "kind": "yt", "title": "", "query": "Extr@ English episode 1", "url": null, "note": "Comedia hecha para estudiantes: Héctor llega a vivir con dos chicas. Velo con subtítulos en español." },
-        { "kind": "song", "title": "Hello, Goodbye — The Beatles", "url": null, "note": "Una canción construida con opuestos. Escúchala y anota los pares de opuestos que reconozcas." },
-        { "kind": "web", "title": "Quizlet (tarjetas de vocabulario)", "url": null, "note": "Crea tus tarjetas con el vocabulario de cada unidad y repásalas 10 min al día." }
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Rachel's English alphabet pronunciation",
+          "url": null,
+          "note": "El alfabeto con pronunciación americana clara. Repite cada letra en voz alta."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "how to introduce yourself in English for beginners",
+          "url": null,
+          "note": "Elige un video de menos de 10 minutos y repite las frases."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Extr@ English episode 1",
+          "url": null,
+          "note": "Comedia hecha para estudiantes: Héctor llega a vivir con dos chicas. Velo con subtítulos en español."
+        },
+        {
+          "kind": "song",
+          "title": "Hello, Goodbye — The Beatles",
+          "url": null,
+          "note": "Una canción construida con opuestos. Escúchala y anota los pares de opuestos que reconozcas."
+        },
+        {
+          "kind": "web",
+          "title": "Quizlet (tarjetas de vocabulario)",
+          "url": null,
+          "note": "Crea tus tarjetas con el vocabulario de cada unidad y repásalas 10 min al día."
+        }
       ]
     },
     {
@@ -266,13 +962,41 @@
       {
         "title": "Plan de clase (120 min)",
         "rows": [
-          { "min": 10, "activity": "Warm-up (0:00–0:10)", "notes": "Saluda en inglés según la hora real. Acuerden 3 reglas: los errores están permitidos, se vale pedir Repeat, please, y nada de burlas (de ninguno de los dos)." },
-          { "min": 15, "activity": "¿Qué ya sabe? (0:10–0:25)", "notes": "Hagan juntos la lista \"Words I already know\": marcas, canciones, apps, palabras de trabajo. Siempre sale más de lo que ella cree: buen arranque de confianza." },
-          { "min": 25, "activity": "Saludos + TO BE (0:25–0:50)", "notes": "Saludos con mímica (sol saliendo, sol arriba, luna). Luego la tabla de to be: \"soy / estoy = I am\". Practiquen contracciones en coro y rápido." },
-          { "min": 10, "activity": "Descanso (0:50–1:00)", "notes": "Pon de fondo Hello, Goodbye." },
-          { "min": 20, "activity": "Práctica (1:00–1:20)", "notes": "Ej. 1–4 del libro. Ella lee en voz alta y tú confirmas; corrige sólo lo importante." },
-          { "min": 20, "activity": "Alfabeto + números (1:20–1:40)", "notes": "Video del alfabeto. Juego Spell it!: tú deletreas marcas (N-I-K-E, A-P-P-L-E) y ella adivina; luego al revés. Bingo de números 0–20 (Ej. 5)." },
-          { "min": 20, "activity": "Real life + cierre (1:40–2:00)", "notes": "Diálogo Checking in y role-play en el hotel: ella deletrea su nombre real; luego cambian papeles. Lectura + Ej. 6–7. Tarea. Exit ticket: 3 saludos y su nombre deletreado." }
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Saluda en inglés según la hora real. Acuerden 3 reglas: los errores están permitidos, se vale pedir Repeat, please, y nada de burlas (de ninguno de los dos)."
+          },
+          {
+            "min": 15,
+            "activity": "¿Qué ya sabe? (0:10–0:25)",
+            "notes": "Hagan juntos la lista \"Words I already know\": marcas, canciones, apps, palabras de trabajo. Siempre sale más de lo que ella cree: buen arranque de confianza."
+          },
+          {
+            "min": 25,
+            "activity": "Saludos + TO BE (0:25–0:50)",
+            "notes": "Saludos con mímica (sol saliendo, sol arriba, luna). Luego la tabla de to be: \"soy / estoy = I am\". Practiquen contracciones en coro y rápido."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:50–1:00)",
+            "notes": "Pon de fondo Hello, Goodbye."
+          },
+          {
+            "min": 20,
+            "activity": "Práctica (1:00–1:20)",
+            "notes": "Ej. 1–4 del libro. Ella lee en voz alta y tú confirmas; corrige sólo lo importante."
+          },
+          {
+            "min": 20,
+            "activity": "Alfabeto + números (1:20–1:40)",
+            "notes": "Video del alfabeto. Juego Spell it!: tú deletreas marcas (N-I-K-E, A-P-P-L-E) y ella adivina; luego al revés. Bingo de números 0–20 (Ej. 5)."
+          },
+          {
+            "min": 20,
+            "activity": "Real life + cierre (1:40–2:00)",
+            "notes": "Diálogo Checking in y role-play en el hotel: ella deletrea su nombre real; luego cambian papeles. Lectura + Ej. 6–7. Tarea. Exit ticket: 3 saludos y su nombre deletreado."
+          }
         ]
       }
     ],

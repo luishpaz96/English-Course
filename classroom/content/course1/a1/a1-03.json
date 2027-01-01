@@ -1,0 +1,839 @@
+{
+  "id": "a1-03",
+  "course": "course1",
+  "level": "A1",
+  "number": 3,
+  "title": "What's this?",
+  "subtitle": "Objetos, colores y adjetivos básicos",
+  "language": "a / an · plurales · this, that, these, those · adjetivo + sustantivo",
+  "vocabulary": "Objetos personales y de casa · colores · adjetivos básicos",
+  "realLife": "How much is this? · At a souvenir stall",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Nombrar objetos de todos los días.",
+    "Usar a / an y formar plurales.",
+    "Señalar cosas cerca y lejos: this, that, these, those.",
+    "Describir objetos con colores y adjetivos."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Objetos · Everyday objects",
+      "items": [
+        {
+          "term": "cell phone / phone",
+          "gloss": "celular / teléfono",
+          "pron": "sel fóun",
+          "example": ""
+        },
+        {
+          "term": "pen / pencil",
+          "gloss": "pluma / lápiz",
+          "pron": "pen / pénsil",
+          "example": ""
+        },
+        {
+          "term": "key(s)",
+          "gloss": "llave(s)",
+          "pron": "kí(s)",
+          "example": ""
+        },
+        {
+          "term": "laptop",
+          "gloss": "laptop",
+          "pron": "láptap",
+          "example": ""
+        },
+        {
+          "term": "wallet",
+          "gloss": "cartera",
+          "pron": "uólet",
+          "example": ""
+        },
+        {
+          "term": "chair / table",
+          "gloss": "silla / mesa",
+          "pron": "cher / téibel",
+          "example": ""
+        },
+        {
+          "term": "bag / purse",
+          "gloss": "bolsa",
+          "pron": "bag / pers",
+          "example": ""
+        },
+        {
+          "term": "cup / mug",
+          "gloss": "taza",
+          "pron": "kap / mag",
+          "example": ""
+        },
+        {
+          "term": "glasses",
+          "gloss": "lentes",
+          "pron": "gláses",
+          "example": ""
+        },
+        {
+          "term": "bottle",
+          "gloss": "botella",
+          "pron": "bárel",
+          "example": ""
+        },
+        {
+          "term": "watch",
+          "gloss": "reloj de pulsera",
+          "pron": "uách",
+          "example": ""
+        },
+        {
+          "term": "door / window",
+          "gloss": "puerta / ventana",
+          "pron": "dor / uíndou",
+          "example": ""
+        },
+        {
+          "term": "umbrella",
+          "gloss": "paraguas",
+          "pron": "ambréla",
+          "example": ""
+        },
+        {
+          "term": "picture",
+          "gloss": "cuadro / foto",
+          "pron": "píkcher",
+          "example": ""
+        },
+        {
+          "term": "book / notebook",
+          "gloss": "libro / cuaderno",
+          "pron": "buk / nóutbuk",
+          "example": ""
+        },
+        {
+          "term": "gift",
+          "gloss": "regalo",
+          "pron": "guift",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Colores · Colors",
+      "items": [
+        {
+          "term": "red",
+          "gloss": "rojo",
+          "pron": "red",
+          "example": ""
+        },
+        {
+          "term": "orange",
+          "gloss": "naranja",
+          "pron": "óranch",
+          "example": ""
+        },
+        {
+          "term": "blue",
+          "gloss": "azul",
+          "pron": "blu",
+          "example": ""
+        },
+        {
+          "term": "pink",
+          "gloss": "rosa",
+          "pron": "pink",
+          "example": ""
+        },
+        {
+          "term": "green",
+          "gloss": "verde",
+          "pron": "grín",
+          "example": ""
+        },
+        {
+          "term": "purple",
+          "gloss": "morado",
+          "pron": "pérpel",
+          "example": ""
+        },
+        {
+          "term": "yellow",
+          "gloss": "amarillo",
+          "pron": "iélou",
+          "example": ""
+        },
+        {
+          "term": "brown",
+          "gloss": "café",
+          "pron": "bráun",
+          "example": ""
+        },
+        {
+          "term": "black",
+          "gloss": "negro",
+          "pron": "blak",
+          "example": ""
+        },
+        {
+          "term": "gray",
+          "gloss": "gris",
+          "pron": "gréi",
+          "example": ""
+        },
+        {
+          "term": "white",
+          "gloss": "blanco",
+          "pron": "uáit",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "Adjetivos · Adjectives",
+      "items": [
+        {
+          "term": "big / small",
+          "gloss": "grande / chico",
+          "pron": "big / smol",
+          "example": ""
+        },
+        {
+          "term": "new / old",
+          "gloss": "nuevo / viejo",
+          "pron": "nu / óuld",
+          "example": ""
+        },
+        {
+          "term": "cheap / expensive",
+          "gloss": "barato / caro",
+          "pron": "chíp / ekspénsiv",
+          "example": ""
+        },
+        {
+          "term": "beautiful / ugly",
+          "gloss": "bonito / feo",
+          "pron": "biúriful / ágli",
+          "example": ""
+        },
+        {
+          "term": "long / short",
+          "gloss": "largo / corto",
+          "pron": "long / short",
+          "example": ""
+        },
+        {
+          "term": "favorite",
+          "gloss": "favorito",
+          "pron": "féivrit",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "A / AN y plurales",
+      "body": "a + sonido de consonante · an + sonido de vocal. ¡Depende del sonido, no de la letra!\n\n| a | an |\n|---|---|\n| a book, a pen, a key | an apple, an umbrella, an orange |\n| a university (suena \"iu\") | an hour (la h no suena) |\n\n| Regla del plural | Ejemplos |\n|---|---|\n| + s (la mayoría) | book → books, key → keys |\n| + es después de s, sh, ch, x | glass → glasses, watch → watches, box → boxes |\n| consonante + y → ies | city → cities, baby → babies |\n| irregulares | man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth |"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "THIS / THAT / THESE / THOSE",
+      "body": "| | Cerca de mí | Lejos de mí |\n|---|---|---|\n| Singular | this (este/esta) — This is my phone. | that (ese/aquel) — That is your car. |\n| Plural | these (estos/estas) — These are my keys. | those (esos/aquellos) — Those are nice shoes. |\n\n- Preguntas: What's this? — It's a key. · What are these? — They're my glasses.\n- El adjetivo va antes del sustantivo y no se hace plural: a red car → two red cars (nunca cars reds).\n- What color is it? — It's blue. · My favorite color is green."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "THIS (corta) vs THESE (larga)",
+      "body": "**this /ɪ/:** \"i\" corta y relajada → \"ðis\".\n\n**these /iː/:** \"i\" larga y sonriendo → \"ðíiz\".\n\nPractica: this / these · ship / sheep · live / leave · sit / seat."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Escribe a o an.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "___ book",
+          "answers": [
+            "a"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "___ apple",
+          "answers": [
+            "an"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "___ umbrella",
+          "answers": [
+            "an"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "___ pen",
+          "answers": [
+            "a"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "___ orange",
+          "answers": [
+            "an"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "___ hour",
+          "answers": [
+            "an"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "___ university",
+          "answers": [
+            "a"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "___ egg",
+          "answers": [
+            "an"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Escribe el plural.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "watch → ___",
+          "answers": [
+            "watches"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "key → ___",
+          "answers": [
+            "keys"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "city → ___",
+          "answers": [
+            "cities"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "man → ___",
+          "answers": [
+            "men"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "glass → ___",
+          "answers": [
+            "glasses"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "child → ___",
+          "answers": [
+            "children"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "phone → ___",
+          "answers": [
+            "phones"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "person → ___",
+          "answers": [
+            "people"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Completa con this, that, these o those.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "(en tu mano) ___ is my phone.",
+          "answers": [
+            "This"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "(al otro lado de la calle) ___ is my car.",
+          "answers": [
+            "That"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "(en tu bolsa) ___ are my keys.",
+          "answers": [
+            "These"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "(en la vitrina de la tienda) ___ shoes are beautiful!",
+          "answers": [
+            "Those"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "(en tu muñeca) ___ watch is new.",
+          "answers": [
+            "This"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "(en la mesa de enfrente) Are ___ your glasses?",
+          "answers": [
+            "those"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Ordena las palabras.",
+      "kind": "order",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "car / a / red / is / it",
+          "answers": [
+            "It's a red car."
+          ],
+          "options": [],
+          "model": "It's a red car."
+        },
+        {
+          "n": 2,
+          "prompt": "are / my / these / keys",
+          "answers": [
+            "These are my keys."
+          ],
+          "options": [],
+          "model": "These are my keys."
+        },
+        {
+          "n": 3,
+          "prompt": "bag / is / new / that / your?",
+          "answers": [
+            "Is that your new bag?"
+          ],
+          "options": [],
+          "model": "Is that your new bag?"
+        },
+        {
+          "n": 4,
+          "prompt": "favorite / my / color / is / purple",
+          "answers": [
+            "My favorite color is purple."
+          ],
+          "options": [],
+          "model": "My favorite color is purple."
+        },
+        {
+          "n": 5,
+          "prompt": "expensive / are / those / glasses",
+          "answers": [
+            "Those glasses are expensive."
+          ],
+          "options": [],
+          "model": "Those glasses are expensive."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "What's in my bag?",
+      "body": "This is my bag. It's black and it's very big! My phone is in my bag. It's new. These are my keys, and this is my wallet. It's brown and it's old, but I love it. Oh, and these are my glasses. They're pink. And my favorite thing? My little red notebook. It's for my English class!",
+      "audio": null,
+      "questions": {
+        "id": "ex-5",
+        "type": "exercise",
+        "number": 5,
+        "title": "Lee y contesta.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Is the bag small?",
+            "answers": [
+              "No, it isn't. It's big.",
+              "No, it isn't. It's very big."
+            ],
+            "options": [],
+            "model": "No, it isn't. It's very big."
+          },
+          {
+            "n": 2,
+            "prompt": "Is the phone old?",
+            "answers": [
+              "No, it isn't. It's new."
+            ],
+            "options": [],
+            "model": "No, it isn't. It's new."
+          },
+          {
+            "n": 3,
+            "prompt": "What color is the wallet?",
+            "answers": [
+              "It's brown."
+            ],
+            "options": [],
+            "model": "It's brown."
+          },
+          {
+            "n": 4,
+            "prompt": "What color are the glasses?",
+            "answers": [
+              "They're pink."
+            ],
+            "options": [],
+            "model": "They're pink."
+          },
+          {
+            "n": 5,
+            "prompt": "What's her favorite thing?",
+            "answers": [
+              "Her little red notebook."
+            ],
+            "options": [],
+            "model": "Her little red notebook."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "ex-6",
+      "type": "exercise",
+      "number": 6,
+      "title": "Traduce al inglés.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Esas llaves son nuevas.",
+          "answers": [
+            "Those keys are new."
+          ],
+          "options": [],
+          "model": "Those keys are new."
+        },
+        {
+          "n": 2,
+          "prompt": "Este es mi libro favorito.",
+          "answers": [
+            "This is my favorite book."
+          ],
+          "options": [],
+          "model": "This is my favorite book."
+        },
+        {
+          "n": 3,
+          "prompt": "¿Qué es eso?",
+          "answers": [
+            "What's that?"
+          ],
+          "options": [],
+          "model": "What's that?"
+        },
+        {
+          "n": 4,
+          "prompt": "Son dos paraguas negros.",
+          "answers": [
+            "They're two black umbrellas."
+          ],
+          "options": [],
+          "model": "They're two black umbrellas."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar!",
+      "body": "- Señala cosas de la casa y pregunta: What's this? What are these? Tu profesor contesta; luego cambien.\n- Abre tu bolsa y describe 3 cosas: This is my wallet. It's brown and old.\n- Juego I spy with my little eye… something red! (adivinen el objeto).\n- What's your favorite color? What's your favorite thing in your house?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "How much is this?",
+      "setting": "Valeria está de vacaciones en Los Ángeles y compra recuerdos en un puesto del mercado.",
+      "lines": [
+        {
+          "speaker": "Seller",
+          "text": "Hi there! Can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes. How much is this mug?"
+        },
+        {
+          "speaker": "Seller",
+          "text": "That one? It's eight dollars."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "And these T-shirts?"
+        },
+        {
+          "speaker": "Seller",
+          "text": "Those are fifteen dollars each."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Do you have this T-shirt in blue?"
+        },
+        {
+          "speaker": "Seller",
+          "text": "Yes, here you are."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. The blue T-shirt and the mug, please."
+        },
+        {
+          "speaker": "Seller",
+          "text": "That's twenty-three dollars."
+        }
+      ],
+      "notice": "**How much is this…?** (una cosa) · **How much are these…?** (varias) · **each** (cada uno) · **here you are** (aquí tiene) · **That's…** (son… — el total).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At a souvenir stall",
+      "situation": "Estás en un mercado de San Francisco y quieres comprar 3 recuerdos para tu familia. Tienes 40 dólares.",
+      "you": "Una turista que pregunta precios y colores.",
+      "goals": [
+        "Pregunta el precio de 3 cosas: una que tienes en la mano y dos que están lejos.",
+        "Pide un color diferente.",
+        "Compra sin pasarte de 40 dólares."
+      ],
+      "moves": [
+        "How much is this / that…?",
+        "How much are these / those…?",
+        "Do you have it in…?",
+        "I'd like…",
+        "Here you are."
+      ],
+      "swap": "Tú eres la vendedora. Pon precios y colores.",
+      "secret": {
+        "them": "Vendedor de un puesto: llaveros ($5), tazas ($8), playeras ($15), gorras ($12), imanes ($3).",
+        "twists": [],
+        "check": [
+          "Usa *this / that* en singular y *these / those* en plural.",
+          "Dice bien los precios (*fifteen*, no *fifty*).",
+          "Pone el color antes de la cosa (*a blue cap*)."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Mis 5 cosas favoritas",
+      "body": "Describe 5 objetos tuyos con color y un adjetivo.",
+      "model": "My phone is black and new. My bag is big and brown. These are my glasses: they're pink. My favorite mug is white and it's very big. My watch is small and expensive."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- El adjetivo va antes y no cambia en plural: two red cars ✓ — two cars reds ✗\n- a / an depende del sonido: an hour (la h no suena), a university (suena \"iu\").\n- People ya es plural: People are nice ✓ — Peoples is nice ✗\n- Glasses, pants, jeans siempre en plural: My glasses are new.\n- Americano vs británico: color, gray, favorite (EE. UU.) · colour, grey, favourite (Reino Unido)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "a or an English grammar for beginners",
+          "url": null,
+          "note": "Explicación corta de cuándo usar a y cuándo an."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "this that these those English lesson",
+          "url": null,
+          "note": "Con ejemplos visuales de cerca y lejos."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "colors in English pronunciation",
+          "url": null,
+          "note": "Repite los colores. Fíjate en purple, yellow y orange."
+        },
+        {
+          "kind": "song",
+          "title": "Yellow — Coldplay",
+          "url": null,
+          "note": "Canción lenta y clara. Escucha cuántas veces aparece el color y qué cosas son amarillas."
+        },
+        {
+          "kind": "movie",
+          "title": "Toy Story (1995)",
+          "note": "El cuarto de Andy está lleno de objetos. Velá primero con subtítulos en español; luego pausa y nombra objetos y colores en inglés."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Pega post-its con el nombre en inglés en 15 objetos de tu casa.",
+        "Graba un video de 1 minuto: What's in my bag?",
+        "Escribe 10 plurales (incluye 4 irregulares).",
+        "Mira 20 minutos de Toy Story y anota 10 objetos que veas."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella nombra objetos con a / an, en singular y en plural, y señala cosas cerca y lejos con this, that, these, those.\n\n**Mira antes de la clase (para ti):** YouTube: “how to teach this that these those ESL”. Ideas con gestos y objetos reales.\n\n**Antes del sábado**\n- Prepara una bolsa con 12 objetos reales: llaves, pluma, manzana, naranja, paraguas, lentes, cartera, reloj… Incluye 2 o 3 que empiecen con vocal (an apple, an umbrella, an orange).\n- Para el Kim's game: 10 objetos y una toalla para taparlos.\n- Ten post-its para la tarea (va a etiquetar cosas de la casa).\n\n**1 · La gramática, para ti**\nA / AN = un / una. Se elige por el sonido, no por la letra:\n- an antes de sonido de vocal: an apple, an hour (la h no suena).\n- a antes de sonido de consonante: a university (suena \"iu\").\n\nAn existe para que no choquen dos vocales: \"a apple\" se traba al decirlo.\n\nA / an solo va con UNA cosa que se puede contar: a book ✓ · a books ✗. Con agua, arroz y similares no se usa; eso llega en la Unidad 8.\n\nPlurales:\n- Casi siempre +s.\n- +es después de s, sh, ch, x, porque se agrega una sílaba (box-es).\n- Consonante + y → ies (city → cities).\n- Irregulares que hay que memorizar: people, children, men, women, feet, teeth.\n\nThis / that / these / those: son 4 palabras porque combinan distancia (cerca/lejos) y número (uno/varios).\n\nAdjetivos:\n- Van antes del sustantivo: a red car.\n- Nunca llevan plural: two red cars.\n- No cambian por género ni número: no hay \"rojos/rojas\".\n\n**Por qué \"suena raro\"**\n- The car red ✗ → the red car: en inglés el adjetivo siempre va antes del sustantivo, al revés que en español.\n- Two reds cars ✗: los adjetivos nunca llevan -s.\n- This are my keys ✗: si es plural (are), es these.\n- A umbrella ✗: chocan dos vocales → an umbrella.\n\n**2 · Cómo enseñarla, paso a paso (bloques de objetos y de this/that, 25 + 25 min)**\n1. **La bolsa mágica.** Saca un objeto: What's this? It's a key. Saca dos: They're keys. Después de 5 objetos, cambien: ella saca y ella habla.\n2. **¿A o AN?** Escribe en el pizarrón las palabras que salieron, sin clasificar. Pregúntale: \"¿Qué tienen en común las que llevan an?\" Que llegue sola a la regla del sonido.\n3. **This / that con gestos.** Tocas el objeto: this / these. Lo señalas con el brazo estirado: that / those. Exagéralo; los gestos son la explicación.\n\n   **EN EL PIZARRÓN**\n\n   | | Cerca 👇 | Lejos 👉 |\n   |---|---|---|\n   | 1 | this key | that key |\n   | 2+ | these keys | those keys |\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - Con una llave en tu mano: This or that? → This (está en mi mano)\n   - Señalando dos zapatos lejos: These or those? → Those\n   - A orange o an orange? → An orange (empieza con sonido de vocal)\n   - ¿Two reds pens? → No: two red pens\n\n4. **Juego.** Pon objetos cerca y lejos; ella dice la frase. Luego ella los acomoda y tú hablas. Equivócate a propósito de vez en cuando para que ella te corrija: le encanta y aprende más.\n\n**3 · Pronunciación**\nthis /ɪ/ y these /iː/ son sonidos distintos; la \"i\" del español queda en medio de los dos.\n- this: \"i\" corta y relajada, casi una \"e\".\n- these: \"i\" larga y sonriendo.\n\nExagérenlo con pares: ship / sheep, live / leave, sit / seat.\n\n**4 · Si te pregunta…**\n- **— ¿Por qué an hour si la h es consonante?** Porque la h de hour no suena (igual que en honest). Lo que cuenta es el sonido, no la letra.\n- **— ¿Those es \"esos\" o \"aquellos\"?** Las dos cosas. El inglés solo tiene cerca y lejos; el español tiene tres distancias.\n- **— ¿People es plural?** Sí: people are… (one person, two people). Persons solo aparece en lenguaje legal.\n- **— ¿Por qué glasses si son unos solos lentes?** Lentes, pantalones, jeans y tijeras son \"pares\" y siempre van en plural: My glasses are…, These jeans are…",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "I spy… something blue! con cosas del cuarto. Repaso: 3 preguntas de datos personales (U2)."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa sus frases sobre famosos."
+          },
+          {
+            "min": 25,
+            "activity": "Objetos + a/an + plurales (0:20–0:45)",
+            "notes": "Saca objetos reales de una bolsa: It's a key. They're keys. Ella repite y luego toma el control. Ej. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "This/that/these/those (0:55–1:20)",
+            "notes": "Pon objetos cerca y lejos y practiquen con gestos exagerados. Ej. 3–4. Pronunciación this/these."
+          },
+          {
+            "min": 25,
+            "activity": "Juego + lectura (1:20–1:45)",
+            "notes": "Kim's game: 10 objetos en la mesa, ella los mira 1 minuto, tapas uno y ella dice cuál falta (the red pen!). Luego lectura + Ej. 5–6."
+          },
+          {
+            "min": 15,
+            "activity": "Real life + cierre (1:45–2:00)",
+            "notes": "Diálogo How much is this? y role-play en el puesto de recuerdos, con objetos reales y precios en papelitos. Tarea de los post-its."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- The car red → the red car.\n- Two reds cars → two red cars.\n- A umbrella → an umbrella. An university → a university.\n- This are my keys → These are.\n\n**Kim's game en línea**\nComparte una diapositiva o foto con 10 objetos, quítala después de 1 minuto y muestra otra versión con un objeto menos. También funciona con la cámara apuntando a la mesa.\n\n**Extra**\nSi va rápido, introduce It's mine / It's yours como frase hecha. La gramática completa de los pronombres posesivos llega en A2.",
+    "keysText": "Ejercicio 1: 1 a · 2 an · 3 an · 4 a · 5 an · 6 an · 7 a · 8 an\nEjercicio 2: 1 watches · 2 keys · 3 cities · 4 men · 5 glasses · 6 children · 7 phones · 8 people\nEjercicio 3: 1 This · 2 That · 3 These · 4 Those · 5 This · 6 those\nEjercicio 4: 1. It's a red car. · 2. These are my keys. · 3. Is that your new bag? · 4. My favorite color is purple. · 5. Those glasses are expensive.\nEjercicio 5: 1. No, it isn't. It's (very) big. · 2. No, it isn't. It's new. · 3. It's brown. · 4. They're pink. · 5. Her little red notebook.\nEjercicio 6: 1. Those keys are new. · 2. This is my favorite book. · 3. What's that? · 4. They're two black umbrellas.\nWriting · ejemplo de respuesta: My phone is black and new. My bag is big and brown. These are my glasses: they're pink. My favorite mug is white and it's very big. My watch is small and expensive."
+  }
+}

@@ -1,5 +1,6 @@
 // The class session state machine (SPEC §3, §5, §7). Pure: no sockets, no files.
 import { gradeItem, scorePronunciation } from './grading.js';
+import { newToken } from './access.js';
 
 export const STATUSES = ['correct', 'close', 'wrong', 'pending'];
 
@@ -12,12 +13,17 @@ export class RoomError extends Error {
 
 export const randomCode = () => String(Math.floor(1000 + Math.random() * 9000));
 
-const cleanName = (name) => String(name ?? '').replace(/\p{C}/gu, '').replace(/\s+/g, ' ').trim().slice(0, 30);
+const RESERVED = /^(__proto__|prototype|constructor)$/i; // unsafe as keys in the saved results
+const cleanName = (name) => {
+  const clean = String(name ?? '').replace(/\p{C}/gu, '').replace(/\s+/g, ' ').trim().slice(0, 30);
+  return RESERVED.test(clean) ? '' : clean;
+};
 
 export class ClassRoom {
   constructor({ code = randomCode(), ref, now = Date.now } = {}) {
     this.code = code;
     this.ref = ref;
+    this.tokens = { host: newToken(), student: newToken() }; // for fetching recordings
     this.now = now;
     this.locked = false;
     this.ended = false;

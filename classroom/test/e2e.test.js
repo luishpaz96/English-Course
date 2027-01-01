@@ -33,13 +33,16 @@ function startServer(dataDir, content = path.join(root, 'test', 'fixtures', 'con
 }
 
 /** A server, a browser, a started class and a way to add students. */
-async function classroom(t, { content, init } = {}) {
+async function classroom(t, { content, init, start = 'course1/a1/a1-01', level } = {}) {
   const dataDir = mkdtempSync(path.join(os.tmpdir(), 'se-data-'));
   const server = await startServer(dataDir, content);
   const browser = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] });
   t.after(async () => {
     await browser.close();
+    // The server saves results while closing: wait for it before deleting its folder.
+    const gone = new Promise((resolve) => server.child.once('exit', resolve));
     server.child.kill();
+    await gone;
     rmSync(dataDir, { recursive: true, force: true });
   });
   const errors = [];
@@ -57,7 +60,8 @@ async function classroom(t, { content, init } = {}) {
   };
 
   const host = await open(server.hostUrl, { width: 1400, height: 900 });
-  await host.locator('.unitcard[data-ref="course1/a1/a1-01"]').click();
+  if (level) for (const name of level) await host.getByRole('button', { name, exact: true }).click();
+  await host.locator(`.unitcard[data-ref="${start}"]`).click();
   await host.getByRole('button', { name: 'Start class' }).click();
   const code = (await host.locator('#room-code').textContent()).trim();
   assert.match(code, /^\d{4}$/);
@@ -71,7 +75,7 @@ async function classroom(t, { content, init } = {}) {
     await page.getByText('Waiting for your teacher…').waitFor();
     return page;
   };
-  return { dataDir, host, join, errors, code };
+  return { dataDir, host, join, errors, code, studentUrl: server.studentUrl };
 }
 
 test('a class from start to results', { timeout: 120_000, skip: !chromium && 'playwright is not installed' }, async (t) => {
@@ -90,6 +94,9 @@ test('a class from start to results', { timeout: 120_000, skip: !chromium && 'pl
 
   // Push an exercise; one right answer, one wrong.
   await host.locator('.lesson-card[data-section="ex-1"]').getByRole('button', { name: 'Start exercise' }).click();
+  await ana.locator('.passage', { hasText: 'The López family are at home.' }).waitFor();
+  await host.locator('.lesson-card[data-section="ex-1"] summary').click();
+  await host.locator('.lesson-card[data-section="ex-1"] .passage strong').waitFor();
   await ana.getByLabel('Item 1', { exact: true }).fill('am');
   await ana.getByLabel('Item 2', { exact: true }).fill('is');
   await ben.getByLabel('Item 1', { exact: true }).fill('is');
@@ -307,6 +314,7 @@ test('captions, chat, pronunciation, shared audio and video, CSV', { timeout: 12
   await ana.context().route(/youtube/, (r) => r.fulfill({ body: '<p>video</p>', contentType: 'text/html' }));
 
   // Captions: the teacher's words reach the student; the transcript keeps final lines.
+  await host.getByText('⚙ Class settings').click();
   await host.getByRole('button', { name: /Live captions: OFF/ }).click();
   await host.getByRole('button', { name: /Live captions: ON/ }).waitFor();
   await host.locator('button.talk').click();
@@ -323,7 +331,7 @@ test('captions, chat, pronunciation, shared audio and video, CSV', { timeout: 12
 
   // Chat: class message, private message, delete, switched off.
   await ana.getByRole('tab', { name: 'Chat' }).click();
-  await ana.getByLabel('Message').fill('Hello class');
+  await ana.getByLabel('Message').fill('<img src=x onerror=alert(1)> Hello class');
   await ana.getByRole('button', { name: 'Send' }).click();
   await ana.getByLabel('Send to').selectOption({ label: 'Teacher only' });
   await ana.getByLabel('Message').fill('I have a question');
@@ -332,6 +340,7 @@ test('captions, chat, pronunciation, shared audio and video, CSV', { timeout: 12
   await host.locator('.messages').getByText('I have a question').waitFor();
   await host.getByRole('button', { name: 'Delete message from Ana' }).first().click();
   await ana.locator('.messages').getByText('Hello class').waitFor({ state: 'detached' });
+  assert.equal(await host.locator('.messages img').count(), 0, 'chat text is never interpreted as HTML');
   await host.getByRole('button', { name: 'Students can chat: ON' }).click();
   await ana.getByText('Your teacher has turned the chat off.').waitFor();
 
@@ -389,3 +398,66 @@ function silentMp3(seconds) {
   frame.set([0xff, 0xfb, 0x18, 0xc4]);
   return Buffer.concat(Array(Math.ceil(seconds / 0.036)).fill(frame));
 }
+
+test('a whole test: timer, parts, listening played by the teacher, marking and totals out of 100', { timeout: 120_000, skip: !chromium && 'playwright is not installed' }, async (t) => {
+  const content = mkdtempSync(path.join(os.tmpdir(), 'se-exam-'));
+  cpSync(path.join(root, 'test', 'fixtures', 'content'), content, { recursive: true });
+  mkdirSync(path.join(content, 'audio', 'b1-progress'), { recursive: true });
+  writeFileSync(path.join(content, 'audio', 'b1-progress', 'part-4.mp3'), silentMp3(8));
+  const { host, join, errors, studentUrl } = await classroom(t, { content, start: 'exams/b1-progress', level: ['Course 1 · A1–B2', 'B1'] });
+  t.after(() => rmSync(content, { recursive: true, force: true }));
+  const ana = await join('Ana');
+  const url = `${studentUrl}audio/b1-progress/part-4.mp3`;
+  const status = () => ana.evaluate((u) => fetch(u).then((r) => r.status), url);
+  assert.equal(await status(), 403, 'the listening file is not there to be fetched beforehand');
+
+  assert.equal(await host.getByLabel('Timer in minutes').inputValue(), '90');
+  await host.getByRole('button', { name: 'Start exam for students' }).click();
+  await ana.getByRole('timer').getByText(/Time left: (89|90):/).waitFor();
+  assert.equal(await ana.getByText('SECRET').count(), 0);
+
+  const part = (name) => ana.getByRole('navigation', { name: 'Exam parts' }).getByRole('button', { name }).click();
+  const submit = async (i = 0) => {
+    await ana.getByRole('button', { name: 'Submit this part' }).nth(i).click();
+    await ana.getByRole('button', { name: /Submitted/ }).waitFor();
+  };
+  await ana.getByRole('button', { name: 'charge' }).click();
+  await submit();
+  await part('Grammar');
+  await ana.getByLabel('Item 1', { exact: true }).fill('looks');
+  await submit();
+  await part('Reading');
+  await ana.getByRole('button', { name: 'False' }).click();
+  await submit();
+
+  await part('Listening');
+  assert.equal(await ana.locator('audio, .player').count(), 0, 'students get no player');
+  await host.getByRole('button', { name: 'Play audio for everyone' }).click();
+  await ana.getByText('Your teacher is playing').waitFor();
+  assert.equal(await status(), 200, 'while the teacher plays it');
+  await host.locator('.sharedaudio').getByRole('button', { name: 'Stop' }).click();
+  await ana.getByRole('button', { name: 'downstairs' }).click();
+  await submit();
+
+  await part('Writing');
+  await ana.getByLabel('Your answer for item 1').fill('<img src=x onerror=alert(1)> Welcome to the team!');
+  await submit();
+  await part(/Speaking/);
+
+  await host.getByRole('tab', { name: 'Live results' }).click();
+  for (const [name, points] of [['Writing', '12'], ['Speaking (with your teacher)', '13.5']]) {
+    await host.getByRole('button', { name: `Ana, ${name} points` }).click();
+    await host.locator('dialog').getByLabel('Points').fill(points);
+    await host.locator('dialog').getByRole('button', { name: 'Save' }).click();
+  }
+  // 15 + 25 + 15 + 15 + 12 + 13.5
+  await host.locator('#results tr[data-student="Ana"]').getByText('95.5 / 100').waitFor();
+  await host.getByRole('button', { name: 'Reveal answers' }).click();
+  await part('Grammar');
+  await ana.locator('.mark.correct').waitFor();
+  const [csv] = await Promise.all([host.waitForEvent('download'), host.getByRole('button', { name: /Download CSV/ }).click()]);
+  const text = readFileSync(await csv.path(), 'utf8');
+  assert.match(text, /Ana,B1 Progress Test,Exam total,,,95\.5\/100/);
+  assert.match(text, /onerror=alert/);
+  assert.deepEqual(errors.filter((e) => !e.includes('403')), []);
+});

@@ -1,0 +1,17 @@
+{ "id": "b1-progress", "course": "course1", "level": "B1", "title": "B1 Progress Test", "covers": "Units 1–6", "time": "1 hour 30 minutes",
+  "instructions": "Answer **all** the parts.",
+  "parts": [
+    { "title": "Vocabulary", "points": 15, "sections": [{ "id": "voc", "type": "exercise", "number": 1, "title": "Choose the word.", "kind": "choice",
+      "items": [{ "n": 1, "prompt": "Who is in ___ of the laptops?", "options": ["charge", "head"], "answers": ["charge"] }] }] },
+    { "title": "Grammar", "points": 25, "sections": [{ "id": "gram", "type": "exercise", "number": 2, "title": "Complete.", "kind": "gap",
+      "items": [{ "n": 1, "prompt": "Who ___ after the printers?", "answers": ["looks"] }] }] },
+    { "title": "Reading", "points": 15, "sections": [{ "id": "read", "type": "reading", "title": "The first day", "body": "Valeria started on Monday.",
+      "questions": { "kind": "truefalse", "title": "True or false?", "items": [{ "n": 1, "prompt": "She started on Friday.", "answers": ["F"] }] } }] },
+    { "title": "Listening", "points": 15, "script": "Sam: Most of us have lunch downstairs. SECRET-B1-SCRIPT", "audio": null,
+      "sections": [{ "id": "listen", "type": "exercise", "number": 3, "title": "Where do they have lunch?", "kind": "choice",
+        "items": [{ "n": 1, "prompt": "They have lunch…", "options": ["downstairs", "upstairs"], "answers": ["downstairs"] }] }] },
+    { "title": "Writing", "points": 15, "sections": [{ "id": "write", "type": "writing", "title": "An email (100 words)", "body": "Write to a new colleague.", "model": "SECRET-B1-MODEL" }] },
+    { "title": "Speaking (with your teacher)", "points": 15, "sections": [{ "id": "speak", "type": "speaking", "title": "Talk", "body": "Role-play your first day." }] }
+  ],
+  "teacher": { "notes": "SECRET-B1-NOTES" }
+}

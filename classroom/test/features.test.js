@@ -13,6 +13,9 @@ import { resultsCsv, csvCell } from '../server/export.js';
 import { Tunnel, assetFor, download, untar } from '../server/tunnel.js';
 import { compareAnswer, gradeItem, optionalForms, scorePronunciation, numberWords } from '../public/shared/grading.js';
 import { createVad } from '../public/shared/codec.js';
+import { mayFetchAudio, cookies } from '../server/access.js';
+import { listen } from '../server/index.js';
+import http from 'node:http';
 
 function setup() {
   let time = 1000;
@@ -211,4 +214,33 @@ test('tunnel: finds the public address, reports failures and stops the process',
   const broken = new Tunnel({ binDir: 'x', port: 1, find: () => null, get: async () => { throw new Error('Could not download cloudflared'); } });
   await broken.start();
   assert.deepEqual([broken.status.state, broken.status.message], ['error', 'Could not download cloudflared']);
+});
+
+test('recordings need the class token while online; exam files are the teacher’s to play', () => {
+  const room = new ClassRoom({ ref: 'x' });
+  const ask = (token, extra = {}) => mayFetchAudio({ file: 'a/b.mp3', token, room, online: true, isExam: false, ...extra });
+  assert.equal(ask({}), false);
+  assert.equal(ask({ student: 'guess' }), false);
+  assert.equal(ask({ student: room.tokens.student }), true);
+  assert.equal(ask({}, { online: false }), true);
+  assert.equal(ask({}, { room: null }), false);
+  assert.equal(ask({ student: room.tokens.student }, { isExam: true, online: false }), false);
+  assert.equal(ask({ host: room.tokens.host }, { isExam: true }), true);
+  room.media.audio = { src: '/audio/a/b.mp3' };
+  assert.equal(ask({ student: room.tokens.student }, { isExam: true }), true);
+  assert.deepEqual(cookies('se_class=abc; other=1'), { se_class: 'abc', other: '1' });
+});
+
+test('a busy port moves on to the next free one', async () => {
+  const a = http.createServer();
+  const b = http.createServer();
+  const port = await listen(a, 0);
+  assert.ok((await listen(b, port)) > port);
+  a.close();
+  b.close();
+});
+
+test('names that would break the saved results are refused', () => {
+  const room = new ClassRoom({ ref: 'x' });
+  assert.throws(() => room.join({ clientId: 'c', name: '__proto__' }));
 });

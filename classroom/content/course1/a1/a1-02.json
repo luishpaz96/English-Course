@@ -21,20 +21,90 @@
       "type": "vocab",
       "title": "Países y nacionalidades · Countries and nationalities",
       "items": [
-        { "term": "Mexico · Mexican", "gloss": "México · mexicano/a", "pron": "méksikou · méksikan", "example": "" },
-        { "term": "the United States (the US) · American", "gloss": "Estados Unidos · estadounidense", "pron": "ðə iunáired stéits · amérikan", "example": "" },
-        { "term": "Canada · Canadian", "gloss": "Canadá · canadiense", "pron": "kánada · kanéidian", "example": "" },
-        { "term": "Spain · Spanish", "gloss": "España · español/a", "pron": "spéin · spánish", "example": "" },
-        { "term": "Colombia · Colombian", "gloss": "Colombia · colombiano/a", "pron": "kolómbia · kolómbian", "example": "" },
-        { "term": "Argentina · Argentinian", "gloss": "Argentina · argentino/a", "pron": "aryentína · aryentínian", "example": "" },
-        { "term": "Brazil · Brazilian", "gloss": "Brasil · brasileño/a", "pron": "brasíl · brasílian", "example": "" },
-        { "term": "the UK · British", "gloss": "Reino Unido · británico/a", "pron": "ðə iú kéi · brítish", "example": "" },
-        { "term": "France · French", "gloss": "Francia · francés/a", "pron": "frans · french", "example": "" },
-        { "term": "Italy · Italian", "gloss": "Italia · italiano/a", "pron": "ítali · itálian", "example": "" },
-        { "term": "Germany · German", "gloss": "Alemania · alemán/a", "pron": "yérmani · yérman", "example": "" },
-        { "term": "Japan · Japanese", "gloss": "Japón · japonés/a", "pron": "yapán · yapanís", "example": "" },
-        { "term": "China · Chinese", "gloss": "China · chino/a", "pron": "cháina · chainís", "example": "" },
-        { "term": "South Korea · Korean", "gloss": "Corea del Sur · coreano/a", "pron": "sáuθ koría · korían", "example": "" }
+        {
+          "term": "Mexico · Mexican",
+          "gloss": "México · mexicano/a",
+          "pron": "méksikou · méksikan",
+          "example": ""
+        },
+        {
+          "term": "the United States (the US) · American",
+          "gloss": "Estados Unidos · estadounidense",
+          "pron": "ðə iunáired stéits · amérikan",
+          "example": ""
+        },
+        {
+          "term": "Canada · Canadian",
+          "gloss": "Canadá · canadiense",
+          "pron": "kánada · kanéidian",
+          "example": ""
+        },
+        {
+          "term": "Spain · Spanish",
+          "gloss": "España · español/a",
+          "pron": "spéin · spánish",
+          "example": ""
+        },
+        {
+          "term": "Colombia · Colombian",
+          "gloss": "Colombia · colombiano/a",
+          "pron": "kolómbia · kolómbian",
+          "example": ""
+        },
+        {
+          "term": "Argentina · Argentinian",
+          "gloss": "Argentina · argentino/a",
+          "pron": "aryentína · aryentínian",
+          "example": ""
+        },
+        {
+          "term": "Brazil · Brazilian",
+          "gloss": "Brasil · brasileño/a",
+          "pron": "brasíl · brasílian",
+          "example": ""
+        },
+        {
+          "term": "the UK · British",
+          "gloss": "Reino Unido · británico/a",
+          "pron": "ðə iú kéi · brítish",
+          "example": ""
+        },
+        {
+          "term": "France · French",
+          "gloss": "Francia · francés/a",
+          "pron": "frans · french",
+          "example": ""
+        },
+        {
+          "term": "Italy · Italian",
+          "gloss": "Italia · italiano/a",
+          "pron": "ítali · itálian",
+          "example": ""
+        },
+        {
+          "term": "Germany · German",
+          "gloss": "Alemania · alemán/a",
+          "pron": "yérmani · yérman",
+          "example": ""
+        },
+        {
+          "term": "Japan · Japanese",
+          "gloss": "Japón · japonés/a",
+          "pron": "yapán · yapanís",
+          "example": ""
+        },
+        {
+          "term": "China · Chinese",
+          "gloss": "China · chino/a",
+          "pron": "cháina · chainís",
+          "example": ""
+        },
+        {
+          "term": "South Korea · Korean",
+          "gloss": "Corea del Sur · coreano/a",
+          "pron": "sáuθ koría · korían",
+          "example": ""
+        }
       ]
     },
     {
@@ -42,16 +112,66 @@
       "type": "vocab",
       "title": "Datos personales · Personal information",
       "items": [
-        { "term": "first name", "gloss": "nombre", "pron": "férst néim", "example": "" },
-        { "term": "last name", "gloss": "apellido", "pron": "last néim", "example": "" },
-        { "term": "age", "gloss": "edad", "pron": "éich", "example": "" },
-        { "term": "phone number", "gloss": "número de teléfono", "pron": "fóun námber", "example": "" },
-        { "term": "email address", "gloss": "correo electrónico", "pron": "ímeil ádres", "example": "" },
-        { "term": "address", "gloss": "dirección", "pron": "ádres", "example": "" },
-        { "term": "job", "gloss": "trabajo", "pron": "yab", "example": "" },
-        { "term": "single", "gloss": "soltero/a", "pron": "síngel", "example": "" },
-        { "term": "married", "gloss": "casado/a", "pron": "márid", "example": "" },
-        { "term": "in a relationship", "gloss": "en una relación", "pron": "in a riléishonship", "example": "" }
+        {
+          "term": "first name",
+          "gloss": "nombre",
+          "pron": "férst néim",
+          "example": ""
+        },
+        {
+          "term": "last name",
+          "gloss": "apellido",
+          "pron": "last néim",
+          "example": ""
+        },
+        {
+          "term": "age",
+          "gloss": "edad",
+          "pron": "éich",
+          "example": ""
+        },
+        {
+          "term": "phone number",
+          "gloss": "número de teléfono",
+          "pron": "fóun námber",
+          "example": ""
+        },
+        {
+          "term": "email address",
+          "gloss": "correo electrónico",
+          "pron": "ímeil ádres",
+          "example": ""
+        },
+        {
+          "term": "address",
+          "gloss": "dirección",
+          "pron": "ádres",
+          "example": ""
+        },
+        {
+          "term": "job",
+          "gloss": "trabajo",
+          "pron": "yab",
+          "example": ""
+        },
+        {
+          "term": "single",
+          "gloss": "soltero/a",
+          "pron": "síngel",
+          "example": ""
+        },
+        {
+          "term": "married",
+          "gloss": "casado/a",
+          "pron": "márid",
+          "example": ""
+        },
+        {
+          "term": "in a relationship",
+          "gloss": "en una relación",
+          "pron": "in a riléishonship",
+          "example": ""
+        }
       ]
     },
     {
@@ -59,16 +179,66 @@
       "type": "vocab",
       "title": "Números 21–100 · Numbers",
       "items": [
-        { "term": "21 · twenty-one", "gloss": "veintiuno", "pron": "tuéni uán", "example": "" },
-        { "term": "30 · thirty", "gloss": "treinta", "pron": "θérri", "example": "" },
-        { "term": "40 · forty", "gloss": "cuarenta", "pron": "fórri", "example": "" },
-        { "term": "50 · fifty", "gloss": "cincuenta", "pron": "fífti", "example": "" },
-        { "term": "60 · sixty", "gloss": "sesenta", "pron": "síksti", "example": "" },
-        { "term": "70 · seventy", "gloss": "setenta", "pron": "séventi", "example": "" },
-        { "term": "80 · eighty", "gloss": "ochenta", "pron": "éiri", "example": "" },
-        { "term": "90 · ninety", "gloss": "noventa", "pron": "náinri", "example": "" },
-        { "term": "99 · ninety-nine", "gloss": "noventa y nueve", "pron": "náinri náin", "example": "" },
-        { "term": "100 · one hundred", "gloss": "cien", "pron": "uán jándred", "example": "" }
+        {
+          "term": "21 · twenty-one",
+          "gloss": "veintiuno",
+          "pron": "tuéni uán",
+          "example": ""
+        },
+        {
+          "term": "30 · thirty",
+          "gloss": "treinta",
+          "pron": "θérri",
+          "example": ""
+        },
+        {
+          "term": "40 · forty",
+          "gloss": "cuarenta",
+          "pron": "fórri",
+          "example": ""
+        },
+        {
+          "term": "50 · fifty",
+          "gloss": "cincuenta",
+          "pron": "fífti",
+          "example": ""
+        },
+        {
+          "term": "60 · sixty",
+          "gloss": "sesenta",
+          "pron": "síksti",
+          "example": ""
+        },
+        {
+          "term": "70 · seventy",
+          "gloss": "setenta",
+          "pron": "séventi",
+          "example": ""
+        },
+        {
+          "term": "80 · eighty",
+          "gloss": "ochenta",
+          "pron": "éiri",
+          "example": ""
+        },
+        {
+          "term": "90 · ninety",
+          "gloss": "noventa",
+          "pron": "náinri",
+          "example": ""
+        },
+        {
+          "term": "99 · ninety-nine",
+          "gloss": "noventa y nueve",
+          "pron": "náinri náin",
+          "example": ""
+        },
+        {
+          "term": "100 · one hundred",
+          "gloss": "cien",
+          "pron": "uán jándred",
+          "example": ""
+        }
       ]
     },
     {
@@ -96,12 +266,60 @@
       "title": "Escribe las frases en negativo.",
       "kind": "transform",
       "items": [
-        { "n": 1, "prompt": "She's from Spain.", "answers": ["She isn't from Spain."], "options": [], "model": "She isn't from Spain." },
-        { "n": 2, "prompt": "I'm married.", "answers": ["I'm not married."], "options": [], "model": "I'm not married." },
-        { "n": 3, "prompt": "They're Canadian.", "answers": ["They aren't Canadian."], "options": [], "model": "They aren't Canadian." },
-        { "n": 4, "prompt": "He's 40.", "answers": ["He isn't 40."], "options": [], "model": "He isn't 40." },
-        { "n": 5, "prompt": "We're at home.", "answers": ["We aren't at home."], "options": [], "model": "We aren't at home." },
-        { "n": 6, "prompt": "It's my phone.", "answers": ["It isn't my phone."], "options": [], "model": "It isn't my phone." }
+        {
+          "n": 1,
+          "prompt": "She's from Spain.",
+          "answers": [
+            "She isn't from Spain."
+          ],
+          "options": [],
+          "model": "She isn't from Spain."
+        },
+        {
+          "n": 2,
+          "prompt": "I'm married.",
+          "answers": [
+            "I'm not married."
+          ],
+          "options": [],
+          "model": "I'm not married."
+        },
+        {
+          "n": 3,
+          "prompt": "They're Canadian.",
+          "answers": [
+            "They aren't Canadian."
+          ],
+          "options": [],
+          "model": "They aren't Canadian."
+        },
+        {
+          "n": 4,
+          "prompt": "He's 40.",
+          "answers": [
+            "He isn't 40."
+          ],
+          "options": [],
+          "model": "He isn't 40."
+        },
+        {
+          "n": 5,
+          "prompt": "We're at home.",
+          "answers": [
+            "We aren't at home."
+          ],
+          "options": [],
+          "model": "We aren't at home."
+        },
+        {
+          "n": 6,
+          "prompt": "It's my phone.",
+          "answers": [
+            "It isn't my phone."
+          ],
+          "options": [],
+          "model": "It isn't my phone."
+        }
       ],
       "grading": "auto"
     },
@@ -112,11 +330,51 @@
       "title": "Escribe la pregunta y la respuesta corta (✓ = sí, ✗ = no). Ejemplo: you / Mexican? (✓) → Are you Mexican? Yes, I am.",
       "kind": "transform",
       "items": [
-        { "n": 1, "prompt": "she / a teacher? (✗)", "answers": ["Is she a teacher? No, she isn't."], "options": [], "model": "Is she a teacher? No, she isn't." },
-        { "n": 2, "prompt": "they / from Colombia? (✓)", "answers": ["Are they from Colombia? Yes, they are."], "options": [], "model": "Are they from Colombia? Yes, they are." },
-        { "n": 3, "prompt": "he / married? (✗)", "answers": ["Is he married? No, he isn't."], "options": [], "model": "Is he married? No, he isn't." },
-        { "n": 4, "prompt": "you / 30? (✓)", "answers": ["Are you 30? Yes, I am."], "options": [], "model": "Are you 30? Yes, I am." },
-        { "n": 5, "prompt": "it / expensive? (✗)", "answers": ["Is it expensive? No, it isn't."], "options": [], "model": "Is it expensive? No, it isn't." }
+        {
+          "n": 1,
+          "prompt": "she / a teacher? (✗)",
+          "answers": [
+            "Is she a teacher? No, she isn't."
+          ],
+          "options": [],
+          "model": "Is she a teacher? No, she isn't."
+        },
+        {
+          "n": 2,
+          "prompt": "they / from Colombia? (✓)",
+          "answers": [
+            "Are they from Colombia? Yes, they are."
+          ],
+          "options": [],
+          "model": "Are they from Colombia? Yes, they are."
+        },
+        {
+          "n": 3,
+          "prompt": "he / married? (✗)",
+          "answers": [
+            "Is he married? No, he isn't."
+          ],
+          "options": [],
+          "model": "Is he married? No, he isn't."
+        },
+        {
+          "n": 4,
+          "prompt": "you / 30? (✓)",
+          "answers": [
+            "Are you 30? Yes, I am."
+          ],
+          "options": [],
+          "model": "Are you 30? Yes, I am."
+        },
+        {
+          "n": 5,
+          "prompt": "it / expensive? (✗)",
+          "answers": [
+            "Is it expensive? No, it isn't."
+          ],
+          "options": [],
+          "model": "Is it expensive? No, it isn't."
+        }
       ],
       "grading": "auto"
     },
@@ -125,15 +383,68 @@
       "type": "exercise",
       "number": 3,
       "title": "Completa con What, Where, Who o How old.",
-      "bank": ["What", "Where", "Who", "How old"],
+      "bank": [
+        "What",
+        "Where",
+        "Who",
+        "How old"
+      ],
       "kind": "gap",
       "items": [
-        { "n": 1, "prompt": "___ are you from? — I'm from Mexico.", "answers": ["Where"], "options": [], "model": "" },
-        { "n": 2, "prompt": "___ is he? — He's my brother.", "answers": ["Who"], "options": [], "model": "" },
-        { "n": 3, "prompt": "___ is your sister? — She's 22.", "answers": ["How old"], "options": [], "model": "" },
-        { "n": 4, "prompt": "___'s your last name? — López.", "answers": ["What"], "options": [], "model": "" },
-        { "n": 5, "prompt": "___'s your email address? — It's ana@mail.com.", "answers": ["What"], "options": [], "model": "" },
-        { "n": 6, "prompt": "___ is your teacher from? — He's from Monterrey.", "answers": ["Where"], "options": [], "model": "" }
+        {
+          "n": 1,
+          "prompt": "___ are you from? — I'm from Mexico.",
+          "answers": [
+            "Where"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "___ is he? — He's my brother.",
+          "answers": [
+            "Who"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "___ is your sister? — She's 22.",
+          "answers": [
+            "How old"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "___'s your last name? — López.",
+          "answers": [
+            "What"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "___'s your email address? — It's ana@mail.com.",
+          "answers": [
+            "What"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "___ is your teacher from? — He's from Monterrey.",
+          "answers": [
+            "Where"
+          ],
+          "options": [],
+          "model": ""
+        }
       ],
       "grading": "auto"
     },
@@ -144,12 +455,60 @@
       "title": "¿Cuál es la nacionalidad? Usa los nombres para practicar.",
       "kind": "gap",
       "items": [
-        { "n": 1, "prompt": "Shakira is from Colombia. She's ___.", "answers": ["Colombian"], "options": [], "model": "" },
-        { "n": 2, "prompt": "Lionel Messi is from Argentina. He's ___.", "answers": ["Argentinian"], "options": [], "model": "" },
-        { "n": 3, "prompt": "Rosalía is from Spain. She's ___.", "answers": ["Spanish"], "options": [], "model": "" },
-        { "n": 4, "prompt": "Taylor Swift is from the US. She's ___.", "answers": ["American"], "options": [], "model": "" },
-        { "n": 5, "prompt": "Salma Hayek is from Mexico. She's ___.", "answers": ["Mexican"], "options": [], "model": "" },
-        { "n": 6, "prompt": "Jackie Chan is from China. He's ___.", "answers": ["Chinese"], "options": [], "model": "" }
+        {
+          "n": 1,
+          "prompt": "Shakira is from Colombia. She's ___.",
+          "answers": [
+            "Colombian"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Lionel Messi is from Argentina. He's ___.",
+          "answers": [
+            "Argentinian"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Rosalía is from Spain. She's ___.",
+          "answers": [
+            "Spanish"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Taylor Swift is from the US. She's ___.",
+          "answers": [
+            "American"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Salma Hayek is from Mexico. She's ___.",
+          "answers": [
+            "Mexican"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Jackie Chan is from China. He's ___.",
+          "answers": [
+            "Chinese"
+          ],
+          "options": [],
+          "model": ""
+        }
       ],
       "grading": "auto"
     },
@@ -160,14 +519,78 @@
       "title": "Escribe los números con letra.",
       "kind": "gap",
       "items": [
-        { "n": 1, "prompt": "34 → ___", "answers": ["thirty-four"], "options": [], "model": "" },
-        { "n": 2, "prompt": "47 → ___", "answers": ["forty-seven"], "options": [], "model": "" },
-        { "n": 3, "prompt": "58 → ___", "answers": ["fifty-eight"], "options": [], "model": "" },
-        { "n": 4, "prompt": "66 → ___", "answers": ["sixty-six"], "options": [], "model": "" },
-        { "n": 5, "prompt": "71 → ___", "answers": ["seventy-one"], "options": [], "model": "" },
-        { "n": 6, "prompt": "89 → ___", "answers": ["eighty-nine"], "options": [], "model": "" },
-        { "n": 7, "prompt": "92 → ___", "answers": ["ninety-two"], "options": [], "model": "" },
-        { "n": 8, "prompt": "100 → ___", "answers": ["one hundred"], "options": [], "model": "" }
+        {
+          "n": 1,
+          "prompt": "34 → ___",
+          "answers": [
+            "thirty-four"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "47 → ___",
+          "answers": [
+            "forty-seven"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "58 → ___",
+          "answers": [
+            "fifty-eight"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "66 → ___",
+          "answers": [
+            "sixty-six"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "71 → ___",
+          "answers": [
+            "seventy-one"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "89 → ___",
+          "answers": [
+            "eighty-nine"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "92 → ___",
+          "answers": [
+            "ninety-two"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "100 → ___",
+          "answers": [
+            "one hundred"
+          ],
+          "options": [],
+          "model": ""
+        }
       ],
       "grading": "auto"
     },
@@ -184,11 +607,51 @@
         "title": "Lee y contesta con frases completas.",
         "kind": "transform",
         "items": [
-          { "n": 1, "prompt": "Where is Kenji from?", "answers": ["He's from Osaka, Japan."], "options": [], "model": "He's from Osaka, Japan." },
-          { "n": 2, "prompt": "Is Camila married?", "answers": ["No, she isn't. She's single."], "options": [], "model": "No, she isn't. She's single." },
-          { "n": 3, "prompt": "How old is Camila?", "answers": ["She's 24."], "options": [], "model": "She's 24." },
-          { "n": 4, "prompt": "Is Paul American?", "answers": ["No, he isn't. He's Canadian."], "options": [], "model": "No, he isn't. He's Canadian." },
-          { "n": 5, "prompt": "What's Paul's job?", "answers": ["He's a teacher."], "options": [], "model": "He's a teacher." }
+          {
+            "n": 1,
+            "prompt": "Where is Kenji from?",
+            "answers": [
+              "He's from Osaka, Japan."
+            ],
+            "options": [],
+            "model": "He's from Osaka, Japan."
+          },
+          {
+            "n": 2,
+            "prompt": "Is Camila married?",
+            "answers": [
+              "No, she isn't. She's single."
+            ],
+            "options": [],
+            "model": "No, she isn't. She's single."
+          },
+          {
+            "n": 3,
+            "prompt": "How old is Camila?",
+            "answers": [
+              "She's 24."
+            ],
+            "options": [],
+            "model": "She's 24."
+          },
+          {
+            "n": 4,
+            "prompt": "Is Paul American?",
+            "answers": [
+              "No, he isn't. He's Canadian."
+            ],
+            "options": [],
+            "model": "No, he isn't. He's Canadian."
+          },
+          {
+            "n": 5,
+            "prompt": "What's Paul's job?",
+            "answers": [
+              "He's a teacher."
+            ],
+            "options": [],
+            "model": "He's a teacher."
+          }
         ],
         "grading": "auto"
       }
@@ -198,6 +661,99 @@
       "type": "speaking",
       "title": "¡A hablar! · Entrevista: llena una ficha con los datos de tu profesor (y luego al revés)",
       "body": "- What's your first name? How do you spell your last name?\n- Where are you from? Where are your parents from?\n- How old are you?\n- What's your phone number? What's your email address?\n- Juego Who am I?: piensa en una persona famosa; el otro sólo puede hacer preguntas de sí/no: Are you a man? Are you American? Are you a singer?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Signing up at the gym",
+      "setting": "Valeria quiere inscribirse en un gimnasio en Houston. El chico de la recepción llena una ficha con sus datos.",
+      "lines": [
+        {
+          "speaker": "Clerk",
+          "text": "Hi! Do you want to sign up?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, please."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "OK. What's your first name?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Valeria."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "And your last name?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "López. L-O-P-E-Z."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Where are you from?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I'm from Mexico."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "What's your phone number?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "It's 713 555 0148."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "And your email address?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "It's vale.lopez@gmail.com."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Great. Welcome to the gym!"
+        }
+      ],
+      "notice": "**first name** (nombre) · **last name** (apellido) · **sign up** (inscribirse) · El teléfono se dice número por número: *seven one three, five five five…* · En el correo, @ = *at* y . = *dot*.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Signing up",
+      "situation": "Te quieres inscribir a una clase de yoga en Toronto. La recepcionista llena tu ficha.",
+      "you": "Tú misma, con tus datos reales (o inventados, si prefieres).",
+      "goals": [
+        "Contesta todas las preguntas de la ficha.",
+        "Deletrea tu apellido y tu correo.",
+        "Al final, pregunta tú algo: *What time is the class?*"
+      ],
+      "moves": [
+        "My first name is…",
+        "My last name is…",
+        "It's L-O-P-E-Z.",
+        "I'm from…",
+        "It's… (teléfono)",
+        "It's … at … dot com."
+      ],
+      "swap": "Ahora tú llenas la ficha de tu profesor.",
+      "secret": {
+        "them": "Recepcionista con una ficha: *first name, last name, nationality, phone number, email, age*.",
+        "twists": [],
+        "check": [
+          "Contesta con frases completas (*I'm from…, It's…*).",
+          "Dice el teléfono número por número y el correo con *at* y *dot*.",
+          "Al cambiar papeles, pregunta bien con *What's…? / Where…? / How old…?*"
+        ]
+      }
     },
     {
       "id": "writing-1",
@@ -216,11 +772,40 @@
       "id": "media-1",
       "type": "media",
       "items": [
-        { "kind": "yt", "title": "", "query": "countries and nationalities in English pronunciation", "url": null, "note": "Repite cada país y nacionalidad; fíjate en dónde va el acento." },
-        { "kind": "yt", "title": "", "query": "numbers 1 to 100 English pronunciation", "url": null, "note": "Escucha y repite. Pon especial atención a 13–19 contra 30–90." },
-        { "kind": "yt", "title": "", "query": "Easy English where are you from street interview", "url": null, "note": "Personas reales en la calle contestando de dónde son, con subtítulos." },
-        { "kind": "yt", "title": "", "query": "Extr@ English episode 2", "url": null, "note": "Sigue la historia de Héctor. Esta vez intenta verlo con subtítulos en inglés." },
-        { "kind": "song", "title": "1234 — Feist", "url": null, "note": "Canción suave que cuenta del 1 al 4 y más. Ideal para relajarse y escuchar números." }
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "countries and nationalities in English pronunciation",
+          "url": null,
+          "note": "Repite cada país y nacionalidad; fíjate en dónde va el acento."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "numbers 1 to 100 English pronunciation",
+          "url": null,
+          "note": "Escucha y repite. Pon especial atención a 13–19 contra 30–90."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Easy English where are you from street interview",
+          "url": null,
+          "note": "Personas reales en la calle contestando de dónde son, con subtítulos."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Extr@ English episode 2",
+          "url": null,
+          "note": "Sigue la historia de Héctor. Esta vez intenta verlo con subtítulos en inglés."
+        },
+        {
+          "kind": "song",
+          "title": "1234 — Feist",
+          "url": null,
+          "note": "Canción suave que cuenta del 1 al 4 y más. Ideal para relajarse y escuchar números."
+        }
       ]
     },
     {
@@ -240,13 +825,41 @@
       {
         "title": "Plan de clase (120 min)",
         "rows": [
-          { "min": 10, "activity": "Warm-up (0:00–0:10)", "notes": "How are you today? Repaso: deletrea 3 palabras y di 5 números al azar (0–20)." },
-          { "min": 10, "activity": "Tarea (0:10–0:20)", "notes": "Escucha su audio de presentación. Felicita 2 cosas y corrige sólo 1." },
-          { "min": 25, "activity": "Países + TO BE (–/?) (0:20–0:45)", "notes": "Banderas en el celular: ella dice país y nacionalidad. Presenta negativo y preguntas con to be. Famous people: Is Shakira Mexican? → No, she isn't. She's Colombian." },
-          { "min": 10, "activity": "Descanso (0:45–0:55)", "notes": "" },
-          { "min": 25, "activity": "Práctica (0:55–1:20)", "notes": "Ej. 1–4. Números 21–100: dicta 10 (ella escribe) y luego ella te dicta a ti. Trabajen 13/30, 14/40, 15/50." },
-          { "min": 25, "activity": "Speaking + Real life (1:20–1:45)", "notes": "Entrevista para llenar fichas (speaking y la ficha del writing). Diálogo Signing up at the gym y role-play Signing up; luego cambian papeles y ella llena tu ficha." },
-          { "min": 15, "activity": "Cierre (1:45–2:00)", "notes": "Lectura + Ej. 6. Tarea. Exit ticket: 3 preguntas con to be sin mirar el libro." }
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "How are you today? Repaso: deletrea 3 palabras y di 5 números al azar (0–20)."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Escucha su audio de presentación. Felicita 2 cosas y corrige sólo 1."
+          },
+          {
+            "min": 25,
+            "activity": "Países + TO BE (–/?) (0:20–0:45)",
+            "notes": "Banderas en el celular: ella dice país y nacionalidad. Presenta negativo y preguntas con to be. Famous people: Is Shakira Mexican? → No, she isn't. She's Colombian."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Práctica (0:55–1:20)",
+            "notes": "Ej. 1–4. Números 21–100: dicta 10 (ella escribe) y luego ella te dicta a ti. Trabajen 13/30, 14/40, 15/50."
+          },
+          {
+            "min": 25,
+            "activity": "Speaking + Real life (1:20–1:45)",
+            "notes": "Entrevista para llenar fichas (speaking y la ficha del writing). Diálogo Signing up at the gym y role-play Signing up; luego cambian papeles y ella llena tu ficha."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Lectura + Ej. 6. Tarea. Exit ticket: 3 preguntas con to be sin mirar el libro."
+          }
         ]
       }
     ],

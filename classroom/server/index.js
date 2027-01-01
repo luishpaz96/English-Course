@@ -2,11 +2,12 @@
 import http from 'node:http';
 import https from 'node:https';
 import { spawn } from 'node:child_process';
+import { existsSync } from 'node:fs';
 import path from 'node:path';
 import express from 'express';
 import QRCode from 'qrcode';
 import { WebSocketServer } from 'ws';
-import { loadConfig, ROOT } from './config.js';
+import { loadConfig, PACKAGED } from './config.js';
 import { loadCertificate } from './certs.js';
 import { loadHostKey } from './hostkey.js';
 import { lanAddresses } from './net.js';
@@ -14,11 +15,28 @@ import { ContentStore } from './content.js';
 import { Storage } from './storage.js';
 import { Hub } from './ws.js';
 import { Tunnel } from './tunnel.js';
+import { cookies, mayFetchAudio } from './access.js';
 
-const listen = (server, port) => new Promise((resolve, reject) => {
-  server.once('error', reject);
-  server.listen(port, () => resolve(server.address().port));
+const PORT_TRIES = 20;
+
+const tryListen = (server, port) => new Promise((resolve, reject) => {
+  const failed = (err) => { server.off('listening', ready); reject(err); };
+  const ready = () => { server.off('error', failed); resolve(server.address().port); };
+  server.once('error', failed);
+  server.once('listening', ready);
+  server.listen(port);
 });
+
+/** Use the wanted port, or the next free one. */
+export async function listen(server, wanted) {
+  for (let port = wanted; ; port++) {
+    try {
+      return await tryListen(server, port);
+    } catch (err) {
+      if (!['EADDRINUSE', 'EACCES'].includes(err.code) || !wanted || port >= wanted + PORT_TRIES) throw err;
+    }
+  }
+}
 
 function openBrowser(url) {
   const [cmd, args] = process.platform === 'win32' ? ['cmd', ['/c', 'start', '', url]]
@@ -51,9 +69,25 @@ export async function startServer(config = loadConfig()) {
     if (!text || text.length > 500) return res.status(400).send('Missing or too long "text"');
     res.type('image/svg+xml').send(await QRCode.toString(text, { type: 'svg', margin: 1 }));
   });
-  app.get(['/host', '/host/'], (req, res) => res.sendFile(path.join(config.publicDir, 'host', 'index.html')));
-  app.use('/media', express.static(config.mediaDir));
-  app.use('/audio', express.static(path.join(config.contentDir, 'audio'), { index: false }));
+  // With `root`, folders starting with a dot higher up in the path don't matter.
+  app.get(['/host', '/host/'], (req, res) => res.sendFile('index.html', { root: path.join(config.publicDir, 'host') }));
+
+  const guard = (req, res, next) => {
+    const jar = cookies(req.headers.cookie);
+    let file = '';
+    try { file = decodeURIComponent(req.path).replace(/^\/+/, ''); } catch { return res.sendStatus(400); }
+    const folder = file.split('/')[0];
+    const allowed = mayFetchAudio({
+      file,
+      token: { host: jar.se_host || req.query.t, student: jar.se_class || req.query.t },
+      room: hub.room,
+      online: hub.tunnel.status.state !== 'off' && hub.tunnel.status.state !== 'error',
+      isExam: /^[\w-]+$/.test(folder) && existsSync(path.join(config.contentDir, 'exams', `${folder}.json`)),
+    });
+    return allowed ? next() : res.status(403).send('Join the class to hear this recording.');
+  };
+  app.use('/media', guard, express.static(config.mediaDir));
+  app.use('/audio', guard, express.static(path.join(config.contentDir, 'audio'), { index: false }));
   app.use(express.static(config.publicDir));
 
   const httpServer = http.createServer(app);
@@ -79,9 +113,7 @@ export async function startServer(config = loadConfig()) {
   ports.http = await listen(httpServer, config.httpPort);
   ports.https = await listen(httpsServer, config.httpsPort);
 
-  hub.tunnel = new Tunnel({
-    binDir: path.join(ROOT, 'bin'), port: ports.http, onChange: (status) => hub.tunnelChanged(status),
-  });
+  hub.tunnel = new Tunnel({ binDir: config.binDir, port: ports.http, onChange: (status) => hub.tunnelChanged(status) });
   // Never leave the public link running after the classroom closes.
   process.once('exit', () => hub.tunnel.kill());
 
@@ -96,21 +128,46 @@ export async function startServer(config = loadConfig()) {
   return { ports, hostUrl, urlsFor, hub, close };
 }
 
-const isMain = process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.meta.dirname, 'index.js');
-if (isMain) {
+export function banner(server, config) {
+  const lines = ['', '  Saturday English · Live Classroom', ''];
+  if (config.httpPort && server.ports.http !== config.httpPort) {
+    lines.push(`  Port ${config.httpPort} was busy, so this window uses ${server.ports.http}. Is another classroom window open?`, '');
+  }
+  lines.push(`  Teacher link (this computer):  ${server.hostUrl}`, '  Student address (same Wi-Fi):');
+  for (const url of server.urlsFor('CODE')) lines.push(`    ${url.replace('/?code=CODE', '/')}`);
+  lines.push(
+    '',
+    '  >> Keep this window open during the class.',
+    '  >> If Windows asks, allow access on private networks so students can connect.',
+    '  Students accept the security warning once. Press Ctrl+C to stop.',
+    '',
+  );
+  return lines.join('\n');
+}
+
+/** A double-clicked window must not vanish before the message can be read. */
+function stop(message) {
+  console.error(`\n${message}`);
+  if (!PACKAGED || !process.stdin.isTTY) process.exit(1);
+  console.error('\nPress Enter to close this window.');
+  process.stdin.once('data', () => process.exit(1));
+}
+
+export async function main() {
   const config = loadConfig();
+  if (!existsSync(path.join(config.publicDir, 'index.html'))) {
+    return stop('Files are missing. Extract the whole .zip first (right-click → “Extract all”), then open the app from the extracted folder.');
+  }
   try {
     const server = await startServer(config);
-    console.log('\n  Saturday English · Live Classroom\n');
-    console.log(`  Teacher (this computer):  ${server.hostUrl}`);
-    console.log('  Students (same Wi-Fi):');
-    for (const url of server.urlsFor('CODE')) console.log(`    ${url.replace('/?code=CODE', '/')}`);
-    console.log('  Students accept the certificate warning once. Press Ctrl+C to stop.\n');
+    console.log(banner(server, config));
     if (!config.noOpen) openBrowser(server.hostUrl);
     for (const signal of ['SIGINT', 'SIGTERM', 'SIGHUP']) process.once(signal, () => server.close().then(() => process.exit(0)));
   } catch (err) {
-    if (err.code !== 'EADDRINUSE') throw err;
-    console.error(`Port ${err.port} is already in use. Is the classroom already running? (Override with PORT / HTTPS_PORT.)`);
-    process.exit(1);
+    stop(err.code === 'EADDRINUSE'
+      ? `No free port near ${err.port}. Close other classroom windows (or set PORT / HTTPS_PORT) and try again.`
+      : `The classroom could not start: ${err.stack || err.message}`);
   }
 }
+
+if (!PACKAGED && process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.meta.dirname, 'index.js')) main();

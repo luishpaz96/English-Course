@@ -1,0 +1,718 @@
+{
+  "id": "a1-05",
+  "course": "course1",
+  "level": "A1",
+  "number": 5,
+  "title": "My day",
+  "subtitle": "Rutinas diarias y la hora",
+  "language": "Presente simple (I, you, we, they): +, –, ? · at, in, on (tiempo)",
+  "vocabulary": "Rutina diaria · la hora · partes del día",
+  "realLife": "What time do you open? · Calling a museum",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Preguntar y decir la hora.",
+    "Describir tu rutina diaria.",
+    "Preguntar con Do you…? y contestar Yes, I do / No, I don't.",
+    "Usar at, in, on con horas, partes del día y días."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "La rutina · Daily routine",
+      "items": [
+        {
+          "term": "wake up",
+          "gloss": "despertarse",
+          "pron": "uéik ap",
+          "example": ""
+        },
+        {
+          "term": "get up",
+          "gloss": "levantarse",
+          "pron": "guérap",
+          "example": ""
+        },
+        {
+          "term": "take a shower",
+          "gloss": "bañarse",
+          "pron": "téik a sháuer",
+          "example": ""
+        },
+        {
+          "term": "get dressed",
+          "gloss": "vestirse",
+          "pron": "guet drest",
+          "example": ""
+        },
+        {
+          "term": "have breakfast",
+          "gloss": "desayunar",
+          "pron": "jav brékfast",
+          "example": ""
+        },
+        {
+          "term": "go to work",
+          "gloss": "ir al trabajo",
+          "pron": "góu tu uérk",
+          "example": ""
+        },
+        {
+          "term": "start / finish work",
+          "gloss": "empezar / terminar de trabajar",
+          "pron": "start / fínish uérk",
+          "example": ""
+        },
+        {
+          "term": "have lunch",
+          "gloss": "comer (mediodía)",
+          "pron": "jav lanch",
+          "example": ""
+        },
+        {
+          "term": "get home",
+          "gloss": "llegar a casa",
+          "pron": "guet jóum",
+          "example": ""
+        },
+        {
+          "term": "cook dinner",
+          "gloss": "hacer la cena",
+          "pron": "kuk díner",
+          "example": ""
+        },
+        {
+          "term": "have dinner",
+          "gloss": "cenar",
+          "pron": "jav díner",
+          "example": ""
+        },
+        {
+          "term": "watch TV / a series",
+          "gloss": "ver la tele / una serie",
+          "pron": "uách tí ví / síriz",
+          "example": ""
+        },
+        {
+          "term": "go to bed",
+          "gloss": "irse a la cama",
+          "pron": "góu tu bed",
+          "example": ""
+        },
+        {
+          "term": "sleep",
+          "gloss": "dormir",
+          "pron": "slíp",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "La hora · Telling the time",
+      "items": [
+        {
+          "term": "What time is it?",
+          "gloss": "¿Qué hora es?",
+          "pron": "uát táim is it",
+          "example": ""
+        },
+        {
+          "term": "It's seven o'clock.",
+          "gloss": "Son las 7:00.",
+          "pron": "its séven oklák",
+          "example": ""
+        },
+        {
+          "term": "seven fifteen / a quarter past seven",
+          "gloss": "7:15",
+          "pron": "séven fiftín / kuórer past",
+          "example": ""
+        },
+        {
+          "term": "seven thirty / half past seven",
+          "gloss": "7:30",
+          "pron": "séven θérri / jaf past",
+          "example": ""
+        },
+        {
+          "term": "seven forty-five / a quarter to eight",
+          "gloss": "7:45",
+          "pron": "kuórer tu éit",
+          "example": ""
+        },
+        {
+          "term": "a.m. / p.m.",
+          "gloss": "de la mañana / de la tarde-noche",
+          "pron": "éi em / pí em",
+          "example": ""
+        },
+        {
+          "term": "in the morning",
+          "gloss": "en la mañana",
+          "pron": "in ðə mórning",
+          "example": ""
+        },
+        {
+          "term": "in the afternoon",
+          "gloss": "en la tarde",
+          "pron": "in ði afternún",
+          "example": ""
+        },
+        {
+          "term": "in the evening",
+          "gloss": "en la noche (temprano)",
+          "pron": "in ði ívning",
+          "example": ""
+        },
+        {
+          "term": "at night",
+          "gloss": "en la noche",
+          "pron": "at náit",
+          "example": ""
+        },
+        {
+          "term": "every day",
+          "gloss": "todos los días",
+          "pron": "évri déi",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Presente simple: I, you, we, they",
+      "body": "Se usa para rutinas, hábitos y datos fijos: I work in a hospital. We live in Guadalajara.\n\n| Afirmativo (+) | Negativo (–) | Pregunta (?) | Respuesta corta |\n|---|---|---|---|\n| I work. | I don't work. | Do you work? | Yes, I do. / No, I don't. |\n| You live here. | You don't live here. | Do they live here? | Yes, they do. / No, they don't. |\n| We have lunch at 2. | We don't have lunch at 2. | Do we have class today? | Yes, we do. |\n\n- don't = do not. El verbo no cambia: I don't work (nunca I don't works).\n- Preguntas con palabra interrogativa: What time do you get up? · Where do you work? · What do you have for breakfast?"
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "AT, IN, ON para el tiempo",
+      "body": "| AT + hora exacta | IN + partes del día, meses, años | ON + días y fechas |\n|---|---|---|\n| at 7:00, at noon, at night | in the morning, in the afternoon, in May, in 2027 | on Monday, on Saturdays, on May 5th |\n\n- En EE. UU.: on the weekend. En Reino Unido: at the weekend."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "\"Do you…?\" suena rápido",
+      "body": "En una conversación normal Do you se junta y suena como \"diu\": Do you work? ≈ \"diu uérk\". What time do you…? ≈ \"uát táim diu\". Practícalo rápido y con ritmo."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Escribe la hora con letra (de las dos formas cuando puedas).",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "7:00",
+          "answers": [
+            "It's seven o'clock."
+          ],
+          "options": [],
+          "model": "It's seven o'clock."
+        },
+        {
+          "n": 2,
+          "prompt": "8:15",
+          "answers": [
+            "It's eight fifteen.",
+            "It's a quarter past eight."
+          ],
+          "options": [],
+          "model": "It's eight fifteen. / It's a quarter past eight."
+        },
+        {
+          "n": 3,
+          "prompt": "9:30",
+          "answers": [
+            "It's nine thirty.",
+            "It's half past nine."
+          ],
+          "options": [],
+          "model": "It's nine thirty. / It's half past nine."
+        },
+        {
+          "n": 4,
+          "prompt": "12:45",
+          "answers": [
+            "It's twelve forty-five.",
+            "It's a quarter to one."
+          ],
+          "options": [],
+          "model": "It's twelve forty-five. / It's a quarter to one."
+        },
+        {
+          "n": 5,
+          "prompt": "3:20",
+          "answers": [
+            "It's three twenty."
+          ],
+          "options": [],
+          "model": "It's three twenty."
+        },
+        {
+          "n": 6,
+          "prompt": "10:50",
+          "answers": [
+            "It's ten fifty.",
+            "It's ten to eleven."
+          ],
+          "options": [],
+          "model": "It's ten fifty. / It's ten to eleven."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Completa con at, in u on.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I get up ___ 6:30.",
+          "answers": [
+            "at"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "We have English class ___ Saturdays.",
+          "answers": [
+            "on"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "I drink coffee ___ the morning.",
+          "answers": [
+            "in"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "They watch TV ___ night.",
+          "answers": [
+            "at"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "My birthday is ___ June.",
+          "answers": [
+            "in"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I don't work ___ Sunday.",
+          "answers": [
+            "on"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "I have lunch ___ 2:00 ___ the afternoon.",
+          "answers": [
+            "at | in"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "We go out ___ the weekend.",
+          "answers": [
+            "on"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Escribe las frases en negativo.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I get up at 6.",
+          "answers": [
+            "I don't get up at 6."
+          ],
+          "options": [],
+          "model": "I don't get up at 6."
+        },
+        {
+          "n": 2,
+          "prompt": "We have breakfast at home.",
+          "answers": [
+            "We don't have breakfast at home."
+          ],
+          "options": [],
+          "model": "We don't have breakfast at home."
+        },
+        {
+          "n": 3,
+          "prompt": "They watch TV in the morning.",
+          "answers": [
+            "They don't watch TV in the morning."
+          ],
+          "options": [],
+          "model": "They don't watch TV in the morning."
+        },
+        {
+          "n": 4,
+          "prompt": "I work on Saturdays.",
+          "answers": [
+            "I don't work on Saturdays."
+          ],
+          "options": [],
+          "model": "I don't work on Saturdays."
+        },
+        {
+          "n": 5,
+          "prompt": "You drink coffee.",
+          "answers": [
+            "You don't drink coffee."
+          ],
+          "options": [],
+          "model": "You don't drink coffee."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Escribe la pregunta con Do you…?",
+      "kind": "order",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "you / have breakfast / at home?",
+          "answers": [
+            "Do you have breakfast at home?"
+          ],
+          "options": [],
+          "model": "Do you have breakfast at home?"
+        },
+        {
+          "n": 2,
+          "prompt": "what time / you / get up?",
+          "answers": [
+            "What time do you get up?"
+          ],
+          "options": [],
+          "model": "What time do you get up?"
+        },
+        {
+          "n": 3,
+          "prompt": "you / work / on Saturdays?",
+          "answers": [
+            "Do you work on Saturdays?"
+          ],
+          "options": [],
+          "model": "Do you work on Saturdays?"
+        },
+        {
+          "n": 4,
+          "prompt": "where / you / have lunch?",
+          "answers": [
+            "Where do you have lunch?"
+          ],
+          "options": [],
+          "model": "Where do you have lunch?"
+        },
+        {
+          "n": 5,
+          "prompt": "you / watch TV / at night?",
+          "answers": [
+            "Do you watch TV at night?"
+          ],
+          "options": [],
+          "model": "Do you watch TV at night?"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "A nurse's day",
+      "body": "I'm a nurse and I work in a hospital in Guadalajara. I get up at 5:30 a.m. — very early! I take a shower, I get dressed and I have a coffee. I don't have breakfast at home; I have breakfast at the hospital. I start work at 7:00 and I finish at 3:00 in the afternoon. In the evening, I cook dinner with my boyfriend and we watch a series. I go to bed at 10:00. On Saturdays I don't work… I have English class!",
+      "audio": null,
+      "questions": {
+        "id": "ex-5",
+        "type": "exercise",
+        "number": 5,
+        "title": "Imagina que eres la enfermera del texto. Contesta las preguntas.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "What time do you get up?",
+            "answers": [
+              "I get up at 5:30 a.m."
+            ],
+            "options": [],
+            "model": "I get up at 5:30 a.m."
+          },
+          {
+            "n": 2,
+            "prompt": "Do you have breakfast at home?",
+            "answers": [
+              "No, I don't. I have breakfast at the hospital."
+            ],
+            "options": [],
+            "model": "No, I don't. I have breakfast at the hospital."
+          },
+          {
+            "n": 3,
+            "prompt": "What time do you finish work?",
+            "answers": [
+              "I finish at 3:00 in the afternoon."
+            ],
+            "options": [],
+            "model": "I finish at 3:00 in the afternoon."
+          },
+          {
+            "n": 4,
+            "prompt": "What do you do in the evening?",
+            "answers": [
+              "I cook dinner with my boyfriend and we watch a series."
+            ],
+            "options": [],
+            "model": "I cook dinner with my boyfriend and we watch a series."
+          },
+          {
+            "n": 5,
+            "prompt": "Do you work on Saturdays?",
+            "answers": [
+              "No, I don't. I have English class!"
+            ],
+            "options": [],
+            "model": "No, I don't. I have English class!"
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Tu día",
+      "body": "- Cuéntale a tu profesor tu rutina de lunes a viernes, de la mañana a la noche.\n- Hazle 5 preguntas con What time do you…? y anota sus respuestas.\n- Encuentren 3 diferencias: I get up at 7, but you get up at 6.\n- What do you do on Saturdays? What do you do on Sundays?"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "What time do you open?",
+      "setting": "Valeria está de visita en Washington, D. C., y llama a un museo para preguntar el horario.",
+      "lines": [
+        {
+          "speaker": "Staff",
+          "text": "Good morning, City History Museum."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi! What time do you open today?"
+        },
+        {
+          "speaker": "Staff",
+          "text": "We open at 10 and close at 5:30."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Are you open on Mondays?"
+        },
+        {
+          "speaker": "Staff",
+          "text": "No, we're closed on Mondays."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "OK. Do you have guided tours?"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes, we do. At 11 a.m. and at 3 p.m."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Do the tours cost extra?"
+        },
+        {
+          "speaker": "Staff",
+          "text": "No, they don't. They're free."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great, thank you!"
+        }
+      ],
+      "notice": "**What time do you open / close?** · **Are you open on…?** · **Do you have…?** → *Yes, we do. / No, we don't.* · **at** + hora, **on** + día.",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Calling a museum",
+      "situation": "Quieres visitar un museo en Boston el sábado. Llamas para preguntar el horario, el precio y si hay visitas guiadas.",
+      "you": "Una turista organizada (¡anota las respuestas!).",
+      "goals": [
+        "Pregunta a qué hora abre y a qué hora cierra.",
+        "Pregunta si abre el domingo y cuánto cuesta.",
+        "Pregunta a qué hora es la visita guiada."
+      ],
+      "moves": [
+        "What time do you open / close?",
+        "Are you open on…?",
+        "How much is a ticket?",
+        "Do you have…?",
+        "What time is…?"
+      ],
+      "swap": "Ahora tú trabajas en el museo; inventa el horario.",
+      "secret": {
+        "them": "Recepcionista del museo. Horario: de martes a domingo, de 9:30 a 5:00; boleto: $20; visitas guiadas a las 10:30 y a las 2:15.",
+        "twists": [],
+        "check": [
+          "Forma las preguntas con *do* (*What time do you…?*).",
+          "Usa *at* con horas y *on* con días.",
+          "Repite las horas para confirmar (*At 10:30?*)."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "My typical day (50–70 palabras)",
+      "body": "Describe un día normal de tu semana, de la mañana a la noche. Usa al menos 5 horas y at, in, on.",
+      "model": "On weekdays I get up at 6:30. I take a shower and I have breakfast at 7:00. I go to work by car and I start at 8:00. I have lunch at 2:00 in the afternoon. I finish work at 6:00 and I get home at 7:00. In the evening I cook dinner and I watch a series. I go to bed at 11:00."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- Rutinas = presente simple: I work every day ✓ — I'm working every day ✗\n- Desayunar, comer, cenar = have breakfast / lunch / dinner (sin the).\n- at night pero in the morning / afternoon / evening.\n- \"Me baño\" = I take a shower (no I bathe me).\n- Tip de inmersión: pon tu celular en inglés esta semana. ¡Vas a aprender docenas de palabras sin darte cuenta!"
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "telling the time in English lesson",
+          "url": null,
+          "note": "Las dos maneras de decir la hora (seven fifteen / a quarter past seven)."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "daily routine vocabulary in English",
+          "url": null,
+          "note": "Verbos de rutina con imágenes. Repite en voz alta."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Peppa Pig official channel full episodes",
+          "url": null,
+          "note": "Sí, es para niños… ¡por eso es perfecto para empezar! Inglés británico claro, lento y lleno de rutinas."
+        },
+        {
+          "kind": "song",
+          "title": "9 to 5 — Dolly Parton",
+          "url": null,
+          "note": "La rutina de un día de trabajo de 9 a 5. Anota los verbos de rutina que reconozcas."
+        },
+        {
+          "kind": "movie",
+          "title": "Groundhog Day (1993)",
+          "note": "Un hombre vive el mismo día una y otra vez: la película perfecta para hablar de rutinas. Con subtítulos en español."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe tu rutina de un día entre semana y de un sábado.",
+        "Pon el idioma de tu celular en inglés por una semana.",
+        "Ve 3 episodios de Peppa Pig sin subtítulos: ¿cuánto entiendes? (¡Más de lo que crees!)",
+        "Repaso diario de vocabulario."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella describe su rutina, pregunta la de otros con Do you…? / What time do you…? y usa at, in, on con horas y días.\n\n**Mira antes de la clase (para ti):** YouTube: “how to teach present simple ESL daily routine”. Cómo presentar el presente simple con rutinas.\n\n**Antes del sábado**\n- Dibuja 5 relojes en una hoja con estas horas: 7:00, 7:15, 7:30, 7:45 y 8:05.\n- Ensaya la mímica de 10 verbos de rutina: wake up, get up, take a shower, get dressed, have breakfast, go to work, have lunch, get home, cook dinner, go to bed.\n- Ten listo el texto de la enfermera (Ej. 5).\n\n**1 · La gramática, para ti**\nPresente simple: sirve para hábitos, rutinas y datos fijos. Con I, you, we, they, el verbo va \"desnudo\" (en forma base): I work, they live.\n\nEl negativo y las preguntas necesitan un ayudante: DO. Aquí do no significa nada; es una señal de \"esto es pregunta\" o \"esto es negativo\": I don't work. Do you work? El verbo principal no cambia.\n\n¿Por qué existe el do? En inglés moderno los verbos normales no pueden ponerse antes del sujeto para preguntar (Work you? suena a Shakespeare). Solo pueden saltar be, can y otros pocos. Para todos los demás se llama al ayudante do.\n\nRespuestas cortas: Yes, I do. / No, I don't. No se repite el verbo.\n\nOrden de las preguntas: palabra interrogativa + do + sujeto + verbo: What time do you get up? Truco para recordarlo: QUASI = Question word, Auxiliary, Subject, Infinitive.\n\nLa hora:\n- La forma fácil y muy usada: seven fifteen, seven forty-five.\n- La tradicional: a quarter past seven, a quarter to eight.\n\nAt / in / on: imagina un triángulo, de lo más grande a lo más pequeño.\n- in = periodos largos: meses, años, partes del día.\n- on = días y fechas.\n- at = puntos exactos: la hora.\n\nExcepciones: at night y, en EE. UU., on the weekend.\n\n**Por qué \"suena raro\"**\n- You work? → se entiende, pero suena a sorpresa (\"¿¿trabajas??\"). La pregunta normal es Do you work?\n- I am work ✗: en el presente simple, am no sirve de ayudante; to be y los demás verbos no se mezclan.\n- I don't works ✗: después de don't, el verbo va en forma base.\n- In Monday ✗ → on Monday. In night ✗ → at night.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Presente simple + at/in/on\", 25 min)**\n1. **Tu rutina (3 min).** Cuéntale 5 frases con la hora: I get up at 7. I have breakfast at 7:30. I don't drink coffee.\n2. **Su rutina.** Pregúntale: Do you drink coffee? Do you work on Saturdays? Que conteste Yes, I do / No, I don't.\n3. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - + I work in a hospital.\n   - – I don't work on Sundays.\n   - ? Do you work on Saturdays? → Yes, I do. / No, I don't.\n   - ? What time do you get up? → At 7.\n\n4. **Que ella lo note.** \"¿Qué palabra aparece en el negativo y en la pregunta, pero no en el afirmativo?\" Respuesta: do. \"¿Cambia el verbo work?\" Respuesta: no.\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - I work in a hospital: ¿solo hoy, o siempre? → Siempre (es una rutina)\n   - ¿Aquí do significa \"hacer\"? → No, es solo el ayudante de la pregunta\n   - ¿Do you works? → No: Do you work?\n   - ¿At, in u on Monday? → On\n\n5. **Cadena de preguntas (5 min).** Tú haces una pregunta, ella contesta y te hace otra a ti. Seis rondas.\n6. **At / in / on.**\n\n   **EN EL PIZARRÓN**\n   - IN → May, 2027, the morning (periodos largos)\n   - ON → Monday, May 5th (días)\n   - AT → 7:00, noon, night (puntos exactos)\n\n**3 · Pronunciación**\nDo you se junta y suena \"diu\": Do you work? ≈ \"diu uérk\". Practíquenlo rápido y con ritmo, golpeando la mesa en las palabras fuertes: do you WORK? what TIME do you GET up?\n\n**4 · Si te pregunta…**\n- **— ¿Por qué at night, pero in the morning?** Es una excepción fija. Apréndela como frase: in the morning, in the afternoon, in the evening, at night.\n- **— ¿Do es \"hacer\"?** Puede ser las dos cosas. En What do you do? (¿a qué te dedicas?), el primer do es el ayudante y el segundo significa \"hacer\".\n- **— ¿Get up o wake up?** Wake up = despertar (abrir los ojos). Get up = levantarte de la cama.\n- **— ¿Cómo digo las 7:45?** Seven forty-five es lo más fácil y común. También a quarter to eight.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What time is it now? Dibuja 5 relojes en una hoja y practiquen horas. Repaso de familia: Who's this? con fotos (U4)."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa su árbol genealógico: Who's this? How old is she?"
+          },
+          {
+            "min": 25,
+            "activity": "La hora + rutina (0:20–0:45)",
+            "notes": "Mímica: tú actúas wake up, take a shower, get dressed… y ella adivina; luego al revés. Ej. 1."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Presente simple + at/in/on (0:55–1:20)",
+            "notes": "Tabla +/–/? Insiste en Do you…? Yes, I do. Ej. 2–4."
+          },
+          {
+            "min": 25,
+            "activity": "Real life + lectura (1:20–1:45)",
+            "notes": "Diálogo What time do you open? y role-play de la llamada al museo (10 min). Lectura: ella \"es\" la enfermera y contesta (Ej. 5). La entrevista What time do you…? y Find 3 differences quedan para el warm-up del siguiente sábado."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Tarea. Reto de la semana: celular en inglés."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- I am work (mezclar to be con el verbo) → I work.\n- You work? sin do → Do you work? (en A1, corrígelo siempre).\n- In night → at night. In Monday → on Monday.\n- I take a bath me → I take a shower.\n\n**Juego: Find 3 differences**\nCada uno escribe su rutina con 6 horas. Sin mostrarla, se hacen preguntas (What time do you…?) hasta encontrar 3 diferencias. Gana quien las encuentre primero.\n\n**Versión en línea**\nUsa un reloj de la pantalla (o dibuja en una pizarra digital como Excalidraw) y mueve las manecillas para practicar la hora.",
+    "keysText": "Ejercicio 1: 1. It's seven o'clock. · 2. It's eight fifteen. / It's a quarter past eight. · 3. It's nine thirty. / It's half past nine. · 4. It's twelve forty-five. / It's a quarter to one. · 5. It's three twenty. · 6. It's ten fifty. / It's ten to eleven.\nEjercicio 2: 1 at · 2 on · 3 in · 4 at · 5 in · 6 on · 7 at / in · 8 on\nEjercicio 3: 1. I don't get up at 6. · 2. We don't have breakfast at home. · 3. They don't watch TV in the morning. · 4. I don't work on Saturdays. · 5. You don't drink coffee.\nEjercicio 4: 1. Do you have breakfast at home? · 2. What time do you get up? · 3. Do you work on Saturdays? · 4. Where do you have lunch? · 5. Do you watch TV at night?\nEjercicio 5: 1. I get up at 5:30 a.m. · 2. No, I don't. I have breakfast at the hospital. · 3. I finish at 3:00 in the afternoon. · 4. I cook dinner with my boyfriend and we watch a series. · 5. No, I don't. I have English class!\nWriting · ejemplo de respuesta: On weekdays I get up at 6:30. I take a shower and I have breakfast at 7:00. I go to work by car and I start at 8:00. I have lunch at 2:00 in the afternoon. I finish work at 6:00 and I get home at 7:00. In the evening I cook dinner and I watch a series. I go to bed at 11:00."
+  }
+}

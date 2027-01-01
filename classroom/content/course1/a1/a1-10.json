@@ -1,0 +1,757 @@
+{
+  "id": "a1-10",
+  "course": "course1",
+  "level": "A1",
+  "number": 10,
+  "title": "Yes, you can!",
+  "subtitle": "Habilidades, peticiones y permisos",
+  "language": "can / can't (habilidad, petición, permiso) · well, very well, a little, not at all",
+  "vocabulary": "Habilidades, deportes e instrumentos · peticiones útiles",
+  "realLife": "Can I pay by card? · Can I…?",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Decir qué sabes hacer y qué no.",
+    "Pedir un favor con Can you…? y permiso con Can I…?",
+    "Decir qué tan bien haces algo.",
+    "Escuchar la diferencia entre can y can't."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Habilidades · Abilities",
+      "items": [
+        {
+          "term": "swim",
+          "gloss": "nadar",
+          "pron": "suím",
+          "example": ""
+        },
+        {
+          "term": "cook",
+          "gloss": "cocinar",
+          "pron": "kuk",
+          "example": ""
+        },
+        {
+          "term": "drive",
+          "gloss": "manejar",
+          "pron": "dráiv",
+          "example": ""
+        },
+        {
+          "term": "dance",
+          "gloss": "bailar",
+          "pron": "dans",
+          "example": ""
+        },
+        {
+          "term": "sing",
+          "gloss": "cantar",
+          "pron": "sing",
+          "example": ""
+        },
+        {
+          "term": "draw",
+          "gloss": "dibujar",
+          "pron": "dro",
+          "example": ""
+        },
+        {
+          "term": "play the piano",
+          "gloss": "tocar el piano",
+          "pron": "pléi ðə piánou",
+          "example": ""
+        },
+        {
+          "term": "play the guitar",
+          "gloss": "tocar la guitarra",
+          "pron": "pléi ðə guitár",
+          "example": ""
+        },
+        {
+          "term": "play soccer",
+          "gloss": "jugar fútbol",
+          "pron": "sáker",
+          "example": ""
+        },
+        {
+          "term": "play basketball",
+          "gloss": "jugar básquet",
+          "pron": "básketbol",
+          "example": ""
+        },
+        {
+          "term": "play tennis",
+          "gloss": "jugar tenis",
+          "pron": "ténis",
+          "example": ""
+        },
+        {
+          "term": "ride a horse",
+          "gloss": "montar a caballo",
+          "pron": "ráid a jors",
+          "example": ""
+        },
+        {
+          "term": "ride a bike",
+          "gloss": "andar en bici",
+          "pron": "ráid a báik",
+          "example": ""
+        },
+        {
+          "term": "speak French",
+          "gloss": "hablar francés",
+          "pron": "spík french",
+          "example": ""
+        },
+        {
+          "term": "fix things",
+          "gloss": "arreglar cosas",
+          "pron": "fiks θings",
+          "example": ""
+        },
+        {
+          "term": "skate",
+          "gloss": "patinar",
+          "pron": "skéit",
+          "example": ""
+        },
+        {
+          "term": "ski",
+          "gloss": "esquiar",
+          "pron": "skí",
+          "example": ""
+        },
+        {
+          "term": "whistle",
+          "gloss": "chiflar",
+          "pron": "uísel",
+          "example": ""
+        },
+        {
+          "term": "touch your toes",
+          "gloss": "tocarte los pies",
+          "pron": "tach iór tóus",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Peticiones y permisos · Requests",
+      "items": [
+        {
+          "term": "Can you help me?",
+          "gloss": "¿Me ayudas?",
+          "pron": "kan iu jélp mi",
+          "example": ""
+        },
+        {
+          "term": "Can you speak more slowly?",
+          "gloss": "¿Puedes hablar más despacio?",
+          "pron": "kan iu spík mor slóuli",
+          "example": ""
+        },
+        {
+          "term": "Can I use your phone?",
+          "gloss": "¿Puedo usar tu teléfono?",
+          "pron": "kan ái iús iór fóun",
+          "example": ""
+        },
+        {
+          "term": "Can I sit here?",
+          "gloss": "¿Me puedo sentar aquí?",
+          "pron": "kan ái sit jír",
+          "example": ""
+        },
+        {
+          "term": "Could you…?",
+          "gloss": "¿Podría…? (más amable)",
+          "pron": "kud iu",
+          "example": ""
+        },
+        {
+          "term": "Sure! / Of course!",
+          "gloss": "¡Claro!",
+          "pron": "shur / of kors",
+          "example": ""
+        },
+        {
+          "term": "Sorry, I can't.",
+          "gloss": "Lo siento, no puedo.",
+          "pron": "sári, ái kant",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "CAN / CAN'T",
+      "body": "Can es igual para todas las personas: sin -s y sin to.\n\n| Afirmativo | Negativo | Pregunta | Respuesta corta |\n|---|---|---|---|\n| I can swim. | I can't drive. | Can you cook? | Yes, I can. / No, I can't. |\n| She can dance. | He can't sing. | Can she speak French? | Yes, she can. / No, she can't. |\n\nTres usos:\n- Habilidad: I can play the guitar. (sé tocar)\n- Petición: Can you open the door, please?\n- Permiso: Can I go now? · You can't park here.\n\n¿Qué tan bien? very well (muy bien) · well (bien) · quite well (bastante bien) · a little (un poco) · not very well (no muy bien) · not at all (nada).\n\nI can swim very well. · I can cook a little. · I can't dance at all!"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "¿CAN o CAN'T? Escucha el acento",
+      "body": "En una frase afirmativa, can es débil y casi no se oye: I can SWIM ≈ \"ái ken suím\".\n\nCan't es fuerte y lleva el acento: I CAN'T swim ≈ \"ái KANT suím\".\n\nTruco: si escuchas el verbo con fuerza, es can; si escuchas can't con fuerza, es negativo."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Escribe frases con can (✓) o can't (✗).",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I / swim (✓)",
+          "answers": [
+            "I can swim."
+          ],
+          "options": [],
+          "model": "I can swim."
+        },
+        {
+          "n": 2,
+          "prompt": "My dad / cook (✗)",
+          "answers": [
+            "My dad can't cook."
+          ],
+          "options": [],
+          "model": "My dad can't cook."
+        },
+        {
+          "n": 3,
+          "prompt": "We / dance salsa (✓)",
+          "answers": [
+            "We can dance salsa."
+          ],
+          "options": [],
+          "model": "We can dance salsa."
+        },
+        {
+          "n": 4,
+          "prompt": "She / drive (✗)",
+          "answers": [
+            "She can't drive."
+          ],
+          "options": [],
+          "model": "She can't drive."
+        },
+        {
+          "n": 5,
+          "prompt": "My brother / play the guitar (✓✓ very well)",
+          "answers": [
+            "My brother can play the guitar very well."
+          ],
+          "options": [],
+          "model": "My brother can play the guitar very well."
+        },
+        {
+          "n": 6,
+          "prompt": "I / sing (✗✗ not at all)",
+          "answers": [
+            "I can't sing at all."
+          ],
+          "options": [],
+          "model": "I can't sing at all."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Escribe la pregunta y la respuesta corta.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "you / drive? (✓)",
+          "answers": [
+            "Can you drive? Yes, I can."
+          ],
+          "options": [],
+          "model": "Can you drive? Yes, I can."
+        },
+        {
+          "n": 2,
+          "prompt": "your mom / speak English? (✗)",
+          "answers": [
+            "Can your mom speak English? No, she can't."
+          ],
+          "options": [],
+          "model": "Can your mom speak English? No, she can't."
+        },
+        {
+          "n": 3,
+          "prompt": "they / swim? (✓)",
+          "answers": [
+            "Can they swim? Yes, they can."
+          ],
+          "options": [],
+          "model": "Can they swim? Yes, they can."
+        },
+        {
+          "n": 4,
+          "prompt": "what instruments / you / play?",
+          "answers": [
+            "What instruments can you play?"
+          ],
+          "options": [],
+          "model": "What instruments can you play?"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "¿Habilidad (A), petición (R) o permiso (P)?",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Can I open the window?",
+          "answers": [
+            "Permiso"
+          ],
+          "options": [
+            "Habilidad",
+            "Petición",
+            "Permiso"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I can speak a little French.",
+          "answers": [
+            "Habilidad"
+          ],
+          "options": [
+            "Habilidad",
+            "Petición",
+            "Permiso"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Can you pass me the salt, please?",
+          "answers": [
+            "Petición"
+          ],
+          "options": [
+            "Habilidad",
+            "Petición",
+            "Permiso"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "You can't use your phone in class.",
+          "answers": [
+            "Permiso"
+          ],
+          "options": [
+            "Habilidad",
+            "Petición",
+            "Permiso"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Can your sister ski?",
+          "answers": [
+            "Habilidad"
+          ],
+          "options": [
+            "Habilidad",
+            "Petición",
+            "Permiso"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Could you help me with my bags?",
+          "answers": [
+            "Petición"
+          ],
+          "options": [
+            "Habilidad",
+            "Petición",
+            "Permiso"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Corrige el error.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "She cans dance.",
+          "answers": [
+            "She can dance."
+          ],
+          "options": [],
+          "model": "She can dance."
+        },
+        {
+          "n": 2,
+          "prompt": "I can to swim.",
+          "answers": [
+            "I can swim."
+          ],
+          "options": [],
+          "model": "I can swim."
+        },
+        {
+          "n": 3,
+          "prompt": "Do you can cook?",
+          "answers": [
+            "Can you cook?"
+          ],
+          "options": [],
+          "model": "Can you cook?"
+        },
+        {
+          "n": 4,
+          "prompt": "He can plays the guitar.",
+          "answers": [
+            "He can play the guitar."
+          ],
+          "options": [],
+          "model": "He can play the guitar."
+        },
+        {
+          "n": 5,
+          "prompt": "I no can drive.",
+          "answers": [
+            "I can't drive."
+          ],
+          "options": [],
+          "model": "I can't drive."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Traduce.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "¿Me pasas la sal?",
+          "answers": [
+            "Can you pass me the salt?"
+          ],
+          "options": [],
+          "model": "Can you pass me the salt?"
+        },
+        {
+          "n": 2,
+          "prompt": "¿Puedo usar el baño?",
+          "answers": [
+            "Can I use the bathroom?"
+          ],
+          "options": [],
+          "model": "Can I use the bathroom?"
+        },
+        {
+          "n": 3,
+          "prompt": "¿Puedes repetir, por favor?",
+          "answers": [
+            "Can you repeat that, please?"
+          ],
+          "options": [],
+          "model": "Can you repeat that, please?"
+        },
+        {
+          "n": 4,
+          "prompt": "No puedes estacionarte aquí.",
+          "answers": [
+            "You can't park here."
+          ],
+          "options": [],
+          "model": "You can't park here."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "A very talented family",
+      "body": "Meet the Ramírez family — a very talented family! Grandma Lupe is 80 and she can still dance salsa very well. My dad can fix anything: cars, computers, chairs… everything! My mom can speak three languages: Spanish, English and French. My little brother can't swim, but he can play the drums very well (very, very loud!). And me? I can't sing at all, but I can cook the best chilaquiles in Guadalajara!",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Lee y contesta.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "How old is Grandma Lupe?",
+            "answers": [
+              "She's 80."
+            ],
+            "options": [],
+            "model": "She's 80."
+          },
+          {
+            "n": 2,
+            "prompt": "What can she do?",
+            "answers": [
+              "She can dance salsa very well."
+            ],
+            "options": [],
+            "model": "She can dance salsa very well."
+          },
+          {
+            "n": 3,
+            "prompt": "How many languages can Mom speak?",
+            "answers": [
+              "Three (Spanish, English and French)."
+            ],
+            "options": [],
+            "model": "Three (Spanish, English and French)."
+          },
+          {
+            "n": 4,
+            "prompt": "Can the little brother swim?",
+            "answers": [
+              "No, he can't."
+            ],
+            "options": [],
+            "model": "No, he can't."
+          },
+          {
+            "n": 5,
+            "prompt": "What can the writer do very well?",
+            "answers": [
+              "She can cook (the best chilaquiles in Guadalajara)."
+            ],
+            "options": [],
+            "model": "She can cook (the best chilaquiles in Guadalajara)."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Talent show",
+      "body": "- What can you do very well? What can you do a little? What can't you do at all?\n- Retos: Can you touch your toes? Can you whistle? Can you say the alphabet backwards? ¡Inténtenlo!\n- Pídele 3 favores a tu profesor en inglés; él decide si te da permiso o no.\n- What do you want to learn? (to ski, to play the piano…)"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Can I pay by card?",
+      "setting": "Valeria está en un café en Portland. Quiere sentarse, usar el wifi y pagar con tarjeta.",
+      "lines": [
+        {
+          "speaker": "Valeria",
+          "text": "Excuse me, can I sit here?"
+        },
+        {
+          "speaker": "Man",
+          "text": "Sure, go ahead."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Thanks!"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Excuse me, can I use the Wi-Fi?"
+        },
+        {
+          "speaker": "Waitress",
+          "text": "Yes, of course. The password is on the menu."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. And can I pay by card?"
+        },
+        {
+          "speaker": "Waitress",
+          "text": "Sorry, you can't pay by card today. The machine is broken."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Oh, no problem. I can pay in cash."
+        },
+        {
+          "speaker": "Waitress",
+          "text": "Thank you!"
+        }
+      ],
+      "notice": "**Can I…?** para pedir permiso · **Sure / Of course / Go ahead** = sí · **Sorry, you can't…** = no · **by card** (con tarjeta) / **in cash** (en efectivo).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Can I…?",
+      "situation": "Estás de viaje en un hotel de Las Vegas. Necesitas varias cosas en la recepción.",
+      "you": "Una huésped educada.",
+      "goals": [
+        "Pide permiso para 3 cosas: dejar tu maleta después del *check-out*, usar el gimnasio y pagar con tarjeta.",
+        "Pide un favor: *Can you call a taxi for me?*",
+        "Reacciona con cortesía si te dicen que no."
+      ],
+      "moves": [
+        "Can I…?",
+        "Can you…, please?",
+        "Thank you so much!",
+        "Oh, OK. No problem."
+      ],
+      "swap": "Ahora tú eres la recepcionista: contesta que sí a unas cosas y que no a otras.",
+      "secret": {
+        "them": "Recepcionista amable: puede guardar la maleta y pedir el taxi, pero el gimnasio está cerrado hoy.",
+        "twists": [],
+        "check": [
+          "Usa *Can I…?* para pedir permiso y *Can you…?* para pedir favores.",
+          "No pone *to* después de *can* (*Can I pay…?*, no *Can I to pay…?*).",
+          "Responde con cortesía a un \"no\"."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "My talents (50–60 palabras)",
+      "body": "Escribe qué puedes hacer muy bien, un poco y nada; y qué quieres aprender.",
+      "model": "I can cook very well and I can dance salsa. I can speak a little English (more every Saturday!). I can't sing at all and I can't ski. I can drive, but not very well. I want to learn to play the guitar and to swim better."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- Nunca to ni -s con can: She can swim ✓ — She cans to swim ✗\n- Preguntas sin do: Can you cook? ✓ — Do you can cook? ✗\n- \"Saber\" puede ser can o know: I can swim (habilidad) · I know his name (información).\n- Escucha el acento: I can SWIM (sí) / I CAN'T swim (no).\n- Could you…? es más cortés para pedir favores a desconocidos."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "can and can't pronunciation American English",
+          "url": null,
+          "note": "Cómo escuchar (y decir) la diferencia entre can y can't."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "can can't ability English lesson for beginners",
+          "url": null,
+          "note": "Habilidades con can explicadas paso a paso."
+        },
+        {
+          "kind": "movie",
+          "title": "The Incredibles (2004)",
+          "note": "Una familia de superhéroes: cada uno can hacer algo increíble. ¡Perfecta para esta unidad!"
+        },
+        {
+          "kind": "song",
+          "title": "I Can See Clearly Now — Johnny Nash",
+          "url": null,
+          "note": "Canción optimista, lenta y muy clara."
+        },
+        {
+          "kind": "song",
+          "title": "Can't Help Falling in Love — Elvis Presley",
+          "url": null,
+          "note": "Una de las canciones de amor más famosas. Fíjate cómo suena can't."
+        },
+        {
+          "kind": "web",
+          "title": "YouGlish",
+          "url": null,
+          "note": "Escribe una palabra y escucha cómo la dicen personas reales en videos de YouTube."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Graba un video de 1 minuto: My talents.",
+        "Pregunta a 3 personas qué saben hacer y escribe frases con can / can't.",
+        "Busca can't en YouGlish y escucha 10 ejemplos.",
+        "Repaso diario de vocabulario."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella dice lo que sabe y no sabe hacer con can / can't, pide cosas (Can you…?) y pide permiso (Can I…?).\n\n**Mira antes de la clase (para ti):** YouTube: “can and can't pronunciation ESL”. La diferencia de sonido entre can y can't (para que tú la expliques bien).\n\n**Antes del sábado**\n- Piensa 5 retos físicos para el warm-up: tocarte los pies, chiflar, mover las orejas, hablar al revés…\n- Prepara una lista de 6 frases mezclando can y can't para el dictado de pronunciación.\n- Escribe 6 situaciones de peticiones y permisos (en un avión, en el trabajo, en un restaurante, en casa).\n\n**1 · La gramática, para ti**\nCan es un verbo \"modal\" y tiene sus propias reglas:\n- Es igual para todas las personas: she can, nunca she cans.\n- El verbo que sigue va solo, sin to: I can swim.\n- Hace sus propias preguntas y negativos, sin do: Can you…? I can't…\n\nPor eso Do you can…? y I can to swim suenan mal.\n\nTres usos:\n- Habilidad: I can swim (sé nadar). En español decimos \"sé\" o \"puedo\"; en inglés, can para los dos.\n- Petición: Can you help me? (Could you…? es más amable).\n- Permiso: Can I sit here? You can't park here.\n\n¿Qué tan bien? Va al final: I can swim very well. I can cook a little. I can't dance at all. Nunca I can very well swim.\n\nLa pronunciación lo es todo. En inglés americano la t de can't casi no se oye. La diferencia está en el acento:\n- can es débil (I c'n SWIM).\n- can't es fuerte (I CAN'T swim).\n\n**Por qué \"suena raro\"**\n- I can to swim ✗: después de can, el verbo va sin to.\n- She cans ✗: can nunca lleva -s.\n- Do you can…? ✗ → Can you…?\n- I can very well swim ✗ → I can swim very well.\n- I no can ✗ → I can't.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Can/can't habilidad\", 25 min)**\n1. **Retos del warm-up.** Conéctalos: You can touch your toes! I can't whistle. Ya los escuchó en contexto.\n2. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - I / you / he / she / we / they can swim. (¡sin -s, sin to!)\n   - I can't drive.\n   - Can you cook? → Yes, I can. / No, I can't.\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - I can swim: ¿es algo que sé hacer o algo que hago ahora? → Algo que sé hacer\n   - ¿She can dances? → No: she can dance\n   - ¿Cómo pregunto si sabe cocinar? → Can you cook?\n   - ¿I can very well cook? → No: I can cook very well\n\n3. **Dictado de can / can't (5 min).** Lees 6 frases a velocidad normal; ella marca ✓ (can) o ✗ (can't). Después ella las dice y tú adivinas. Este ejercicio es clave: es una de las cosas que más se confunden al escuchar.\n4. **Talent show (8 min).** Cada uno dice 5 cosas que puede y 5 que no. Pregúntense How well?\n5. **Peticiones y permisos (bloque siguiente).** Lee una situación (You're on a plane. You're cold.) y ella dice la frase (Can I have a blanket, please?).\n\n**3 · Si te pregunta…**\n- **— ¿Can o could para pedir algo?** Las dos. Could es un poco más amable: Could you open the window, please?\n- **— ¿Can I…? o May I…?** May I es más formal (un hotel, un examen, un jefe). En casa y con amigos, Can I.\n- **— ¿Cómo digo \"sé manejar\"?** I can drive. I know drive ✗. I know how to drive ✓ también existe, pero es más largo.\n- **— ¿Cannot o can't?** Can't al hablar. Cannot (en una sola palabra) al escribir algo formal.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Retos físicos: Can you touch your toes? Can you whistle? Ella prueba y contesta."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa su house tour."
+          },
+          {
+            "min": 25,
+            "activity": "Can/can't habilidad (0:20–0:45)",
+            "notes": "Tabla y Talent show: 5 cosas que cada uno puede y no puede hacer. Pronunciación can/can't. Ej. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Peticiones y permisos (0:55–1:15)",
+            "notes": "Situaciones rápidas: en un restaurante, en el trabajo, en un avión. Ej. 3–5."
+          },
+          {
+            "min": 30,
+            "activity": "Real life + lectura (1:15–1:45)",
+            "notes": "Diálogo Can I pay by card? y role-play en el hotel (12 min). Juego Talent quiz (8 min). Lectura de la familia Ramírez + Ej. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Writing My talents. Tarea."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- I can to swim / She cans → I can swim / She can.\n- Do you can…? → Can you…?\n- I no can → I can't.\n\n**Dictado de can/can't**\nDi 6 frases a velocidad natural (I can dance / I can't cook / She can drive…). Ella marca ✓ o ✗. Es más difícil de lo que parece y entrena el oído para el resto del curso.\n\n**Versión en línea**\nLos retos físicos funcionan perfecto por cámara. Para el dictado, que ella escriba ✓/✗ en el chat.",
+    "keysText": "Ejercicio 1: 1. I can swim. 2. My dad can't cook. 3. We can dance salsa. 4. She can't drive. 5. My brother can play the guitar very well. 6. I can't sing at all.\nEjercicio 2: 1. Can you drive? Yes, I can. 2. Can your mom speak English? No, she can't. 3. Can they swim? Yes, they can. 4. What instruments can you play?\nEjercicio 3: 1P·2A·3R·4P·5A·6R\nEjercicio 4: 1 She can dance. · 2 I can swim. · 3 Can you cook? · 4 He can play the guitar. · 5 I can't drive.\nEjercicio 5: 1. Can you pass me the salt? 2. Can I use the bathroom? 3. Can you repeat that, please? 4. You can't park here.\nEjercicio 6: 1. She's 80. 2. She can dance salsa very well. 3. Three (Spanish, English and French). 4. No, he can't. 5. She can cook (the best chilaquiles in Guadalajara)."
+  }
+}

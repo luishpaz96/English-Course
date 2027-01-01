@@ -76,6 +76,126 @@ def parse_script(body):
     return turns
 
 
+# ---------------------------------------------------------------- numbers as they are said
+
+ONES = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
+        "sixteen seventeen eighteen nineteen").split()
+TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+MONEY = {"$": ("dollar", "dollars", "cent", "cents"), "£": ("pound", "pounds", "penny", "pence"),
+         "€": ("euro", "euros", "cent", "cents")}
+TITLES = {"Mr": "Mister", "Mrs": "Missus", "Ms": "Miz", "Dr": "Doctor"}
+NUMBERED = "room|gate|platform|flight|seat|extension|terminal|line|track|apartment|flat|bus|number"
+
+
+def words(n, accent="a"):
+    """245 -> "two hundred forty-five" (British: "two hundred and forty-five")."""
+    joiner = " and " if accent == "b" else " "
+    if n < 20:
+        return ONES[n]
+    if n < 100:
+        return TENS[n // 10] + (f"-{ONES[n % 10]}" if n % 10 else "")
+    if n < 1000:
+        return f"{ONES[n // 100]} hundred" + (joiner + words(n % 100, accent) if n % 100 else "")
+    for size, name in ((10**9, "billion"), (10**6, "million"), (1000, "thousand")):
+        if n >= size:
+            rest = n % size
+            link = joiner if rest < 100 else " "
+            return f"{words(n // size, accent)} {name}" + (link + words(rest, accent) if rest else "")
+
+
+def digits(text):
+    return " ".join("oh" if d == "0" else ONES[int(d)] for d in text)
+
+
+def pairs(number):
+    """Room, gate and flight numbers: 214 -> "two fourteen", 305 -> "three oh five", 2490 -> "twenty-four ninety"."""
+    head, tail = int(number[:-2]), int(number[-2:])
+    if number.startswith("0"):
+        return digits(number)
+    if not tail:
+        return f"{words(head)} hundred"
+    return f"{words(head)} {'oh ' if tail < 10 else ''}{words(tail)}"
+
+
+def year(n, accent):
+    if 2000 <= n < 2010:
+        return words(n, accent)
+    head, tail = n // 100, n % 100
+    if not tail:
+        return f"{words(head)} hundred"
+    return f"{words(head)} {'oh ' if tail < 10 else ''}{words(tail)}"
+
+
+def _money(m, accent):
+    one, many, small_one, small_many = MONEY[m["sign"]]
+    whole = int(m["whole"].replace(",", ""))
+    if m["scale"]:  # "$2.5 million"
+        amount = words(whole, accent) + (" point " + digits(m["part"]) if m["part"] else "")
+        return f"{amount} {m['scale']} {many}"
+    said = f"{words(whole, accent)} {one if whole == 1 else many}"
+    part = int(m["part"].ljust(2, "0")) if m["part"] else 0
+    if part:
+        cents = f"{words(part, accent)} {small_one if part == 1 else small_many}"
+        said = f"{said} and {cents}" if whole else cents
+    return said
+
+
+def _phone(m):
+    groups = re.split(r"[ .-]", m[0])
+    return ", ".join(digits(g) for g in groups) if sum(map(len, groups)) >= 7 else m[0]
+
+
+def _code(m):
+    """Reference numbers such as "NS-20931" or "F-238-K9": letters and digits one at a time."""
+    said = []
+    for group in m[0].split("-"):
+        said.append(" ".join(ONES[int(c)] if c.isdigit() and c != "0" else "oh" if c == "0" else c for c in group))
+    return ", ".join(said)
+
+
+def _clock(m):
+    hour, minute = int(m[1]), int(m[2])
+    if hour > 23 or minute > 59:
+        return m[0]
+    if not minute:
+        return f"{words(hour)} o'clock"
+    return f"{words(hour)} {'oh ' if minute < 10 else ''}{words(minute)}"
+
+
+def _meridiem(m):
+    # The last dot of "p.m." may also end the sentence.
+    end = m.string[m.end():]
+    stop = "." if m[2] and re.match(r"\s*$|\s+[A-Z]", end) else ""
+    return f"{m[1].upper()} M{stop}"
+
+
+def _numbered(m):
+    code = " ".join(m["code"].strip()) + " " if m["code"] else ""
+    return f"{m['word']}{m['gap']}{code}{pairs(m['number'])}"
+
+
+def speakable(text, accent="a"):
+    """Rewrite what the voice model reads wrongly: prices, phone numbers, times, room numbers, years, titles."""
+    t = re.sub(r"\b(Mrs|Mr|Ms|Dr)\.(?=\s+[A-Z])", lambda m: TITLES[m[1]], text)
+    t = re.sub(r"(?P<sign>[$£€])\s?(?P<whole>\d{1,3}(?:,\d{3})+|\d+)(?:\.(?P<part>\d{1,2})(?!\d))?"
+               r"(?:\s(?P<scale>thousand|million|billion)\b)?", lambda m: _money(m, accent), t)
+    # "1,500 pesos": a thousands separator means a quantity, never a year.
+    t = re.sub(r"\b\d{1,3}(?:,\d{3})+\b", lambda m: words(int(m[0].replace(",", "")), accent), t)
+    t = re.sub(r"\b[A-Z]{1,4}-\d{3,}(?:-[A-Z0-9]+)*\b", _code, t)
+    t = re.sub(r"\b911\b", "nine one one", t)
+    t = re.sub(r"(?<![\w.,-])\d{2,}(?:[ .-]\d{2,})+(?![\w%])", _phone, t)
+    t = re.sub(r"\b(\d{1,2}):(\d{2})\b", _clock, t)
+    t = re.sub(r"\b([ap])\.\s?m(\.)?(?!\w)", _meridiem, t, flags=re.IGNORECASE)
+    t = re.sub(rf"\b(?P<word>(?i:{NUMBERED}))(?P<gap>\s+)(?P<code>[A-Z]{{1,3}}\s?)?(?P<number>\d{{3,4}})\b(?![.:,]\d)",
+               _numbered, t)
+    # A flight code on its own: "BA 2490".
+    t = re.sub(r"\b(?!(?:AD|BC|TV|OK|AM|PM|IN|ON|AT)\b)([A-Z]{2})\s?(\d{3,4})\b",
+               lambda m: f"{' '.join(m[1])} {pairs(m[2])}", t)
+    t = re.sub(r"(?<![\w$£€.,-])(1[1-9]\d\d|20\d\d)(?![\w%]|[.,]\d)", lambda m: year(int(m[1]), accent), t)
+    t = re.sub(r"(?<![\w.])(\d+)\.(\d+)(?![\w.]\d|\w)", lambda m: f"{words(int(m[1]), accent)} point {digits(m[2]).replace('oh', 'zero')}", t)
+    return t
+
+
 # ---------------------------------------------------------------- casting
 
 def digest(text):
@@ -142,8 +262,8 @@ def load_units(content):
         yield unit_id, course, unit_id[:2].upper(), sections
 
 
-def segments_for(section):
-    """[(line index, speaker, text)] for a dialogue, listening or reading section."""
+def segments_for(section, accent="a"):
+    """[(line index, speaker, text to say)] for a dialogue, listening or reading section."""
     kind = section.get("type")
     if kind == "dialogue":
         raw = [(i, line.get("speaker"), line.get("text")) for i, line in enumerate(section.get("lines") or [])
@@ -153,7 +273,15 @@ def segments_for(section):
     else:  # reading: one cue per paragraph
         paragraphs = [p for p in re.split(r"\n\s*\n", str(section.get("body") or "")) if p.strip()]
         raw = [(i, "Narrator", p) for i, p in enumerate(paragraphs) if not p.lstrip().startswith("|")]
-    return [(i, who, clean_text(text)) for i, who, text in raw if split_pauses(clean_text(text))]
+    # A dialogue line may carry "say": exactly what the voice should read.
+    override = {i: line["say"].strip() for i, line in enumerate(section.get("lines") or [])
+                if kind == "dialogue" and str(line.get("say") or "").strip()}
+    out = []
+    for i, who, text in raw:
+        said = override.get(i) or speakable(clean_text(text), accent)
+        if split_pauses(said):
+            out.append((i, who, said))
+    return out
 
 
 def collect_jobs(content, voices, kinds=DEFAULT_KINDS, units=None):
@@ -178,7 +306,8 @@ def collect_jobs(content, voices, kinds=DEFAULT_KINDS, units=None):
             kind = section.get("type")
             # Sections that already point to a recording are left alone.
             if kind in ("dialogue", "listening", "reading") and kind in kinds and not section.get("audio"):
-                add(unit_id, section.get("id") or f"{kind}-{n + 1}", kind, course, level, segments_for(section))
+                segments = segments_for(section, "b" if course == "advanced" else "a")
+                add(unit_id, section.get("id") or f"{kind}-{n + 1}", kind, course, level, segments)
     if "exam" in kinds:
         for path in sorted((content / "exams").glob("*.json")):
             exam = read_json(path)
@@ -188,8 +317,10 @@ def collect_jobs(content, voices, kinds=DEFAULT_KINDS, units=None):
             course = exam.get("course") or ("advanced" if level.startswith("C") else "course1")
             for n, part in enumerate(exam.get("parts") or []):
                 if part.get("script") and not part.get("audio"):
-                    segments = segments_for({"type": "listening", "body": part["script"]})
-                    add(path.stem, f"part-{n + 1}", "exam", course, level, segments)
+                    segments = segments_for({"type": "listening", "body": part["script"]},
+                                            "b" if course == "advanced" else "a")
+                    part_id = part.get("id") if re.fullmatch(r"[\w-]+", str(part.get("id") or "")) else f"part-{n + 1}"
+                    add(path.stem, part_id, "exam", course, level, segments)
     return jobs
 
 

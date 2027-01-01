@@ -1,5 +1,5 @@
 // Student app: join screen, Now / Library / Results tabs and the raise-hand bar (SPEC §12).
-import { h, fill, toast, clientId, speechSupported, clock, setLevel, allUnits, unitLabel } from '../shared/dom.js';
+import { h, fill, toast, clientId, speechSupported, clock, setLevel, allUnits, unitLabel, setMediaToken } from '../shared/dom.js';
 import { Connection } from '../shared/ws-client.js';
 import { state, applyResult, resetSession } from './state.js';
 import { nowView, libraryView, resultsView, autoSubmit } from './views.js';
@@ -263,6 +263,7 @@ function receive(t, msg) {
     (msg.myResults || []).forEach(applyResult);
     if (state.lesson && allUnits(state.index).every((u) => u.ref !== state.lesson.ref)) state.lesson = null;
     shell ??= buildShell();
+    setMediaToken('se_class', msg.mediaToken);
     shared.update(msg.media);
     chat.reset(msg.chat || []);
     syncMic();

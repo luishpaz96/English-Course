@@ -1,5 +1,5 @@
 // Host (teacher) app: Class · Lesson · Teaching panel (SPEC §11).
-import { h, fill, toast, clientId, speechSupported, setLevel, allUnits, unitLabel } from '../shared/dom.js';
+import { h, fill, toast, clientId, speechSupported, setLevel, allUnits, unitLabel, setMediaToken } from '../shared/dom.js';
 import { Connection } from '../shared/ws-client.js';
 import { state } from './state.js';
 import { renderClassPanel, tickQueue } from './class-panel.js';
@@ -26,6 +26,13 @@ if (url.searchParams.get('key')) {
   history.replaceState(null, '', url);
 }
 const hostKey = sessionStorage.getItem('se.hostKey');
+
+// The "Class settings" menu closes when you click elsewhere or press Escape.
+const closeMenus = (except) => {
+  for (const menu of document.querySelectorAll('details.settings[open]')) if (!menu.contains(except)) menu.open = false;
+};
+document.addEventListener('click', (e) => closeMenus(e.target));
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenus(null); });
 
 let shell = null;
 let connection = null;
@@ -207,8 +214,12 @@ function classScreen() {
       h('span', {}, 'Class code ', h('span', { class: 'code', id: 'room-code' }, state.room.code)),
       shell.picker, shell.where, shell.status, h('span', { class: 'spacer' }),
       shell.talk, h('span', { class: 'meter', role: 'img', 'aria-label': 'Microphone level', dataset: { speaker: 'self' } }),
-      volumeSlider(audio), shell.enable, shell.captions, openMic, shell.headphones, shell.online, lock,
+      volumeSlider(audio), shell.enable,
       h('button', { type: 'button', class: 'btn', onclick: () => state.send('activity', { activity: { kind: 'blank' } }) }, '👀 Eyes on me'),
+      shell.online,
+      h('details', { class: 'settings' },
+        h('summary', { class: 'btn' }, '⚙ Class settings'),
+        h('div', { class: 'menu' }, shell.captions, openMic, shell.headphones, lock)),
       h('button', {
         type: 'button', class: 'btn danger',
         onclick: () => { if (confirm('End the class for everyone?')) state.send('end'); },
@@ -259,6 +270,7 @@ function receive(t, msg, connection) {
     state.sheetId = msg.activity && state.results[msg.activity.id] ? msg.activity.id : Object.keys(state.results).at(-1) ?? null;
     if (!state.room) return startScreen();
     classScreen();
+    setMediaToken('se_host', msg.mediaToken);
     shared.update(msg.media);
     chat.reset(msg.chat || []);
     setLevel(state.content?.level);

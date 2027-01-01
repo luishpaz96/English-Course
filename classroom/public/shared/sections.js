@@ -116,7 +116,10 @@ export function renderSectionBody(section, ctx = {}) {
     ];
     case 'dialogue': return dialogue(section);
     case 'roleplay': return roleplay(section);
-    case 'writing': return [md(section.body), section.model ? h('aside', { class: 'secret' }, h('h4', {}, 'Model answer'), md(section.model)) : null];
+    case 'writing': return [md(section.body),
+      // In a test the student writes here; the teacher's preview has no box to fill.
+      section.questions && ctx.exercise ? ctx.exercise(section.questions) : null,
+      section.model ? h('aside', { class: 'secret' }, h('h4', {}, 'Model answer'), md(section.model)) : null];
     case 'media': return media(section);
     case 'homework': return h('ul', { class: 'homework' }, (section.items || []).map((x) => h('li', {}, h('label', {}, h('input', { type: 'checkbox' }), md(x, { inline: true })))));
     default: return md(section.body);

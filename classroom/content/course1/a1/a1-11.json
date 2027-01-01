@@ -1,0 +1,832 @@
+{
+  "id": "a1-11",
+  "course": "course1",
+  "level": "A1",
+  "number": 11,
+  "title": "What are you doing?",
+  "subtitle": "Lo que pasa ahora, la ropa y el clima",
+  "language": "presente continuo (am / is / are + -ing) · simple vs. continuo",
+  "vocabulary": "Ropa y accesorios · el clima y las estaciones",
+  "realLife": "I'm looking for a jacket · Shopping for clothes",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Describir lo que está pasando en este momento.",
+    "Hablar de la ropa que llevas.",
+    "Hablar del clima y de las estaciones.",
+    "Distinguir entre \"siempre\" (presente simple) y \"ahora\" (presente continuo)."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "La ropa · Clothes",
+      "items": [
+        {
+          "term": "T-shirt",
+          "gloss": "playera",
+          "pron": "tíshert",
+          "example": ""
+        },
+        {
+          "term": "shirt",
+          "gloss": "camisa",
+          "pron": "shert",
+          "example": ""
+        },
+        {
+          "term": "blouse",
+          "gloss": "blusa",
+          "pron": "bláus",
+          "example": ""
+        },
+        {
+          "term": "sweater",
+          "gloss": "suéter",
+          "pron": "suérer",
+          "example": ""
+        },
+        {
+          "term": "jacket",
+          "gloss": "chamarra",
+          "pron": "yáket",
+          "example": ""
+        },
+        {
+          "term": "coat",
+          "gloss": "abrigo",
+          "pron": "kóut",
+          "example": ""
+        },
+        {
+          "term": "dress",
+          "gloss": "vestido",
+          "pron": "dres",
+          "example": ""
+        },
+        {
+          "term": "skirt",
+          "gloss": "falda",
+          "pron": "skert",
+          "example": ""
+        },
+        {
+          "term": "pants",
+          "gloss": "pantalón",
+          "pron": "pants",
+          "example": ""
+        },
+        {
+          "term": "jeans",
+          "gloss": "jeans",
+          "pron": "yíns",
+          "example": ""
+        },
+        {
+          "term": "shorts",
+          "gloss": "shorts",
+          "pron": "shorts",
+          "example": ""
+        },
+        {
+          "term": "shoes",
+          "gloss": "zapatos",
+          "pron": "shus",
+          "example": ""
+        },
+        {
+          "term": "sneakers",
+          "gloss": "tenis",
+          "pron": "sníkers",
+          "example": ""
+        },
+        {
+          "term": "boots",
+          "gloss": "botas",
+          "pron": "buts",
+          "example": ""
+        },
+        {
+          "term": "sandals",
+          "gloss": "sandalias",
+          "pron": "sándals",
+          "example": ""
+        },
+        {
+          "term": "socks",
+          "gloss": "calcetines",
+          "pron": "saks",
+          "example": ""
+        },
+        {
+          "term": "hat",
+          "gloss": "sombrero",
+          "pron": "jat",
+          "example": ""
+        },
+        {
+          "term": "cap",
+          "gloss": "gorra",
+          "pron": "kap",
+          "example": ""
+        },
+        {
+          "term": "scarf",
+          "gloss": "bufanda",
+          "pron": "skarf",
+          "example": ""
+        },
+        {
+          "term": "swimsuit",
+          "gloss": "traje de baño",
+          "pron": "suímsut",
+          "example": ""
+        },
+        {
+          "term": "earrings",
+          "gloss": "aretes",
+          "pron": "írings",
+          "example": ""
+        },
+        {
+          "term": "necklace",
+          "gloss": "collar",
+          "pron": "nékles",
+          "example": ""
+        },
+        {
+          "term": "wear",
+          "gloss": "llevar puesto, usar",
+          "pron": "uér",
+          "example": ""
+        },
+        {
+          "term": "put on",
+          "gloss": "ponerse",
+          "pron": "put an",
+          "example": ""
+        },
+        {
+          "term": "take off",
+          "gloss": "quitarse",
+          "pron": "téik af",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "El clima · The weather",
+      "items": [
+        {
+          "term": "What's the weather like?",
+          "gloss": "¿Qué tal el clima?",
+          "pron": "uáts ðə uéðer láik",
+          "example": ""
+        },
+        {
+          "term": "It's sunny.",
+          "gloss": "Está soleado.",
+          "pron": "its sáni",
+          "example": ""
+        },
+        {
+          "term": "It's cloudy.",
+          "gloss": "Está nublado.",
+          "pron": "its kláudi",
+          "example": ""
+        },
+        {
+          "term": "It's raining.",
+          "gloss": "Está lloviendo.",
+          "pron": "its réining",
+          "example": ""
+        },
+        {
+          "term": "It's rainy.",
+          "gloss": "Está lluvioso.",
+          "pron": "réini",
+          "example": ""
+        },
+        {
+          "term": "It's windy.",
+          "gloss": "Hace viento.",
+          "pron": "its uíndi",
+          "example": ""
+        },
+        {
+          "term": "It's hot.",
+          "gloss": "Hace calor.",
+          "pron": "its jat",
+          "example": ""
+        },
+        {
+          "term": "It's warm.",
+          "gloss": "Está templado.",
+          "pron": "its uórm",
+          "example": ""
+        },
+        {
+          "term": "It's cold.",
+          "gloss": "Hace frío.",
+          "pron": "its kóuld",
+          "example": ""
+        },
+        {
+          "term": "It's cool.",
+          "gloss": "Hace fresco.",
+          "pron": "its kul",
+          "example": ""
+        },
+        {
+          "term": "It's snowing.",
+          "gloss": "Está nevando.",
+          "pron": "its snóuing",
+          "example": ""
+        },
+        {
+          "term": "spring",
+          "gloss": "primavera",
+          "pron": "spring",
+          "example": ""
+        },
+        {
+          "term": "summer",
+          "gloss": "verano",
+          "pron": "sámer",
+          "example": ""
+        },
+        {
+          "term": "fall (AmE) / autumn (BrE)",
+          "gloss": "otoño",
+          "pron": "fol / órem",
+          "example": ""
+        },
+        {
+          "term": "winter",
+          "gloss": "invierno",
+          "pron": "uínter",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Presente continuo: AM / IS / ARE + -ING",
+      "body": "Para lo que pasa ahora mismo o en estos días.\n\n| Afirmativo | Negativo | Pregunta | Respuesta corta |\n|---|---|---|---|\n| I'm working. | I'm not working. | Are you studying? | Yes, I am. / No, I'm not. |\n| She's wearing a dress. | He isn't sleeping. | Is it raining? | Yes, it is. / No, it isn't. |\n| They're watching TV. | We aren't eating. | What are you doing? | I'm cooking. |\n\nPalabras típicas: now, right now, at the moment, today, Look!, Listen!\n\nTambién para situaciones temporales: I'm living with my parents this month."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "¿Siempre o ahora? Simple vs. continuo",
+      "body": "| Presente simple: hábitos, siempre | Presente continuo: ahora, temporal |\n|---|---|\n| I usually wear jeans. | Today I'm wearing a dress. |\n| He works in an office. | He's working from home this week. |\n| It rains a lot in July. | Look! It's raining. |\n\n¡Ojo! Algunos verbos casi nunca van en -ing: like, love, want, know, understand, need. I want a coffee ✓ — I'm wanting a coffee ✗"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "\"What are you doing?\" a velocidad real",
+      "body": "En inglés americano rápido suena casi como \"uára-iu dúing\". Practica unir las palabras: What are you… → \"uáraiu\". Y going to → lo veremos en A2."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Completa con el presente continuo.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "She ___ (wear) a blue dress today.",
+          "answers": [
+            "'s wearing",
+            "is wearing"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I ___ (study) English right now.",
+          "answers": [
+            "'m studying",
+            "am studying"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Look! It ___ (rain).",
+          "answers": [
+            "'s raining",
+            "is raining"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "The kids ___ (play) in the yard.",
+          "answers": [
+            "are playing"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "We ___ (watch) a movie at the moment.",
+          "answers": [
+            "'re watching",
+            "are watching"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "My dad ___ (cook) dinner.",
+          "answers": [
+            "'s cooking",
+            "is cooking"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Escribe en negativo (–) o pregunta (?).",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "They're sleeping. (?)",
+          "answers": [
+            "Are they sleeping?"
+          ],
+          "options": [],
+          "model": "Are they sleeping?"
+        },
+        {
+          "n": 2,
+          "prompt": "He's working today. (–)",
+          "answers": [
+            "He isn't working today."
+          ],
+          "options": [],
+          "model": "He isn't working today."
+        },
+        {
+          "n": 3,
+          "prompt": "You're wearing my jacket. (?)",
+          "answers": [
+            "Are you wearing my jacket?"
+          ],
+          "options": [],
+          "model": "Are you wearing my jacket?"
+        },
+        {
+          "n": 4,
+          "prompt": "It's snowing. (–)",
+          "answers": [
+            "It isn't snowing."
+          ],
+          "options": [],
+          "model": "It isn't snowing."
+        },
+        {
+          "n": 5,
+          "prompt": "What / you / do? (?)",
+          "answers": [
+            "What are you doing?"
+          ],
+          "options": [],
+          "model": "What are you doing?"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Elige la opción correcta.",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I ___ jeans to work.",
+          "answers": [
+            "usually wear"
+          ],
+          "options": [
+            "usually wear",
+            "am usually wearing"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Shh! The baby ___ .",
+          "answers": [
+            "is sleeping"
+          ],
+          "options": [
+            "sleeps",
+            "is sleeping"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "My sister ___ in a bank.",
+          "answers": [
+            "works"
+          ],
+          "options": [
+            "works",
+            "is working"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Look! Your phone ___ !",
+          "answers": [
+            "is ringing"
+          ],
+          "options": [
+            "rings",
+            "is ringing"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "I ___ a new jacket.",
+          "answers": [
+            "want"
+          ],
+          "options": [
+            "want",
+            "am wanting"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "We ___ TV now; we're reading.",
+          "answers": [
+            "aren't watching"
+          ],
+          "options": [
+            "don't watch",
+            "aren't watching"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "¿Qué tiempo hace?",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "It's ___ .",
+          "answers": [
+            "sunny"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "It's ___ .",
+          "answers": [
+            "cloudy"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "It's ___ .",
+          "answers": [
+            "raining",
+            "rainy"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "It's ___ .",
+          "answers": [
+            "windy"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "It's ___ .",
+          "answers": [
+            "snowing"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "It's ___ .",
+          "answers": [
+            "hot"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "A message from the beach",
+      "body": "Hi Vale!\n\nGreetings from Cancún! It's 11 a.m. and I'm sitting on the beach. The weather is perfect: it's sunny and hot — 32 degrees! My husband isn't swimming… he's sleeping under an umbrella, ha ha. The kids are playing in the sand and I'm drinking a coconut water. I'm wearing my new yellow swimsuit and a big hat. What are you doing right now? Are you working?\n\nBig hug, Paty",
+      "audio": null,
+      "questions": {
+        "id": "ex-5",
+        "type": "exercise",
+        "number": 5,
+        "title": "Lee y contesta.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Where is Paty?",
+            "answers": [
+              "She's in Cancún, on the beach."
+            ],
+            "options": [],
+            "model": "She's in Cancún, on the beach."
+          },
+          {
+            "n": 2,
+            "prompt": "What's the weather like?",
+            "answers": [
+              "It's sunny and hot (32 degrees)."
+            ],
+            "options": [],
+            "model": "It's sunny and hot (32 degrees)."
+          },
+          {
+            "n": 3,
+            "prompt": "Is her husband swimming?",
+            "answers": [
+              "No, he isn't. He's sleeping under an umbrella."
+            ],
+            "options": [],
+            "model": "No, he isn't. He's sleeping under an umbrella."
+          },
+          {
+            "n": 4,
+            "prompt": "What are the kids doing?",
+            "answers": [
+              "They're playing in the sand."
+            ],
+            "options": [],
+            "model": "They're playing in the sand."
+          },
+          {
+            "n": 5,
+            "prompt": "What is Paty wearing?",
+            "answers": [
+              "Her new yellow swimsuit and a big hat."
+            ],
+            "options": [],
+            "model": "Her new yellow swimsuit and a big hat."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Describe lo que ves",
+      "body": "- What are you wearing today? What is your teacher wearing?\n- Abre fotos en el celular (o en redes sociales) y descríbelas: She's wearing… They're eating… It's raining…\n- What's the weather like today? What's your favorite season? Why?\n- Pon un video sin diálogos (Mr. Bean o WALL-E) y narra lo que pasa: He's walking… He's opening the door…"
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I'm looking for a jacket",
+      "setting": "Valeria está en una tienda de ropa en Denver. Hace mucho frío y necesita una chamarra.",
+      "lines": [
+        {
+          "speaker": "Clerk",
+          "text": "Hi! Can I help you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, I'm looking for a jacket. It's really cold today!"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "It is! What size are you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Medium, I think."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "How about this one? It's very warm."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "It's nice. Can I try it on?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Of course. The fitting rooms are over there."
+        },
+        {
+          "note": "Unos minutos después"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "How is it?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "It's perfect. How much is it?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "It's $89, but it's on sale today: $65."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great! I'll take it."
+        }
+      ],
+      "notice": "**I'm looking for…** (busco… — presente continuo) · **What size are you?** · **Can I try it on?** (¿me la puedo probar?) · **on sale** (en oferta) · **I'll take it** (me la llevo).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Shopping for clothes",
+      "situation": "Estás en una tienda de Nueva York en invierno. Necesitas una chamarra o un suéter, y unos guantes. Tienes 120 dólares.",
+      "you": "Una clienta que sabe lo que quiere.",
+      "goals": [
+        "Explica qué buscas y por qué (*It's snowing!*).",
+        "Di tu talla y el color que quieres, y pide probártelo.",
+        "Pregunta el precio y decide."
+      ],
+      "moves": [
+        "I'm looking for…",
+        "I'm a size…",
+        "Do you have it in black?",
+        "Can I try it on?",
+        "How much is it?",
+        "I'll take it. / I'm just looking, thanks."
+      ],
+      "swap": "Ahora tú eres la vendedora.",
+      "secret": {
+        "them": "Vendedor/a. Tiene chamarras ($95, y una de $140 en oferta a $110), suéteres ($45) y guantes ($20). Tallas S, M y L.",
+        "twists": [],
+        "check": [
+          "Usa *I'm looking for…* (presente continuo).",
+          "Usa bien colores y tallas (*a black jacket, size medium*).",
+          "Pide probarse la ropa y pregunta el precio."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Un mensaje desde tus vacaciones (40–60 palabras)",
+      "body": "Imagina que estás de vacaciones. Escribe un mensaje: dónde estás, qué clima hace, qué están haciendo y qué llevan puesto.",
+      "model": "Hi Daniel! I'm in Oaxaca with my sister. It's cool and cloudy today. Right now we're sitting in a café and we're drinking hot chocolate. My sister is taking photos of everything! I'm wearing my new jacket and a scarf because it's a little cold. What are you doing? Love, Vale"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- wear = llevar puesto · carry = llevar en la mano o cargar.\n- \"Hace frío\" = It's cold (con to be). Nunca It makes cold.\n- No te comas el am/is/are: I'm working ✓ — I working ✗\n- Verbos de mente y sentimientos sin -ing: I want, I like, I know, I understand.\n- En EE. UU. la temperatura es en °F: 90 °F ≈ 32 °C · 32 °F = 0 °C."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "present continuous English grammar beginners",
+          "url": null,
+          "note": "El presente continuo explicado con ejemplos."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "clothes vocabulary English pronunciation",
+          "url": null,
+          "note": "Ropa con imágenes y audio."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Mr Bean official channel",
+          "url": null,
+          "note": "Episodios casi sin diálogos: pausa y describe lo que está haciendo."
+        },
+        {
+          "kind": "movie",
+          "title": "WALL-E (2008)",
+          "note": "La primera media hora casi no tiene diálogos: narra en voz alta lo que pasa."
+        },
+        {
+          "kind": "series",
+          "title": "Friends — T3, ep. 2 \"The One Where No One's Ready\"",
+          "note": "Todos se están arreglando para un evento: ropa y presente continuo por todas partes. Con subtítulos."
+        },
+        {
+          "kind": "song",
+          "title": "Lemon Tree — Fool's Garden",
+          "url": null,
+          "note": "Clásico para estudiar el presente continuo: alguien describe lo que hace en un día aburrido."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Manda 3 fotos a tu profesor con una frase cada una: qué está pasando y qué llevan puesto.",
+        "Ve 10 minutos de Mr. Bean y escribe 8 frases en presente continuo.",
+        "Revisa el clima de tu ciudad en inglés cada mañana.",
+        "Repaso diario de vocabulario."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella describe lo que pasa ahora (She's wearing… It's raining) y distingue lo de siempre (I usually…) de lo de ahora (…but today I'm…).\n\n**Mira antes de la clase (para ti):** YouTube: “present simple vs present continuous how to teach ESL”. Ideas con líneas de tiempo y fotos.\n\n**Antes del sábado**\n- Busca 6 fotos de Instagram o de revistas con gente haciendo cosas (comiendo, corriendo, riéndose…).\n- Prepara 3–4 minutos de Mr. Bean o de WALL-E para narrar.\n- Piensa 3 frases tuyas de \"normalmente vs. hoy\": I usually wear jeans, but today I'm wearing…\n\n**1 · La gramática, para ti**\nPresente continuo = am / is / are + verbo-ing. Son dos piezas:\n- to be, que cambia con la persona;\n- el verbo con -ing, que no cambia.\n\nSe usa para lo que pasa ahora mismo o en una situación temporal: I'm living with my parents this month.\n\nLa gran trampa: en español decimos \"¿qué haces?\" para lo de ahora mismo. En inglés:\n- What are you doing? = ¿qué haces ahorita?\n- What do you do? = ¿a qué te dedicas?\n\nSimple vs. continuo:\n- Simple: hábitos y verdades (always, usually, every day).\n- Continuo: ahora o temporal (now, at the moment, today, this week).\n\nVerbos de estado: like, love, want, know, understand, need casi nunca van en -ing, porque describen estados, no acciones: I want a coffee ✓, I'm wanting ✗.\n\nEl clima: se \"es\", no se \"hace\": It's cold, it's sunny, it's raining. Nunca It makes cold.\n\n**Por qué \"suena raro\"**\n- I wearing ✗ → I'm wearing: faltan las dos piezas.\n- What do you do? cuando quieres decir \"¿qué estás haciendo?\" → What are you doing?\n- It makes cold ✗ → It's cold.\n- I'm wanting a coffee ✗ → I want a coffee.\n- I'm going to the gym every day (como rutina) → I go to the gym every day.\n\n**2 · Cómo enseñarla, paso a paso (bloques \"Ropa + presente continuo\", 25 min, y \"Simple vs. continuo\", 20 min)**\n1. **Ustedes dos (3 min).** I'm wearing jeans and a blue T-shirt. What are you wearing? Ella describe su ropa.\n2. **Fotos (5 min).** She's wearing a dress. He's holding a coffee. They're laughing. Ella describe 3 sola.\n3. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - I'm wearing jeans. (ahora)\n   - She's smiling. · They're watching TV.\n   - Is it raining? → Yes, it is. / No, it isn't.\n   - What are you doing? → I'm cooking.\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - She's wearing a dress: ¿todos los días o hoy? → Hoy, ahora\n   - She wears dresses: ¿hoy o normalmente? → Normalmente (hábito)\n   - ¿Cómo pregunto \"¿qué haces?\" ahorita? → What are you doing?\n   - ¿I'm knowing? → No: I know (verbo de estado)\n\n4. **Línea de tiempo (siguiente bloque).** Dibuja una línea larga con muchas ✕ repetidas: el hábito, presente simple. Encima de \"NOW\", una flecha ondulada corta: lo de ahora, continuo. Dos dibujos explican más que diez reglas.\n5. **Personaliza.** Ella hace 3 frases: I usually…, but today I'm…\n\n**3 · Pronunciación**\nWhat are you doing? a velocidad real suena \"uára-iu dúing\". Practiquen juntar: What are you… → \"uáraiu\".\n\n**4 · Si te pregunta…**\n- **— Entonces, ¿What do you do? no es \"¿qué haces?\"?** Es \"¿a qué te dedicas?\". Para lo que pasa ahorita: What are you doing?\n- **— ¿Y I'm lovin' it de McDonald's?** Rompe la regla a propósito para sonar intenso y divertido. Es publicidad, no un modelo a seguir.\n- **— ¿También sirve para el futuro?** Sí (I'm working tomorrow), pero eso lo verán en A2, con los planes. Por ahora: ahora mismo y temporal.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's the weather like today? Repaso de U10: 3 retos con Can you…?"
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa su video My talents."
+          },
+          {
+            "min": 25,
+            "activity": "Ropa + presente continuo (0:20–0:45)",
+            "notes": "Describan lo que llevan puesto los dos; luego fotos de Instagram o revistas: She's wearing… He's holding… Ej. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 20,
+            "activity": "Simple vs. continuo + clima (0:55–1:15)",
+            "notes": "Contraste con su vida: I usually…, but today I'm… Ej. 3–4."
+          },
+          {
+            "min": 30,
+            "activity": "Video + lectura (1:15–1:45)",
+            "notes": "3–4 min de Mr. Bean o WALL-E: ella narra; pausa y pregunta What's he doing now? Lectura + Ej. 5."
+          },
+          {
+            "min": 15,
+            "activity": "Real life + cierre (1:45–2:00)",
+            "notes": "Diálogo I'm looking for a jacket y role-play en la tienda de ropa (10 min). El writing del mensaje de vacaciones va de tarea."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- I wearing → I'm wearing. She is wear → She's wearing.\n- It makes cold → It's cold.\n- I'm wanting / I'm liking → I want / I like.\n- Usar continuo para rutinas: I'm going to the gym every day → I go…\n\n**Juego: Freeze frame**\nPausa cualquier video (serie, película, YouTube) en un momento al azar. Ella tiene 30 segundos para describir la escena: quién está, qué ropa llevan, qué están haciendo y qué clima hace.\n\n**Versión en línea**\nComparte la pantalla con el video y usa el botón de pausa como \"freeze frame\".",
+    "keysText": "Ejercicio 1: 1. 's wearing / is wearing 2. 'm studying / am studying 3. 's raining / is raining 4. are playing 5. 're watching / are watching 6. 's cooking / is cooking\nEjercicio 2: 1. Are they sleeping? 2. He isn't working today. 3. Are you wearing my jacket? 4. It isn't snowing. 5. What are you doing?\nEjercicio 3: 1 usually wear · 2 is sleeping · 3 works · 4 is ringing · 5 want · 6 aren't watching\nEjercicio 4: 1 sunny · 2 cloudy · 3 raining / rainy · 4 windy · 5 snowing · 6 hot\nEjercicio 5: 1. She's in Cancún, on the beach. 2. It's sunny and hot (32 degrees). 3. No, he isn't. He's sleeping under an umbrella. 4. They're playing in the sand. 5. Her new yellow swimsuit and a big hat."
+  }
+}

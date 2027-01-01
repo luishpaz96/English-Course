@@ -77,7 +77,10 @@ function sectionCard(s) {
 }
 
 function examCards(exam) {
-  const suggested = Number(/\d+/.exec(exam.time || '')?.[0]) || 0;
+  // "90 minutes", "1 hour 30 minutes", "2 h"
+  const time = String(exam.time || '');
+  const hours = Number(/(\d+)\s*h/i.exec(time)?.[1]) || 0;
+  const suggested = hours * 60 + (Number(/(\d+)\s*(?:min|$)/i.exec(time)?.[1]) || 0);
   const minutes = h('input', { type: 'text', inputmode: 'numeric', value: suggested || '', size: 4 });
   return [
     h('h2', {}, exam.title),

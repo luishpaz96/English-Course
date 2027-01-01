@@ -1,0 +1,729 @@
+{
+  "id": "a1-04",
+  "course": "course1",
+  "level": "A1",
+  "number": 4,
+  "title": "My family",
+  "subtitle": "La familia y cómo describir a las personas",
+  "language": "Adjetivos posesivos · posesivo 's · have / has",
+  "vocabulary": "Familia · descripción física · personalidad básica",
+  "realLife": "Is that your sister? · Family photos",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Hablar de los miembros de tu familia.",
+    "Usar my, your, his, her… y el posesivo 's.",
+    "Describir a una persona: pelo, ojos, estatura y carácter.",
+    "Usar have / has para hablar de lo que tienes."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "La familia · Family",
+      "items": [
+        {
+          "term": "mother (mom)",
+          "gloss": "madre (mamá)",
+          "pron": "máðer (mam)",
+          "example": ""
+        },
+        {
+          "term": "father (dad)",
+          "gloss": "padre (papá)",
+          "pron": "fáðer (dad)",
+          "example": ""
+        },
+        {
+          "term": "parents",
+          "gloss": "papás (padre y madre)",
+          "pron": "pérents",
+          "example": ""
+        },
+        {
+          "term": "sister / brother",
+          "gloss": "hermana / hermano",
+          "pron": "síster / bráðer",
+          "example": ""
+        },
+        {
+          "term": "daughter / son",
+          "gloss": "hija / hijo",
+          "pron": "dórer / san",
+          "example": ""
+        },
+        {
+          "term": "grandmother / grandfather",
+          "gloss": "abuela / abuelo",
+          "pron": "gránmaðer / granfáðer",
+          "example": ""
+        },
+        {
+          "term": "grandparents",
+          "gloss": "abuelos",
+          "pron": "gránperents",
+          "example": ""
+        },
+        {
+          "term": "aunt / uncle",
+          "gloss": "tía / tío",
+          "pron": "ant / ánkel",
+          "example": ""
+        },
+        {
+          "term": "cousin",
+          "gloss": "primo / prima",
+          "pron": "kázen",
+          "example": ""
+        },
+        {
+          "term": "niece / nephew",
+          "gloss": "sobrina / sobrino",
+          "pron": "nís / néfiu",
+          "example": ""
+        },
+        {
+          "term": "wife / husband",
+          "gloss": "esposa / esposo",
+          "pron": "uáif / jásband",
+          "example": ""
+        },
+        {
+          "term": "girlfriend / boyfriend",
+          "gloss": "novia / novio",
+          "pron": "guérlfrend / bóifrend",
+          "example": ""
+        },
+        {
+          "term": "mother-in-law",
+          "gloss": "suegra",
+          "pron": "máðer in ló",
+          "example": ""
+        },
+        {
+          "term": "only child",
+          "gloss": "hijo/a único/a",
+          "pron": "óunli cháild",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Describir personas · Describing people",
+      "items": [
+        {
+          "term": "tall / short",
+          "gloss": "alto / bajo",
+          "pron": "tol / short",
+          "example": ""
+        },
+        {
+          "term": "young / old",
+          "gloss": "joven / mayor",
+          "pron": "iang / óuld",
+          "example": ""
+        },
+        {
+          "term": "thin / slim",
+          "gloss": "delgado/a",
+          "pron": "θin / slim",
+          "example": ""
+        },
+        {
+          "term": "long / short hair",
+          "gloss": "pelo largo / corto",
+          "pron": "long / short jér",
+          "example": ""
+        },
+        {
+          "term": "curly / straight hair",
+          "gloss": "pelo chino / lacio",
+          "pron": "kérli / stréit jér",
+          "example": ""
+        },
+        {
+          "term": "blond / dark hair",
+          "gloss": "pelo rubio / oscuro",
+          "pron": "blond / dark jér",
+          "example": ""
+        },
+        {
+          "term": "brown / blue / green eyes",
+          "gloss": "ojos cafés / azules / verdes",
+          "pron": "bráun / blu / grín áis",
+          "example": ""
+        },
+        {
+          "term": "a beard / a mustache",
+          "gloss": "barba / bigote",
+          "pron": "bird / mástash",
+          "example": ""
+        },
+        {
+          "term": "handsome / pretty",
+          "gloss": "guapo / bonita",
+          "pron": "jánsom / príri",
+          "example": ""
+        },
+        {
+          "term": "friendly / funny",
+          "gloss": "amigable / chistoso",
+          "pron": "fréndli / fáni",
+          "example": ""
+        },
+        {
+          "term": "kind / shy",
+          "gloss": "amable / tímido",
+          "pron": "káind / shái",
+          "example": ""
+        },
+        {
+          "term": "serious / smart",
+          "gloss": "serio / inteligente",
+          "pron": "síriəs / smart",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Adjetivos posesivos · Possessive adjectives",
+      "body": "| Pronombre | Posesivo | Ejemplo |\n|---|---|---|\n| I | my (mi) | My name is Valeria. |\n| you | your (tu, su de usted) | Is this your phone? |\n| he | his (su, de él) | His sister is a doctor. |\n| she | her (su, de ella) | Her husband is tall. |\n| it | its (su, de una cosa) | The dog is happy. Its name is Max. |\n| we | our (nuestro) | Our house is small. |\n| they | their (su, de ellos) | Their children are funny. |\n\n¡Ojo! En español \"su hermano\" puede ser de él o de ella. En inglés depende de quién lo tiene: el hermano de Ana = her brother; el hermano de Luis = his brother."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "El posesivo 'S y HAVE / HAS",
+      "body": "- **'s = \"de\":** Ana's sister (la hermana de Ana) · my mom's car (el carro de mi mamá).\n- Si el dueño es plural y termina en -s, sólo apóstrofe: my parents' house (la casa de mis papás).\n\n| Persona | have / has | Ejemplo |\n|---|---|---|\n| I, you, we, they | have | I have two brothers. They have a dog. |\n| he, she, it | has | She has long hair. He has a beard. |\n\nPara preguntar, aprende la frase completa: Do you have brothers or sisters? — Yes, I do. / No, I don't. (la gramática completa llega en la Unidad 5)."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "La TH con voz: mother, father, brother",
+      "body": "En the, this, mother, father, brother la th vibra (ð): lengua entre los dientes y deja pasar la voz, como una \"d\" muy suave. Exagéralo al principio: \"ma-ðer\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Completa con my, your, his, her, our o their.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I have a sister. ___ name is Lucía.",
+          "answers": [
+            "Her"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Luis is my cousin. ___ wife is from Peru.",
+          "answers": [
+            "His"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "We have a dog. ___ dog is very small.",
+          "answers": [
+            "Our"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "My parents are in Cancún. ___ hotel is beautiful.",
+          "answers": [
+            "Their"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Excuse me, is this ___ bag?",
+          "answers": [
+            "your"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "I love ___ family!",
+          "answers": [
+            "my"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Mira la familia López y completa.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Mateo is Julia's ___ .",
+          "answers": [
+            "brother"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "Carmen is Mateo's ___ .",
+          "answers": [
+            "mother"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Rosa is Julia's ___ .",
+          "answers": [
+            "grandmother"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Pablo is Mateo's ___ .",
+          "answers": [
+            "uncle"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Julia is Pablo's ___ .",
+          "answers": [
+            "niece"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Luis is Carmen's ___ .",
+          "answers": [
+            "husband"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "Jorge is Carmen's ___ .",
+          "answers": [
+            "father"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "Mateo and Julia are Rosa's ___ .",
+          "answers": [
+            "grandchildren"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto",
+      "text": "**La familia López:** Rosa y Jorge son los abuelos. Sus hijos son Carmen y Pablo. Carmen está casada con Luis. Carmen y Luis tienen dos hijos: Mateo y Julia."
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Completa con have o has.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "My brother ___ a beard.",
+          "answers": [
+            "has"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "I ___ two cousins.",
+          "answers": [
+            "have"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Ana ___ long curly hair.",
+          "answers": [
+            "has"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "We ___ a small house.",
+          "answers": [
+            "have"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "My parents ___ three children.",
+          "answers": [
+            "have"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "The baby ___ blue eyes.",
+          "answers": [
+            "has"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Corrige el error.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "She have long hair.",
+          "answers": [
+            "She has long hair."
+          ],
+          "options": [],
+          "model": "She has long hair."
+        },
+        {
+          "n": 2,
+          "prompt": "He is 30 years.",
+          "answers": [
+            "He's 30.",
+            "He's 30 years old."
+          ],
+          "options": [],
+          "model": "He's 30 years old."
+        },
+        {
+          "n": 3,
+          "prompt": "Is my brother.",
+          "answers": [
+            "He's my brother."
+          ],
+          "options": [],
+          "model": "He's my brother."
+        },
+        {
+          "n": 4,
+          "prompt": "My sister has the hair long.",
+          "answers": [
+            "My sister has long hair."
+          ],
+          "options": [],
+          "model": "My sister has long hair."
+        },
+        {
+          "n": 5,
+          "prompt": "María's brother is a doctor? Yes, his brother is a doctor.",
+          "answers": [
+            "Yes, her brother is a doctor."
+          ],
+          "options": [],
+          "model": "Yes, her brother is a doctor."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "A photo of my family",
+      "body": "This is a photo of my family. That's my mom, Rosa. She's 55 and she has short dark hair. She's very funny. The tall man with glasses is my dad, Jorge. He's serious, but he's very kind. My brother Diego is 24. He has curly hair and a beard. And the little girl? That's my niece, Emma. She's my sister's daughter. She's five and she's beautiful!",
+      "audio": null,
+      "questions": {
+        "id": "ex-5",
+        "type": "exercise",
+        "number": 5,
+        "title": "Lee y contesta.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "How old is Rosa?",
+            "answers": [
+              "She's 55."
+            ],
+            "options": [],
+            "model": "She's 55."
+          },
+          {
+            "n": 2,
+            "prompt": "Who has glasses?",
+            "answers": [
+              "Her dad, Jorge."
+            ],
+            "options": [],
+            "model": "Her dad, Jorge."
+          },
+          {
+            "n": 3,
+            "prompt": "Is Jorge funny?",
+            "answers": [
+              "No, he isn't. He's serious, but very kind."
+            ],
+            "options": [],
+            "model": "No, he isn't. He's serious, but very kind."
+          },
+          {
+            "n": 4,
+            "prompt": "Who has curly hair and a beard?",
+            "answers": [
+              "Diego, her brother."
+            ],
+            "options": [],
+            "model": "Diego, her brother."
+          },
+          {
+            "n": 5,
+            "prompt": "Who is Emma?",
+            "answers": [
+              "Her niece (her sister's daughter).",
+              "Her niece."
+            ],
+            "options": [],
+            "model": "Her niece (her sister's daughter)."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Tu familia",
+      "body": "- Muestra fotos de tu familia en el celular y preséntalas: This is my… He/She is… He/She has…\n- Do you have brothers or sisters? How old are they? What's your mom's name?\n- Who is very funny in your family? Who is serious?\n- Juego Guess who!: describe a un famoso (She has long blond hair. She's American. She's a singer.) y el otro adivina."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "Is that your sister?",
+      "setting": "Valeria está en la fiesta de cumpleaños de su amiga Amy, en Chicago. Amy le enseña fotos en su celular.",
+      "lines": [
+        {
+          "speaker": "Amy",
+          "text": "Look, this is my family."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Oh, nice! Is that your sister?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Yes, that's Kate. She's a teacher."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "She has beautiful eyes! And who's this?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "That's my brother, Tom. He has two kids."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Aww, they're cute! What are their names?"
+        },
+        {
+          "speaker": "Amy",
+          "text": "Leo and Mia. What about you? Do you have any brothers or sisters?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes, I have one brother. His name is Diego."
+        }
+      ],
+      "notice": "**Is that your…?** · **Who's this?** · **What are their names?** · **Do you have any brothers or sisters?** · **his** name (de él) / **her** name (de ella) / **their** names (de ellos).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "Family photos",
+      "situation": "Estás en una fiesta en Seattle. Una persona nueva te enseña fotos de su familia y luego te pregunta por la tuya.",
+      "you": "Tú, con tu familia real (usa las fotos de tu celular).",
+      "goals": [
+        "Pregunta quién es quién en sus fotos.",
+        "Di algo amable de cada persona.",
+        "Presenta a 3 personas de tu familia con *his / her*."
+      ],
+      "moves": [
+        "Who's this?",
+        "Is that your…?",
+        "What's his / her name?",
+        "He / She has…",
+        "This is my…",
+        "Her name is…"
+      ],
+      "swap": "Ahora tú enseñas primero tus fotos.",
+      "secret": {
+        "them": "Invitado/a amigable con 4 fotos de su familia (tu familia real sirve).",
+        "twists": [],
+        "check": [
+          "Usa *his* para hombres y *her* para mujeres (según el dueño, no la cosa).",
+          "Usa *has* con *he / she*.",
+          "Hace preguntas, además de contestar."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "Tres personas de mi familia (40–60 palabras)",
+      "body": "Describe a tres personas: quién es, edad, cómo es físicamente y de personalidad.",
+      "model": "My dad's name is Jorge. He's 58. He's tall and he has gray hair and glasses. He's serious but very kind. My sister Paula is 30. She has long straight hair and brown eyes. She's funny. My nephew Leo is 3. He's small and very cute!"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- his / her depende del dueño, no del objeto: Ana and her husband · Luis and his wife.\n- parents = papá y mamá. \"Parientes\" se dice relatives. ¡Falso amigo!\n- hair es incontable: She has long hair ✓ — She has long hairs ✗ — y sin the.\n- Los adjetivos no se hacen plurales: two tall brothers.\n- \"Tengo X hermanos\" = I have X brothers and sisters (si son hombres y mujeres, nombra ambos: siblings es más formal)."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "family members vocabulary English",
+          "url": null,
+          "note": "Vocabulario de la familia con imágenes y audio."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "describing people appearance English lesson",
+          "url": null,
+          "note": "Cómo describir el físico: pelo, ojos, estatura."
+        },
+        {
+          "kind": "movie",
+          "title": "Coco (2017)",
+          "note": "Ya conoces la historia: mírala en inglés con subtítulos en español y fíjate en grandmother, great-grandmother, family."
+        },
+        {
+          "kind": "series",
+          "title": "Modern Family (T1, ep. 1)",
+          "note": "El primer episodio presenta a tres familias conectadas: wife, husband, son, daughter. Con subtítulos."
+        },
+        {
+          "kind": "song",
+          "title": "We Are Family — Sister Sledge",
+          "url": null,
+          "note": "El himno de la familia para cantar el coro a todo volumen."
+        },
+        {
+          "kind": "song",
+          "title": "Just the Way You Are — Bruno Mars",
+          "url": null,
+          "note": "Describe a una persona: escucha qué partes de la cara menciona."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Dibuja tu árbol genealógico en inglés con nombres y edades.",
+        "Manda a tu profesor 3 fotos de tu familia con una frase en inglés cada una.",
+        "Ve el episodio 1 de Modern Family con subtítulos.",
+        "Repaso diario de vocabulario."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella habla de su familia con my, his, her, our, their, usa el 's (Ana's sister) y describe personas con have / has.\n\n**Mira antes de la clase (para ti):** YouTube: “how to teach possessive adjectives ESL family tree”. Ideas con árbol genealógico.\n\n**Antes del sábado**\n- Dibuja antes tu árbol genealógico con nombres reales (ella te va a preguntar por todos).\n- Busca 4–5 fotos de famosos con rasgos claros (barba, pelo largo, lentes) para practicar have / has.\n- Pídele que traiga en el celular 3–4 fotos de su familia.\n\n**1 · La gramática, para ti**\nPosesivos: my, your, his, her, its, our, their. Van antes del sustantivo. No cambian en plural: my brother, my brothers. No existe \"mys\".\n\nHis o her: el inglés mira al DUEÑO, no a la cosa. En español, \"su\" sirve para todo: de él, de ella, de ellos, de usted. En inglés hay que elegir:\n- \"su hermano\" (de Ana) = her brother\n- \"su hermano\" (de Luis) = his brother\n\n's = \"de\" (posesión). El orden es dueño + 's + cosa, al revés que en español: Ana's sister = la hermana de Ana. Si el dueño es plural y termina en -s, solo lleva apóstrofe: my parents' house.\n\nIts o it's:\n- its = su (de una cosa o un animal): Its name is Max.\n- it's = it is.\n\n¡Hasta los nativos los confunden!\n\nHave / has: has va con he / she / it. Es la misma regla de la -s que verá a fondo en la Unidad 6. Por ahora, Do you have…? se aprende como frase hecha.\n\nHair es incontable: She has long hair. Hairs son pelos sueltos (en la sopa )😄\n\nOrden de los adjetivos: tamaño antes que color: long black hair.\n\n**Por qué \"suena raro\"**\n- His sister para la hermana de una mujer ✗ → her sister: el posesivo depende de quién tiene, no de la cosa.\n- The name of my sister → se entiende, pero suena a libro; lo natural es my sister's name.\n- She have ✗ → She has.\n- Black long hair suena raro → long black hair: tamaño antes que color.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Familia + posesivos\", 25 min)**\n1. **Tu árbol (5 min).** This is my mom. Her name is Rosa. This is my dad. His name is Jorge. Marca his / her con la voz.\n2. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - my brother → his wife (la esposa de él)\n   - my sister → her husband (el esposo de ella)\n   - Ana's sister = la hermana de Ana\n   - my parents' house = la casa de mis papás\n\n3. **Pregunta clave:** \"Si hablo de la esposa de mi hermano, ¿es his o her?\" Respuesta: his, porque el dueño es él. Haz 4 o 5 preguntas así con tu árbol.\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - Luis and his wife: ¿de quién es la esposa? → De Luis\n   - La mamá de Ana es his mom o her mom? → Her mom\n   - Ana's car: ¿quién tiene el carro? → Ana\n   - The dog is happy. ___ name is Max. ¿It's o its? → Its\n\n4. **Al revés.** Ella pregunta por tu familia: Who's this? What's his name? Luego tú preguntas por la suya, con sus fotos.\n5. **Have / has (bloque siguiente).** Con las fotos de famosos: He has a beard. She has long hair. Que ella describa 3 sola.\n\n**3 · Pronunciación**\nLa th con voz (ð) de mother, father, brother, the: lengua entre los dientes y deja pasar la voz, como una \"d\" muy suave. Al principio exagéralo: \"ma-ðer\".\n\n**4 · Si te pregunta…**\n- **— ¿Por qué her es \"su\" y también \"la\" (I love her)?** Her tiene dos trabajos: posesivo (her name) y objeto (I see her). Lo segundo lo verá en la Unidad 7.\n- **— ¿Cómo digo \"mis papás\"?** My parents. My fathers sería \"mis dos papás\".\n- **— ¿Siblings es \"hermanos\"?** Sí, pero al hablar se usa más brothers and sisters: Do you have any brothers or sisters?\n- **— ¿Have o have got?** Have got es muy británico (I've got two brothers). En EE. UU. se dice I have. Las dos formas están bien.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "We Are Family de fondo. Pregunta: How many people are in your family? Repaso: What's this? con 5 objetos (U3)."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa el video What's in my bag? y los plurales."
+          },
+          {
+            "min": 25,
+            "activity": "Familia + posesivos (0:20–0:45)",
+            "notes": "Dibuja TU árbol genealógico y preséntalo con my, his, her. Luego ella te pregunta por tu familia. Ej. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Describir + have/has (0:55–1:20)",
+            "notes": "Fotos de famosos en el celular: She has long black hair. He has a beard. Ej. 3–4. Pronunciación de mother, father, brother."
+          },
+          {
+            "min": 25,
+            "activity": "Speaking + Real life (1:20–1:45)",
+            "notes": "Diálogo Is that your sister? y role-play con fotos reales de las familias de los dos (sustituye la presentación de 2–3 min). Juego Guess who!. Lectura + Ej. 5."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Hagan juntos la lista \"Mis errores favoritos\" de la semana (con humor). Tarea."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- His sister para hablar de la hermana de una mujer → her sister.\n- She have → She has.\n- The name of my sister → my sister's name (más natural).\n- Hairs → hair.\n\n**Tip de pareja**\nEsta unidad toca la familia: es probable que salgan anécdotas de las dos familias. ¡Aprovéchalo! Hablar de cosas reales y con emoción hace que el vocabulario se quede.\n\n**Versión en línea**\nQue comparta pantalla con su galería de fotos (o te las mande antes por WhatsApp) para describirlas.",
+    "keysText": "Ejercicio 1: 1 Her · 2 His · 3 Our · 4 Their · 5 your · 6 my\nEjercicio 2: 1 brother · 2 mother · 3 grandmother · 4 uncle · 5 niece · 6 husband · 7 father · 8 grandchildren\nEjercicio 3: 1 has · 2 have · 3 has · 4 have · 5 have · 6 has\nEjercicio 4: 1. She has long hair. · 2. He's 30 (years old). · 3. He's my brother. · 4. My sister has long hair. · 5. Yes, her brother is a doctor.\nEjercicio 5: 1. She's 55. · 2. Her dad, Jorge. · 3. No, he isn't. He's serious, but very kind. · 4. Diego, her brother. · 5. Her niece (her sister's daughter).\nWriting · ejemplo de respuesta: My dad's name is Jorge. He's 58. He's tall and he has gray hair and glasses. He's serious but very kind. My sister Paula is 30. She has long straight hair and brown eyes. She's funny. My nephew Leo is 3. He's small and very cute!"
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "id": "a2-01",
+  "course": "course1",
+  "level": "A2",
+  "number": 1,
+  "title": "My last vacation",
+  "subtitle": "Viajes y el pasado simple completo",
+  "language": "Pasado simple: regulares e irregulares (+, –, ?) · conectores de secuencia",
+  "vocabulary": "Vacaciones y viajes · transporte · first, then, after that…",
+  "realLife": "Checking in for a flight · At the check-in desk",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Contar unas vacaciones o un viaje en pasado.",
+    "Hacer preguntas con Did…? y Where / What / How… did…?",
+    "Usar con soltura los verbos irregulares más frecuentes.",
+    "Ordenar una historia con first, then, after that, finally."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Vacaciones · Vacations",
+      "items": [
+        { "term": "go on vacation", "gloss": "irse de vacaciones", "example": "" },
+        { "term": "sunbathe", "gloss": "asolearse", "example": "" },
+        { "term": "travel by plane / car / bus", "gloss": "viajar en avión / coche / autobús", "example": "" },
+        { "term": "try local food", "gloss": "probar comida local", "example": "" },
+        { "term": "take a flight", "gloss": "tomar un vuelo", "example": "" },
+        { "term": "buy souvenirs", "gloss": "comprar recuerdos", "example": "" },
+        { "term": "pack / unpack", "gloss": "hacer / deshacer la maleta", "example": "" },
+        { "term": "take pictures", "gloss": "tomar fotos", "example": "" },
+        { "term": "stay in a hotel / with friends", "gloss": "quedarse en un hotel / con amigos", "example": "" },
+        { "term": "rent a car", "gloss": "rentar un coche", "example": "" },
+        { "term": "go sightseeing", "gloss": "pasear y conocer la ciudad", "example": "" },
+        { "term": "get lost", "gloss": "perderse", "example": "" },
+        { "term": "visit museums", "gloss": "visitar museos", "example": "" },
+        { "term": "have a great time", "gloss": "pasarla increíble", "example": "" },
+        { "term": "go to the beach", "gloss": "ir a la playa", "example": "" }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Para contar y opinar · Sequencing and opinions",
+      "items": [
+        { "term": "first", "gloss": "primero", "example": "" },
+        { "term": "then / next", "gloss": "luego", "example": "" },
+        { "term": "after that", "gloss": "después de eso", "example": "" },
+        { "term": "later", "gloss": "más tarde", "example": "" },
+        { "term": "finally / in the end", "gloss": "al final", "example": "" },
+        { "term": "amazing", "gloss": "increíble", "example": "" },
+        { "term": "crowded", "gloss": "lleno de gente", "example": "" },
+        { "term": "relaxing", "gloss": "relajante", "example": "" },
+        { "term": "boring", "gloss": "aburrido", "example": "" },
+        { "term": "How was it?", "gloss": "¿Qué tal estuvo?", "example": "" }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "El pasado simple completo · Regulares e irregulares",
+      "body": "| | Regulares | Irregulares |\n|---|---|---|\n| + | I traveled to Oaxaca. | We went to the beach. |\n| – | I didn't travel by plane. | We didn't go to the museum. |\n| ? | Did you travel alone? — Yes, I did. / No, I didn't. | Did you go out? — Yes, I did. / No, I didn't. |\n| Wh- | Where did you stay? | What did you do? |\n\n- Did ya marca el pasado: el verbo regresa a su forma base (Did you go?, nunca Did you went?).\n- Para opinar se usa was: How was your vacation? — It was amazing!\n- arrive in + ciudad/país, arrive at + aeropuerto/hotel. Nunca arrive to."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "20 verbos irregulares para viajar y contar",
+      "body": "| Base | Pasado | Base | Pasado |\n|---|---|---|---|\n| begin | began | lose | lost |\n| bring | brought | meet | met |\n| buy | bought | pay | paid |\n| fly | flew | say | said |\n| forget | forgot | sleep | slept |\n| give | gave | swim | swam |\n| know | knew | take | took |\n| leave | left | tell | told |\n| put | put | think | thought |\n| feel | felt | write | wrote |\n\nLa lista completa está en el apéndice de verbos irregulares."
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "Irregulares que engañan",
+      "body": "- bought, thought, brought riman: \"bot, θot, brot\" (la gh no suena).\n- said se dice \"sed\" (no \"séid\").\n- read en pasado se escribe igual pero se dice \"red\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Write the past simple. · Escribe el pasado.",
+      "kind": "gap",
+      "items": [
+        { "n": 1, "prompt": "fly → ___", "answers": ["flew"], "options": [], "model": "" },
+        { "n": 2, "prompt": "take → ___", "answers": ["took"], "options": [], "model": "" },
+        { "n": 3, "prompt": "leave → ___", "answers": ["left"], "options": [], "model": "" },
+        { "n": 4, "prompt": "meet → ___", "answers": ["met"], "options": [], "model": "" },
+        { "n": 5, "prompt": "pay → ___", "answers": ["paid"], "options": [], "model": "" },
+        { "n": 6, "prompt": "sleep → ___", "answers": ["slept"], "options": [], "model": "" },
+        { "n": 7, "prompt": "swim → ___", "answers": ["swam"], "options": [], "model": "" },
+        { "n": 8, "prompt": "think → ___", "answers": ["thought"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Complete the story with the past simple. · Completa la historia.",
+      "kind": "gap",
+      "items": [
+        { "n": 1, "prompt": "Last December my sister and I ___ (go) to Mazatlán.", "answers": ["went"], "options": [], "model": "" },
+        { "n": 2, "prompt": "We ___ (take) a bus at night and ___ (arrive) in the morning.", "answers": ["took | arrived"], "options": [], "model": "" },
+        { "n": 3, "prompt": "We ___ (stay) in a small hotel near the beach.", "answers": ["stayed"], "options": [], "model": "" },
+        { "n": 4, "prompt": "The first day we ___ (swim) and ___ (sunbathe) all morning.", "answers": ["swam | sunbathed"], "options": [], "model": "" },
+        { "n": 5, "prompt": "In the evening we ___ (try) the famous shrimp tacos.", "answers": ["tried"], "options": [], "model": "" },
+        { "n": 6, "prompt": "Unfortunately, I ___ (lose) my sunglasses on the second day!", "answers": ["lost"], "options": [], "model": "" },
+        { "n": 7, "prompt": "We ___ (not / want) to come back.", "answers": ["didn't want"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Make the sentences negative. · Escribe en negativo.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "We stayed with friends.", "answers": ["We didn't stay with friends."], "options": [], "model": "We didn't stay with friends." },
+        { "n": 2, "prompt": "She bought a lot of souvenirs.", "answers": ["She didn't buy a lot of souvenirs."], "options": [], "model": "She didn't buy a lot of souvenirs." },
+        { "n": 3, "prompt": "They flew to Cancún.", "answers": ["They didn't fly to Cancún."], "options": [], "model": "They didn't fly to Cancún." },
+        { "n": 4, "prompt": "I took many pictures.", "answers": ["I didn't take many pictures."], "options": [], "model": "I didn't take many pictures." },
+        { "n": 5, "prompt": "He paid for dinner.", "answers": ["He didn't pay for dinner."], "options": [], "model": "He didn't pay for dinner." }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Write the question for each answer. · Escribe la pregunta.",
+      "kind": "transform",
+      "items": [
+        { "n": 1, "prompt": "We went to Oaxaca.", "answers": ["Where did you go?"], "options": [], "model": "Where did you go?" },
+        { "n": 2, "prompt": "We stayed in a hostel.", "answers": ["Where did you stay?"], "options": [], "model": "Where did you stay?" },
+        { "n": 3, "prompt": "We traveled by bus.", "answers": ["How did you travel?"], "options": [], "model": "How did you travel?" },
+        { "n": 4, "prompt": "It was amazing!", "answers": ["How was it?", "How was your trip?"], "options": [], "model": "How was it? / How was your trip?" },
+        { "n": 5, "prompt": "I went with my cousins.", "answers": ["Who did you go with?"], "options": [], "model": "Who did you go with?" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Complete with first, then, after that or finally. · Completa con first, then, after that o finally.",
+      "kind": "gap",
+      "bank": ["First", "Then", "After that", "Finally"],
+      "items": [
+        { "n": 1, "prompt": "___, we packed our bags.", "answers": ["First"], "options": [], "model": "" },
+        { "n": 2, "prompt": "___, we took a taxi to the airport.", "answers": ["Then"], "options": [], "model": "" },
+        { "n": 3, "prompt": "___, we checked in and had breakfast.", "answers": ["After that"], "options": [], "model": "" },
+        { "n": 4, "prompt": "___, after a long day, we arrived in Lima!", "answers": ["Finally"], "options": [], "model": "" }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "A trip to remember",
+      "body": "Last summer my boyfriend and I went to New York for a week. It was our first time in the US. We flew from Guadalajara and we stayed in a small hotel in Brooklyn. On the first day we went sightseeing: we visited Central Park and took a lot of pictures in Times Square. On the third day we rented bikes, but we got lost! We didn't have internet on our phones, so we asked a police officer for directions. He was very kind. We ate pizza almost every day and we tried bagels for breakfast. The only problem? It rained a lot. But it was an amazing trip and we want to go back.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Read and answer. · Lee y contesta.",
+        "kind": "transform",
+        "items": [
+          { "n": 1, "prompt": "Where did they go?", "answers": ["To New York."], "options": [], "model": "To New York." },
+          { "n": 2, "prompt": "Where did they stay?", "answers": ["In a small hotel in Brooklyn."], "options": [], "model": "In a small hotel in Brooklyn." },
+          { "n": 3, "prompt": "What did they do on the first day?", "answers": ["They went sightseeing: they visited Central Park and took pictures in Times Square."], "options": [], "model": "They went sightseeing: they visited Central Park and took pictures in Times Square." },
+          { "n": 4, "prompt": "Why did they ask a police officer for directions?", "answers": ["Because they got lost and they didn't have internet."], "options": [], "model": "Because they got lost and they didn't have internet." },
+          { "n": 5, "prompt": "What was the only problem?", "answers": ["It rained a lot."], "options": [], "model": "It rained a lot." }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Your best vacation",
+      "body": "- Where did you go? Who did you go with? How did you travel?\n- Where did you stay? What did you do? What did you eat? How was it?\n- Muestra 5 fotos de un viaje y cuéntalo en orden (First… then…).\n- Juego Two truths and a lie: cuenta 3 anécdotas de viajes; una es mentira. El otro adivina cuál."
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "My best vacation (80–100 palabras)",
+      "body": "Cuenta tus mejores vacaciones: a dónde fuiste, con quién, qué hiciste, qué comiste y algo que salió mal.\n\nUsa first, then, after that, finally.",
+      "model": "Two years ago I went to Chiapas with my best friend. First, we flew to Tuxtla and then we took a bus to San Cristóbal. We stayed in a beautiful old hotel. We visited the Sumidero Canyon and we saw crocodiles! After that, we went to Palenque and climbed the pyramids. The food was delicious. Unfortunately, my friend lost her phone on the last day. Finally, we came back very tired but very happy."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- Did + verbo base: Did you go? ✓ — Did you went? ✗\n- How was…? para pedir opiniones: How was the hotel?\n- arrive in (ciudad) / arrive at (lugar específico). Nunca arrive to.\n- Vacation (EE. UU.) = holiday (R. U.).\n- traveled (EE. UU.) / travelled (R. U.). Las dos están bien."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "past simple irregular verbs English lesson",
+          "note": "Los irregulares más usados con ejemplos."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "travel vlog English subtitles",
+          "note": "Elige un vlog de viaje con subtítulos y anota 10 cosas que hicieron."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Easy English best vacation street interview",
+          "note": "Personas reales contando sus vacaciones."
+        },
+        {
+          "kind": "movie",
+          "title": "The Secret Life of Walter Mitty (2013)",
+          "note": "Un viaje inesperado por Groenlandia e Islandia: paisajes, aventura y verbos de viaje."
+        },
+        {
+          "kind": "movie",
+          "title": "Paddington (2014)",
+          "note": "Un oso viaja de Perú a Londres. Inglés británico claro y muy educado."
+        },
+        {
+          "kind": "song",
+          "title": "Summer of '69 — Bryan Adams",
+          "note": "Recuerdos de un verano de juventud contados en pasado."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe My best vacation.",
+        "Aprende los 20 irregulares de la unidad (Anki o Quizlet).",
+        "Ve un vlog de viaje con subtítulos en inglés y anota 10 cosas que hicieron.",
+        "Empieza tu error log (cuaderno de errores)."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella cuenta un viaje en pasado (afirmativo, negativo y preguntas) y entrevista a otros con Did you…? Where did you…? How was…?\n\n**Mira antes de la clase (para ti):** YouTube: “how to teach past simple questions ESL”. Ideas para practicar preguntas en pasado.\n\n**Antes del sábado**\n- Prepara tu último viaje: 5 frases y 3 fotos en el celular.\n- Haz tarjetas con los 20 irregulares de la unidad (base de un lado, pasado del otro).\n- Revisa el examen final A1: anota 2 fortalezas y 2 cosas por mejorar.\n- Piensa tus 3 anécdotas (una falsa) para Two truths and a lie.\n\n**1 · La gramática, para ti**\n\nRepaso clave:\n- did marca el pasado una sola vez: Did you go? ✓ · Did you went? ✗\n- Preguntas con palabra interrogativa: el mismo orden de siempre (QUASI): Where did you stay? What did you eat?\n\nHow was…? para opinar o describir: con cosas como un viaje, una película o una fiesta se usa was, no did. How was your vacation? — It was amazing! Regla práctica: did pregunta por acciones; was / were pregunta por cómo estuvo algo.\n\nLlegar: arrive in + ciudad o país; arrive at + edificio, aeropuerto u hotel. Nunca arrive to, que es la traducción directa de \"llegar a\". Al hablar se usa mucho get to: We got to Cancún at 9.\n\nConectores de secuencia: first, then, after that, finally. \"Después\" a secas es then o after that, no after. After necesita algo detrás: after lunch, after we ate.\n\n**Por qué \"suena raro\"**\n- Did you went? ✗ → Did you go?\n- How did your vacation? ✗ → How was your vacation?: para describir u opinar, was.\n- We arrived to Cancún ✗ → We arrived in Cancún.\n- After, we went to the beach ✗ → After that, we went… o Then we went…\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Pasado completo\", 25 min)**\n1. **Tu viaje (3 min).** Cuéntaselo con las fotos. Ella anota 3 datos.\n2. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - + I traveled to Oaxaca. · We went to the beach.\n   - – I didn't travel by plane. · We didn't go to the museum.\n   - ? Did you travel alone? → Yes, I did. / No, I didn't.\n   - Wh- Where did you stay? · How was it? → It was great!\n\n3. **Ella te entrevista.** Escribe solo las palabras clave: Where? / When? / Who…with? / Where…stay? / What…eat? / How…? Ella construye las preguntas completas. Contesta con detalles para que reaccione (Really? Wow!).\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - Did you went?: ¿está bien? → No: Did you go? (el pasado ya está en did)\n   - ¿How did your vacation? o How was your vacation? → How was…?\n   - ¿Arrive to Cancún? → No: arrive in Cancún\n   - \"Después fuimos a la playa\": ¿After we went…? → Then / After that, we went…\n\n4. **Al libro:** Ej. 1–3. Después, Two truths and a lie: ella te hace preguntas en pasado para descubrir la mentira.\n\n**3 · Pronunciación**\nbought, thought, brought riman (\"bot, θot, brot\"): la gh no suena. said = \"sed\". read en pasado = \"red\".\n\n**4 · Si te pregunta…**\n- **— ¿Por qué Who called you? no lleva did?** Cuando who o what es quien hace la acción (el sujeto), no se usa did: Who called you? (alguien te llamó). Compara: Who did you call? (tú llamaste a alguien).\n- **— ¿Travel o trip?** Travel es el verbo (I love to travel). Trip es el sustantivo (a trip to Oaxaca). A travel ✗.\n- **— ¿Traveled o travelled?** Traveled en EE. UU., travelled en Reino Unido. Elijan una y sean constantes.\n- **— ¿Cuántos irregulares hay?** Unos 200, pero con 50 se cubre casi todo. La lista del apéndice está ordenada para estudiarla por partes.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          { "min": 10, "activity": "Warm-up (0:00–0:10)", "notes": "How was your week? Conversación libre. Luego ping-pong de irregulares de A1 (tú dices go, ella went)." },
+          { "min": 10, "activity": "Resultados A1 (0:10–0:20)", "notes": "Comenten el examen final A1: 2 fortalezas y 2 cosas a mejorar. Celebra el nivel terminado." },
+          { "min": 25, "activity": "Pasado completo (0:20–0:45)", "notes": "Tabla +/–/? y Wh-. Cuéntale tu último viaje y que ella te entreviste con Did you…? Where did you…? Ej. 1–3." },
+          { "min": 10, "activity": "Descanso (0:45–0:55)", "notes": "" },
+          { "min": 20, "activity": "Preguntas + secuencia (0:55–1:15)", "notes": "Ej. 4–5. Juego Two truths and a lie." },
+          { "min": 30, "activity": "Speaking + Real life (1:15–1:45)", "notes": "Ella cuenta su mejor viaje con fotos (3 min). Diálogo Checking in for a flight y role-play en el mostrador, con tu giro (12 min). Lectura A trip to remember + Ej. 6." },
+          { "min": 15, "activity": "Cierre (1:45–2:00)", "notes": "Presenta el error log. Tarea." }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- Did you went? / I didn't went → Did you go? / I didn't go.\n- How did your vacation? → How was your vacation?\n- We arrived to Cancún → We arrived in Cancún.\n- Pronunciar -ed como sílaba extra (visit-ed está bien; walk-ed no).\n\n**Juego: irregular verb ping-pong**\nTú dices el verbo base; ella responde el pasado en menos de 3 segundos. Luego al revés. Lleven puntos. Repítanlo en los warm-ups de todo el nivel A2.\n\n**Error log**\nUn cuaderno (o nota en el celular) con 3 columnas: Lo que dije · Lo correcto · Fecha. Tú le dictas 2–3 errores al final de cada clase. Cada 3 semanas, repasen la lista: verás cómo desaparecen.",
+    "keysText": "Ejercicio 1: 1 flew · 2 took · 3 left · 4 met · 5 paid · 6 slept · 7 swam · 8 thought\nEjercicio 2: 1 went · 2 took / arrived · 3 stayed · 4 swam / sunbathed · 5 tried · 6 lost · 7 didn't want\nEjercicio 3: 1 We didn't stay with friends. · 2 She didn't buy a lot of souvenirs. · 3 They didn't fly to Cancún. · 4 I didn't take many pictures. · 5 He didn't pay for dinner.\nEjercicio 4: 1 Where did you go? · 2 Where did you stay? · 3 How did you travel? · 4 How was it? / How was your trip? · 5 Who did you go with?\nEjercicio 5: 1 First · 2 Then · 3 After that · 4 Finally\nEjercicio 6: 1 To New York. · 2 In a small hotel in Brooklyn. · 3 They went sightseeing: they visited Central Park and took pictures in Times Square. · 4 Because they got lost and they didn't have internet. · 5 It rained a lot."
+  }
+}

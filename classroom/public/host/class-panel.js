@@ -15,8 +15,18 @@ function joinCard() {
     tunnel.message ? h('p', { class: tunnel.state === 'error' ? 'error' : 'muted', role: 'status' }, tunnel.message) : null,
     h('img', { class: 'join-qr', alt: 'QR code with the student link', src: `/api/qr?text=${encodeURIComponent(url)}` }),
     urls.map((u) => h('p', { class: 'url' }, u)),
-    button('Copy link', () => navigator.clipboard?.writeText(url)));
+    button('Copy link', () => navigator.clipboard?.writeText(url)),
+    howToJoin());
 }
+
+const howToJoin = () => h('details', { class: 'howto' },
+  h('summary', {}, 'How students join'),
+  h('ol', {},
+    h('li', {}, 'Connect to the same Wi-Fi as this computer.'),
+    h('li', {}, 'Scan the QR code (or type the address).'),
+    h('li', {}, 'The first time, the browser shows a security warning: tap “Advanced”, then “Proceed”. The warning appears because this computer makes its own certificate; the secure (https) address is needed for the microphone to work.'),
+    h('li', {}, 'Type their name and the class code.')),
+  h('p', { class: 'muted' }, 'Not on the same Wi-Fi? Press “Online class” for a link that works from anywhere, with no warning.'));
 
 const roomName = (id) => state.breakouts?.rooms.find((r) => r.id === id)?.name || id;
 

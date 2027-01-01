@@ -1,7 +1,7 @@
 #app { display: flex; flex-direction: column; height: 100vh; }
 body { font-size: 15px; }
 .talk { min-width: 7.5rem; }
-.start { max-width: 960px; margin: 1.5rem auto; padding: 0 1rem; }
+.start { width: 100%; max-width: 960px; margin: 1.5rem auto; padding: 0 1rem; }
 
 .bar { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; background: #fff; border-bottom: 3px solid var(--c); padding: .45rem .9rem; }
 .bar .code { font-size: 1.4rem; font-weight: 800; letter-spacing: .12em; color: var(--c-dark); }
@@ -35,7 +35,7 @@ table.grid { border-collapse: collapse; font-size: .85rem; background: #fff; }
 dialog { border: 0; border-radius: var(--radius); padding: 1rem; width: min(92vw, 420px); box-shadow: 0 10px 40px rgb(0 0 0 / 30%); }
 .alertbar { display: flex; flex-wrap: wrap; gap: .7rem; align-items: center; justify-content: center; background: #fff1cc; padding: .4rem; font-weight: 600; }
 .picktabs { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .7rem; }
-.unitgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .6rem; margin-bottom: 1rem; }
+.unitgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin-bottom: 1rem; }
 .unitcard { font: inherit; color: inherit; text-align: left; display: flex; flex-direction: column; gap: .15rem; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: .8rem; cursor: pointer; }
 .unitcard[aria-pressed="true"] { border: 2px solid var(--c-dark); background: var(--c-soft); }
 .startbar { position: sticky; bottom: 0; display: flex; gap: 1rem; align-items: center; justify-content: space-between; background: var(--bg); padding: .7rem 0; border-top: 1px solid var(--line); }
@@ -52,7 +52,8 @@ dialog { border: 0; border-radius: var(--radius); padding: 1rem; width: min(92vw
 .bar .volume input { width: 70px; }
 .bar .meter { width: 50px; }
 .middle .sharedvideo iframe { max-height: 40vh; }
-.teach .tabs { flex-wrap: wrap; }
+.teach .tabs { flex-wrap: nowrap; }
+.teach .tabs .btn { flex: 1 1 auto; min-width: 0; padding: .15rem .35rem; white-space: nowrap; }
 .shareform { display: flex; gap: .4rem; flex: 1; min-width: 220px; margin: .2rem 0; }
 .shareform input { flex: 1; min-width: 0; }
 .shareitems { list-style: none; padding: 0; }
@@ -60,3 +61,17 @@ dialog { border: 0; border-radius: var(--radius); padding: 1rem; width: min(92vw
 .transcript { list-style: none; padding: 0; max-height: 55vh; overflow-y: auto; }
 .captions.floating { position: fixed; left: 50%; bottom: .6rem; transform: translateX(-50%); width: min(92vw, 760px); z-index: 20; }
 .error { color: var(--bad); font-weight: 600; }
+@media (max-width: 600px) { .unitgrid { grid-template-columns: minmax(0, 1fr); } }
+@media (min-width: 1280px) {
+  .bar { flex-wrap: nowrap; white-space: nowrap; }
+  .bar > span:first-child { flex: none; }
+  .bar select { flex: 0 1 230px; min-width: 100px; }
+  .bar > .btn, .bar .settings { flex: none; }
+}
+.settings { position: relative; }
+.settings > summary { list-style: none; }
+.settings > summary::-webkit-details-marker { display: none; }
+.settings .menu { position: absolute; right: 0; top: calc(100% + 4px); z-index: 30; display: flex; flex-direction: column; gap: .35rem; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: .5rem; box-shadow: 0 8px 24px rgb(0 0 0 / 18%); }
+.settings .menu .btn { justify-content: flex-start; white-space: nowrap; }
+.howto ol { padding-left: 1.2rem; margin: .4rem 0 0; }
+.howto summary { cursor: pointer; font-weight: 700; }

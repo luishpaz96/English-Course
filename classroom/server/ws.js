@@ -198,6 +198,7 @@ export class Hub {
     }
     return {
       you: { id: client.id, role: client.role },
+      mediaToken: room ? room.tokens[client.role] : null,
       room: room ? (host ? room.info() : { ref: this.studentRef(), locked: room.locked, openMic: room.openMic }) : null,
       participants: room ? room.publicParticipants() : [],
       index,

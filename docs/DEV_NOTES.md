@@ -52,5 +52,26 @@ so rerun it after editing content or `voices.json`. The server picks the files u
 * Transcripts: `data/transcripts/`. A CSV of the class is also written to `data/results/` when it ends.
 * Recordings are served to anyone who knows their address, including exam listening files.
 
+## Milestone 4 (done): Windows package, safety, polish
+* `npm run package` (`tools/package/build.js`): esbuild bundle → Node SEA blob → injected with postject into
+  the official `node-win-x64@22.24.0` binary from npm (signature removed), zipped with `public/` and `content/`.
+  The build must run on Node 22.24.0. `-- --target linux` builds a testable twin:
+  `node tools/package/smoke.js linux`. The Windows exe itself has never been run.
+* Packaged app: files next to the executable; `data/` there or in `%APPDATA%\SaturdayEnglish`; busy ports
+  move to the next free one.
+* Recordings need the class token (cookie set on join) while the online link is on. Exam recordings are
+  always limited to the teacher, and to students while the teacher is playing them.
+* Exam parts get ids `part-N` unless the JSON gives one; recordings are `content/audio/<examId>/<partId>.mp3`.
+
+## Release steps
+1. Finish the content, then `npm test`.
+2. `python tools/tts/make_audio.py --models DIR` (records what is new, including exam scripts).
+3. `npm run package` — it warns about texts that still have no recording.
+
 ## Still open
-* Launchers (`start-windows.bat` …), `package` script / single-file executables (milestone 4).
+* `start-*.bat/.command/.sh` launchers (the packaged exe replaces them on Windows).
+* Code signing of the executable.
+
+## Recorded audio: how numbers are read
+
+`tools/tts/make_audio.py` rewrites prices, phone and reference numbers, times, room/platform/flight/bus numbers, years and titles into words before synthesis (`speakable()`). If a line is still read wrongly, add `"say": "..."` to that dialogue line: the voice reads it as written, and students still see `text`. Only sections whose spoken text changes are recorded again.

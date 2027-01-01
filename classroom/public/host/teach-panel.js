@@ -29,7 +29,8 @@ function notes() {
 }
 
 let drawnNotes = null;
-const TABS = [['notes', 'Teacher notes'], ['results', 'Live results'], ['breakouts', 'Breakout rooms'], ['captions', 'Captions'], ['chat', 'Chat']];
+// [id, short label, full name]
+const TABS = [['notes', 'Notes', 'Teacher notes'], ['results', 'Results', 'Live results'], ['breakouts', 'Rooms', 'Breakout rooms'], ['captions', 'Captions'], ['chat', 'Chat']];
 let chatView = null;
 export const setChat = (chat) => { chatView = chat; };
 
@@ -37,8 +38,8 @@ export function renderTeachPanel(el, { onlyResults = false } = {}) {
   // The tab bar and one box per tab are built once; only the visible box is redrawn.
   if (!el.firstChild) {
     el.append(
-      h('div', { class: 'tabs', role: 'tablist' }, TABS.map(([id, label]) => h('button', {
-        type: 'button', class: 'btn small', role: 'tab', dataset: { tab: id },
+      h('div', { class: 'tabs', role: 'tablist' }, TABS.map(([id, label, name]) => h('button', {
+        type: 'button', class: 'btn small', role: 'tab', dataset: { tab: id }, 'aria-label': name, title: name,
         onclick: () => { state.tab = id; renderTeachPanel(el); },
       }, label))),
       ...TABS.map(([id]) => h('div', { dataset: { box: id } })));

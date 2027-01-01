@@ -1,0 +1,787 @@
+{
+  "id": "a1-07",
+  "course": "course1",
+  "level": "A1",
+  "number": 7,
+  "title": "I love it!",
+  "subtitle": "Gustos, pasatiempos y frecuencia",
+  "language": "like / love / hate / enjoy + -ing · adverbios de frecuencia · pronombres objeto",
+  "vocabulary": "Actividades de tiempo libre · gustos · frecuencia",
+  "realLife": "I love dancing! · A new class",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Decir qué te gusta y qué no te gusta hacer.",
+    "Decir con qué frecuencia haces algo (always, sometimes, never…).",
+    "Preguntar How often…?",
+    "Usar me, you, him, her, it, us, them."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Actividades · Activities",
+      "items": [
+        {
+          "term": "go shopping",
+          "gloss": "ir de compras",
+          "pron": "góu shápin",
+          "example": ""
+        },
+        {
+          "term": "sing",
+          "gloss": "cantar",
+          "pron": "sing",
+          "example": ""
+        },
+        {
+          "term": "go to the movies",
+          "gloss": "ir al cine",
+          "pron": "góu tu ðə múvis",
+          "example": ""
+        },
+        {
+          "term": "take photos",
+          "gloss": "tomar fotos",
+          "pron": "téik fóurous",
+          "example": ""
+        },
+        {
+          "term": "go for a walk",
+          "gloss": "salir a caminar",
+          "pron": "góu for a uók",
+          "example": ""
+        },
+        {
+          "term": "watch movies",
+          "gloss": "ver películas",
+          "pron": "uách múvis",
+          "example": ""
+        },
+        {
+          "term": "go running",
+          "gloss": "ir a correr",
+          "pron": "ráning",
+          "example": ""
+        },
+        {
+          "term": "go swimming",
+          "gloss": "nadar",
+          "pron": "suíming",
+          "example": ""
+        },
+        {
+          "term": "do yoga",
+          "gloss": "hacer yoga",
+          "pron": "du ióuga",
+          "example": ""
+        },
+        {
+          "term": "ride a bike",
+          "gloss": "andar en bici",
+          "pron": "ráid a báik",
+          "example": ""
+        },
+        {
+          "term": "sleep late",
+          "gloss": "dormir hasta tarde",
+          "pron": "slíp léit",
+          "example": ""
+        },
+        {
+          "term": "play the guitar",
+          "gloss": "tocar la guitarra",
+          "pron": "pléi ðə guitár",
+          "example": ""
+        },
+        {
+          "term": "do nothing",
+          "gloss": "no hacer nada",
+          "pron": "du náθing",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Gustos · Likes and dislikes",
+      "items": [
+        {
+          "term": "love",
+          "gloss": "encantar, amar",
+          "pron": "lav",
+          "example": ""
+        },
+        {
+          "term": "like",
+          "gloss": "gustar",
+          "pron": "láik",
+          "example": ""
+        },
+        {
+          "term": "enjoy",
+          "gloss": "disfrutar",
+          "pron": "enyói",
+          "example": ""
+        },
+        {
+          "term": "don't mind",
+          "gloss": "no me molesta / me da igual",
+          "pron": "dóunt máind",
+          "example": ""
+        },
+        {
+          "term": "don't like",
+          "gloss": "no me gusta",
+          "pron": "dóunt láik",
+          "example": ""
+        },
+        {
+          "term": "hate",
+          "gloss": "odiar",
+          "pron": "jéit",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "Frecuencia · How often?",
+      "items": [
+        {
+          "term": "always (100 %)",
+          "gloss": "siempre",
+          "pron": "ólueis",
+          "example": ""
+        },
+        {
+          "term": "usually (80 %)",
+          "gloss": "normalmente",
+          "pron": "iúshuali",
+          "example": ""
+        },
+        {
+          "term": "often (60 %)",
+          "gloss": "seguido",
+          "pron": "áfen",
+          "example": ""
+        },
+        {
+          "term": "sometimes (40 %)",
+          "gloss": "a veces",
+          "pron": "sámtaims",
+          "example": ""
+        },
+        {
+          "term": "hardly ever (5 %)",
+          "gloss": "casi nunca",
+          "pron": "járdli éver",
+          "example": ""
+        },
+        {
+          "term": "never (0 %)",
+          "gloss": "nunca",
+          "pron": "néver",
+          "example": ""
+        },
+        {
+          "term": "once / twice a week",
+          "gloss": "una / dos veces por semana",
+          "pron": "uans / tuáis a uík",
+          "example": ""
+        },
+        {
+          "term": "three times a month",
+          "gloss": "tres veces al mes",
+          "pron": "θrí táims a manθ",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "LIKE / LOVE / HATE + -ING",
+      "body": "Después de like, love, enjoy, hate, don't mind usamos un sustantivo o un verbo con -ing:\n\n| Frase | Significa |\n|---|---|\n| I love dancing. | Me encanta bailar. |\n| She likes coffee. | A ella le gusta el café. |\n| He doesn't like cooking. | A él no le gusta cocinar. |\n| We enjoy traveling. | Disfrutamos viajar. |\n| Do you like reggaeton? — Yes, I do. / No, I don't. | ¿Te gusta el reguetón? |\n\n- ¡La persona es el sujeto! \"Me gusta\" = I like. \"Le gustan los perros (a ella)\" = She likes dogs.\n- Hablando en general no se usa the: I love music (no the music).\n- Ortografía de -ing: play → playing · dance → dancing (se va la e) · run → running, swim → swimming, shop → shopping (se dobla la consonante)."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Adverbios de frecuencia y pronombres objeto",
+      "body": "El adverbio va antes del verbo principal: I always drink coffee. We sometimes go out.\n\nPero va después de to be: She's never late. I'm usually tired on Mondays.\n\nLas expresiones como every day, once a week van al final: I go to the gym three times a week.\n\nPregunta: How often do you go to the movies? — Once a month.\n\n| Sujeto | I | you | he | she | it | we | they |\n|---|---|---|---|---|---|---|---|\n| Objeto | me | you | him | her | it | us | them |\n\nI love him. · Call me! · Do you like them? · This gift is for her. · Come with us!"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "El sonido -NG y la palabra \"often\"",
+      "body": "-ing: la \"g\" casi no suena; es una \"n\" que se queda atrás en la garganta, como en \"tengo\" dicho despacio: sing, dancing, running.\n\noften: la t normalmente no se pronuncia → \"áfen\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "Escribe la forma -ing.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "dance → ___",
+          "answers": [
+            "dancing"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "swim → ___",
+          "answers": [
+            "swimming"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "play → ___",
+          "answers": [
+            "playing"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "run → ___",
+          "answers": [
+            "running"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "cook → ___",
+          "answers": [
+            "cooking"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "shop → ___",
+          "answers": [
+            "shopping"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "write → ___",
+          "answers": [
+            "writing"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "sit → ___",
+          "answers": [
+            "sitting"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Escribe frases. ✓✓ = love · ✓ = like · ✗ = don't like · ✗✗ = hate",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I / dance (✓✓)",
+          "answers": [
+            "I love dancing."
+          ],
+          "options": [],
+          "model": "I love dancing."
+        },
+        {
+          "n": 2,
+          "prompt": "My sister / cook (✗)",
+          "answers": [
+            "My sister doesn't like cooking."
+          ],
+          "options": [],
+          "model": "My sister doesn't like cooking."
+        },
+        {
+          "n": 3,
+          "prompt": "We / travel (✓)",
+          "answers": [
+            "We like traveling."
+          ],
+          "options": [],
+          "model": "We like traveling."
+        },
+        {
+          "n": 4,
+          "prompt": "Leo / run (✗✗)",
+          "answers": [
+            "Leo hates running."
+          ],
+          "options": [],
+          "model": "Leo hates running."
+        },
+        {
+          "n": 5,
+          "prompt": "you / play video games?",
+          "answers": [
+            "Do you like playing video games?"
+          ],
+          "options": [],
+          "model": "Do you like playing video games?"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Pon el adverbio en el lugar correcto.",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I drink coffee in the morning. (always)",
+          "answers": [
+            "I always drink coffee in the morning."
+          ],
+          "options": [],
+          "model": "I always drink coffee in the morning."
+        },
+        {
+          "n": 2,
+          "prompt": "She is late. (never)",
+          "answers": [
+            "She's never late."
+          ],
+          "options": [],
+          "model": "She's never late."
+        },
+        {
+          "n": 3,
+          "prompt": "We go out on Fridays. (usually)",
+          "answers": [
+            "We usually go out on Fridays."
+          ],
+          "options": [],
+          "model": "We usually go out on Fridays."
+        },
+        {
+          "n": 4,
+          "prompt": "My dad cooks. (hardly ever)",
+          "answers": [
+            "My dad hardly ever cooks."
+          ],
+          "options": [],
+          "model": "My dad hardly ever cooks."
+        },
+        {
+          "n": 5,
+          "prompt": "They are tired on Mondays. (often)",
+          "answers": [
+            "They're often tired on Mondays."
+          ],
+          "options": [],
+          "model": "They're often tired on Mondays."
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Completa con me, him, her, it, us o them.",
+      "kind": "gap",
+      "bank": [
+        "me",
+        "him",
+        "her",
+        "it",
+        "us",
+        "them"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "I love my mom. I call ___ every day.",
+          "answers": [
+            "her"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "This is my brother. Do you know ___ ?",
+          "answers": [
+            "him"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Where are my keys? I can't find ___ .",
+          "answers": [
+            "them"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "We're at the café. Come with ___ !",
+          "answers": [
+            "us"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "I love this song. I listen to ___ all the time.",
+          "answers": [
+            "it"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Can you help ___ , please?",
+          "answers": [
+            "me"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Escribe la pregunta con How often…?",
+      "kind": "transform",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "you / go to the movies",
+          "answers": [
+            "How often do you go to the movies?"
+          ],
+          "options": [],
+          "model": "How often do you go to the movies?"
+        },
+        {
+          "n": 2,
+          "prompt": "your parents / travel",
+          "answers": [
+            "How often do your parents travel?"
+          ],
+          "options": [],
+          "model": "How often do your parents travel?"
+        },
+        {
+          "n": 3,
+          "prompt": "she / go to the gym",
+          "answers": [
+            "How often does she go to the gym?"
+          ],
+          "options": [],
+          "model": "How often does she go to the gym?"
+        },
+        {
+          "n": 4,
+          "prompt": "you / eat tacos",
+          "answers": [
+            "How often do you eat tacos?"
+          ],
+          "options": [],
+          "model": "How often do you eat tacos?"
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Opposites attract",
+      "body": "Sara and Leo are a couple, but they're very different. Sara loves going out. She often goes dancing with her friends and she always says yes to a party. Leo doesn't like parties. He usually stays at home on Friday nights: he enjoys reading, watching movies and playing video games. But they have one thing in common: they both love food! Every Sunday they cook together, and on their anniversary they never eat at home — they always go to their favorite Italian restaurant.",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Lee y contesta.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "Does Sara like parties?",
+            "answers": [
+              "Yes, she does. She always says yes to a party."
+            ],
+            "options": [],
+            "model": "Yes, she does. She always says yes to a party."
+          },
+          {
+            "n": 2,
+            "prompt": "What does Leo enjoy doing?",
+            "answers": [
+              "He enjoys reading, watching movies and playing video games."
+            ],
+            "options": [],
+            "model": "He enjoys reading, watching movies and playing video games."
+          },
+          {
+            "n": 3,
+            "prompt": "How often does Sara go dancing?",
+            "answers": [
+              "She often goes dancing."
+            ],
+            "options": [],
+            "model": "She often goes dancing."
+          },
+          {
+            "n": 4,
+            "prompt": "What do they both love?",
+            "answers": [
+              "They both love food."
+            ],
+            "options": [],
+            "model": "They both love food."
+          },
+          {
+            "n": 5,
+            "prompt": "What do they do every Sunday?",
+            "answers": [
+              "They cook together."
+            ],
+            "options": [],
+            "model": "They cook together."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · Couple quiz · ¿Qué tanto se conocen?",
+      "body": "Antes de hablar, cada uno escribe 5 predicciones sobre el otro: I think you love… You never… You hate…\n\nLuego compruébenlas:\n- Do you like…? Do you enjoy…? Do you hate…?\n- How often do you…? (cook / exercise / go to the movies / sleep late)\n- What do you love doing on Saturdays? What do you never do?\n- Ordena 6 actividades de la que más a la que menos te gusta y explica tu ranking."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "I love dancing!",
+      "setting": "Valeria quiere tomar una clase de baile en un centro comunitario de Austin. Habla con la instructora.",
+      "lines": [
+        {
+          "speaker": "Instructor",
+          "text": "Hi! Are you here for the salsa class?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Yes! I love dancing, but I'm not very good."
+        },
+        {
+          "speaker": "Instructor",
+          "text": "Don't worry! How often do you dance?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hmm, I hardly ever dance. Sometimes at parties."
+        },
+        {
+          "speaker": "Instructor",
+          "text": "That's OK. The class is on Tuesdays and Thursdays at seven."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Great. Do you have bachata classes too?"
+        },
+        {
+          "speaker": "Instructor",
+          "text": "Yes, on Saturdays. Do you like bachata?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "I love it!"
+        }
+      ],
+      "notice": "**I love dancing** (con -ing) · **How often…?** · **I hardly ever…** (casi nunca) · **on Tuesdays** (los martes) · **I love it!**",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "A new class",
+      "situation": "Quieres inscribirte a una actividad nueva en un centro comunitario (baile, yoga, cocina o pintura). Hablas con el instructor.",
+      "you": "Una persona con ganas de probar algo nuevo.",
+      "goals": [
+        "Di qué te gusta y qué no te gusta hacer.",
+        "Pregunta qué días y a qué hora es la clase.",
+        "Di con qué frecuencia puedes ir."
+      ],
+      "moves": [
+        "I love / like / don't like …-ing",
+        "I usually…",
+        "I hardly ever…",
+        "How often…?",
+        "What days…?",
+        "once / twice a week"
+      ],
+      "swap": "Ahora tú eres la instructora y tu profesor quiere inscribirse.",
+      "secret": {
+        "them": "Instructor/a amable que pregunta *Do you like…? How often do you…?*",
+        "twists": [],
+        "check": [
+          "Usa -ing después de *love / like / hate*.",
+          "Pone el adverbio de frecuencia antes del verbo (*I usually go*).",
+          "Usa *on* con los días."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "My free time (50–70 palabras)",
+      "body": "Escribe qué te encanta, qué te gusta, qué odias hacer en tu tiempo libre y con qué frecuencia lo haces.",
+      "model": "I love dancing and I go dancing with my friends once a month. I like watching series at night and I usually watch one episode before bed. I don't mind cooking, but I hate washing the dishes! On weekends I often go for a walk in the park. I hardly ever go to the gym… but I want to go more!"
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- \"Me gusta\" = I like (la persona es el sujeto): I like dogs ✓ — Me like dogs ✗\n- Verbo después de like/love → -ing: I like playing ✓ — I like play ✗\n- Sin the cuando hablas en general: I love music ✓ — I love the music ✗\n- Adverbio antes del verbo: I always cook ✓ — I cook always ✗ (pero I'm always tired).\n- No olvides el it: \"¿Te gusta? Sí, me encanta.\" = Do you like it? Yes, I love it!"
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "like love hate + ing English grammar for beginners",
+          "url": null,
+          "note": "Cuándo usar -ing después de like, love, hate."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "adverbs of frequency English lesson",
+          "url": null,
+          "note": "Always, usually, sometimes, never y dónde van en la frase."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "object pronouns me him her them English",
+          "url": null,
+          "note": "Pronombres objeto con ejemplos sencillos."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "Bluey official channel",
+          "url": null,
+          "note": "Caricatura australiana con episodios cortos sobre juegos y familia. ¡Los adultos también la aman!"
+        },
+        {
+          "kind": "song",
+          "title": "(What a) Wonderful World — Sam Cooke",
+          "url": null,
+          "note": "Clásico lento y claro: el cantante dice todas las materias que no sabe… y lo único que sí sabe."
+        },
+        {
+          "kind": "movie",
+          "title": "Sing (2016)",
+          "note": "Animales que aman cantar, bailar y tocar instrumentos: puro vocabulario de pasatiempos."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Escribe 10 frases sobre tus gustos con love, like, don't mind, don't like, hate.",
+        "Haz una tabla de tu semana (gym, cocinar, series, salir…) y escribe 6 frases con adverbios de frecuencia.",
+        "Busca tu canción favorita en inglés en LyricsTraining (lyricstraining.com) y juega en nivel principiante.",
+        "Repaso diario de vocabulario."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella dice lo que le gusta con like / love / hate + -ing, cuenta con qué frecuencia hace las cosas y usa me, him, her, us, them.\n\n**Mira antes de la clase (para ti):** YouTube: “how to teach adverbs of frequency ESL”. Ideas para la escala de frecuencia.\n\n**Antes del sábado**\n- Prepara 3 clips de 30 segundos de géneros musicales distintos (pop, reguetón, ópera, rock…).\n- Dibuja en una hoja la escala de frecuencia: always 100 % · usually 80 % · often 60 % · sometimes 40 % · hardly ever 10 % · never 0 %.\n- Escribe tus predicciones para el Couple quiz (qué crees que le gusta a ella).\n\n**1 · La gramática, para ti**\n\"Me gusta\" funciona al revés. En español, lo que gusta es el sujeto: \"me gusta el café\" (el café me gusta a mí). En inglés, el sujeto es la persona: I like coffee.\n\nPor eso \"a ella le gustan los perros\" es She likes dogs: like sigue las reglas normales del presente simple (likes, doesn't like).\n\nDos verbos juntos necesitan un \"puente\": después de like, love, enjoy, hate, don't mind, el segundo verbo va con -ing: I love dancing.\n- Con like, love y hate también se puede decir to: I like to dance.\n- Con enjoy y don't mind, solo -ing.\n- Por eso enseñamos -ing primero: nunca falla.\n\nSin the para hablar en general: I love music, I like dogs (en general). The music in this café is great (una en concreto). El español sí usa el artículo (\"me gusta la música\"), por eso se cuela.\n\nAdverbios de frecuencia: van antes del verbo principal, pero después de to be.\n- I always drink coffee.\n- I'm always tired.\n\nTruco: \"antes de la acción, después del be\".\n\nPronombres objeto: van después del verbo o de la preposición: I love him. Call me. It's for her. En español van antes (\"lo amo\"); en inglés, después.\n\n**Por qué \"suena raro\"**\n- I like play soccer ✗ → I like playing: dos verbos juntos necesitan el puente (-ing o to).\n- I go always ✗ → I always go: el adverbio va antes del verbo principal.\n- I love the music → solo si hablas de una música específica. En general: I love music.\n- I love she ✗ → I love her.\n- Me like ✗: en inglés la persona es el sujeto: I like.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Like/love/hate + -ing\", 25 min)**\n1. **Caritas en el pizarrón (2 min):** love · like · don't mind · don't like · hate. Retoma la música del warm-up.\n2. **Mímica (5 min).** Actúas dancing, cooking, running, shopping. Ella reacciona con su opinión: I love dancing! I hate running.\n3. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - \"Me gusta bailar\" → I like dancing.\n   - \"A ella le gustan los perros\" → She likes dogs.\n   - \"Me encanta la música\" → I love music. (sin the)\n\n4. **Que ella lo note.** \"¿Quién es el sujeto en español y quién en inglés?\" (en español, el baile y los perros; en inglés, la persona). Este \"clic\" vale oro: ahórrale meses de Me like.\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - She likes dogs: ¿a quién le gustan? → A ella\n   - ¿I like play o I like playing? → I like playing\n   - I love music: ¿una música específica o en general? → En general\n   - ¿Por qué likes lleva -s? → Porque she es tercera persona\n\n5. **Ortografía de -ing (3 min):** dance → dancing (se va la e) · run → running (se dobla la consonante) · play → playing. No más: lo verá en los ejercicios.\n6. **Frecuencia (siguiente bloque).** Escribe dos frases con hueco: I ___ drink coffee y I'm ___ late. Ella coloca always en cada una y descubre que la posición cambia con to be.\n\n**3 · Pronunciación**\nLa -ng final: la g casi no suena; es una n que se queda atrás, en la garganta.\noften: casi siempre sin t → \"áfen\".\n\n**4 · Si te pregunta…**\n- **— ¿I like to dance o I like dancing?** Las dos están bien con like, love y hate. Con enjoy y don't mind, solo -ing.\n- **— ¿Por qué I'm always tired y no I always am tired?** Con to be, el adverbio va después. Es la excepción que hay que memorizar.\n- **— ¿Sometimes puede ir al principio?** Sí: Sometimes I go out. Es el único que se mueve con tanta libertad.\n- **— ¿Hardly ever o rarely?** Significan lo mismo (casi nunca). Al hablar se usa más hardly ever.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "Pon 30 segundos de 3 géneros musicales distintos; ella reacciona: I love it / I like it / I don't mind it / I hate it."
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa el audio de su semana ideal. Fíjate en la -s de tercera persona."
+          },
+          {
+            "min": 25,
+            "activity": "Like/love/hate + -ing (0:20–0:45)",
+            "notes": "Mímica de actividades; ella da su opinión. Reglas de -ing. Ej. 1–2."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": ""
+          },
+          {
+            "min": 25,
+            "activity": "Frecuencia + pronombres (0:55–1:20)",
+            "notes": "Dibuja una escala de 0 % a 100 % y coloquen los adverbios. Ej. 3–5."
+          },
+          {
+            "min": 25,
+            "activity": "Couple quiz (1:20–1:45)",
+            "notes": "Predicciones y comprobación (ver speaking). Lectura Opposites attract + Ej. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Real life + cierre (1:45–2:00)",
+            "notes": "Diálogo I love dancing! y role-play A new class (10 min). Tarea: el ranking de actividades y el writing van de tarea."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- I like play soccer → I like playing soccer.\n- Me like / I am like → I like.\n- I go always → I always go.\n- I love the music → I love music.\n- I love she → I love her.\n\n**Couple quiz (¡el favorito de las parejas!)**\nCada uno escribe 5 predicciones sobre los gustos y hábitos del otro. Luego se turnan para comprobarlas con preguntas (Do you love…? How often do you…?). Un punto por cada acierto. Es imposible que no salgan risas… y muchas preguntas reales.\n\n**Versión en línea**\nPara el warm-up de música, comparte el audio de tu computadora (en Meet/Zoom marca \"compartir sonido\").",
+    "keysText": "Ejercicio 1: 1 dancing · 2 swimming · 3 playing · 4 running · 5 cooking · 6 shopping · 7 writing · 8 sitting\nEjercicio 2: 1 I love dancing. · 2 My sister doesn't like cooking. · 3 We like traveling. · 4 Leo hates running. · 5 Do you like playing video games?\nEjercicio 3: 1 I always drink coffee in the morning. · 2 She's never late. · 3 We usually go out on Fridays. · 4 My dad hardly ever cooks. · 5 They're often tired on Mondays.\nEjercicio 4: 1 her · 2 him · 3 them · 4 us · 5 it · 6 me\nEjercicio 5: 1 How often do you go to the movies? · 2 How often do your parents travel? · 3 How often does she go to the gym? · 4 How often do you eat tacos?\nEjercicio 6: 1 Yes, she does. She always says yes to a party. · 2 He enjoys reading, watching movies and playing video games. · 3 She often goes dancing. · 4 They both love food. · 5 They cook together."
+  }
+}

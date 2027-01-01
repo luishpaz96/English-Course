@@ -1,0 +1,964 @@
+{
+  "id": "a1-08",
+  "course": "course1",
+  "level": "A1",
+  "number": 8,
+  "title": "Food and drink",
+  "subtitle": "Comida, bebida y cómo pedir en un restaurante",
+  "language": "Contables e incontables · some / any · How much / How many · I'd like… / Can I have…?",
+  "vocabulary": "Comida y bebida · contenedores · en el restaurante",
+  "realLife": "A latte for Valeria · At the coffee shop",
+  "duration": "1 Saturday · 120 min",
+  "goals": [
+    "Nombrar comidas y bebidas comunes.",
+    "Usar some / any con contables e incontables.",
+    "Preguntar How much…? / How many…? y entender precios.",
+    "Pedir en un café o restaurante con cortesía."
+  ],
+  "sections": [
+    {
+      "id": "vocab-1",
+      "type": "vocab",
+      "title": "Comida · Food",
+      "items": [
+        {
+          "term": "bread",
+          "gloss": "pan",
+          "pron": "bred",
+          "example": ""
+        },
+        {
+          "term": "rice",
+          "gloss": "arroz",
+          "pron": "ráis",
+          "example": ""
+        },
+        {
+          "term": "meat",
+          "gloss": "carne",
+          "pron": "mít",
+          "example": ""
+        },
+        {
+          "term": "chicken",
+          "gloss": "pollo",
+          "pron": "chíken",
+          "example": ""
+        },
+        {
+          "term": "fish",
+          "gloss": "pescado",
+          "pron": "fish",
+          "example": ""
+        },
+        {
+          "term": "eggs",
+          "gloss": "huevos",
+          "pron": "egs",
+          "example": ""
+        },
+        {
+          "term": "cheese",
+          "gloss": "queso",
+          "pron": "chíis",
+          "example": ""
+        },
+        {
+          "term": "vegetables",
+          "gloss": "verduras",
+          "pron": "véchtabels",
+          "example": ""
+        },
+        {
+          "term": "salad",
+          "gloss": "ensalada",
+          "pron": "sálad",
+          "example": ""
+        },
+        {
+          "term": "fruit",
+          "gloss": "fruta",
+          "pron": "frut",
+          "example": ""
+        },
+        {
+          "term": "apple",
+          "gloss": "manzana",
+          "pron": "ápel",
+          "example": ""
+        },
+        {
+          "term": "banana",
+          "gloss": "plátano",
+          "pron": "banána",
+          "example": ""
+        },
+        {
+          "term": "tomato",
+          "gloss": "tomate",
+          "pron": "toméirou",
+          "example": ""
+        },
+        {
+          "term": "potato",
+          "gloss": "papa",
+          "pron": "potéirou",
+          "example": ""
+        },
+        {
+          "term": "fries",
+          "gloss": "papas fritas",
+          "pron": "fráis",
+          "example": ""
+        },
+        {
+          "term": "beans",
+          "gloss": "frijoles",
+          "pron": "bíns",
+          "example": ""
+        },
+        {
+          "term": "soup",
+          "gloss": "sopa",
+          "pron": "sup",
+          "example": ""
+        },
+        {
+          "term": "dessert",
+          "gloss": "postre",
+          "pron": "disért",
+          "example": ""
+        },
+        {
+          "term": "cake",
+          "gloss": "pastel",
+          "pron": "kéik",
+          "example": ""
+        },
+        {
+          "term": "ice cream",
+          "gloss": "helado",
+          "pron": "áis krim",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-2",
+      "type": "vocab",
+      "title": "Bebidas y contenedores · Drinks and containers",
+      "items": [
+        {
+          "term": "water",
+          "gloss": "agua",
+          "pron": "uárer",
+          "example": ""
+        },
+        {
+          "term": "coffee",
+          "gloss": "café",
+          "pron": "káfi",
+          "example": ""
+        },
+        {
+          "term": "tea",
+          "gloss": "té",
+          "pron": "tí",
+          "example": ""
+        },
+        {
+          "term": "milk",
+          "gloss": "leche",
+          "pron": "milk",
+          "example": ""
+        },
+        {
+          "term": "juice",
+          "gloss": "jugo",
+          "pron": "yus",
+          "example": ""
+        },
+        {
+          "term": "soda",
+          "gloss": "refresco",
+          "pron": "sóuda",
+          "example": ""
+        },
+        {
+          "term": "beer",
+          "gloss": "cerveza",
+          "pron": "bír",
+          "example": ""
+        },
+        {
+          "term": "wine",
+          "gloss": "vino",
+          "pron": "uáin",
+          "example": ""
+        },
+        {
+          "term": "a cup of coffee",
+          "gloss": "una taza de café",
+          "pron": "a kap of káfi",
+          "example": ""
+        },
+        {
+          "term": "a glass of water",
+          "gloss": "un vaso de agua",
+          "pron": "a glas of uárer",
+          "example": ""
+        },
+        {
+          "term": "a bottle of wine",
+          "gloss": "una botella de vino",
+          "pron": "a bárel of uáin",
+          "example": ""
+        },
+        {
+          "term": "a slice of pizza",
+          "gloss": "una rebanada de pizza",
+          "pron": "a sláis of pítsa",
+          "example": ""
+        },
+        {
+          "term": "a piece of cake",
+          "gloss": "un pedazo de pastel",
+          "pron": "a pís of kéik",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "vocab-3",
+      "type": "vocab",
+      "title": "En el restaurante · At a restaurant",
+      "items": [
+        {
+          "term": "menu",
+          "gloss": "menú, carta",
+          "pron": "méniu",
+          "example": ""
+        },
+        {
+          "term": "the check (AmE) / the bill (BrE)",
+          "gloss": "la cuenta",
+          "pron": "chek / bil",
+          "example": ""
+        },
+        {
+          "term": "server / waiter",
+          "gloss": "mesero/a",
+          "pron": "sérver / uéirer",
+          "example": ""
+        },
+        {
+          "term": "tip",
+          "gloss": "propina",
+          "pron": "tip",
+          "example": ""
+        },
+        {
+          "term": "Are you ready to order?",
+          "gloss": "¿Ya saben qué van a pedir?",
+          "pron": "ar iu rédi tu órder",
+          "example": ""
+        },
+        {
+          "term": "I'd like…",
+          "gloss": "Quisiera…",
+          "pron": "áid láik",
+          "example": ""
+        },
+        {
+          "term": "Can I have…?",
+          "gloss": "¿Me da…? / ¿Me trae…?",
+          "pron": "kan ái jav",
+          "example": ""
+        },
+        {
+          "term": "For here or to go?",
+          "gloss": "¿Para aquí o para llevar?",
+          "pron": "for jír or tu góu",
+          "example": ""
+        },
+        {
+          "term": "Anything else?",
+          "gloss": "¿Algo más?",
+          "pron": "énizing els",
+          "example": ""
+        },
+        {
+          "term": "That's all, thanks.",
+          "gloss": "Es todo, gracias.",
+          "pron": "ðats ol, θénks",
+          "example": ""
+        },
+        {
+          "term": "delicious",
+          "gloss": "delicioso",
+          "pron": "dilíshos",
+          "example": ""
+        },
+        {
+          "term": "spicy",
+          "gloss": "picante",
+          "pron": "spáisi",
+          "example": ""
+        }
+      ]
+    },
+    {
+      "id": "grammar-1",
+      "type": "grammar",
+      "title": "Contables e incontables · SOME / ANY",
+      "body": "| Contables (se cuentan) | Incontables (no se cuentan) |\n|---|---|\n| an egg, two eggs, a banana, three apples | water, rice, bread, cheese, milk, coffee, money, fruit |\n| Tienen plural y usan a / an | Sin plural y sin a / an: some bread, a slice of bread |\n\n| | Con contables (plural) | Con incontables |\n|---|---|---|\n| + some | There are some eggs. | There's some milk. |\n| – any | We don't have any apples. | I don't have any money. |\n| ? any | Are there any bananas? | Is there any juice? |\n| Cantidad | How many eggs do we need? | How much water do you drink? |\n\nPara ofrecer o pedir se usa some aunque sea pregunta: Would you like some coffee? Can I have some water?\n\nPrecio: How much is it? — It's $15.50 (fifteen fifty)."
+    },
+    {
+      "id": "grammar-2",
+      "type": "grammar",
+      "title": "Cómo pedir con cortesía",
+      "body": "I want… suena brusco. En un restaurante usa:\n\n- I'd like the chicken salad, please. (I'd like = I would like = quisiera)\n- Can I have a lemonade, please? · Could I have the check, please? (más formal)\n- Para ofrecer: Would you like some dessert?\n\n**Diálogo modelo**\n\n**Server:** Hi! Are you ready to order?\n**You:** Yes. I'd like the chicken salad, please.\n**Server:** Sure. Anything to drink?\n**You:** Can I have a lemonade, please?\n**Server:** Anything else?\n**You:** No, that's all, thanks.\n… **You:** Excuse me! Can we have the check, please?"
+    },
+    {
+      "id": "pron-1",
+      "type": "pron",
+      "title": "WATER y VEGETABLES",
+      "body": "En inglés americano la t entre vocales suena como r suave: water ≈ \"uárer\", bottle ≈ \"bárel\".\n\nvegetable tiene 3 sílabas, no 4: \"VECH-ta-bel\"."
+    },
+    {
+      "id": "ex-1",
+      "type": "exercise",
+      "number": 1,
+      "title": "¿Contable (C) o incontable (U)?",
+      "kind": "choice",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "rice",
+          "answers": [
+            "U"
+          ],
+          "options": [
+            "C",
+            "U"
+          ],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "egg",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "C",
+            "U"
+          ],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "water",
+          "answers": [
+            "U"
+          ],
+          "options": [
+            "C",
+            "U"
+          ],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "apple",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "C",
+            "U"
+          ],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "bread",
+          "answers": [
+            "U"
+          ],
+          "options": [
+            "C",
+            "U"
+          ],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "banana",
+          "answers": [
+            "C"
+          ],
+          "options": [
+            "C",
+            "U"
+          ],
+          "model": ""
+        },
+        {
+          "n": 7,
+          "prompt": "cheese",
+          "answers": [
+            "U"
+          ],
+          "options": [
+            "C",
+            "U"
+          ],
+          "model": ""
+        },
+        {
+          "n": 8,
+          "prompt": "money",
+          "answers": [
+            "U"
+          ],
+          "options": [
+            "C",
+            "U"
+          ],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-2",
+      "type": "exercise",
+      "number": 2,
+      "title": "Completa con some o any.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "There are ___ eggs in the fridge.",
+          "answers": [
+            "some"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "We don't have ___ milk.",
+          "answers": [
+            "any"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Is there ___ coffee?",
+          "answers": [
+            "any"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "Would you like ___ cake?",
+          "answers": [
+            "some"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "I don't have ___ money.",
+          "answers": [
+            "any"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "Can I have ___ water, please?",
+          "answers": [
+            "some"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-3",
+      "type": "exercise",
+      "number": 3,
+      "title": "Completa con How much o How many.",
+      "kind": "gap",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "___ apples do you need?",
+          "answers": [
+            "How many"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "___ coffee do you drink every day?",
+          "answers": [
+            "How much"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "___ is the pizza? — It's $12.",
+          "answers": [
+            "How much"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "___ people are in your family?",
+          "answers": [
+            "How many"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "___ sugar do you want?",
+          "answers": [
+            "How much"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "___ tacos can you eat?",
+          "answers": [
+            "How many"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-4",
+      "type": "exercise",
+      "number": 4,
+      "title": "Completa con el contenedor correcto.",
+      "kind": "gap",
+      "bank": [
+        "cup",
+        "glass",
+        "bottle",
+        "slice",
+        "piece"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a ___ of coffee",
+          "answers": [
+            "cup"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "a ___ of water",
+          "answers": [
+            "glass"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "a ___ of wine",
+          "answers": [
+            "bottle"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "a ___ of pizza",
+          "answers": [
+            "slice"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "a ___ of cake",
+          "answers": [
+            "piece"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "ex-5",
+      "type": "exercise",
+      "number": 5,
+      "title": "Completa el diálogo.",
+      "kind": "gap",
+      "bank": [
+        "ready",
+        "I'd like",
+        "to drink",
+        "Can I have",
+        "Anything else",
+        "check"
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Server: Are you ___ to order?",
+          "answers": [
+            "ready"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 2,
+          "prompt": "You: Yes, ___ the fish tacos, please.",
+          "answers": [
+            "I'd like"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 3,
+          "prompt": "Server: Anything ___ ?",
+          "answers": [
+            "to drink"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 4,
+          "prompt": "You: ___ an orange juice, please?",
+          "answers": [
+            "Can I have"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 5,
+          "prompt": "Server: Sure. ___ ?",
+          "answers": [
+            "Anything else"
+          ],
+          "options": [],
+          "model": ""
+        },
+        {
+          "n": 6,
+          "prompt": "You (más tarde): Excuse me, can we have the ___ , please?",
+          "answers": [
+            "check",
+            "bill"
+          ],
+          "options": [],
+          "model": ""
+        }
+      ],
+      "grading": "auto"
+    },
+    {
+      "id": "reading-1",
+      "type": "reading",
+      "title": "Sunny Side Café · Menu",
+      "body": "| Breakfast & Lunch | Price |\n|---|---|\n| Pancakes with fruit | $8.50 |\n| Eggs and toast | $7.00 |\n| Chicken sandwich with fries | $9.75 |\n| Green salad | $6.50 |\n| Chocolate cake | $4.00 |\n\n| Drinks | Price |\n|---|---|\n| Coffee (free refills!) | $2.50 |\n| Orange juice | $3.25 |\n| Lemonade | $3.00 |\n\nTax not included. Tips are appreciated!",
+      "audio": null,
+      "questions": {
+        "id": "ex-6",
+        "type": "exercise",
+        "number": 6,
+        "title": "Mira el menú y contesta.",
+        "kind": "transform",
+        "items": [
+          {
+            "n": 1,
+            "prompt": "How much is the chicken sandwich?",
+            "answers": [
+              "It's $9.75 (nine seventy-five)."
+            ],
+            "options": [],
+            "model": "It's $9.75 (nine seventy-five)."
+          },
+          {
+            "n": 2,
+            "prompt": "You have $10. Can you have pancakes and a coffee?",
+            "answers": [
+              "No (it's $11.00)."
+            ],
+            "options": [],
+            "model": "No (it's $11.00)."
+          },
+          {
+            "n": 3,
+            "prompt": "What drinks are on the menu?",
+            "answers": [
+              "Coffee, orange juice and lemonade."
+            ],
+            "options": [],
+            "model": "Coffee, orange juice and lemonade."
+          },
+          {
+            "n": 4,
+            "prompt": "What's the cheapest thing on the menu?",
+            "answers": [
+              "Coffee ($2.50)."
+            ],
+            "options": [],
+            "model": "Coffee ($2.50)."
+          },
+          {
+            "n": 5,
+            "prompt": "What does \"free refills\" mean?",
+            "answers": [
+              "You can have more coffee and you don't pay again."
+            ],
+            "options": [],
+            "model": "You can have more coffee and you don't pay again."
+          }
+        ],
+        "grading": "auto"
+      }
+    },
+    {
+      "id": "speaking-1",
+      "type": "speaking",
+      "title": "¡A hablar! · ¡A comer!",
+      "body": "- Role-play en el Sunny Side Café: uno es el mesero y el otro el cliente. Luego cambien.\n- What do you usually have for breakfast? For lunch? For dinner?\n- What's your favorite food? Do you like spicy food? What food do you hate?\n- Explícale a un turista un platillo mexicano: Chilaquiles are… They have… You eat them for breakfast."
+    },
+    {
+      "id": "dialogue-1",
+      "type": "dialogue",
+      "title": "A latte for Valeria",
+      "setting": "Valeria pide un café en una cafetería de Nueva York. Ahí se pide en la barra y te preguntan tu nombre para escribirlo en el vaso.",
+      "lines": [
+        {
+          "speaker": "Barista",
+          "text": "Hi! What can I get you?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Hi! Can I have a latte, please?"
+        },
+        {
+          "speaker": "Barista",
+          "text": "Sure. What size? Small, medium or large?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Medium, please. And I'd like a blueberry muffin."
+        },
+        {
+          "speaker": "Barista",
+          "text": "For here or to go?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "To go, please."
+        },
+        {
+          "speaker": "Barista",
+          "text": "Can I get a name for the order?"
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Valeria. V-A-L-E-R-I-A."
+        },
+        {
+          "speaker": "Barista",
+          "text": "That's $9.75."
+        },
+        {
+          "speaker": "Valeria",
+          "text": "Here you are."
+        },
+        {
+          "speaker": "Barista",
+          "text": "Thanks! Your order is ready at the end of the counter."
+        }
+      ],
+      "notice": "**What can I get you?** (¿qué le sirvo?) · **Can I have…? / I'd like…** · **For here or to go?** (¿para tomar aquí o para llevar?) · **Can I get a name?** (para el vaso) · **Here you are** (aquí tiene).",
+      "audio": null,
+      "cues": null
+    },
+    {
+      "id": "roleplay-1",
+      "type": "roleplay",
+      "title": "At the coffee shop",
+      "situation": "Estás en una cafetería de Chicago. Quieres un café y algo de comer. Tienes 15 dólares.",
+      "you": "Una clienta educada (¡nada de *I want*!).",
+      "goals": [
+        "Pide una bebida (con tamaño) y algo de comer.",
+        "Di si es para tomar ahí o para llevar.",
+        "Deletrea tu nombre para el vaso y paga."
+      ],
+      "moves": [
+        "Can I have…?",
+        "I'd like…",
+        "Small / medium / large, please.",
+        "For here. / To go.",
+        "How much is it?",
+        "Here you are."
+      ],
+      "swap": "Ahora tú eres la barista.",
+      "secret": {
+        "them": "Barista rápido y amable. Menú: coffee $3 / $4 / $5; latte $4.50 / $5.25 / $6; tea $3; muffin $3.75; bagel $4.",
+        "twists": [],
+        "check": [
+          "Pide con *Can I have…? / I'd like…*, nunca con *I want*.",
+          "Entiende el total y paga.",
+          "Deletrea su nombre sin errores."
+        ]
+      }
+    },
+    {
+      "id": "writing-1",
+      "type": "writing",
+      "title": "El menú de nuestra cita perfecta",
+      "body": "Escribe el menú de una cena especial para un sábado: entrada (starter), plato fuerte (main course), postre y bebidas. Describe cada platillo con una frase.",
+      "model": "Starter: a green salad with cheese and tomatoes. Main course: chicken with rice and vegetables. It's a little spicy! Dessert: a big piece of chocolate cake with ice cream. Drinks: a bottle of red wine and some water."
+    },
+    {
+      "id": "tips-1",
+      "type": "tips",
+      "title": "Consejos y errores típicos",
+      "body": "- I want suena brusco: pide con I'd like… / Can I have…?\n- La cuenta = the check (EE. UU.) o the bill (R. U.). En EE. UU. se deja 15–20 % de propina.\n- Bread, fruit, money, food son incontables: The bread is fresh (no breads).\n- Comidas sin the: I have breakfast at 8 (no the breakfast).\n- Precios: $15.50 = \"fifteen fifty\" o \"fifteen dollars and fifty cents\"."
+    },
+    {
+      "id": "media-1",
+      "type": "media",
+      "items": [
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "ordering food in a restaurant English conversation",
+          "url": null,
+          "note": "Diálogos reales de cómo pedir; repite las frases del cliente."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "countable and uncountable nouns some any English",
+          "url": null,
+          "note": "Explicación clara con comida."
+        },
+        {
+          "kind": "yt",
+          "title": "",
+          "query": "food vocabulary in English pronunciation",
+          "url": null,
+          "note": "Vocabulario de comida con imágenes."
+        },
+        {
+          "kind": "movie",
+          "title": "Ratatouille (2007)",
+          "note": "Una rata que sueña con ser chef en París: comida, cocina y restaurante."
+        },
+        {
+          "kind": "movie",
+          "title": "Cloudy with a Chance of Meatballs (2009)",
+          "note": "¡Llueve comida! Vocabulario de comida (y de clima para la Unidad 11)."
+        },
+        {
+          "kind": "song",
+          "title": "Banana Pancakes — Jack Johnson",
+          "url": null,
+          "note": "Canción relajada sobre quedarse en casa un día lluvioso con un buen desayuno."
+        }
+      ]
+    },
+    {
+      "id": "homework-1",
+      "type": "homework",
+      "items": [
+        "Haz tu lista del súper en inglés con cantidades (a kilo of rice, two bottles of water…).",
+        "Sigue una receta en inglés en YouTube (busca \"easy pancakes recipe\") y cocínala.",
+        "Ve un video de cómo pedir en un drive-thru y practica en voz alta.",
+        "Repaso diario de vocabulario."
+      ]
+    }
+  ],
+  "teacher": {
+    "prep": "**En una frase:** ella distingue lo que se cuenta de lo que no (some eggs / some milk), pregunta cantidades con How much / How many y pide en un restaurante con I'd like… / Can I have…?\n\n**Mira antes de la clase (para ti):** YouTube: “countable and uncountable nouns how to teach ESL”. Cómo explicar contables e incontables con comida.\n\n**Antes del sábado**\n- Presencial: deja a la mano el refri o la alacena (van a usar comida real). En línea: 15 fotos de comida y bebida.\n- Ten listo el menú del Sunny Side Café (la lectura del libro) para el role-play.\n- Ensaya en voz alta el diálogo modelo: tú eres el mesero.\n- Un snack para el descanso (es parte de la clase). 😄\n\n**1 · La gramática, para ti**\nContables: se cuentan uno por uno: an egg, two eggs.\nIncontables: son \"masas\", líquidos o ideas: water, rice, money, bread, information, advice.\n- No llevan a / an.\n- No tienen plural.\n- Van con el verbo en singular: The bread is fresh.\n\nPalabras trampa para hispanohablantes: son incontables en inglés, aunque en español se cuentan.\n- bread (dos panes)\n- fruit\n- advice (un consejo)\n- information\n- news\n- furniture (los muebles)\n- hair\n\nPara contar lo incontable, usa un recipiente o una unidad: a slice of bread, a bottle of water, a cup of coffee, a piece of advice.\n\nSome / any:\n- some en afirmativo.\n- any en negativo y en preguntas.\n- Excepción: para ofrecer o pedir se usa some, porque esperas un \"sí\": Would you like some coffee? Can I have some water?\n\nHow much / How many:\n- How much + incontable: How much water?\n- How many + plural: How many eggs?\n- El precio: How much is it?\n\nCortesía: I want suena exigente, como de niño berrinchudo. Lo educado es I'd like…, Can I have…? o Could I have…? (todavía más formal).\n\n**Por qué \"suena raro\"**\n- I want a coffee → gramaticalmente está bien, pero suena exigente: I'd like a coffee, please.\n- Two breads ✗ → two pieces of bread o some bread.\n- How many money ✗ → How much money.\n- Would you like any coffee? suena raro: en ofrecimientos, some.\n- I have the breakfast ✗ → I have breakfast: las comidas del día van sin the.\n\n**2 · Cómo enseñarla, paso a paso (bloque \"Vocabulario + C/U + some/any\", 25 min)**\n1. **El refri (5 min).** Ella nombra lo que ve. Hagan dos montones (o dos columnas): lo que se cuenta con los dedos (eggs, apples) y lo que no (milk, rice).\n2. **El truco.** \"Si le puedes poner un número delante, es contable\": three eggs ✓, three milks ✗.\n3. **Pizarrón.**\n\n   **EN EL PIZARRÓN**\n   - ✋ Contables: an egg → two eggs · How many?\n   - 💧 Incontables: water, rice, bread → some water · How much?\n   - + There are some eggs. / There's some milk.\n   - – We don't have any eggs. / There isn't any milk.\n   - ? Are there any eggs? / Is there any milk?\n\n   **PREGUNTAS PARA COMPROBAR QUE ENTENDIÓ**\n   - Rice: ¿lo cuentas grano por grano? → No: es incontable\n   - ¿How much o how many eggs? → How many\n   - ¿A bread? → No: some bread o a piece of bread\n   - Would you like ___ tea? ¿Some o any? → Some (es un ofrecimiento)\n\n4. **Cortesía (bloque siguiente).** Di I want a coffee! con voz de berrinche y luego I'd like a coffee, please con una sonrisa. Pregúntale cuál pediría en un restaurante. Ya entendió.\n5. **Role-play del café.** Haz de mesero \"real\":\n   - pregunta Anything else?\n   - ofrece Would you like some dessert?\n   - trae la cuenta\n\n**3 · Pronunciación**\nwater en inglés americano ≈ \"uárer\" (la t entre vocales suena como una r suave).\nvegetable tiene 3 sílabas: \"VECH-ta-bel\".\n\n**4 · Si te pregunta…**\n- **— ¿Por qué bread es incontable si en español digo \"dos panes\"?** En inglés bread es la masa de pan. Para contar se usa a loaf (una barra), a roll (un bolillo) o a slice (una rebanada).\n- **— ¿Fruit o fruits?** Casi siempre fruit, incontable: I eat a lot of fruit.\n- **— ¿Some siempre se traduce?** No. A veces es \"algo de\" o \"unos\"; muchas veces en español no se dice nada: I'd like some water = quiero agua.\n- **— ¿Check o bill?** Check en EE. UU.; bill en Reino Unido.\n- **— ¿Cuánto se deja de propina en EE. UU.?** En restaurantes con mesero, normalmente entre 15 y 20 %.",
+    "plans": [
+      {
+        "title": "Plan de clase (120 min)",
+        "rows": [
+          {
+            "min": 10,
+            "activity": "Warm-up (0:00–0:10)",
+            "notes": "What's in your fridge? Ella nombra 10 cosas (ayúdale con las que no sepa). Repaso de U7: How often do you cook?"
+          },
+          {
+            "min": 10,
+            "activity": "Tarea (0:10–0:20)",
+            "notes": "Revisa sus frases de gustos y frecuencia."
+          },
+          {
+            "min": 25,
+            "activity": "Vocabulario + C/U + some/any (0:20–0:45)",
+            "notes": "Presencial: usen la cocina real (some eggs, any cheese?). En línea: imágenes. Ej. 1–4."
+          },
+          {
+            "min": 10,
+            "activity": "Descanso (0:45–0:55)",
+            "notes": "¡Con un snack, claro!"
+          },
+          {
+            "min": 20,
+            "activity": "Pedir con cortesía (0:55–1:15)",
+            "notes": "Lee el diálogo modelo con ella; practiquen I'd like / Can I have…? Ej. 5."
+          },
+          {
+            "min": 30,
+            "activity": "Real life + role-play (1:15–1:45)",
+            "notes": "Diálogo A latte for Valeria y role-play en la cafetería (10 min). Luego Sunny Side Café: tú eres el mesero (luego al revés) con el menú de la lectura; incluyan precios, cuenta y propina. Ej. 6."
+          },
+          {
+            "min": 15,
+            "activity": "Cierre (1:45–2:00)",
+            "notes": "Speaking del platillo mexicano. Writing del menú. Tarea."
+          }
+        ]
+      }
+    ],
+    "notes": "**Errores que vas a escuchar**\n- I want a coffee → I'd like a coffee, please.\n- A bread / two breads → some bread / two pieces of bread.\n- How many money → How much money.\n- I have the breakfast → I have breakfast.\n\n**Idea de \"English date\"** 🍽️\nVayan a un restaurante o pidan comida a domicilio y hagan TODA la conversación entre ustedes en inglés (tú eres el mesero en casa). O cocinen juntos una receta en inglés: es práctica real y una cita bonita.\n\n**Versión en línea**\nComparte un menú real de una cadena de EE. UU. (búscalo en internet) y hagan el role-play con precios en dólares.",
+    "keysText": "Ejercicio 1: 1U·2C·3U·4C·5U·6C·7U·8U\nEjercicio 2: 1 some · 2 any · 3 any · 4 some · 5 any · 6 some\nEjercicio 3: 1 How many · 2 How much · 3 How much · 4 How many · 5 How much · 6 How many\nEjercicio 4: 1 cup · 2 glass · 3 bottle · 4 slice · 5 piece\nEjercicio 5: 1 ready · 2 I'd like · 3 to drink · 4 Can I have · 5 Anything else · 6 check\nEjercicio 6: 1. It's $9.75 (nine seventy-five). 2. No (it's $11.00). 3. Coffee, orange juice and lemonade. 4. Coffee ($2.50). 5. You can have more coffee and you don't pay again."
+  }
+}

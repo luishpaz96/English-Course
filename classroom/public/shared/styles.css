@@ -61,6 +61,7 @@ input.gap.wrong { border-color: var(--bad); background: #fdeceb; }
 .bank { display: flex; flex-wrap: wrap; gap: .35rem; list-style: none; padding: 0; }
 .bank li { background: var(--c-soft); border-radius: 999px; padding: .15rem .7rem; font-size: .92rem; }
 .clozegap { white-space: nowrap; }
+.passage { background: var(--c-soft); border-radius: 10px; padding: .6rem .8rem; }
 .cloze { line-height: 2.6; }
 .cloze input.gap { width: 7.5rem; }
 .feedback { display: flex; flex-wrap: wrap; gap: .3rem .8rem; font-size: .9rem; margin-top: .3rem; }

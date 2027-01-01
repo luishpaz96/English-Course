@@ -185,6 +185,9 @@ export function renderExercise(exercise, opts = {}) {
   };
 
   const number = exercise.number ? `Exercise ${exercise.number}` : null;
+  // Other kinds may come with a short passage to read first.
+  const passage = exercise.kind !== 'cloze' && exercise.text ? md(exercise.text) : null;
+  passage?.classList.add('passage');
   const body = exercise.kind === 'cloze' && exercise.text
     ? cloze()
     : [h('ol', { class: 'items' }, (exercise.items || []).map((item) => h('li', {
@@ -195,6 +198,7 @@ export function renderExercise(exercise, opts = {}) {
   return h('section', { class: 'exercise', dataset: { exercise: exercise.id } },
     number ? h('p', { class: 'eyebrow' }, number) : null,
     h('h3', {}, md(exercise.title || 'Exercise', { inline: true })),
+    passage,
     exercise.bank?.length ? h('ul', { class: 'bank', 'aria-label': 'Word bank' }, exercise.bank.map((w) => h('li', {}, w))) : null,
     body,
     opts.onSubmit ? h('div', { class: 'actions' },
