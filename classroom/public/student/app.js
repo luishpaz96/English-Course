@@ -7,6 +7,7 @@ import { AudioEngine, micAdvice } from '../shared/audio-engine.js';
 import { createCaptions } from '../shared/captions.js';
 import { createChat } from '../shared/chat.js';
 import { createSharedMedia } from '../shared/shared-media.js';
+import { createBoardView } from '../shared/board-view.js';
 import { anyPlaying } from '../shared/player.js';
 import { Recognizer, recognitionSupported, setSpeechCourse, NOTICE } from '../shared/speech.js';
 import { speaking, repaintSpeaking } from '../shared/speaking.js';
@@ -54,6 +55,22 @@ const chat = createChat({
   },
 });
 let warned = false;
+
+const whiteboard = createBoardView({
+  isHost: false,
+  send: (t, payload) => state.send(t, payload),
+  me: () => state.you?.id,
+  people: () => state.participants,
+});
+
+function setBoard(board) {
+  // The board comes to the front when it appears, or when it is my turn.
+  const news = board && (!whiteboard.board || (board.writer === state.you?.id && whiteboard.board.writer !== board.writer));
+  const gone = !board && whiteboard.board;
+  whiteboard.set(board);
+  if (news) state.tab = 'now';
+  if (news || gone) renderMain();
+}
 
 /** Caption my own voice while the teacher has captions on and I may speak. */
 function syncCaptions(may) {
@@ -262,6 +279,10 @@ function renderMain() {
     if (shell.main.firstChild !== chat.el) fill(shell.main, chat.el);
     return chat.seen();
   }
+  if (state.tab === 'now' && whiteboard.board) {
+    if (shell.main.firstChild !== whiteboard.el) fill(shell.main, whiteboard.el);
+    return whiteboard.refresh();
+  }
   const view = { now: nowView, library: libraryView, results: resultsView }[state.tab];
   fill(shell.main, view());
 }
@@ -273,6 +294,7 @@ function leave(message) {
   audio.release();
   recognizer.setActive(false);
   shared.update(null);
+  whiteboard.set(null);
   captions.clear();
   chat.reset([]);
   showJoin(message);
@@ -313,8 +335,13 @@ function receive(t, msg) {
     shared.update(msg.media);
     chat.reset(msg.chat || []);
     syncMic();
+    whiteboard.set(msg.board);
     renderChrome();
     renderMain();
+  } else if (t === 'board') {
+    setBoard(msg.board);
+  } else if (t === 'boardOp') {
+    whiteboard.apply(msg);
   } else if (t === 'state') {
     state.participants = msg.participants;
     const had = state.openMic;
@@ -327,6 +354,7 @@ function receive(t, msg) {
     state.micReported = Boolean(me()?.micOn); // the server may have switched it off while moving us
     syncMic();
     renderChrome();
+    whiteboard.refresh();
     // The card of a breakout room replaces the "Now" screen while you are in it.
     if (card !== JSON.stringify(state.breakoutActivity)) {
       if (state.breakoutActivity) state.tab = 'now';

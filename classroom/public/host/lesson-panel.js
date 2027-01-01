@@ -70,6 +70,10 @@ function sectionCard(s) {
     h('div', { class: 'actions' },
       button('Push to students', () => push({ kind: 'section', sectionId: s.id })),
       exercise ? button('Start exercise', () => push({ kind: 'exercise', sectionId: s.id }), 'primary') : null,
+      exercise && state.content.type !== 'exam' ? button('Put on the board', () => {
+        state.send('board', { op: { type: 'exercise', sectionId: s.id } });
+        state.openBoard();
+      }) : null,
       ['dialogue', 'vocab', 'pron'].includes(s.type) ? button('Pronunciation practice', () => push({ kind: 'pronunciation', sectionId: s.id })) : null,
       s.audio ? button('Play audio for everyone', () => playForAll({ sectionId: s.id })) : null),
     s.type === 'media' ? mediaControls(s) : null,

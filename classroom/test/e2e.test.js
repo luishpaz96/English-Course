@@ -515,3 +515,95 @@ test('a phone that needs a tap for the microphone, and the microphone test', { t
   assert.match(await page.evaluate(() => navigator.clipboard.readText()), /^https:.*\?code=1234$/);
   assert.deepEqual(errors, []);
 });
+
+test('whiteboard: drawing, a student at the board, pictures and an exercise', { timeout: 120_000, skip: !chromium && 'playwright is not installed' }, async (t) => {
+  const { host, join, errors, dataDir } = await classroom(t);
+  const ana = await join('Ana');
+  const ben = await join('Ben');
+  // How many pixels of a page's canvas are not white.
+  const ink = (page) => page.locator('.boardcanvas').evaluate((c) => {
+    const { data } = c.getContext('2d').getImageData(0, 0, c.width, c.height);
+    let n = 0;
+    for (let i = 0; i < data.length; i += 4) if (data[i] + data[i + 1] + data[i + 2] < 700) n += 1;
+    return n;
+  });
+  const inkAbove = (page, n) => page.waitForFunction((min) => {
+    const c = document.querySelector('.boardcanvas');
+    const { data } = c.getContext('2d').getImageData(0, 0, c.width, c.height);
+    let found = 0;
+    for (let i = 0; i < data.length; i += 4) if (data[i] + data[i + 1] + data[i + 2] < 700) found += 1;
+    return found > min;
+  }, n);
+  const draw = async (page, y) => {
+    const canvas = page.locator('.boardcanvas');
+    await canvas.scrollIntoViewIfNeeded();
+    const box = await canvas.boundingBox();
+    await page.mouse.move(box.x + box.width * 0.2, box.y + box.height * y);
+    await page.mouse.down();
+    await page.mouse.move(box.x + box.width * 0.7, box.y + box.height * y, { steps: 12 });
+    await page.mouse.up();
+  };
+
+  await host.getByRole('button', { name: 'Whiteboard' }).click();
+  await draw(host, 0.2);
+  assert.equal(await ben.locator('.boardcanvas').count(), 0, 'not shown yet');
+  await host.getByRole('button', { name: 'Show to students' }).click();
+  await inkAbove(ben, 100);
+  const first = await ink(ben);
+  await draw(ben, 0.4); // view only
+  await ben.waitForTimeout(300);
+  assert.equal(await ink(ben), first);
+
+  await host.locator('#participants li[data-name="Ana"]').getByRole('button', { name: 'To the board' }).click();
+  await ana.getByText('You are at the board').first().waitFor();
+  await ben.getByText('Ana is at the board').waitFor();
+  await draw(ana, 0.6);
+  await inkAbove(host, first + 100);
+  await inkAbove(ben, first + 100);
+
+  // A picture from the teacher's computer.
+  const png = await host.evaluate(() => {
+    const c = document.createElement('canvas');
+    c.width = 300; c.height = 200;
+    const x = c.getContext('2d');
+    x.fillStyle = '#1d4ed8'; x.fillRect(0, 0, 300, 200);
+    return c.toDataURL('image/png').split(',')[1];
+  });
+  const before = await ink(ben);
+  await host.locator('.images input[accept]').setInputFiles({ name: 'blue.png', mimeType: 'image/png', buffer: Buffer.from(png, 'base64') });
+  await host.getByRole('button', { name: 'Add blue.png' }).click();
+  await inkAbove(ben, before + 20_000);
+  assert.equal(await host.locator('.thumb').count(), 1);
+  // Pictures are for members of the class only.
+  const address = await ben.evaluate(() => performance.getEntriesByType('resource').map((r) => r.name).find((n) => n.includes('/board-img/')));
+  const stranger = await ben.context().browser().newContext({ ignoreHTTPSErrors: true });
+  assert.equal((await stranger.request.get(address)).status(), 403);
+  assert.equal((await stranger.request.post(new URL('/api/board/image', address).href, { data: 'x', headers: { 'Content-Type': 'image/png' } })).status(), 403);
+  await stranger.close();
+
+  const [file] = await Promise.all([host.waitForEvent('download'), host.getByRole('button', { name: /Download board/ }).click()]);
+  assert.equal(file.suggestedFilename(), 'board-page-1.png');
+
+  // The top bar stays on one row on a laptop screen.
+  await host.setViewportSize({ width: 1280, height: 800 });
+  assert.ok(await host.locator('.bar').evaluate((bar) => bar.scrollWidth <= bar.clientWidth), 'nothing is cut off');
+
+  // An exercise on the board, answered by Ana and checked.
+  await host.getByRole('button', { name: 'Whiteboard' }).click(); // back to the lesson
+  await host.locator('.lesson-card[data-section="ex-1"]').getByRole('button', { name: 'Put on the board' }).click();
+  await ana.getByLabel('Board item 1', { exact: true }).fill('am');
+  await ana.getByLabel('Board item 2', { exact: true }).fill('am');
+  await host.waitForFunction(() => document.querySelector('[aria-label="Board item 1"]')?.value === 'am'
+    && document.querySelector('[aria-label="Board item 2"]')?.value === 'am');
+  await host.getByRole('button', { name: '✓ Check' }).click();
+  await host.getByRole('button', { name: 'Whiteboard' }).click();
+  await host.getByRole('tab', { name: 'Live results' }).click();
+  await host.locator('#results tr[data-student="Ana"] .cell.correct').first().waitFor();
+  await host.locator('#results tr[data-student="Ana"] .cell.wrong').first().waitFor();
+
+  await host.locator('#participants li[data-name="Ana"]').getByRole('button', { name: 'Back from board' }).click();
+  await ana.getByText('You are at the board').first().waitFor({ state: 'hidden' });
+  assert.equal(await ana.getByLabel('Board item 1', { exact: true }).count(), 0);
+  assert.ok(readdirSync(path.join(dataDir, 'board', 'images')).length === 1);
+  assert.deepEqual(errors, []);
+});

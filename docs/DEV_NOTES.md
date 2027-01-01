@@ -79,3 +79,7 @@ so rerun it after editing content or `voices.json`. The server picks the files u
 ## Network
 
 `server/net.js` ranks LAN addresses; the teacher's pick is stored in `data/settings.json`. The certificate in `data/certs` is remade when the set of addresses changes. Teacher-only WebSocket messages are listed in `MESSAGES` (server/ws.js).
+
+## Whiteboard
+
+The model is `public/shared/board-state.js` (used by the server and both apps), permissions and validation are in `server/board.js`, drawing in `board-draw.js`. Boards are saved per unit in `data/board/`, pictures in `data/board/images/`. Coordinates are fractions of a 16:10 page.

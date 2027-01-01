@@ -145,6 +145,33 @@ try {
   await host.getByRole('button', { name: 'Open rooms' }).click();
   await ana.getByText(/You're in Room 1/).waitFor();
   await shot(host, '5-rooms');
+
+  // 7. Whiteboard: an exercise, a student at the board, some notes
+  await host.getByRole('button', { name: 'Close rooms' }).click();
+  await host.locator('.lesson-card[data-section="ex-5"]').getByRole('button', { name: 'Put on the board' }).click();
+  await host.locator('#participants li[data-name="Ana"]').getByRole('button', { name: 'To the board' }).click();
+  await ana.getByLabel('Board item 1', { exact: true }).fill('three');
+  await ana.getByLabel('Board item 2', { exact: true }).fill('seben');
+  await ana.getByLabel('Board item 3', { exact: true }).fill('eleven');
+  await ana.getByLabel('Board item 4', { exact: true }).fill('two');
+  await host.waitForFunction(() => document.querySelector('[aria-label="Board item 4"]')?.value === 'two');
+  await host.getByRole('button', { name: '✓ Check' }).click();
+  const canvas = host.locator('.boardcanvas');
+  await host.getByRole('button', { name: 'Colour #dc2626' }).click();
+  await host.getByRole('button', { name: 'Circle' }).click();
+  // Measured after the toolbar clicks, which can scroll the column.
+  const box = await canvas.boundingBox();
+  await host.mouse.move(box.x + box.width * 0.55, box.y + box.height * 0.3);
+  await host.mouse.down();
+  await host.mouse.move(box.x + box.width * 0.85, box.y + box.height * 0.5, { steps: 8 });
+  await host.mouse.up();
+  await host.getByRole('button', { name: 'Text' }).click();
+  await canvas.click({ position: { x: box.width * 0.6, y: box.height * 0.56 } });
+  await host.getByLabel('Text for the board').fill('12 = twelve');
+  await host.keyboard.press('Enter');
+  const cut = await host.locator('.bar').evaluate((bar) => bar.scrollWidth - bar.clientWidth);
+  if (cut > 0) throw new Error(`the top bar is cut off by ${cut}px at 1280`);
+  await shot(host, '7-whiteboard');
 } finally {
   await browser.close();
   await server.close();

@@ -42,6 +42,29 @@ export class Storage {
     try { this.save(room); } catch (err) { console.warn(`[storage] could not save results: ${err.message}`); }
   }
 
+  boardFile(ref) { return path.join(this.dataDir, 'board', `${ref.replace(/[^\w-]+/g, '_')}.json`); }
+
+  /** The whiteboard is kept per unit, so it is still there after a restart. */
+  scheduleBoard(room) {
+    if (this.board && this.board !== room) this.flushBoard();
+    this.board = room;
+    this.boardTimer ??= setTimeout(() => this.flushBoard(), 1000);
+  }
+
+  flushBoard() {
+    clearTimeout(this.boardTimer);
+    this.boardTimer = null;
+    const room = this.board;
+    this.board = null;
+    if (!room) return;
+    try { writeJson(this.boardFile(room.ref), room.board); } catch (err) { console.warn(`[storage] could not save the board: ${err.message}`); }
+  }
+
+  loadBoard(ref) {
+    const board = readJson(this.boardFile(ref), null);
+    return board?.pages?.length ? { ...board, shown: false, writer: null } : null;
+  }
+
   /** Final captions are appended as they arrive, one file per class. */
   transcript(room, entry) {
     const file = path.join(this.dataDir, 'transcripts', `${today()}-${room.code}.txt`);

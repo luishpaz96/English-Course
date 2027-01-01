@@ -16,6 +16,7 @@ import { Storage } from './storage.js';
 import { Hub } from './ws.js';
 import { Tunnel } from './tunnel.js';
 import { cookies, mayFetchAudio } from './access.js';
+import { saveImage } from './board.js';
 
 const PORT_TRIES = 20;
 
@@ -90,6 +91,17 @@ export async function startServer(config = loadConfig()) {
     });
     return allowed ? next() : res.status(403).send('Join the class to hear this recording.');
   };
+  // Whiteboard pictures: uploaded by the teacher, seen only by members of the class.
+  const imageDir = path.join(config.dataDir, 'board', 'images');
+  const tokenOf = (req) => cookies(req.headers.cookie);
+  const isHost = (req) => Boolean(hub.room) && tokenOf(req).se_host === hub.room.tokens.host;
+  app.post('/api/board/image', (req, res, next) => (isHost(req) ? next() : res.sendStatus(403)),
+    express.raw({ type: 'image/*', limit: '8mb' }), (req, res) => {
+      const src = saveImage(imageDir, req.body);
+      return src ? res.json({ src }) : res.status(400).send('Not a PNG, JPEG, GIF or WebP picture.');
+    });
+  app.use('/board-img', (req, res, next) => (isHost(req) || (hub.room && tokenOf(req).se_class === hub.room.tokens.student)
+    ? next() : res.status(403).send('Join the class to see this picture.')), express.static(imageDir, { index: false }));
   app.use('/media', guard, express.static(config.mediaDir));
   app.use('/audio', guard, express.static(path.join(config.contentDir, 'audio'), { index: false }));
   app.use(express.static(config.publicDir));
@@ -125,6 +137,7 @@ export async function startServer(config = loadConfig()) {
     clearInterval(heartbeat);
     hub.tunnel.stop();
     storage.flush();
+    storage.flushBoard();
     for (const ws of wss.clients) ws.terminate();
     await Promise.all([httpServer, httpsServer].map((s) => new Promise((r) => { s.closeAllConnections(); s.close(r); })));
   };

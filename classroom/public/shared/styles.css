@@ -124,3 +124,22 @@ select.gap.wrong { border-color: var(--bad); background: #fdeceb; }
 .word-correct { color: var(--ok); font-weight: 600; }
 .word-wrong { color: var(--bad); font-weight: 600; text-decoration: underline wavy; }
 .word-missing { color: var(--muted); text-decoration: underline dotted; }
+
+/* Whiteboard */
+.board { display: flex; flex-direction: column; gap: .4rem; }
+.boardtools, .boardpages { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem; }
+.boardtools[hidden], .boardbanner[hidden], .board [hidden] { display: none; }
+.swatches { display: inline-flex; gap: .25rem; }
+.swatch { width: 28px; height: 28px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px #94a3b8; cursor: pointer; }
+.swatch[aria-pressed="true"] { box-shadow: 0 0 0 3px #2563eb; }
+.boardstage { position: relative; }
+.boardcanvas { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; background: #fff; border: 2px solid #cbd5e1; border-radius: 8px; touch-action: pan-x pan-y pinch-zoom; }
+.boardcanvas.writing { touch-action: none; cursor: crosshair; }
+.boardcanvas.writing[data-tool="select"] { cursor: move; }
+.boardtext { position: absolute; width: 38%; font-size: 1rem; padding: .25rem; border: 2px dashed #2563eb; background: rgba(255, 255, 255, .95); }
+.boardbanner { margin: 0; text-align: center; font-weight: 700; background: #fff1cc; border-radius: 8px; padding: .3rem; }
+.boardform { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.boardform > .eyebrow { width: 100%; margin: 0; }
+.boardgap { display: inline-flex; align-items: center; gap: .3rem; }
+.boardgap input { width: 9rem; font-size: 1rem; min-height: 38px; }
+.boardgap select { max-width: 14rem; min-height: 38px; }

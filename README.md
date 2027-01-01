@@ -11,6 +11,8 @@ The teacher runs it on their own computer; students join from a phone, tablet or
 - **Voice chat** with raised hands and floor control, push-to-talk, breakout rooms and 1-to-1 practice.
 - **Live captions** with a downloadable transcript, and **pronunciation practice** with a 0–100 score.
 - **Recordings** of the dialogues with line-by-line highlighting, played together or alone.
+- **Whiteboard**: pen, highlighter, shapes, text, pictures from your computer and several pages; send a
+  student to the board, or put an exercise on it and check it in front of everyone. Download the pages as PNG.
 - **Chat**, shared YouTube videos and links.
 - **Online class**: a temporary public link for students who are not on the same Wi-Fi.
 
@@ -20,6 +22,7 @@ The teacher runs it on their own computer; students join from a phone, tablet or
 <tr><td align="center" width="50%"><img src="docs/screenshots/1-picker.jpg" alt="Choosing a unit" width="420"><br><sub>Choosing a unit</sub></td><td align="center" width="50%"><img src="docs/screenshots/2-teacher.jpg" alt="Teacher view with class prep" width="420"><br><sub>Teacher view with class prep</sub></td></tr>
 <tr><td align="center" width="50%"><img src="docs/screenshots/3-exercise.jpg" alt="Graded exercise" width="220"><br><sub>Graded exercise</sub></td><td align="center" width="50%"><img src="docs/screenshots/4-captions-audio.jpg" alt="Shared audio and live captions" width="220"><br><sub>Shared audio and live captions</sub></td></tr>
 <tr><td align="center" width="50%"><img src="docs/screenshots/5-rooms.jpg" alt="Breakout rooms" width="420"><br><sub>Breakout rooms</sub></td><td align="center" width="50%"><img src="docs/screenshots/6-pronunciation.jpg" alt="Pronunciation practice" width="220"><br><sub>Pronunciation practice</sub></td></tr>
+<tr><td align="center" colspan="2"><img src="docs/screenshots/7-whiteboard.jpg" alt="Whiteboard" width="420"><br><sub>Whiteboard with a student at the board</sub></td></tr>
 </table>
 
 ## Windows package (no installation)
@@ -96,6 +99,11 @@ La transcripción se descarga en la pestaña **Captions**.
 **Ejercicios y pronunciación.** En cada sección: **Push to students**, **Start exercise**,
 **Pronunciation practice** o **Play audio for everyone**. Las respuestas llegan a **Results**;
 puedes cambiar una calificación con un clic y mostrar las respuestas con **Reveal answers**.
+
+**Pizarra.** Botón **Whiteboard** y luego **Show to students**. Escribe o dibuja; **Choose pictures / Choose a folder**
+para poner imágenes (se mueven con **Move picture**). **To the board** pasa a un alumno; **Take the board back** lo regresa.
+En un ejercicio, **Put on the board**: el alumno llena los huecos frente a todos y tú pulsas **✓ Check**.
+La pizarra se guarda por unidad (**New board** la borra) y se descarga con **Download board**.
 
 **Exámenes.** En la pantalla de inicio, grupo **Tests**. Revisa el tiempo y pulsa **Start exam for students**.
 El audio de *Listening* lo pones tú (**Play audio for everyone**). *Writing* y *Speaking* los calificas en

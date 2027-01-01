@@ -14,6 +14,8 @@ import { Recognizer, recognitionSupported, setSpeechCourse, NOTICE } from '../sh
 import { renderPicker } from './picker.js';
 import { tickBreakouts, timeLeft } from './breakouts.js';
 import { AudioEngine } from '../shared/audio-engine.js';
+import { createBoardView } from '../shared/board-view.js';
+import { createImagePanel } from './images.js';
 import { speaking, repaintSpeaking } from '../shared/speaking.js';
 import { volumeSlider } from '../shared/volume.js';
 
@@ -65,6 +67,31 @@ const chat = createChat({
   },
 });
 setChat(chat);
+
+const whiteboard = createBoardView({
+  isHost: true,
+  send: (t, payload) => state.send(t, payload),
+  me: () => 'host',
+  people: () => state.participants,
+});
+const pictures = createImagePanel((...image) => whiteboard.addImage(...image));
+
+/** The board takes the lesson and notes columns while it is open. */
+function showBoard(open) {
+  state.boardOpen = open;
+  if (!shell) return;
+  shell.main.classList.toggle('boarding', open);
+  shell.boardBox.hidden = !open;
+  shell.boardButton.setAttribute('aria-pressed', String(open));
+  if (open) whiteboard.refresh();
+}
+function setBoard(board) {
+  const opened = board?.writer && board.writer !== state.boardWriter;
+  state.boardWriter = board?.writer ?? null;
+  whiteboard.set(board);
+  if (opened) showBoard(true);
+}
+state.openBoard = () => showBoard(true);
 
 const talking = () => state.talk || state.ptt || state.broadcasting;
 const syncCaptions = () => recognizer.setActive(Boolean(state.room?.captionsOn) && talking());
@@ -204,7 +231,9 @@ function classScreen() {
       type: 'button', class: 'btn',
       onclick: () => state.send('tunnel', { on: !['downloading', 'starting', 'online'].includes(state.tunnel.state) }),
     }),
-    picker: h('span', {}),
+    picker: h('span', { class: 'unitpick' }),
+    boardButton: h('button', { type: 'button', class: 'btn', onclick: () => showBoard(!state.boardOpen) }, '🖊 Whiteboard'),
+    boardBox: h('section', { class: 'boardbox', 'aria-label': 'Whiteboard', hidden: true }, whiteboard.el, pictures),
     left: h('section', { 'aria-label': 'Class' }),
     centre: h('section', { 'aria-label': 'Lesson' }),
     right: h('section', { class: 'teach', 'aria-label': 'Teaching panel' }),
@@ -216,6 +245,7 @@ function classScreen() {
       shell.talk, h('span', { class: 'meter', role: 'img', 'aria-label': 'Microphone level', dataset: { speaker: 'self' } }),
       volumeSlider(audio), shell.enable,
       h('button', { type: 'button', class: 'btn', onclick: () => state.send('activity', { activity: { kind: 'blank' } }) }, '👀 Eyes on me'),
+      shell.boardButton,
       shell.online,
       h('details', { class: 'settings' },
         h('summary', { class: 'btn' }, '⚙ Class settings'),
@@ -225,8 +255,9 @@ function classScreen() {
         onclick: () => { if (confirm('End the class for everyone?')) state.send('end'); },
       }, 'End class')),
     shell.micError, shell.timeUp, shared.audioBar,
-    h('main', { class: 'columns' }, shell.left, h('div', { class: 'middle' }, shared.videoBox, shell.centre), shell.right),
+    shell.main = h('main', { class: 'columns' }, shell.left, h('div', { class: 'middle' }, shared.videoBox, shell.centre), shell.right, shell.boardBox),
     captions.el);
+  showBoard(Boolean(state.boardOpen));
 }
 
 function renderBar() {
@@ -280,6 +311,7 @@ function receive(t, msg, connection) {
     renderClassPanel(shell.left);
     renderLessonPanel(shell.centre);
     renderTeachPanel(shell.right);
+    setBoard(msg.board);
     syncMic();
   } else if (t === 'toast') {
     toast(msg.message);
@@ -299,6 +331,7 @@ function receive(t, msg, connection) {
     renderBar();
     renderClassPanel(shell.left);
     renderTeachPanel(shell.right, { onlyResults: true });
+    whiteboard.refresh();
     repaintSpeaking();
   } else if (t === 'caption') {
     captions.add(msg);
@@ -306,6 +339,11 @@ function receive(t, msg, connection) {
       state.transcript.push({ time: Date.now(), name: msg.name, text: msg.text });
       if (state.tab === 'captions') captionsPanel();
     }
+  } else if (t === 'board') {
+    setBoard(msg.board);
+    renderClassPanel(shell.left);
+  } else if (t === 'boardOp') {
+    whiteboard.apply(msg);
   } else if (t === 'chat') {
     chat.add(msg.message);
   } else if (t === 'chatDelete') {

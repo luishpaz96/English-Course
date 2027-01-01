@@ -1,6 +1,7 @@
 // The class session state machine (SPEC §3, §5, §7). Pure: no sockets, no files.
 import { gradeItem, scorePronunciation } from './grading.js';
 import { newToken } from './access.js';
+import { newBoard } from '../public/shared/board-state.js';
 
 export const STATUSES = ['correct', 'close', 'wrong', 'pending'];
 
@@ -43,6 +44,8 @@ export class ClassRoom {
     this.chat = [];
     this.chatCounter = 0;
     this.media = { audio: null, video: null };
+    this.board = newBoard();
+    this.boardFloor = false; // the floor was given together with the board
   }
 
   // ---------- people ----------

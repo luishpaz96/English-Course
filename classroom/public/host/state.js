@@ -5,6 +5,10 @@ export const state = {
   content: null,
   activity: null,
   urls: [],
+  boardOpen: false,
+  boardWriter: null,
+  boardFloor: true, // "To the board" also gives the floor
+  openBoard: () => {},
   addresses: [],
   results: {},
   sheetId: null,

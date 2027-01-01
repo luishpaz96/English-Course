@@ -48,6 +48,11 @@ const howToJoin = () => h('details', { class: 'howto' },
     h('li', {}, 'Type their name and the class code.')),
   h('p', { class: 'muted' }, 'Not on the same Wi-Fi? Press “Online class” for a link that works from anywhere, with no warning.'));
 
+const toBoard = (p) => button(p.id === state.boardWriter ? 'Back from board' : 'To the board', () => {
+  state.send('board', { op: { type: 'writer', id: p.id === state.boardWriter ? null : p.id, floor: state.boardFloor } });
+  if (p.id !== state.boardWriter) state.openBoard();
+});
+
 const roomName = (id) => state.breakouts?.rooms.find((r) => r.id === id)?.name || id;
 
 const waited = (p) => clock(Date.now() - p.handTime);
@@ -70,10 +75,14 @@ export function renderClassPanel(el) {
         ? h('ol', { class: 'people', 'aria-live': 'polite' }, queue.map((p) => h('li', {}, h('div', { class: 'who' },
           h('strong', {}, p.name),
           h('span', { class: 'muted', dataset: { since: p.handTime } }, waited(p)),
-          button('Give floor', () => state.send('floor', { id: p.id, give: true }), 'primary')))))
+          button('Give floor', () => state.send('floor', { id: p.id, give: true }), 'primary'),
+          toBoard(p)))))
         : h('p', { class: 'muted' }, 'Nobody is waiting.')),
     h('div', { class: 'card', id: 'participants' },
       h('h3', {}, `Students (${students().length})`),
+      h('label', { class: 'boardfloor' },
+        h('input', { type: 'checkbox', ...(state.boardFloor ? { checked: true } : {}), onchange: (e) => { state.boardFloor = e.target.checked; } }),
+        ' “To the board” also gives the floor'),
       h('ul', { class: 'people' }, students().map((p) => h('li', { dataset: { name: p.name } },
         h('div', { class: 'who' },
           h('span', { class: `dot${p.online ? ' on' : ''}`, role: 'img', 'aria-label': p.online ? 'online' : 'offline' }),
@@ -82,6 +91,7 @@ export function renderClassPanel(el) {
           p.handRaised ? h('span', { class: 'tag' }, '✋ hand') : null,
           p.hasFloor ? h('span', { class: 'tag' }, '🗣 has the floor') : null,
           p.micOn ? h('span', { class: 'tag' }, '🎙 mic') : null,
+          p.id === state.boardWriter ? h('span', { class: 'tag' }, '🖊 at the board') : null,
           p.muted ? h('span', { class: 'tag' }, '🔇 muted') : null,
           p.space !== 'main' ? h('span', { class: 'tag' }, roomName(p.space)) : null),
         h('div', { class: 'actions' },
@@ -91,6 +101,7 @@ export function renderClassPanel(el) {
           p.muted
             ? button('Unmute', () => state.send('mute', { id: p.id, muted: false }))
             : p.micOn || p.hasFloor ? button('Mute', () => state.send('mute', { id: p.id })) : null,
+          toBoard(p),
           button('Remove', () => { if (confirm(`Remove ${p.name} from the class?`)) state.send('kick', { id: p.id }); }, 'danger')))))));
   repaintSpeaking();
 }

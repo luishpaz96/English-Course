@@ -3,6 +3,7 @@ import { ClassRoom, RoomError, STATUSES } from './room.js';
 import { findExercise, exercisesOf, stripForStudent } from './content.js';
 import { checkHostKey } from './hostkey.js';
 import { features } from './features.js';
+import { boardHandlers } from './board.js';
 import { route, createLimiter } from './audio-router.js';
 
 const isStr = (v, max = 200) => typeof v === 'string' && v.length <= max;
@@ -45,6 +46,7 @@ export const MESSAGES = {
     && (m.part === undefined || (Number.isInteger(m.part) && m.part >= 0 && m.part < 20))],
   pron: ['student', (m) => isStr(m.activityId) && isStr(m.itemId, 20)
     && Array.isArray(m.alternatives) && m.alternatives.length <= 10 && m.alternatives.every((x) => isStr(x, 500))],
+  board: ['all', (m) => isObj(m.op)],
   address: ['host', (m) => isStr(m.ip, 45)],
   tunnel: ['host', (m) => isBool(m.on)],
   export: ['host', () => true],
@@ -214,6 +216,7 @@ export class Hub {
       activity: room?.activity ? this.activityPayload(host) : null,
       ...(room ? room.switches() : { captionsOn: false, headphones: false, chatOn: true }),
       media: room ? { ...room.media, now: Date.now() } : null,
+      board: this.boardFor(client.role),
       chat: room ? room.chatFor(client.id) : [],
       transcript: host && room ? room.transcript : undefined,
       myPronunciation: !host && room ? this.myPronunciation(client.id) : undefined,
@@ -276,6 +279,7 @@ export class Hub {
     this.room = new ClassRoom({ ref: msg.ref });
     this.badCodes.clear();
     this.room.join({ clientId: 'host', role: 'host' });
+    this.room.board = this.storage.loadBoard?.(msg.ref) ?? this.room.board;
     this.resync();
   }
 
@@ -301,6 +305,7 @@ export class Hub {
     this.storage.scheduleSave(this.room);
     this.storage.flush();
     this.storage.exportCsv(this.room);
+    this.storage.flushBoard?.();
     this.tunnel?.stop();
     this.room.end();
     this.room = null;
@@ -317,6 +322,10 @@ export class Hub {
     this.storage.scheduleSave(this.room);
     this.storage.flush();
     const name = this.room.participants.get(msg.id)?.name;
+    if (this.room.board.writer === msg.id) {
+      this.boardRelease();
+      this.sendBoard();
+    }
     if (!this.room.kick(msg.id)) return;
     this.log(`${name} was removed`);
     this.each((c) => c.id === msg.id, (socket, c) => {
@@ -447,6 +456,13 @@ export class Hub {
         return this.send(socket, 'toast', { message: 'That section has no exercise.' });
       }
     }
+    // Something new on the students' screens replaces the whiteboard.
+    if (this.room.board.shown) {
+      this.room.board.shown = false;
+      this.boardRelease();
+      this.sendBoard();
+      this.broadcastState();
+    }
     const activity = this.room.setActivity({
       kind, ref, sectionId, title,
       timerMinutes: isNum(timerMinutes) && timerMinutes > 0 && timerMinutes <= 600 ? timerMinutes : 0,
@@ -563,4 +579,4 @@ export class Hub {
   }
 }
 
-Object.assign(Hub.prototype, features);
+Object.assign(Hub.prototype, features, boardHandlers);
