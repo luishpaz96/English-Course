@@ -54,7 +54,7 @@ export function decodeFrame(buffer) {
  * Voice activity detection: pass frames while someone is talking, plus 300 ms after.
  * Two frames before the onset are kept so the first syllable is not clipped.
  */
-export function createVad({ threshold = 0.012, hangover = 15, preroll = 2 } = {}) {
+export function createVad({ threshold = 0.008, hangover = 15, preroll = 2 } = {}) {
   let left = 0;
   let before = [];
   /** minimum: a higher bar while other voices are coming out of this device's speaker. */

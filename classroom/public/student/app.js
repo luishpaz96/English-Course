@@ -3,7 +3,7 @@ import { h, fill, toast, clientId, speechSupported, clock, setLevel, allUnits, u
 import { Connection } from '../shared/ws-client.js';
 import { state, applyResult, resetSession } from './state.js';
 import { nowView, libraryView, resultsView, autoSubmit } from './views.js';
-import { AudioEngine } from '../shared/audio-engine.js';
+import { AudioEngine, micAdvice } from '../shared/audio-engine.js';
 import { createCaptions } from '../shared/captions.js';
 import { createChat } from '../shared/chat.js';
 import { createSharedMedia } from '../shared/shared-media.js';
@@ -11,6 +11,7 @@ import { anyPlaying } from '../shared/player.js';
 import { Recognizer, recognitionSupported, setSpeechCourse, NOTICE } from '../shared/speech.js';
 import { speaking, repaintSpeaking } from '../shared/speaking.js';
 import { volumeSlider } from '../shared/volume.js';
+import { blockedHelp, inAppBrowser, micStatus } from '../shared/mic-state.js';
 
 const root = document.getElementById('app');
 const params = new URLSearchParams(location.search);
@@ -29,7 +30,7 @@ const connection = new Connection({
 const audio = new AudioEngine({
   send: (frame) => connection.sendAudio(frame),
   onSpeaking: speaking,
-  onChange: () => renderChrome(),
+  onChange: () => { if (shell) { reportMic(); renderChrome(); } },
   isPlaying: anyPlaying,
 });
 
@@ -81,6 +82,7 @@ function showJoin(error = '') {
   fill(root, h('main', { class: 'join' },
     h('p', { class: 'eyebrow' }, 'Saturday English'),
     h('h1', {}, 'Live Classroom'),
+    browserWarning(() => code.value),
     h('form', {
       class: 'card',
       onsubmit: (e) => {
@@ -101,6 +103,21 @@ function showJoin(error = '') {
     limitedBrowser() ? h('p', { class: 'card', role: 'note' }, 'For voice and captions, use Chrome, Edge or Safari.') : null));
 }
 
+/** The class link, to paste into another browser. */
+function copyLink(code = credentials?.code || sessionStorage.getItem('se.code') || linkCode) {
+  const url = `${location.origin}/${code ? `?code=${encodeURIComponent(code)}` : ''}`;
+  if (!navigator.clipboard) return window.prompt('Copy this link:', url);
+  navigator.clipboard.writeText(url).then(() => toast('Link copied'), () => window.prompt('Copy this link:', url));
+}
+
+const copyButton = (code) => h('button', { type: 'button', class: 'btn small copylink', onclick: () => copyLink(code?.()) }, 'Copy link');
+
+function browserWarning(code) {
+  const text = micAdvice() || (inAppBrowser(navigator.userAgent)
+    ? 'Voice may not work here. Open this link in Chrome or Safari (⋮ or Share → Open in browser).' : null);
+  return text ? h('div', { class: 'card inapp', role: 'alert' }, h('p', {}, text), copyButton(code)) : null;
+}
+
 const limitedBrowser = () => /Firefox|FxiOS|OPR\/|Opera|SamsungBrowser/.test(navigator.userAgent)
   || !/Chrome|CriOS|Safari|Edg/.test(navigator.userAgent);
 
@@ -110,15 +127,21 @@ function buildShell() {
     dot: h('span', { class: 'dot', role: 'img' }),
     name: h('span', { class: 'name' }),
     main: h('main', { id: 'view', role: 'tabpanel' }),
-    floor: h('div', { class: 'floor', 'aria-live': 'assertive', hidden: true }),
+    floor: h('div', { class: 'floor', 'aria-live': 'assertive', hidden: true },
+      h('span', {}), h('button', { type: 'button', class: 'btn tapmic', hidden: true, onclick: () => audio.tap() }, '🎙 Tap to turn on your microphone')),
     room: h('div', { class: 'roombanner', 'aria-live': 'polite', hidden: true }),
     micError: h('div', { class: 'micerror', role: 'alert', hidden: true },
-      h('span', {}), h('button', { type: 'button', class: 'btn small', onclick: () => audio.retry() }, 'Try again')),
+      h('span', {}), micAdvice() ? copyButton() : null,
+      h('button', { type: 'button', class: 'btn small', onclick: () => audio.retry() }, 'Try again')),
     enable: h('button', { type: 'button', class: 'btn primary enable', hidden: true, onclick: () => audio.unlock() }, '🔊 Enable audio'),
     mute: h('button', { type: 'button', class: 'btn mute', hidden: true, onclick: () => { state.selfMuted = !state.selfMuted; syncMic(); renderChrome(); } }),
     speakers: h('div', { class: 'speakers', 'aria-label': 'Who is with you' }),
     hand: h('button', { type: 'button', class: 'btn primary hand', onclick: () => state.send('hand', { up: !me()?.handRaised }) }),
     mic: h('span', { class: 'mic', 'aria-live': 'polite' }),
+    help: h('p', { class: 'michelp', hidden: true }),
+    test: h('button', { type: 'button', class: 'btn small testmic', onclick: () => audio.testMic(showTest) }, '🎙 Test microphone'),
+    meter: h('div', { class: 'mictest', hidden: true, role: 'status' },
+      h('div', { class: 'meter' }, h('i', {})), h('span', {}), micAdvice() ? copyButton() : null),
     tabs: {},
   };
   const tab = (id, label) => (els.tabs[id] = h('button', {
@@ -132,8 +155,25 @@ function buildShell() {
     els.main,
     h('footer', { class: 'bottom' }, captions.el, shared.audioBar, els.room, els.floor, els.micError, els.speakers,
       h('div', { class: 'row' }, els.hand, els.mute, els.enable),
-      h('div', { class: 'row small' }, els.mic, volumeSlider(audio))));
+      els.meter, els.help,
+      h('div', { class: 'row small' }, els.mic, els.test, volumeSlider(audio))));
   return els;
+}
+
+let meterTimer = null;
+function showTest({ state: step, level, heard, message }) {
+  if (!shell) return;
+  clearTimeout(meterTimer);
+  shell.meter.hidden = false;
+  shell.meter.dataset.state = step;
+  shell.meter.querySelector('i').style.width = `${Math.round((level / 255) * 100)}%`;
+  const copy = shell.meter.querySelector('.copylink');
+  if (copy) copy.hidden = step !== 'error';
+  shell.meter.querySelector('span').textContent = step === 'asking' ? 'Waiting for permission…'
+    : step === 'error' ? message
+      : heard ? 'We can hear you ✓' : step === 'done' ? 'We didn’t hear anything. Check your microphone and try again.' : 'Say something…';
+  shell.test.disabled = step === 'asking' || step === 'listening';
+  if (step === 'done') meterTimer = setTimeout(() => { shell.meter.hidden = true; }, 6000);
 }
 
 const me = () => state.participants.find((p) => p.id === state.you?.id);
@@ -149,10 +189,12 @@ function renderChrome() {
   shell.hand.setAttribute('aria-pressed', String(Boolean(p?.handRaised)));
   shell.hand.disabled = !state.online || Boolean(p?.hasFloor);
   const may = maySpeak(p);
-  const live = may && !state.selfMuted && !audio.error && Boolean(audio.stream);
+  const live = may && !state.selfMuted && audio.live;
+  const needsTap = may && !state.selfMuted && audio.needsTap && !audio.pending;
   const why = p?.hasFloor ? 'You have the floor' : p && p.space !== 'main' ? '' : state.openMic && may ? 'Open discussion' : '';
-  shell.floor.hidden = !why;
-  shell.floor.textContent = why ? `${why} — your microphone is ${live ? 'on' : 'off'}` : '';
+  shell.floor.hidden = !why && !needsTap;
+  shell.floor.firstChild.textContent = why || needsTap ? `${why || 'Practice time'} — your microphone is ${live ? 'on' : 'off'}` : '';
+  shell.floor.lastChild.hidden = !needsTap;
   shell.floor.classList.toggle('off', !live);
   shell.mute.hidden = !may;
   shell.mute.textContent = state.selfMuted ? '🔇 Unmute' : '🎙 Mute';
@@ -160,8 +202,12 @@ function renderChrome() {
   shell.micError.hidden = !audio.error;
   shell.micError.firstChild.textContent = audio.error;
   shell.enable.hidden = audio.running || !audio.supported;
-  shell.mic.textContent = p?.muted ? 'Muted by your teacher'
-    : may ? (live ? 'Microphone on' : 'Microphone off') : p?.handRaised ? 'Hand raised' : 'Listening';
+  shell.mic.textContent = micStatus({
+    mutedByTeacher: p?.muted, may, selfMuted: state.selfMuted, blocked: audio.blocked, error: audio.error,
+    pending: audio.pending, needsTap, live, handRaised: p?.handRaised,
+  });
+  shell.help.hidden = !audio.blocked || Boolean(audio.error && may);
+  shell.help.textContent = audio.blocked ? micAdvice() || blockedHelp(navigator.userAgent) : '';
   renderRoom(p);
   renderSpeakers(p);
   syncCaptions(may);
@@ -184,7 +230,7 @@ function syncMic() {
 }
 
 function reportMic() {
-  const on = audio.wantMic && Boolean(audio.stream) && !audio.error;
+  const on = audio.wantMic && Boolean(audio.stream) && !audio.error && !audio.needsTap;
   if (on !== state.micReported && connection.send('mic', { on })) state.micReported = on;
 }
 

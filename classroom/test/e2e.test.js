@@ -33,10 +33,10 @@ function startServer(dataDir, content = path.join(root, 'test', 'fixtures', 'con
 }
 
 /** A server, a browser, a started class and a way to add students. */
-async function classroom(t, { content, init, start = 'course1/a1/a1-01', level } = {}) {
+async function classroom(t, { content, init, start = 'course1/a1/a1-01', level, args = [] } = {}) {
   const dataDir = mkdtempSync(path.join(os.tmpdir(), 'se-data-'));
   const server = await startServer(dataDir, content);
-  const browser = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] });
+  const browser = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', ...args] });
   t.after(async () => {
     await browser.close();
     // The server saves results while closing: wait for it before deleting its folder.
@@ -460,4 +460,58 @@ test('a whole test: timer, parts, listening played by the teacher, marking and t
   assert.match(text, /Ana,B1 Progress Test,Exam total,,,95\.5\/100/);
   assert.match(text, /onerror=alert/);
   assert.deepEqual(errors.filter((e) => !e.includes('403')), []);
+});
+
+/**
+ * Sound stays suspended until the user really touches the page, as on a phone. The Chrome flag alone
+ * is not enough here: Playwright's own scripts count as a gesture and fake capture allows autoplay.
+ */
+function phoneAudio() {
+  let touched = false;
+  window.addEventListener('pointerdown', (e) => { touched ||= e.isTrusted; }, true);
+  window.AudioContext = class extends window.AudioContext {
+    constructor(options) {
+      super(options);
+      if (!touched) this.suspend();
+    }
+
+    resume() { return touched ? super.resume() : new Promise(() => {}); }
+  };
+}
+
+test('a phone that needs a tap for the microphone, and the microphone test', { timeout: 120_000, skip: !chromium && 'playwright is not installed' }, async (t) => {
+  const { host, join, errors } = await classroom(t, { args: ['--autoplay-policy=user-gesture-required'], init: phoneAudio });
+  const ana = await join('Ana');
+  const sent = () => ana.evaluate(() => window.__seAudio.sent);
+
+  // Test microphone: a level and a verdict, nothing sent to anyone.
+  await ana.getByRole('button', { name: 'Test microphone' }).click();
+  await ana.locator('.mictest').getByText('We can hear you ✓').waitFor();
+  await ana.waitForFunction(() => parseFloat(document.querySelector('.mictest i').style.width) > 0);
+  await ana.getByRole('button', { name: 'Test microphone', disabled: false }).waitFor({ timeout: 12_000 });
+  assert.equal(await sent(), 0);
+
+  // After a reload the student has not touched the page when the floor is given.
+  await ana.reload();
+  await ana.getByText('Waiting for your teacher…').waitFor();
+  await host.locator('#participants li[data-name="Ana"]').getByRole('button', { name: 'Give floor' }).click();
+  const tap = ana.getByRole('button', { name: 'Tap to turn on your microphone' });
+  await tap.waitFor();
+  await ana.locator('.mic', { hasText: 'Tap to turn on' }).waitFor();
+  assert.equal(await sent(), 0);
+  await tap.click();
+  await ana.waitForFunction(() => window.__seAudio.sent > 10);
+  await ana.getByText('You have the floor — your microphone is on').waitFor();
+  await ana.locator('.mic', { hasText: 'Microphone on' }).waitFor();
+  await tap.waitFor({ state: 'hidden' });
+
+  // Brave: told which browser to use, with the class link ready to paste there.
+  const brave = await ana.context().browser().newContext({ ignoreHTTPSErrors: true, permissions: ['clipboard-read', 'clipboard-write'] });
+  await brave.addInitScript(() => { Object.defineProperty(navigator, 'brave', { value: {} }); });
+  const page = await brave.newPage();
+  await page.goto(ana.url().split('?')[0] + '?code=1234');
+  await page.getByText('Brave blocks speech recognition').waitFor();
+  await page.getByRole('button', { name: 'Copy link' }).click();
+  assert.match(await page.evaluate(() => navigator.clipboard.readText()), /^https:.*\?code=1234$/);
+  assert.deepEqual(errors, []);
 });
